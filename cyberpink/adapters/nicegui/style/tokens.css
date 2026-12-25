@@ -1,0 +1,46 @@
+/* Cyberpink — design system tokens. Usage described in style/README.md */
+@font-face { font-family: 'Saira'; font-weight: 400; font-display: swap; src: url('/fonts/saira-latin-400-normal.woff2') format('woff2') }
+@font-face { font-family: 'Saira'; font-weight: 500; font-display: swap; src: url('/fonts/saira-latin-500-normal.woff2') format('woff2') }
+@font-face { font-family: 'Saira'; font-weight: 600; font-display: swap; src: url('/fonts/saira-latin-600-normal.woff2') format('woff2') }
+@font-face { font-family: 'Saira Condensed'; font-weight: 600; font-display: swap; src: url('/fonts/saira-condensed-latin-600-normal.woff2') format('woff2') }
+@font-face { font-family: 'Saira Condensed'; font-weight: 700; font-display: swap; src: url('/fonts/saira-condensed-latin-700-normal.woff2') format('woff2') }
+@font-face { font-family: 'Saira Condensed'; font-weight: 800; font-display: swap; src: url('/fonts/saira-condensed-latin-800-normal.woff2') format('woff2') }
+:root {
+  color-scheme: dark;
+  /* background */
+  --night: #120a16;
+  --panel: #1d1224;
+  --panel-high: #2a1a33;
+  --line: #4a2f57;
+  /* text */
+  --ink: #faf1f8;
+  --ink-soft: #c9b2cd;
+  --ink-inverse: #160a14;
+  /* brand and action */
+  --pink: #ff4d97;
+  --acid: #f2ea3c;
+  --cyan: #43e0e4;
+  /* state */
+  --ok: #7fe39a;
+  --warning: #ff8a5c;
+  /* attributes */
+  --body: #ff7a5c;
+  --reflexes: #f2ea3c;
+  --intelligence: #43e0e4;
+  --technique: #8fe36b;
+  --moral: #c69bff;
+  --relic: #ff4d97;
+  /* type */
+  --title: 'Saira Condensed', 'Arial Narrow', system-ui, sans-serif;
+  --text: 'Saira', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --t-mega: clamp(40px, 6vw, 68px);
+  --t-section: 30px;
+  --t-block: 21px;
+  --t-body: 16px;
+  --t-note: 14px;
+  /* spacing */
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 40px;
+  /* corner cut, the brand shape */
+  --cut: 14px;
+  --cut-s: 8px;
+}

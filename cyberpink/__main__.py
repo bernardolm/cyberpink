@@ -1,15 +1,15 @@
-"""python -m cyberpink [--host 127.0.0.1] [--porta 2077]"""
+"""python -m cyberpink [--host 127.0.0.1] [--port 2077]"""
 import argparse
 
-from .composicao import montar
+from .composition import build_app
 
 
 def main() -> None:
-    argumentos = argparse.ArgumentParser(prog="cyberpink", description=__doc__)
-    argumentos.add_argument("--host", default="127.0.0.1")
-    argumentos.add_argument("--porta", type=int, default=2077)
-    opcoes = argumentos.parse_args()
-    montar().servir(opcoes.host, opcoes.porta)
+    parser = argparse.ArgumentParser(prog="cyberpink", description=__doc__)
+    parser.add_argument("--host", default="127.0.0.1")
+    parser.add_argument("--port", type=int, default=2077)
+    options = parser.parse_args()
+    build_app().serve(options.host, options.port)
 
 
 if __name__ == "__main__":

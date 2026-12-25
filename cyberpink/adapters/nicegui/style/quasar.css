@@ -1,0 +1,29 @@
+/* Adjustments so the NiceGUI (Quasar) components follow the design system. */
+.nicegui-content { display: block; padding: 0; max-width: none }
+.loose { display: contents }
+.q-field--filled .q-field__control { background: var(--panel-high); border-radius: 0; height: 44px; min-height: 44px; padding: 0 10px }
+.q-field--filled .q-field__control::before { background: none; border-bottom: 2px solid var(--line); opacity: 1 }
+.q-field--filled .q-field__control::after { height: 2px; background: var(--acid) }
+.q-field--dense .q-field__marginal { height: 44px }
+.q-field__native, .q-field__input { color: var(--ink) !important; font-weight: 600 }
+.q-menu, .q-dialog .q-card { background: var(--panel-high); color: var(--ink); border-radius: 0 }
+.q-dialog .panel { min-width: min(420px, 90vw) }
+.step .q-field { width: 52px }
+.step .q-field--filled .q-field__control { background: none; padding: 0 }
+.step .q-field--filled .q-field__control::before { border: 0 }
+.step .q-field__native { text-align: center; font: 800 24px var(--title) !important; padding: 0 }
+.step input::-webkit-inner-spin-button, .step input::-webkit-outer-spin-button { appearance: none }
+.step input { appearance: textfield; -moz-appearance: textfield }
+.q-notification { border-radius: 0; font: 500 var(--t-body) var(--text) }
+a.back { color: inherit; font-weight: 600 }
+.character { cursor: pointer }
+.character .buttons { margin-top: var(--s3) }
+.new { display: flex; gap: var(--s3); align-items: end; flex-wrap: wrap; margin-bottom: var(--s5) }
+.new .q-field { width: min(360px, 100%) }
+/* `.loose` generates no box, so the spacing between panel blocks comes from the grid. */
+.panel { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s4); align-content: start }
+.panel > * + * { margin-top: 0 }
+.card > .loose > h3 + *, .card > div > .loose > h3 + * { margin-top: 6px }
+.view { overflow-anchor: none }
+.q-notification .q-btn { color: inherit !important }
+.attribute > .loose > b { display: flex; align-items: center; gap: 8px; line-height: 1.15 }

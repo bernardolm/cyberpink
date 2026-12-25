@@ -1,0 +1,74 @@
+"""HTML of the pieces that only show data. All text goes through `esc`."""
+from __future__ import annotations
+
+import math
+from collections.abc import Mapping
+from html import escape as esc
+from urllib.parse import quote
+
+from ...domain.catalog import ATTRIBUTES, Catalog, Hack, Implant, Item, Perk, Weapon
+
+TONE = {"Body": "body", "Reflexes": "reflexes", "Intelligence": "intelligence", "Technical Ability": "technique", "Cool": "moral", "Relic": "relic"}
+
+
+def tone(tree: str) -> str:
+    return f"--tone:var(--{TONE[tree]})"
+
+
+def dual_name(item: Item) -> str:
+    """Game name in pt-BR and, smaller, the original."""
+    free = " · tradução livre" if isinstance(item, Hack | Implant) and item.free_translation else ""
+    return esc(item.title) if item.title == item.name else f'{esc(item.title)} <span class="note">{esc(item.name)}{free}</span>'
+
+
+def pips(perk: Perk) -> str:
+    description = f"custa {perk.cost} pontos" if perk.cost > 1 else f"{perk.ranks} de {perk.ranks} ranks"
+    return f'<span class="ranks" role="img" aria-label="{description}">{"<i></i>" * perk.points}</span>'
+
+
+def thousands(number: int) -> str:
+    return f"{number:,}".replace(",", ".")
+
+
+class Images:
+    def __init__(self, catalog: Catalog) -> None:
+        self._files = catalog.images
+
+    def image(self, group: str, name: str, css_class: str = "icon") -> str:
+        file = quote(self._files[group][name], safe="")
+        return f'<img class="{css_class}" src="/img/{file}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">'
+
+    def for_weapon(self, name: str, css_class: str) -> str:
+        """The Samurai style uses an implant as a weapon."""
+        return self.image("weapons", name, css_class) if name in self._files["weapons"] else self.image("cyberware", "Monowire", css_class)
+
+
+def weapon_details(weapon: Weapon | None) -> str:
+    if weapon is None:
+        return "<p>Instale nos braços; veja Cibernética.</p>"
+    return f'<p class="meta">{esc(weapon.kind)}</p><p>{esc(weapon.obtain)}.</p><p class="note">{esc(weapon.availability)}</p>'
+
+
+def radar(current: Mapping[str, int], target: Mapping[str, int] | None, catalog: Catalog) -> str:
+    cx, cy, radius, sides = 165, 138, 92, len(ATTRIBUTES)
+
+    def point(i: int, value: float) -> tuple[float, float]:
+        angle = -math.pi / 2 + i * 2 * math.pi / sides
+        return cx + math.cos(angle) * radius * value / 20, cy + math.sin(angle) * radius * value / 20
+
+    def polygon(values: list[float], style: str) -> str:
+        points = " ".join(f"{x:.1f},{y:.1f}" for x, y in (point(i, v) for i, v in enumerate(values)))
+        return f'<polygon points="{points}" {style}/>'
+
+    parts = [polygon([milestone] * sides, 'fill="none" stroke="var(--line)"') for milestone in (4, 9, 15, 20)]
+    if target:
+        parts.append(polygon([target[a] for a in ATTRIBUTES], 'fill="var(--acid)" fill-opacity=".14" stroke="var(--acid)" stroke-width="2" stroke-dasharray="5 4"'))
+    parts.append(polygon([current[a] for a in ATTRIBUTES], 'fill="var(--pink)" fill-opacity=".55" stroke="var(--pink)" stroke-width="2.5"'))
+    for i, attribute in enumerate(ATTRIBUTES):
+        x, y = point(i, 24.5)
+        anchor, offset = ("middle", 0) if abs(x - cx) < 9 else ("start", -16) if x > cx else ("end", 16)
+        rises = f" → {target[attribute]}" if target and target[attribute] > current[attribute] else ""
+        label = "Técnica" if attribute == "Technical Ability" else catalog.attribute_title(attribute)
+        parts.append(f'<text x="{x + offset:.1f}" y="{y:.1f}" text-anchor="{anchor}">{label}</text>'
+                     f'<text class="value" x="{x + offset:.1f}" y="{y + 17:.1f}" text-anchor="{anchor}" style="fill:var(--{TONE[attribute]})">{current[attribute]}{rises}</text>')
+    return f'<svg class="radar" viewBox="0 0 330 270" role="img" aria-label="Atributos atuais e projetados">{"".join(parts)}</svg>'

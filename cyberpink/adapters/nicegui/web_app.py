@@ -4,7 +4,7 @@ from __future__ import annotations
 from pathlib import Path
 
 from fastapi import HTTPException
-from fastapi.responses import FileResponse, RedirectResponse, Response
+from fastapi.responses import FileResponse, Response
 from nicegui import app, ui
 from starlette.middleware.trustedhost import TrustedHostMiddleware
 
@@ -85,6 +85,5 @@ class WebApp:
         except KeyError:
             raise HTTPException(404) from None
         if local is None:
-            # No local copy: the browser fetches straight from the origin.
-            return RedirectResponse(self._images.origin(file))
+            raise HTTPException(404)
         return FileResponse(local, headers={"Cache-Control": "max-age=86400"})

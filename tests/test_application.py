@@ -3,7 +3,7 @@ import sqlite3
 import pytest
 
 from cyberpink.adapters.sqlite.repository import SqliteRepository
-from cyberpink.adapters.wiki.images import WikiImages
+from cyberpink.adapters.images.images import Images
 from cyberpink.application.characters import CharacterService
 from cyberpink.application.export import agent_request, roadmap_as_text
 from cyberpink.domain.character import Field, Reset
@@ -80,12 +80,10 @@ def test_export_marks_what_is_already_owned(service, catalog):
     assert '"Ninjutsu"' in agent_request(editor.character, catalog)
 
 
-def test_images_only_from_the_list_and_stored_on_disk(tmp_path, monkeypatch):
-    store = WikiImages(tmp_path, {"Painkiller.png"})
-    assert "/4/42/Painkiller.png/" in store.origin("Painkiller.png")
+def test_images_only_from_the_list_and_read_from_disk(tmp_path):
+    store = Images(tmp_path, {"Painkiller.png"})
     with pytest.raises(KeyError):
         store.get("../secret")
-    monkeypatch.setattr("cyberpink.adapters.wiki.images.urlopen", lambda *a, **k: (_ for _ in ()).throw(OSError()))
     assert store.get("Painkiller.png") is None
     (tmp_path / "Painkiller.png").write_bytes(b"x")
     assert store.get("Painkiller.png") == tmp_path / "Painkiller.png"

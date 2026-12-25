@@ -32,8 +32,4 @@ class CatalogSource(ABC):
 class ImageStore(ABC):
     @abstractmethod
     def get(self, file: str) -> Path | None:
-        """Local copy of the image, or None if it could not be fetched."""
-
-    @abstractmethod
-    def origin(self, file: str) -> str:
-        """Public address of the image."""
+        """Local copy of the image, or None if the file is missing."""

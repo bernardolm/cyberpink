@@ -23,7 +23,7 @@
 ## Atualizar
 
 1. Edite `source/` e repita a mudança em `cyberpink/adapters/nicegui/style/`. O gerador para se os dois divergirem.
-2. Rode `python3 docs/design-system/generate.py`. Com `--images`, refaz também PDF e PNG; exige Chrome instalado.
+2. Rode `python3 scripts/generate_design_system.py`. Com `--images`, refaz também PDF e PNG; exige Chrome instalado.
 3. O artefato no Claude não se atualiza sozinho: peça para enviar `source/` a ele.
 
 O HTML e o PDF reproduzem o visual do artefato. Diferenças: rótulos em pt-BR, Inter e Source Serif 4 no lugar das fontes da interface do Claude, e os botões de edição aparecem só no PDF.

@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Generates base.md, bibliography.md and ../../cyberpink/data/catalog.json from sources/.
 
-Usage: python3 docs/knowledge/generate.py             validates and writes
-       python3 docs/knowledge/generate.py --validate  only validates
+Usage: python3 scripts/generate_knowledge.py             validates and writes
+       python3 scripts/generate_knowledge.py --validate  only validates
 The update steps are in docs/knowledge/method.md.
 """
 import collections
@@ -12,8 +12,8 @@ import sys
 from pathlib import Path
 from urllib.parse import parse_qs, urlparse
 
-HERE = Path(__file__).resolve().parent
-ROOT = HERE.parent.parent
+ROOT = Path(__file__).resolve().parent.parent
+HERE = ROOT / "docs" / "knowledge"
 sys.path.insert(0, str(ROOT))
 
 from cyberpink.adapters.json_catalog.source import JsonCatalog  # noqa: E402
@@ -199,10 +199,32 @@ def style_section(k, e, r, V, equip, catalog):
     return "\n".join(s)
 
 
+def attach_acquisition(equip):
+    """Joins acquisition_*.json (quests in en and pt-BR, manual, tutorial links) into weapons, cars and motorcycles.
+
+    A missing file is skipped with a warning (its items get no "Como conseguir" block); an existing file must cover every item."""
+    groups = {"acquisition_weapons.json": list(equip["weapons"].items()),
+              "acquisition_vehicles.json": [(x["en"], x) for x in equip["cars"] + equip["motorcycles"]]}
+    for file, items in groups.items():
+        if not (SOURCES / file).exists():
+            print(f"AVISO: {file} não existe; sem 'Como conseguir' para {len(items)} itens")
+            continue
+        acquisition = read(file)
+        missing = [n for n, _ in items if n not in acquisition]
+        if missing:
+            raise SystemExit(f"Sem como obter em {file}: {missing}")
+        for name, item in items:
+            a = acquisition[name]
+            if any(not q["en"] or not q["pt"] for q in a["quests"]) or not a["manual"] or not a["guides"]:
+                raise SystemExit(f"Como obter incompleto: {name}")
+            item["acquisition"] = a
+
+
 def main():
     V, builds, styles = read_perks(), read("builds.json"), read("styles.json")
     images = read("images.json")
     equip, bib, glossary = read("equipment.json"), read("bibliography.json"), read("glossary.json")
+    attach_acquisition(equip)
     urls = {f["url"] for f in bib["sources"]} | {v["url"] for v in bib["videos"]}
     missing_items = {b["source"] for b in builds} - urls
     if missing_items:
@@ -263,7 +285,7 @@ def main():
         raise SystemExit("Marcador sem valor em base.template.md")
     (HERE / "base.md").write_text(base, encoding="utf-8")
 
-    b = ["# Bibliografia", "", f"Gerada por `generate.py` a partir de `sources/bibliography.json`. Pesquisa de {RESEARCH_DATE}, jogo na versão {GAME_VERSION}.", "",
+    b = ["# Bibliografia", "", f"Gerada por `scripts/generate_knowledge.py` a partir de `sources/bibliography.json`. Pesquisa de {RESEARCH_DATE}, jogo na versão {GAME_VERSION}.", "",
          "Situação: **lida** = página aberta e dados extraídos; **trecho** = só o trecho devolvido pela busca; **indireta** = citada por outra fonte; "
          "**bloqueada** / **não aberta** = sem leitura, não sustenta nada na base; **rejeitada** = consultada e descartada.", ""]
     for t in dict.fromkeys(f["kind"] for f in bib["sources"]):

@@ -1,4 +1,4 @@
-// Gerado por docs/design-system/generate.py. Edite source/tokens.json.
+// Gerado por scripts/generate_design_system.py. Edite source/tokens.json.
 export const tokens = {
   "color": {
     "night": "#120a16",

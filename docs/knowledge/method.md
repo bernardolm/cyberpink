@@ -26,7 +26,7 @@ A ordem das linhas em `perks.txt` é a ordem do link do planejador oficial. Não
 
 ## Ciclo
 
-**1. Versão.** Confirme a versão atual nas notas oficiais. Liste o que mudou em vantagens, cibernética, hacks e armas. Compare com `GAME_VERSION` em `generate.py`.
+**1. Versão.** Confirme a versão atual nas notas oficiais. Liste o que mudou em vantagens, cibernética, hacks e armas. Compare com `GAME_VERSION` em `scripts/generate_knowledge.py`.
 
 **2. Busca.** Para cada estilo, em inglês e português, com o ano ou a versão atual:
 - `Cyberpunk 2077 best <estilo> build <versão>`
@@ -59,8 +59,8 @@ Exemplo:
 **6. Consolidação.** Rode:
 
 ```
-python3 docs/knowledge/generate.py --validate
-python3 docs/knowledge/generate.py
+python3 scripts/generate_knowledge.py --validate
+python3 scripts/generate_knowledge.py
 ```
 
 A validação para se houver: pré-requisito inexistente, build que viola a árvore, vantagem desconhecida, cibernética desconhecida ou fonte de build fora da bibliografia. Uma build recusada indica link antigo, árvore desatualizada ou erro de digitação: descubra qual antes de descartar.
@@ -76,7 +76,7 @@ A validação para se houver: pré-requisito inexistente, build que viola a árv
 
 - Uma fonte, um voto por estilo, ainda que publique várias builds.
 - Popularidade orienta a busca, não a nota.
-- Os pesos da fórmula ficam no topo de `generate.py`. Mudou peso, registre o motivo no commit.
+- Os pesos da fórmula ficam no topo de `scripts/generate_knowledge.py`. Mudou peso, registre o motivo no commit.
 - Builds de versões antigas ficam enquanto passarem na validação e não contrariarem mudança registrada no passo 1. Se contrariarem, remova de `builds.json` e mantenha a URL na bibliografia.
 - Nome em pt-BR só entra com fonte oficial ou captura do jogo. Cibernética sem fonte recebe tradução livre com `"freeTranslation": true` em `equipment.json`; troque quando achar o nome do jogo. Listas de tradução automática não valem. A cada versão, compare os textos do planejador oficial em `/en/` e `/pt-br/` e atualize `glossary.json` e `perks.txt`.
 

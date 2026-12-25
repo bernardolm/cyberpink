@@ -1,16 +1,17 @@
 #!/usr/bin/env python3
 """Generates every design system format from source/ (copy of the artifact files in Claude).
 
-    python3 docs/design-system/generate.py           tokens, HTML and Markdown
-    python3 docs/design-system/generate.py --images  also PDF and PNG (uses the installed Chrome)
+    python3 scripts/generate_design_system.py           tokens, HTML and Markdown
+    python3 scripts/generate_design_system.py --images  also PDF and PNG (uses the installed Chrome)
 """
 import base64, csv, html, io, json, re, shutil, struct, subprocess, sys, tempfile, zlib
 from pathlib import Path
 
-HERE = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent
+HERE = ROOT / "docs" / "design-system"
 SOURCE = HERE / "source"
 T = json.loads((SOURCE / "tokens.json").read_text("utf-8"))
-NOTICE = "Gerado por docs/design-system/generate.py. Edite source/tokens.json."
+NOTICE = "Gerado por scripts/generate_design_system.py. Edite source/tokens.json."
 COLORS = [(t["name"], t["value"]["night"], t["usage"]) for t in T["color"]["tokens"]]
 SPACING = [(t["name"], t["value"], t["usage"]) for t in T["spacing"]["tokens"]]
 RADIUS = [(t["name"], t["value"], t["usage"]) for t in T["radius"]["tokens"]]
@@ -316,7 +317,7 @@ def render_images():
 
 def check_app():
     """The app keeps its own copy of the style; fails if it diverges from source/."""
-    app = HERE.parent.parent / "cyberpink/adapters/nicegui/style"
+    app = ROOT / "cyberpink/adapters/nicegui/style"
     values = dict(re.findall(r"--([\w-]+):\s*([^;]+);", (app / "tokens.css").read_text("utf-8")))
     errors = [f"--{n}: fonte {v}, app {values.get(n)}" for n, v, _ in COLORS + SPACING + CUT if values.get(n) != v]
     clean = lambda s: "\n".join(x for x in s.splitlines() if x.strip() and not x.startswith((":root{", "/*")))

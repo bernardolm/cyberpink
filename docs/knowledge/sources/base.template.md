@@ -1,7 +1,7 @@
 # Base de conhecimento — builds de Cyberpunk 2077
 
 > Jogo na versão {{VERSION}} com Phantom Liberty. Pesquisa de {{DATE}}. {{N_PERKS}} vantagens, {{N_BUILDS}} builds de fontes diferentes ({{N_LINKS}} decodificadas de links do planejador oficial, todas sem violar a árvore), {{N_URLS}} URLs em `bibliography.md`.
-> Arquivo gerado. Não edite aqui: altere `sources/` e rode `python3 docs/knowledge/generate.py`. O processo está em `method.md`.
+> Arquivo gerado. Não edite aqui: altere `sources/` e rode `python3 scripts/generate_knowledge.py`. O processo está em `method.md`.
 
 ## 1. Instruções para o agente
 

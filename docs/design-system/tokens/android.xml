@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Gerado por docs/design-system/generate.py. Edite source/tokens.json. -->
+<!-- Gerado por scripts/generate_design_system.py. Edite source/tokens.json. -->
 <resources>
   <color name="night">#120A16</color>
   <color name="panel">#1D1224</color>

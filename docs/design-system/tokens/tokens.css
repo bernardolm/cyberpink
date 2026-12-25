@@ -1,4 +1,4 @@
-/* Gerado por docs/design-system/generate.py. Edite source/tokens.json. */
+/* Gerado por scripts/generate_design_system.py. Edite source/tokens.json. */
 :root {
   color-scheme: dark;
   --night: #120a16; /* Fundo da página. */

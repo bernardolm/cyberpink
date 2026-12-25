@@ -1,4 +1,4 @@
-/* Gerado por docs/design-system/generate.py. Edite source/tokens.json. Tailwind CSS 4: importe depois de tailwindcss. */
+/* Gerado por scripts/generate_design_system.py. Edite source/tokens.json. Tailwind CSS 4: importe depois de tailwindcss. */
 @theme {
   --color-night: #120a16;
   --color-panel: #1d1224;

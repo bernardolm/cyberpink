@@ -1,7 +1,7 @@
 # Base de conhecimento — builds de Cyberpunk 2077
 
 > Jogo na versão 2.51 com Phantom Liberty. Pesquisa de 2026-12-25. 193 vantagens, 61 builds de fontes diferentes (31 decodificadas de links do planejador oficial, todas sem violar a árvore), 169 URLs em `bibliography.md`.
-> Arquivo gerado. Não edite aqui: altere `sources/` e rode `python3 docs/knowledge/generate.py`. O processo está em `method.md`.
+> Arquivo gerado. Não edite aqui: altere `sources/` e rode `python3 scripts/generate_knowledge.py`. O processo está em `method.md`.
 
 ## 1. Instruções para o agente
 
@@ -967,54 +967,54 @@ RAM por tier. T5+ = variante icônica. † = tradução livre.
 
 | Arma | Tipo | Como obter | Disponibilidade |
 |---|---|---|---|
-| Sentinela (Overwatch) | Fuzil de alta precisão de potência, silenciado | Presente da Panam após “Colhendo tempestades” | não perdível |
-| Rasetsu | Fuzil de alta precisão tecnológico | “Pense e Dance”, no ninho de atirador do Black Sapphire | Phantom Liberty; não perdível |
-| Descoberta (Breakthrough) | Fuzil de alta precisão tecnológico | Especificação de criação: Olga Longmead, atividade “Novo chefe, novas regras” | não perdível |
-| Zero-Cinco (O'Five) | Fuzil de alta precisão de potência explosivo | Fazer Buck apostá-lo em “Pé na porta, soco na cara” | não perdível |
+| Sentinela (Overwatch) | Fuzil de alta precisão de potência, silenciado | Presente da Panam após “Colhendo tempestades” (Riders on the Storm) | não perdível |
+| Rasetsu | Fuzil de alta precisão tecnológico | “Pense e Dance” (You Know My Name), no ninho de atirador do Black Sapphire | Phantom Liberty; não perdível |
+| Descoberta (Breakthrough) | Fuzil de alta precisão tecnológico | Especificação de criação: Olga Longmead, atividade “Novo chefe, novas regras” (New Boss, New Rules) | não perdível |
+| Zero-Cinco (O'Five) | Fuzil de alta precisão de potência explosivo | Fazer Buck apostá-lo em “Pé na porta, soco na cara” (Beat on the Brat: Arroyo) | não perdível |
 | Borzaya | Fuzil de alta precisão de potência incendiário | Carga aérea perto do Brave Atlas, em Dogtown | Phantom Liberty |
 | Faisqueira (Sparky) | Fuzil de alta precisão de potência elétrico | Base Scavenger com nave no telhado, em Terra Cognita | Phantom Liberty |
-| Viuveiro (Widow Maker) | Fuzil de precisão tecnológico | Saquear Nash em “Encruzilhada” | não perdível |
-| Sua Majestade (Her Majesty) | Pistola de potência silenciada | Alex entrega em “Agora só falta você” | Phantom Liberty; durante a missão |
+| Viuveiro (Widow Maker) | Fuzil de precisão tecnológico | Saquear Nash em “Encruzilhada” (Ghost Town) | não perdível |
+| Sua Majestade (Her Majesty) | Pistola de potência silenciada | Alex entrega em “Agora só falta você” (Get It Together) | Phantom Liberty; durante a missão |
 | Malorian Arms 3516 | Pistola de potência | Tirar de Grayson em “Chippin' In” | não perdível |
-| La Chingona Dorada | Par de pistolas de potência | Ofrenda de Jackie após “Amigo é coisa pra se guardar”; enviar Jackie para casa | depende de escolha; Herold vende |
-| Orgulho (Pride) | Pistola de potência | Final da Rogue, “Batendo na porta do céu” | só em final específico |
-| Kongou | Pistola de potência | Criado-mudo de Yorinobu em “O roubo” | perdível; Herold vende |
-| Noite Macabra (Dying Night) | Pistola de potência | Wilson, em “Tiro ao alvo” | não perdível |
-| Genjiroh | Pistola inteligente | Andar 21 em “Eu quero é botar meu bloco na rua” (código 2906) ou Propriedade Arasaka | não perdível |
+| La Chingona Dorada | Par de pistolas de potência | Ofrenda de Jackie após “Amigo é coisa pra se guardar” (Heroes); enviar Jackie para casa | depende de escolha; Herold vende |
+| Orgulho (Pride) | Pistola de potência | Final da Rogue, “Batendo na porta do céu” (Knockin' on Heaven's Door) | só em final específico |
+| Kongou | Pistola de potência | Criado-mudo de Yorinobu em “O roubo” (The Heist) | perdível; Herold vende |
+| Noite Macabra (Dying Night) | Pistola de potência | Wilson, em “Tiro ao alvo” (The Gun) | não perdível |
+| Genjiroh | Pistola inteligente | Andar 21 em “Eu quero é botar meu bloco na rua” (Play It Safe) (código 2906) ou Propriedade Arasaka | não perdível |
 | Arcanjo (Archangel) | Revólver de potência | Presente do Kerry após “A Like Supreme” | não perdível |
-| Anistia (Amnesty) | Revólver de potência | Desafio das garrafas do Cassidy em “Antes da chuva chegar” | só no final da Panam |
-| Fiel (Ol' Reliable) | Revólver de potência com mira | Ficar do lado de Bree e matar Dante em “Erva venenosa” | Phantom Liberty; escolha |
+| Anistia (Amnesty) | Revólver de potência | Desafio das garrafas do Cassidy em “Antes da chuva chegar” (We Gotta Live Together) | só no final da Panam |
+| Fiel (Ol' Reliable) | Revólver de potência com mira | Ficar do lado de Bree e matar Dante em “Erva venenosa” (Shot by Both Sides) | Phantom Liberty; escolha |
 | Martelo de Camarada (Comrade's Hammer) | Revólver tecnológico | Especificação de criação: Darius Miles, atividade na Hargreaves Street (Arroyo) | não perdível |
-| Mancenilha (Mancinella) | Revólver de potência | Mr. Hands entrega em “O último julgamento” | Phantom Liberty |
-| Fenrir | Submetralhadora de potência incendiária | Esconderijo Maelstrom, missão dos monges (“Sacro profano”) | não perdível |
+| Mancenilha (Mancinella) | Revólver de potência | Mr. Hands entrega em “O último julgamento” (Run This Town) | Phantom Liberty |
+| Fenrir | Submetralhadora de potência incendiária | Esconderijo Maelstrom, missão dos monges (“Sacro profano” (Sacrum Profanum)) | não perdível |
 | Protótipo: Shingen Mark V (Prototype: Shingen Mark V) | Submetralhadora inteligente | Contêiner 667 no Parque Industrial Arasaka | não perdível |
 | Yinglong | Submetralhadora inteligente com PEM | Especificação de criação: Denzel Cryer, atividade em Wellsprings | não perdível |
-| Pizdets | Submetralhadora inteligente | Boris Ribakov no trabalho O espião e o “jeitinho” | Phantom Liberty |
+| Pizdets | Submetralhadora inteligente | Boris Ribakov no trabalho O espião e o “jeitinho” (Spy in the Jungle) | Phantom Liberty |
 | Chesapeake | Submetralhadora inteligente | Cargas aéreas de Dogtown a partir do nível 41 | Phantom Liberty |
-| Resolvedora de Problemas (Problem Solver) | Submetralhadora de potência | Guarda Wraith no portão do acampamento, “Colhendo tempestades” | não perdível |
+| Resolvedora de Problemas (Problem Solver) | Submetralhadora de potência | Guarda Wraith no portão do acampamento, “Colhendo tempestades” (Riders on the Storm) | não perdível |
 | Serra Circular (Buzzsaw) | Submetralhadora de potência | Especificação de criação: atividade atrás da medicânica de Northside | não perdível |
 | Raiju | Submetralhadora tecnológica | Esconderijo de Ross Ulmer, atividade Kress Street | Phantom Liberty |
-| Hércules 3AX (Hercules 3AX) | Fuzil de assalto inteligente | Depósito no trabalho “Jornada da redenção” | Phantom Liberty |
-| Psalm 11:6 | Fuzil de assalto de potência | Especificação de criação: Tom Ayer, atividade “Só dizer não” | não perdível |
-| Carmen | Fuzil de assalto de potência | Ajudar Paco em “Entrei de gaiato no navio” | Phantom Liberty; escolha |
-| Prejudice | Fuzil de assalto de potência | Arsenal do Afterlife em “Bota pra fudê” | só no final da Rogue |
+| Hércules 3AX (Hercules 3AX) | Fuzil de assalto inteligente | Depósito no trabalho “Jornada da redenção” (Roads to Redemption) | Phantom Liberty |
+| Psalm 11:6 | Fuzil de assalto de potência | Especificação de criação: Tom Ayer, atividade “Só dizer não” (Just Say No) | não perdível |
+| Carmen | Fuzil de assalto de potência | Ajudar Paco em “Entrei de gaiato no navio” (Balls to the Wall) | Phantom Liberty; escolha |
+| Prejudice | Fuzil de assalto de potência | Arsenal do Afterlife em “Bota pra fudê” (For Whom the Bell Tolls) | só no final da Rogue |
 | Ba Xing Chong | Escopeta inteligente | Especificação de criação no cofre de Adam Smasher, no Ebunike | pós-jogo |
 | Tripa (Guts) | Escopeta de potência | Arbusto no Memorial Park | não perdível |
-| Soberania (Sovereign) | Escopeta de potência de cano duplo | Especificação de criação: Shinobu Imai, atividade “Mercado de trabalho moderno” (Japantown) | não perdível |
+| Soberania (Sovereign) | Escopeta de potência de cano duplo | Especificação de criação: Shinobu Imai, atividade “Mercado de trabalho moderno” (Modern Labor Market) (Japantown) | não perdível |
 | Ordem (Order) | Escopeta tecnológica de cano duplo | Herold Lowe, no Estádio da EBM Petrochem | Phantom Liberty |
 | Bloody Maria | Escopeta de potência | Concluir todos os trabalhos de El Capitán | não perdível |
-| Dezertora (Dezerter) | Escopeta de potência de cano duplo | Poupar Rinder em “Caubói fora da lei”; garagem 1975 | Phantom Liberty; escolha |
+| Dezertora (Dezerter) | Escopeta de potência de cano duplo | Poupar Rinder em “Caubói fora da lei” (The Man Who Killed Jason Foreman); garagem 1975 | Phantom Liberty; escolha |
 | O Carrasco (The Headsman) | Escopeta de potência | Especificação de criação: minotauro Militech, atividade em North Oak | não perdível |
 | Byakko | Katana | Concluir todos os trabalhos da Wakako | não perdível |
-| Errata | Katana térmica | Alto-forno em “Quem quer criar desordem?” | não perdível |
-| Satori | Katana | Veículo aéreo de Saburo, telhado do Konpeki, “O roubo” | perdível; Herold vende |
-| Bisturi (Scalpel) | Katana | Recompensa de “Vamos virar japonês” | não perdível |
-| Nehan | Faca | Corpo de Saburo em “O roubo” | perdível |
+| Errata | Katana térmica | Alto-forno em “Quem quer criar desordem?” (Disasterpiece) | não perdível |
+| Satori | Katana | Veículo aéreo de Saburo, telhado do Konpeki, “O roubo” (The Heist) | perdível; Herold vende |
+| Bisturi (Scalpel) | Katana | Recompensa de “Vamos virar japonês” (Big in Japan) | não perdível |
+| Nehan | Faca | Corpo de Saburo em “O roubo” (The Heist) | perdível |
 | Caça-cabeças (Headhunter) | Faca de arremesso | Vendedor corpo a corpo de West Wind Estate | não perdível |
 | Presa-azul (Blue Fang) | Faca de arremesso | Vendedor corpo a corpo de Planícies de Jackson | não perdível |
-| Martelo da Sasquatch (Sasquatch's Hammer) | Martelo | Sasquatch em “Chópis cêntis” | não perdível |
+| Martelo da Sasquatch (Sasquatch's Hammer) | Martelo | Sasquatch em “Chópis cêntis” (I Walk the Line) | não perdível |
 | Taco de baseball banhado a ouro (Gold-Plated Baseball Bat) | Taco | Piscina do Denny em “Second Conflict” | perdível |
-| Lei de Murphy (Murphy's Law) | Contundente de uma mão | Rota da Songbird: Albert Murphy em “Vai dar merda” | Phantom Liberty; escolha |
+| Lei de Murphy (Murphy's Law) | Contundente de uma mão | Rota da Songbird: Albert Murphy em “Vai dar merda” (Firestarter) | Phantom Liberty; escolha |
 
 Sentinela (Overwatch) e Sua Majestade (Her Majesty) já vêm silenciadas: ativam Instinto assassino. Herold Lowe, em Dogtown, vende várias icônicas perdidas (Phantom Liberty).
 
@@ -1024,28 +1024,28 @@ Velocidade medida em reta na versão 2.3, sem medir curva. Dirigibilidade é rel
 
 | Veículo | Final (mph) | Dirigibilidade relatada | Obtenção |
 |---|---|---|---|
-| Yaiba ARV-Q340 "Semimaru" | 210 | rápido e de reação direta; bom para derrapar | Atualização 2.3; missão após The Hunt e The Beast in Me |
-| Rayfield Caliburn (e Murkmobile, Mordred) | 210 | maior final e aceleração; freios criticados por parte dos jogadores | Murkmobile grátis após Ghost Town; Mordred na missão Freedom |
+| Yaiba ARV-Q340 "Semimaru" | 210 | rápido e de reação direta; bom para derrapar | Atualização 2.3; missão “Máquina” (Motorbreath), depois de “The Hunt” e “Velozes e furiosos” (The Beast in Me) |
+| Rayfield Caliburn (e Murkmobile, Mordred) | 210 | maior final e aceleração; freios criticados por parte dos jogadores | Murkmobile grátis em “Homem das trevas volta de uma vez por todas” (Murk Man Returns Again Once More Forever), depois de “Encruzilhada” (Ghost Town) e com 40 de credibilidade; Mordred na missão “Nome aos bois” (Freedom) |
 | Rayfield Aerondight "Guinevere" | 191 | direção e freios elogiados; costuma ser vista como mais controlável que o Caliburn | Compra |
 | Quadra Type-66 "Javelina" | 196 | preferida antiga; parte dos jogadores relata piora no asfalto após a 2.0 | Compra; forte em terra |
 | Mizutani Shion "Coyote" | 187 | mesma ressalva da Javelina após a 2.0 | Compra; forte em terra |
-| Herrera Outlaw / Weiler | 183 | citado por várias fontes como o melhor controle na cidade | Compra; Weiler na missão Baby Let Me Take You |
+| Herrera Outlaw / Weiler | 183 | citado por várias fontes como o melhor controle na cidade | Compra; Weiler na missão “Baby Let Me Take You” |
 | Mizutani Shion MZ2 | 175 | direção elogiada por uma fonte; barato | Compra |
-| Quadra Turbo-R V-Tech | 173 | sem relato nas fontes consultadas | Sex on Wheels |
+| Quadra Turbo-R V-Tech | 173 | sem relato nas fontes consultadas | Missão “Sexo em quatro rodas” (Sex on Wheels), liberada depois do serviço “Trabalho da vida” (Life's Work) |
 | Quadra Type-66 640 TS | 158 | sem relato nas fontes consultadas | Compra |
 | Porsche 911 Turbo (930) | 155 | comportamento previsível, final menor | Grátis em “Chippin' In” |
 
 | Moto | Potência (cv) | Preço | Obtenção |
 |---|---|---|---|
 | Yaiba Kusanagi CT-3X | 183 | 66000 | Autofixer |
-| Yaiba ASM-R250 Muramasa | 187 | 95000 | Compra na loja Nitro (Youth Energy); atualização 2.3 |
+| Yaiba ASM-R250 Muramasa | 187 | 95000 | Compra na loja Nitro, durante a missão “Vital e sua moto” (Nitro (Youth Energy)); atualização 2.3 |
 | ARCH Nazaré | 170 | 71000 | Autofixer |
 | ARCH Nazaré "Racer" | 170 | 74000 | Autofixer |
-| ARCH Nazaré "Itsumade" | 170 | grátis | Missão The Highwayman: garagem ao lado da All Foods, em Northside, código 0214 |
-| ARCH do Jackie | 170 | grátis | Mamá Welles entrega a chave em “Amigo é coisa pra se guardar”; já vem no início pela opção Phantom Liberty |
+| ARCH Nazaré "Itsumade" | 170 | grátis | Missão “Homem na estrada” (The Highwayman): garagem ao lado da All Foods, em Northside, código 0214 |
+| ARCH do Jackie | 170 | grátis | Mamá Welles entrega a chave em “Amigo é coisa pra se guardar” (Heroes); já vem no início pela opção Phantom Liberty |
 | Brennan Apollo 650-S | 99 | 36000 | Autofixer |
 | Brennan Apollo | 94 | 30000 | Autofixer; feita para terra |
-| Apollo do Scorpion | 94 | grátis | Presente da Panam ao fim da missão Life During Wartime |
+| Apollo do Scorpion | 94 | grátis | Presente da Panam ao fim da missão “Peguem o pombo!” (Life During Wartime) |
 
 Para quem prioriza controle: teste primeiro Herrera Outlaw, Rayfield Guinevere e Mizutani Shion MZ2.
 

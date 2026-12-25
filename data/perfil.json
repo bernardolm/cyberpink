@@ -1,0 +1,21 @@
+{
+	"perfil": {
+		"nivel": 44,
+		"credibilidade": 50,
+		"pontosAtributo": 32,
+		"pontosVantagem": 42,
+		"pontosRelic": 6,
+		"capacidade": null,
+		"reset": "used",
+		"atributos": {
+			"Corpo": 3,
+			"Reflexos": 3,
+			"Inteligência": 15,
+			"Habilidade Técnica": 16,
+			"Moral": 20
+		}
+	},
+	"estilo": "ghost",
+	"concluidos": [],
+	"pendencias": []
+}

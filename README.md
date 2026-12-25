@@ -4,27 +4,30 @@ Planejador de build para **Cyberpunk 2077**. O jogador informa o personagem e o 
 
 ## Rodar
 
-Requer Python 3.11 ou mais novo.
-
-Com [uv](https://docs.astral.sh/uv/):
+Requer Docker com Compose e `make`.
 
 ```
-uv run python -m cyberpink
+make up
 ```
 
-Sem uv:
+Abre em http://localhost:2077, acessível só pela própria máquina. Para outra porta: `PORTA=8080 make up`.
 
-```
-python3 -m venv .venv
-.venv/bin/pip install "nicegui>=4.2,<5"
-.venv/bin/python -m cyberpink
-```
+| Comando | O que faz |
+|---|---|
+| `make up`, `make open` | constrói e inicia; o segundo também abre o navegador |
+| `make down`, `make restart` | para; reinicia sem reconstruir |
+| `make logs`, `make ps`, `make shell` | logs, estado, terminal no contêiner |
+| `make test` | roda os testes |
+| `make base` | regenera a base de conhecimento e o catálogo do app |
+| `make design` | regenera o design system, sem PDF e PNG |
+| `make backup` | copia o banco para `data/backup/`, mesmo com o app aberto |
+| `make clean` | remove contêineres e imagens; mantém `data/` |
 
-Abre http://localhost:2077, acessível só pela própria máquina. Opções: `--porta 8080` e `--sem-navegador`.
+Depois de mudar código ou catálogo, rode `make up` de novo.
 
 ## Dados
 
-- `data/cyberpink.db`: SQLite com os personagens. Fica fora do git; para backup, copie o arquivo com o app fechado.
+- `data/cyberpink.db`: SQLite com os personagens. Fica fora do git e fora da imagem Docker.
 - `data/imagens/`: imagens dos itens, baixadas da Cyberpunk Wiki na primeira vez que aparecem. Também fora do git. Pode apagar; serão baixadas de novo.
 
 ## Travas
@@ -41,8 +44,6 @@ Hexagonal: as dependências apontam sempre para o domínio.
 | `cyberpink/aplicacao` | casos de uso e portas | domínio |
 | `cyberpink/adaptadores` | SQLite, catálogo em JSON, imagens da wiki, NiceGUI | aplicação e domínio |
 | `cyberpink/composicao.py` | liga tudo | todas |
-
-Testes: `uv run pytest` (ou `.venv/bin/pip install pytest pytest-asyncio` e `.venv/bin/python -m pytest`).
 
 ## Base de conhecimento
 
@@ -86,6 +87,7 @@ Tudo em `design-system/`; lista de formatos em `design-system/README.md`. Para v
 ├── testes/
 ├── conhecimento/          # base, bibliografia, método, fontes e gerador
 ├── design-system/         # fonte, tokens, HTML navegável, PDF, imagens e gerador
+├── Dockerfile, compose.yaml, Makefile
 ├── data/                  # banco e imagens locais, fora do git
 └── DRAFT.md               # histórico de trabalho
 ```

@@ -1,0 +1,47 @@
+/* Gerado por docs/design-system/generate.py. Edite source/tokens.json. Tailwind CSS 4: importe depois de tailwindcss. */
+@theme {
+  --color-night: #120a16;
+  --color-panel: #1d1224;
+  --color-panel-high: #2a1a33;
+  --color-ink: #faf1f8;
+  --color-ink-soft: #c9b2cd;
+  --color-ink-inverse: #160a14;
+  --color-line: #4a2f57;
+  --color-pink: #ff4d97;
+  --color-acid: #f2ea3c;
+  --color-cyan: #43e0e4;
+  --color-ok: #7fe39a;
+  --color-warning: #ff8a5c;
+  --color-body: #ff7a5c;
+  --color-reflexes: #f2ea3c;
+  --color-intelligence: #43e0e4;
+  --color-technique: #8fe36b;
+  --color-moral: #c69bff;
+  --color-relic: #ff4d97;
+  --font-title: 'Saira Condensed', 'Arial Narrow', system-ui, sans-serif;
+  --font-text: 'Saira', system-ui, sans-serif;
+  --text-mega: 68px;
+  --text-mega--line-height: 1.05;
+  --text-mega--font-weight: 800;
+  --text-section: 30px;
+  --text-section--line-height: 1.05;
+  --text-section--font-weight: 800;
+  --text-block: 21px;
+  --text-block--line-height: 1.05;
+  --text-block--font-weight: 700;
+  --text-body-text: 16px;
+  --text-body-text--line-height: 1.5;
+  --text-body-text--font-weight: 400;
+  --text-note: 14px;
+  --text-note--line-height: 1.5;
+  --text-note--font-weight: 400;
+  --spacing-s1: 4px;
+  --spacing-s2: 8px;
+  --spacing-s3: 12px;
+  --spacing-s4: 16px;
+  --spacing-s5: 24px;
+  --spacing-s6: 40px;
+  --spacing-cut: 14px;
+  --spacing-cut-s: 8px;
+  --radius-radius-zero: 0px;
+}

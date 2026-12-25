@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Gerado por docs/design-system/generate.py. Edite source/tokens.json. -->
+<resources>
+  <color name="night">#120A16</color>
+  <color name="panel">#1D1224</color>
+  <color name="panel_high">#2A1A33</color>
+  <color name="ink">#FAF1F8</color>
+  <color name="ink_soft">#C9B2CD</color>
+  <color name="ink_inverse">#160A14</color>
+  <color name="line">#4A2F57</color>
+  <color name="pink">#FF4D97</color>
+  <color name="acid">#F2EA3C</color>
+  <color name="cyan">#43E0E4</color>
+  <color name="ok">#7FE39A</color>
+  <color name="warning">#FF8A5C</color>
+  <color name="body">#FF7A5C</color>
+  <color name="reflexes">#F2EA3C</color>
+  <color name="intelligence">#43E0E4</color>
+  <color name="technique">#8FE36B</color>
+  <color name="moral">#C69BFF</color>
+  <color name="relic">#FF4D97</color>
+  <dimen name="s1">4dp</dimen>
+  <dimen name="s2">8dp</dimen>
+  <dimen name="s3">12dp</dimen>
+  <dimen name="s4">16dp</dimen>
+  <dimen name="s5">24dp</dimen>
+  <dimen name="s6">40dp</dimen>
+  <dimen name="radius_zero">0dp</dimen>
+  <dimen name="cut">14dp</dimen>
+  <dimen name="cut_s">8dp</dimen>
+  <dimen name="type_mega">68sp</dimen>
+  <dimen name="type_section">30sp</dimen>
+  <dimen name="type_block">21sp</dimen>
+  <dimen name="type_body_text">16sp</dimen>
+  <dimen name="type_note">14sp</dimen>
+</resources>

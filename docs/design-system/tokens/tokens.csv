@@ -1,0 +1,33 @@
+group,name,value,usage
+color,night,#120a16,Fundo da página.
+color,panel,#1d1224,Superfície de painel e carta.
+color,panel-high,#2a1a33,"Controles, estilo não selecionado e trilhos."
+color,ink,#faf1f8,"Texto principal sobre `night`, `panel` e `panel-high`."
+color,ink-soft,#c9b2cd,Texto de apoio sobre `night` e `panel`.
+color,ink-inverse,#160a14,Texto sobre `pink` e `acid`.
+color,line,#4a2f57,"Divisórias; decorativa, não use para texto."
+color,pink,#ff4d97,"Marca: topo, aba ativa, capacidade usada."
+color,acid,#f2ea3c,"Ação principal, estilo escolhido, projeção e foco."
+color,cyan,#43e0e4,Links e medidas.
+color,ok,#7fe39a,Perfil salvo.
+color,warning,#ff8a5c,Erro ao salvar.
+color,body,#ff7a5c,Atributo Corpo.
+color,reflexes,#f2ea3c,Atributo Reflexos.
+color,intelligence,#43e0e4,Atributo Inteligência.
+color,technique,#8fe36b,Atributo Habilidade Técnica.
+color,moral,#c69bff,Atributo Moral.
+color,relic,#ff4d97,Árvore Relic.
+spacing,s1,4px,Rótulo e campo.
+spacing,s2,8px,Entre cartas pequenas.
+spacing,s3,12px,Entre campos.
+spacing,s4,16px,Interno de carta.
+spacing,s5,24px,Interno de painel e colunas.
+spacing,s6,40px,Entre seções.
+radius,radius-zero,0px,Todas as peças; a forma vem do canto cortado.
+cut,cut,14px,"Canto cortado de painel, carta e estilo."
+cut,cut-s,8px,Canto cortado de botão e selo.
+type,mega,Saira Condensed 800 68px/1.05,Títulos
+type,section,Saira Condensed 800 30px/1.05,Títulos
+type,block,Saira Condensed 700 21px/1.05,Títulos
+type,body-text,Saira 400 16px/1.5,Texto
+type,note,Saira 400 14px/1.5,Texto

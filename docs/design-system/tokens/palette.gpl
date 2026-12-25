@@ -1,0 +1,22 @@
+GIMP Palette
+Name: Cyberpink
+Columns: 6
+#
+ 18  10  22	night
+ 29  18  36	panel
+ 42  26  51	panel-high
+250 241 248	ink
+201 178 205	ink-soft
+ 22  10  20	ink-inverse
+ 74  47  87	line
+255  77 151	pink
+242 234  60	acid
+ 67 224 228	cyan
+127 227 154	ok
+255 138  92	warning
+255 122  92	body
+242 234  60	reflexes
+ 67 224 228	intelligence
+143 227 107	technique
+198 155 255	moral
+255  77 151	relic

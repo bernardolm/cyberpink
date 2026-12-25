@@ -1,52 +1,52 @@
 {
   "cyberpink": {
-    "cor": {
-      "noite": {
+    "color": {
+      "night": {
         "value": "#120a16",
         "type": "color",
         "description": "Fundo da página."
       },
-      "painel": {
+      "panel": {
         "value": "#1d1224",
         "type": "color",
         "description": "Superfície de painel e carta."
       },
-      "painel-alto": {
+      "panel-high": {
         "value": "#2a1a33",
         "type": "color",
         "description": "Controles, estilo não selecionado e trilhos."
       },
-      "tinta": {
+      "ink": {
         "value": "#faf1f8",
         "type": "color",
-        "description": "Texto principal sobre noite, painel e painel-alto."
+        "description": "Texto principal sobre `night`, `panel` e `panel-high`."
       },
-      "tinta-suave": {
+      "ink-soft": {
         "value": "#c9b2cd",
         "type": "color",
-        "description": "Texto de apoio sobre noite e painel."
+        "description": "Texto de apoio sobre `night` e `panel`."
       },
-      "tinta-inversa": {
+      "ink-inverse": {
         "value": "#160a14",
         "type": "color",
-        "description": "Texto sobre rosa e acido."
+        "description": "Texto sobre `pink` e `acid`."
       },
-      "linha": {
+      "line": {
         "value": "#4a2f57",
         "type": "color",
         "description": "Divisórias; decorativa, não use para texto."
       },
-      "rosa": {
+      "pink": {
         "value": "#ff4d97",
         "type": "color",
         "description": "Marca: topo, aba ativa, capacidade usada."
       },
-      "acido": {
+      "acid": {
         "value": "#f2ea3c",
         "type": "color",
         "description": "Ação principal, estilo escolhido, projeção e foco."
       },
-      "ciano": {
+      "cyan": {
         "value": "#43e0e4",
         "type": "color",
         "description": "Links e medidas."
@@ -56,27 +56,27 @@
         "type": "color",
         "description": "Perfil salvo."
       },
-      "alerta": {
+      "warning": {
         "value": "#ff8a5c",
         "type": "color",
         "description": "Erro ao salvar."
       },
-      "corpo": {
+      "body": {
         "value": "#ff7a5c",
         "type": "color",
         "description": "Atributo Corpo."
       },
-      "reflexos": {
+      "reflexes": {
         "value": "#f2ea3c",
         "type": "color",
         "description": "Atributo Reflexos."
       },
-      "inteligencia": {
+      "intelligence": {
         "value": "#43e0e4",
         "type": "color",
         "description": "Atributo Inteligência."
       },
-      "tecnica": {
+      "technique": {
         "value": "#8fe36b",
         "type": "color",
         "description": "Atributo Habilidade Técnica."
@@ -92,7 +92,7 @@
         "description": "Árvore Relic."
       }
     },
-    "tipo": {
+    "type": {
       "mega": {
         "value": {
           "fontFamily": "Saira Condensed",
@@ -102,7 +102,7 @@
         },
         "type": "typography"
       },
-      "secao": {
+      "section": {
         "value": {
           "fontFamily": "Saira Condensed",
           "fontWeight": "800",
@@ -111,7 +111,7 @@
         },
         "type": "typography"
       },
-      "bloco": {
+      "block": {
         "value": {
           "fontFamily": "Saira Condensed",
           "fontWeight": "700",
@@ -120,7 +120,7 @@
         },
         "type": "typography"
       },
-      "corpo-texto": {
+      "body-text": {
         "value": {
           "fontFamily": "Saira",
           "fontWeight": "400",
@@ -129,7 +129,7 @@
         },
         "type": "typography"
       },
-      "nota": {
+      "note": {
         "value": {
           "fontFamily": "Saira",
           "fontWeight": "400",
@@ -139,52 +139,52 @@
         "type": "typography"
       }
     },
-    "espaco": {
-      "e1": {
+    "spacing": {
+      "s1": {
         "value": "4",
         "type": "spacing",
         "description": "Rótulo e campo."
       },
-      "e2": {
+      "s2": {
         "value": "8",
         "type": "spacing",
         "description": "Entre cartas pequenas."
       },
-      "e3": {
+      "s3": {
         "value": "12",
         "type": "spacing",
         "description": "Entre campos."
       },
-      "e4": {
+      "s4": {
         "value": "16",
         "type": "spacing",
         "description": "Interno de carta."
       },
-      "e5": {
+      "s5": {
         "value": "24",
         "type": "spacing",
         "description": "Interno de painel e colunas."
       },
-      "e6": {
+      "s6": {
         "value": "40",
         "type": "spacing",
         "description": "Entre seções."
       }
     },
-    "raio": {
-      "raio-zero": {
+    "radius": {
+      "radius-zero": {
         "value": "0",
         "type": "borderRadius",
         "description": "Todas as peças; a forma vem do canto cortado."
       }
     },
-    "corte": {
-      "corte": {
+    "cut": {
+      "cut": {
         "value": "14",
         "type": "sizing",
         "description": "Canto cortado de painel, carta e estilo."
       },
-      "corte-p": {
+      "cut-s": {
         "value": "8",
         "type": "sizing",
         "description": "Canto cortado de botão e selo."

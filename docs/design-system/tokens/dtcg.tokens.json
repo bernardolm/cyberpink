@@ -1,8 +1,8 @@
 {
   "$description": "Cyberpink, formato Design Tokens Community Group 2025.10",
-  "cor": {
+  "color": {
     "$type": "color",
-    "noite": {
+    "night": {
       "$value": {
         "colorSpace": "srgb",
         "components": [
@@ -14,7 +14,7 @@
       },
       "$description": "Fundo da página."
     },
-    "painel": {
+    "panel": {
       "$value": {
         "colorSpace": "srgb",
         "components": [
@@ -26,7 +26,7 @@
       },
       "$description": "Superfície de painel e carta."
     },
-    "painel-alto": {
+    "panel-high": {
       "$value": {
         "colorSpace": "srgb",
         "components": [
@@ -38,7 +38,7 @@
       },
       "$description": "Controles, estilo não selecionado e trilhos."
     },
-    "tinta": {
+    "ink": {
       "$value": {
         "colorSpace": "srgb",
         "components": [
@@ -48,9 +48,9 @@
         ],
         "hex": "#faf1f8"
       },
-      "$description": "Texto principal sobre noite, painel e painel-alto."
+      "$description": "Texto principal sobre `night`, `panel` e `panel-high`."
     },
-    "tinta-suave": {
+    "ink-soft": {
       "$value": {
         "colorSpace": "srgb",
         "components": [
@@ -60,9 +60,9 @@
         ],
         "hex": "#c9b2cd"
       },
-      "$description": "Texto de apoio sobre noite e painel."
+      "$description": "Texto de apoio sobre `night` e `panel`."
     },
-    "tinta-inversa": {
+    "ink-inverse": {
       "$value": {
         "colorSpace": "srgb",
         "components": [
@@ -72,9 +72,9 @@
         ],
         "hex": "#160a14"
       },
-      "$description": "Texto sobre rosa e acido."
+      "$description": "Texto sobre `pink` e `acid`."
     },
-    "linha": {
+    "line": {
       "$value": {
         "colorSpace": "srgb",
         "components": [
@@ -86,7 +86,7 @@
       },
       "$description": "Divisórias; decorativa, não use para texto."
     },
-    "rosa": {
+    "pink": {
       "$value": {
         "colorSpace": "srgb",
         "components": [
@@ -98,7 +98,7 @@
       },
       "$description": "Marca: topo, aba ativa, capacidade usada."
     },
-    "acido": {
+    "acid": {
       "$value": {
         "colorSpace": "srgb",
         "components": [
@@ -110,7 +110,7 @@
       },
       "$description": "Ação principal, estilo escolhido, projeção e foco."
     },
-    "ciano": {
+    "cyan": {
       "$value": {
         "colorSpace": "srgb",
         "components": [
@@ -134,7 +134,7 @@
       },
       "$description": "Perfil salvo."
     },
-    "alerta": {
+    "warning": {
       "$value": {
         "colorSpace": "srgb",
         "components": [
@@ -146,7 +146,7 @@
       },
       "$description": "Erro ao salvar."
     },
-    "corpo": {
+    "body": {
       "$value": {
         "colorSpace": "srgb",
         "components": [
@@ -158,7 +158,7 @@
       },
       "$description": "Atributo Corpo."
     },
-    "reflexos": {
+    "reflexes": {
       "$value": {
         "colorSpace": "srgb",
         "components": [
@@ -170,7 +170,7 @@
       },
       "$description": "Atributo Reflexos."
     },
-    "inteligencia": {
+    "intelligence": {
       "$value": {
         "colorSpace": "srgb",
         "components": [
@@ -182,7 +182,7 @@
       },
       "$description": "Atributo Inteligência."
     },
-    "tecnica": {
+    "technique": {
       "$value": {
         "colorSpace": "srgb",
         "components": [
@@ -219,9 +219,9 @@
       "$description": "Árvore Relic."
     }
   },
-  "familia": {
+  "family": {
     "$type": "fontFamily",
-    "titulo": {
+    "title": {
       "$value": [
         "Saira Condensed",
         "Arial Narrow",
@@ -229,7 +229,7 @@
         "sans-serif"
       ]
     },
-    "texto": {
+    "text": {
       "$value": [
         "Saira",
         "system-ui",
@@ -237,11 +237,11 @@
       ]
     }
   },
-  "tipo": {
+  "type": {
     "$type": "typography",
     "mega": {
       "$value": {
-        "fontFamily": "{familia.titulo}",
+        "fontFamily": "{family.title}",
         "fontSize": {
           "value": 68,
           "unit": "px"
@@ -254,9 +254,9 @@
         "lineHeight": 1.05
       }
     },
-    "secao": {
+    "section": {
       "$value": {
-        "fontFamily": "{familia.titulo}",
+        "fontFamily": "{family.title}",
         "fontSize": {
           "value": 30,
           "unit": "px"
@@ -269,9 +269,9 @@
         "lineHeight": 1.05
       }
     },
-    "bloco": {
+    "block": {
       "$value": {
-        "fontFamily": "{familia.titulo}",
+        "fontFamily": "{family.title}",
         "fontSize": {
           "value": 21,
           "unit": "px"
@@ -284,9 +284,9 @@
         "lineHeight": 1.05
       }
     },
-    "corpo-texto": {
+    "body-text": {
       "$value": {
-        "fontFamily": "{familia.texto}",
+        "fontFamily": "{family.text}",
         "fontSize": {
           "value": 16,
           "unit": "px"
@@ -299,9 +299,9 @@
         "lineHeight": 1.5
       }
     },
-    "nota": {
+    "note": {
       "$value": {
-        "fontFamily": "{familia.texto}",
+        "fontFamily": "{family.text}",
         "fontSize": {
           "value": 14,
           "unit": "px"
@@ -315,44 +315,44 @@
       }
     }
   },
-  "espaco": {
+  "spacing": {
     "$type": "dimension",
-    "e1": {
+    "s1": {
       "$value": {
         "value": 4,
         "unit": "px"
       },
       "$description": "Rótulo e campo."
     },
-    "e2": {
+    "s2": {
       "$value": {
         "value": 8,
         "unit": "px"
       },
       "$description": "Entre cartas pequenas."
     },
-    "e3": {
+    "s3": {
       "$value": {
         "value": 12,
         "unit": "px"
       },
       "$description": "Entre campos."
     },
-    "e4": {
+    "s4": {
       "$value": {
         "value": 16,
         "unit": "px"
       },
       "$description": "Interno de carta."
     },
-    "e5": {
+    "s5": {
       "$value": {
         "value": 24,
         "unit": "px"
       },
       "$description": "Interno de painel e colunas."
     },
-    "e6": {
+    "s6": {
       "$value": {
         "value": 40,
         "unit": "px"
@@ -360,9 +360,9 @@
       "$description": "Entre seções."
     }
   },
-  "raio": {
+  "radius": {
     "$type": "dimension",
-    "raio-zero": {
+    "radius-zero": {
       "$value": {
         "value": 0,
         "unit": "px"
@@ -370,16 +370,16 @@
       "$description": "Todas as peças; a forma vem do canto cortado."
     }
   },
-  "corte": {
+  "cut": {
     "$type": "dimension",
-    "corte": {
+    "cut": {
       "$value": {
         "value": 14,
         "unit": "px"
       },
       "$description": "Canto cortado de painel, carta e estilo."
     },
-    "corte-p": {
+    "cut-s": {
       "$value": {
         "value": 8,
         "unit": "px"

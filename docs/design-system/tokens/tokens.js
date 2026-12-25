@@ -1,75 +1,75 @@
-// Gerado por design-system/gerar.py. Edite fonte/tokens.json.
+// Gerado por docs/design-system/generate.py. Edite source/tokens.json.
 export const tokens = {
-  "cor": {
-    "noite": "#120a16",
-    "painel": "#1d1224",
-    "painelAlto": "#2a1a33",
-    "tinta": "#faf1f8",
-    "tintaSuave": "#c9b2cd",
-    "tintaInversa": "#160a14",
-    "linha": "#4a2f57",
-    "rosa": "#ff4d97",
-    "acido": "#f2ea3c",
-    "ciano": "#43e0e4",
+  "color": {
+    "night": "#120a16",
+    "panel": "#1d1224",
+    "panelHigh": "#2a1a33",
+    "ink": "#faf1f8",
+    "inkSoft": "#c9b2cd",
+    "inkInverse": "#160a14",
+    "line": "#4a2f57",
+    "pink": "#ff4d97",
+    "acid": "#f2ea3c",
+    "cyan": "#43e0e4",
     "ok": "#7fe39a",
-    "alerta": "#ff8a5c",
-    "corpo": "#ff7a5c",
-    "reflexos": "#f2ea3c",
-    "inteligencia": "#43e0e4",
-    "tecnica": "#8fe36b",
+    "warning": "#ff8a5c",
+    "body": "#ff7a5c",
+    "reflexes": "#f2ea3c",
+    "intelligence": "#43e0e4",
+    "technique": "#8fe36b",
     "moral": "#c69bff",
     "relic": "#ff4d97"
   },
-  "familia": {
-    "titulo": "'Saira Condensed', 'Arial Narrow', system-ui, sans-serif",
-    "texto": "'Saira', system-ui, sans-serif"
+  "family": {
+    "title": "'Saira Condensed', 'Arial Narrow', system-ui, sans-serif",
+    "text": "'Saira', system-ui, sans-serif"
   },
-  "tipo": {
+  "type": {
     "mega": {
       "fontFamily": "'Saira Condensed', 'Arial Narrow', system-ui, sans-serif",
       "fontSize": "68px",
       "lineHeight": 1.05,
       "fontWeight": 800
     },
-    "secao": {
+    "section": {
       "fontFamily": "'Saira Condensed', 'Arial Narrow', system-ui, sans-serif",
       "fontSize": "30px",
       "lineHeight": 1.05,
       "fontWeight": 800
     },
-    "bloco": {
+    "block": {
       "fontFamily": "'Saira Condensed', 'Arial Narrow', system-ui, sans-serif",
       "fontSize": "21px",
       "lineHeight": 1.05,
       "fontWeight": 700
     },
-    "corpoTexto": {
+    "bodyText": {
       "fontFamily": "'Saira', system-ui, sans-serif",
       "fontSize": "16px",
       "lineHeight": 1.5,
       "fontWeight": 400
     },
-    "nota": {
+    "note": {
       "fontFamily": "'Saira', system-ui, sans-serif",
       "fontSize": "14px",
       "lineHeight": 1.5,
       "fontWeight": 400
     }
   },
-  "espaco": {
-    "e1": "4px",
-    "e2": "8px",
-    "e3": "12px",
-    "e4": "16px",
-    "e5": "24px",
-    "e6": "40px"
+  "spacing": {
+    "s1": "4px",
+    "s2": "8px",
+    "s3": "12px",
+    "s4": "16px",
+    "s5": "24px",
+    "s6": "40px"
   },
-  "raio": {
-    "raioZero": "0px"
+  "radius": {
+    "radiusZero": "0px"
   },
-  "corte": {
-    "corte": "14px",
-    "corteP": "8px"
+  "cut": {
+    "cut": "14px",
+    "cutS": "8px"
   }
 };
 export default tokens;

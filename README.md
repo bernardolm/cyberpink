@@ -4,15 +4,45 @@ Planejador de build para **Cyberpunk 2077**. O jogador informa o personagem e o 
 
 ## Rodar
 
+Requer Python 3.11 ou mais novo.
+
+Com [uv](https://docs.astral.sh/uv/):
+
 ```
-python3 server.py
+uv run python -m cyberpink
 ```
 
-Abra http://localhost:2077. Não há dependências. O servidor só aceita conexões da própria máquina.
+Sem uv:
 
-## Dados do jogador
+```
+python3 -m venv .venv
+.venv/bin/pip install "nicegui>=4.2,<5"
+.venv/bin/python -m cyberpink
+```
 
-Ficam em `data/perfil.json`, lidos e gravados pelo app. O mesmo arquivo é a entrada do agente de IA. Dá para editar à mão com o app fechado.
+Abre http://localhost:2077, acessível só pela própria máquina. Opções: `--porta 8080` e `--sem-navegador`.
+
+## Dados
+
+- `data/cyberpink.db`: SQLite com os personagens. Fica fora do git; para backup, copie o arquivo com o app fechado.
+- `data/imagens/`: imagens dos itens, baixadas da Cyberpunk Wiki na primeira vez que aparecem. Também fora do git. Pode apagar; serão baixadas de novo.
+
+## Travas
+
+O que foi marcado como gasto vira o mínimo do perfil. Nível e credibilidade não voltam; atributos não ficam abaixo do que as vantagens marcadas exigem; pontos não ficam abaixo do já gasto. Para corrigir um engano, desmarque o item.
+
+## Arquitetura
+
+Hexagonal: as dependências apontam sempre para o domínio.
+
+| Camada | Papel | Conhece |
+|---|---|---|
+| `cyberpink/dominio` | regras do jogo, personagem, travas e planejador | nada |
+| `cyberpink/aplicacao` | casos de uso e portas | domínio |
+| `cyberpink/adaptadores` | SQLite, catálogo em JSON, imagens da wiki, NiceGUI | aplicação e domínio |
+| `cyberpink/composicao.py` | liga tudo | todas |
+
+Testes: `uv run pytest` (ou `.venv/bin/pip install pytest pytest-asyncio` e `.venv/bin/python -m pytest`).
 
 ## Base de conhecimento
 
@@ -22,13 +52,17 @@ Ficam em `data/perfil.json`, lidos e gravados pelo app. O mesmo arquivo é a ent
 | `conhecimento/bibliografia.md` | todas as URLs consultadas, com situação e uso |
 | `conhecimento/metodo.md` | processo de busca, triagem, extração, registro e atualização |
 | `conhecimento/fontes/` | dados brutos editáveis |
-| `conhecimento/gerar.py` | valida as fontes e gera a base e o JSON do app |
+| `conhecimento/gerar.py` | valida as fontes e gera a base e `cyberpink/dados/catalogo.json` |
 
 Para usar com um agente: no app, **Copiar pedido para o agente**, e cole em um agente com acesso a este repositório.
 
 ## Como a recomendação é feita
 
 A ordem vem do consenso entre builds publicadas: cada fonte vale um voto por estilo. O motor respeita atributos atuais, ranks, pré-requisitos e pontos disponíveis. A fórmula está na seção 4 de `conhecimento/base.md`.
+
+## Design system
+
+Tudo em `design-system/`; lista de formatos em `design-system/README.md`. Para ver: abra `design-system/cyberpink.html` ou um dos PDFs. O app usa `cyberpink/adaptadores/nicegui/estilo/`, e o gerador falha se ele divergir.
 
 ## Princípios
 
@@ -37,19 +71,25 @@ A ordem vem do consenso entre builds publicadas: cada fonte vale um voto por est
 3. Informar como obter e se é perdível.
 4. Respeitar custos, ranks, pré-requisitos, espaços e capacidade.
 5. Separar confirmado de pendente.
-6. Usar os nomes em pt-BR oficiais e não inventar traduções.
+6. Usar os nomes em pt-BR oficiais e marcar toda tradução livre.
 
 ## Estrutura
 
 ```text
-├── server.py              # servidor local e gravação do perfil
-├── data/perfil.json       # dados do jogador
+├── cyberpink/
+│   ├── dominio/           # catálogo, personagem, planejador
+│   ├── aplicacao/         # casos de uso, portas, exportação
+│   ├── adaptadores/       # sqlite, catalogo_json, wiki, nicegui
+│   ├── dados/catalogo.json   # gerado pela base de conhecimento
+│   ├── composicao.py
+│   └── __main__.py
+├── testes/
 ├── conhecimento/          # base, bibliografia, método, fontes e gerador
-├── web/
-│   ├── index.html
-│   ├── app.js             # interface
-│   ├── motor.js           # regras de recomendação
-│   ├── estilo/            # design system: tokens, componentes e guia
-│   └── data/conhecimento.json   # gerado
+├── design-system/         # fonte, tokens, HTML navegável, PDF, imagens e gerador
+├── data/                  # banco e imagens locais, fora do git
 └── DRAFT.md               # histórico de trabalho
 ```
+
+## Aviso
+
+Trabalho de fã, não oficial, sem fins comerciais e sem aprovação ou endosso da CD PROJEKT RED. As imagens exibidas são do jogo Cyberpunk 2077, vêm da [Cyberpunk Wiki](https://cyberpunk.fandom.com) e não são distribuídas neste repositório.

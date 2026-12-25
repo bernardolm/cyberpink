@@ -27,6 +27,27 @@ class Item:
 
 
 @dataclass(frozen=True)
+class Quest:
+    en: str
+    pt: str
+
+
+@dataclass(frozen=True)
+class Guide:
+    kind: str  # "text" or "video"
+    title: str
+    url: str
+
+
+@dataclass(frozen=True)
+class Acquisition:
+    """How to get a weapon or vehicle: quests (both languages), a short manual and tutorial links."""
+    quests: tuple[Quest, ...] = ()
+    manual: str = ""
+    guides: tuple[Guide, ...] = ()
+
+
+@dataclass(frozen=True)
 class Perk(Item):
     tree: str
     attribute: int
@@ -62,6 +83,7 @@ class Weapon(Item):
     kind: str
     obtain: str
     availability: str
+    acquisition: Acquisition = Acquisition()
 
 
 @dataclass(frozen=True)
@@ -74,6 +96,7 @@ class Car(Item):
     mph: int
     handling: str
     obtain: str
+    acquisition: Acquisition = Acquisition()
 
     @property
     def kmh(self) -> int:
@@ -85,6 +108,7 @@ class Motorcycle(Item):
     power: int
     price: int
     obtain: str
+    acquisition: Acquisition = Acquisition()
 
 
 @dataclass(frozen=True)

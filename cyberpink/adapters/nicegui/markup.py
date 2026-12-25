@@ -6,7 +6,7 @@ from collections.abc import Mapping
 from html import escape as esc
 from urllib.parse import quote
 
-from ...domain.catalog import ATTRIBUTES, Catalog, Hack, Implant, Item, Perk, Weapon
+from ...domain.catalog import ATTRIBUTES, Acquisition, Catalog, Hack, Implant, Item, Perk, Weapon
 
 TONE = {"Body": "body", "Reflexes": "reflexes", "Intelligence": "intelligence", "Technical Ability": "technique", "Cool": "moral", "Relic": "relic"}
 
@@ -43,10 +43,19 @@ class Images:
         return self.image("weapons", name, css_class) if name in self._files["weapons"] else self.image("cyberware", "Monowire", css_class)
 
 
+def acquisition_html(acquisition: Acquisition) -> str:
+    if not (acquisition.manual or acquisition.quests or acquisition.guides):
+        return ""
+    quests = "".join(f"<li>{esc(q.pt)}{'' if q.pt == q.en else f' <span class=\"note\">({esc(q.en)})</span>'}</li>" for q in acquisition.quests)
+    guides = "".join(f'<li><a href="{esc(g.url)}" target="_blank" rel="noopener">{"▶ vídeo" if g.kind == "video" else "texto"}: {esc(g.title)}</a></li>' for g in acquisition.guides)
+    return (f'<details><summary>Como conseguir</summary><div>{f"<p class=\"meta\">Missões</p><ul>{quests}</ul>" if quests else ""}'
+            f'<p>{esc(acquisition.manual)}</p><ul>{guides}</ul></div></details>')
+
+
 def weapon_details(weapon: Weapon | None) -> str:
     if weapon is None:
         return "<p>Instale nos braços; veja Cibernética.</p>"
-    return f'<p class="meta">{esc(weapon.kind)}</p><p>{esc(weapon.obtain)}.</p><p class="note">{esc(weapon.availability)}</p>'
+    return f'<p class="meta">{esc(weapon.kind)}</p><p>{esc(weapon.obtain)}.</p><p class="note">{esc(weapon.availability)}</p>{acquisition_html(weapon.acquisition)}'
 
 
 def radar(current: Mapping[str, int], target: Mapping[str, int] | None, catalog: Catalog) -> str:

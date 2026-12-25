@@ -5,36 +5,39 @@
 
 ## 1. Instruções para o agente
 
-**Entrada.** Leia `data/perfil.json`:
+**Entrada.** O JSON que o app copia em **Copiar pedido para o agente**:
 
 | Campo | Significado |
 |---|---|
-| `perfil.nivel`, `perfil.credibilidade` | 1 a 60, 1 a 50 |
-| `perfil.atributos` | valor atual dos 5 atributos (3 a 20) |
-| `perfil.pontosAtributo`, `pontosVantagem`, `pontosRelic` | pontos disponíveis para gastar |
-| `perfil.capacidade` | capacidade cibernética máxima; `null` = desconhecida |
-| `perfil.reset` | `available`, `used` ou `unknown` |
+| `nivel`, `credibilidade` | 1 a 60, 1 a 50 |
+| `atributos` | valor atual dos 5 atributos (3 a 20) |
+| `pontosAtributo` | pontos de atributo ainda não gastos |
+| `pontosVantagem`, `pontosRelic` | total de pontos, contando os já gastos em `vantagens` |
+| `capacidade` | capacidade cibernética máxima; `null` = desconhecida |
+| `reset` | `available`, `used` ou `unknown` |
 | `estilo` | uma das chaves da seção 5 |
-| `concluidos` | passos que o jogador já marcou como feitos |
+| `vantagens`, `implantes`, `armas` | o que o jogador já tem; `vantagens` inclui o Relic |
 
 **Procedimento**
 
 1. Confira se falta dado obrigatório: nível, cinco atributos, pontos e estilo. Se faltar, peça só o que falta.
 2. Trate os atributos atuais como piso. Com `reset` igual a `used` ou `unknown`, nunca proponha reduzir um atributo. Vantagens podem ser redistribuídas.
 3. Distribua os pontos de atributo pelos marcos do estilo, na ordem listada, pulando os já atingidos.
-4. Com os atributos resultantes, ordene as vantagens pela fórmula da seção 4 até acabar os pontos. Confira cada pré-requisito na seção 6.
+4. Calcule as vantagens só com os atributos atuais, nunca com os sugeridos no passo 3. Mantenha as de `vantagens`, desconte o custo delas e ordene o restante pela fórmula da seção 4 até acabar os pontos. Confira cada pré-requisito na seção 6.
 5. Gaste os pontos Relic na ordem do estilo. Marcos do Relic custam 3 de uma vez.
-6. Monte a cibernética pela lista de prioridade até a capacidade informada. Sem capacidade informada, estime pela seção 2 e avise que é estimativa.
+6. Monte a cibernética pela lista de prioridade, com os itens instalados primeiro e só os bônus das vantagens que ele já tem, até a capacidade informada. Sem capacidade informada, estime pela seção 2 e avise que é estimativa.
 7. Indique armas checando disponibilidade: perdível, escolha de missão, final específico ou Phantom Liberty.
 8. Entregue: atributos, vantagens em ordem com rank, Relic, cibernética com soma de custo, armas com rota, hacks em fila, ciclo de combate e o que depende de confirmação no jogo.
 
 **Regras**
 
 - Só cite vantagens, itens e custos que estejam neste arquivo. Se não estiver, diga que não está na base.
-- Use o nome em pt-BR das vantagens (oficial, do planejador da CD PROJEKT RED). Armas, cibernéticas e hacks estão em inglês porque o nome em pt-BR não foi confirmado; não traduza por conta própria.
+- Use o nome em pt-BR das vantagens (oficial, do planejador da CD PROJEKT RED). Para cibernética, hacks e armas, use os nomes das tabelas das seções 7, 8 e 9. Para os demais termos, use o glossário da seção 13. O que não estiver neles fica em inglês; não traduza por conta própria.
 - Cada nó só abre quando o anterior está no **último rank**. Nunca liste um filho antes disso.
 - Explique o motivo de cada escolha em uma linha e informe a adoção entre as fontes quando ela for menor que 70%.
 - Quando as fontes divergirem, mostre as opções e o que cada uma troca. Não apresente gosto como fato.
+- Nunca recomende para agora uma vantagem que os atributos atuais não abrem.
+- Confira os pontos: atributos atuais mais disponíveis não passam de 15 + (nível − 1) + 7. Se passarem, avise e pergunte.
 - Verifique orçamento: a soma dos ranks não pode passar dos pontos informados.
 
 ## 2. Orçamentos e limites
@@ -52,7 +55,7 @@ Confiança: **A** = duas ou mais fontes independentes ou dado oficial; **B** = u
 | Capacidade no nível 60 | 201 de nível; 232 com Engenheiro e 4 atributos em 9; 306 com todos os fragmentos; teto 450 | A |
 | Edgerunner | até +50 acima do limite, −0,5% de vida por ponto excedido | A |
 | Chrome Compressor | +40 a +70 de capacidade, ocupa o sistema operacional | A |
-| Tudo cibernético 2/2 | −20% no custo de Esqueleto e Tegumentar | A |
+| Tudo cibernético 2/2 | −20% no custo de Esqueleto e Pele | A |
 | Tier por nível | T1 1–9, T2 10–19, T3 20–29, T4 30–39, T5 40+ | B |
 
 Três atributos em 20 custam 51 pontos; no nível 60 sobram 15 para os outros dois. Atributo parado entre faixas (10 a 14, 16 a 19) só rende o bônus passivo.
@@ -63,7 +66,7 @@ Três atributos em 20 custam 51 pontos; no nível 60 sobram 15 para os outros do
 
 ## 3. Fórmulas de combate
 
-**Dano médio com crítico (C, sobre valores B):** `dano × (1 + chance crítica × dano crítico)`. Base: 5% de chance e +50% de dano. Exemplo: 40% de chance e +150% → ×1,60. Chance acima de 100% é desperdício; com crítico garantido (Nervos de tungstênio, pontos fracos, Camuflagem com Her Majesty), invista em dano crítico.
+**Dano médio com crítico (C, sobre valores B):** `dano × (1 + chance crítica × dano crítico)`. Base: 5% de chance e +50% de dano. Exemplo: 40% de chance e +150% → ×1,60. Chance acima de 100% é desperdício; com crítico garantido (Nervos de tungstênio, pontos fracos, Camuflagem com Sua Majestade), invista em dano crítico.
 
 **Cabeça (B):** multiplicador padrão de +100%; Foco e Mira certeira somam bônus; Militech Apogee acrescenta 15% a 20%.
 
@@ -124,48 +127,50 @@ Nomes em pt-BR extraídos do planejador oficial. "Requer" exige o último rank d
 
 ## 7. Cibernética
 
-Custo de capacidade, igual em todos os tiers. * = icônica. Terceiro espaço de Esqueleto: Licença cromática 3/3. Segundo espaço de Mãos: Ambidestria.
+Custo de capacidade, igual em todos os tiers. * = icônica. † = tradução livre desta base, sem confirmação no jogo: cite sempre com o nome em inglês. Terceiro espaço de Esqueleto: Licença cromática 3/3. Segundo espaço de Mãos: Ambidestria.
 
 {{CIBERNETICA}}
 
-**Ciberdeques no tier máximo:** Tetratronic Rippler 20 de RAM e 8 espaços; NetWatch Netdriver 13 e 8; Militech Canto 10 e 4 (libera Blackwall Gateway); Arasaka Shadow, Biotech Σ, Militech Paraline e Raven Microcyber 9 e 8. A RAM do Rippler diverge entre fontes: 13 no T5 e 20 no T5++, já com o bônus próprio.
+**Ciberdeques no tier máximo:** Tetratronic Rippler 20 de RAM e 8 espaços; NetWatch Netdriver 13 e 8; Militech Canto 10 e 4 (libera Portal da barreira negra); Arasaka Shadow, Biotech Σ, Militech Paraline e Raven Microcyber 9 e 8. A RAM do Rippler diverge entre fontes: 13 no T5 e 20 no T5++, já com o bônus próprio.
 
 ## 8. Hacks rápidos
 
-RAM por tier. T5+ = variante icônica.
+RAM por tier. T5+ = variante icônica. † = tradução livre.
 
 | Hack | Categoria | RAM | Efeito que importa |
 |---|---|---|---|
-| Overheat | Combate | T1 3, T2 4, T3 6, T4 7, T5 9 | fogo; derrete armadura a partir do T4 |
-| Short Circuit | Combate | T1 3, T2 4, T3 5, T4 7, T5 10 | elétrico; forte contra máquinas; escala com Cyberware Malfunction |
-| Contagion | Combate | T2 5, T3 6, T4 9, T5 12 | veneno que se espalha; explode com fogo; inútil em máquinas |
-| Synapse Burnout | Combate | T3 10, T4 14, T5 16 | +10% por RAM gasta; dobra em Turbinagem |
-| Reboot Optics | Controle | T1–2 2, T3 5, T4–5 7 | cega; +15% a +30% de dano na cabeça a partir do T3 |
-| Cyberware Malfunction | Controle | T2 3, T3–5 4 | desliga cibernética; aumenta todo dano por carga |
-| Cripple Movement | Controle | T2 3, T3 4, T4–5 6 | imobiliza |
-| Weapon Glitch | Controle | T2 3, T3 4, T4–5 6 | trava ou destrói a arma |
+| Superaquecer (Overheat) | Combate | T1 3, T2 4, T3 6, T4 7, T5 9 | fogo; derrete armadura a partir do T4 |
+| Curto-circuito (Short Circuit) | Combate | T1 3, T2 4, T3 5, T4 7, T5 10 | elétrico; forte contra máquinas; escala com Erro de cibernética |
+| Contágio (Contagion) | Combate | T2 5, T3 6, T4 9, T5 12 | veneno que se espalha; explode com fogo; inútil em máquinas |
+| Esgotamento de sinapse (Synapse Burnout) | Combate | T3 10, T4 14, T5 16 | +10% por RAM gasta; dobra em Turbinagem |
+| Reiniciar ópticas (Reboot Optics) | Controle | T1–2 2, T3 5, T4–5 7 | cega; +15% a +30% de dano na cabeça a partir do T3 |
+| Erro de cibernética (Cyberware Malfunction) | Controle | T2 3, T3–5 4 | desliga cibernética; aumenta todo dano por carga |
+| Prejudicar movimento (Cripple Movement) | Controle | T2 3, T3 4, T4–5 6 | imobiliza |
+| Travar arma (Weapon Glitch) | Controle | T2 3, T3 4, T4–5 6 | trava ou destrói a arma |
 | Ping | Discreto | T1–2 4, T3–4 5, T5 7, T5+ 4 | revela rede; T5 permite hackear dispositivos através de paredes |
-| Bait | Discreto | T1 2, T2–3 3, T4–5 4 | atrai o alvo |
-| Request Backup | Discreto | T2–3 3, T4 4, T5 6, T5+ 3 | chama aliados do alvo |
-| Memory Wipe | Discreto | T3 8, T4 10, T5 32 | **fique no T4**: torna a fila irrastreável; o T5 triplica o custo |
-| Sonic Shock | Discreto | T2 3, T3 4, T4 5, T5 6, T5+ 2 | T5: desmaia alvo sob Memory Wipe e Reboot Optics |
-| Cyberpsychosis | Supremo | 22 | alvo ataca aliados; custo cai com Cyberware Malfunction |
-| Suicide | Supremo | 24 | custo cai após finalizador corpo a corpo |
-| System Collapse | Supremo | 28 | silencioso e sem rastreio |
-| Detonate Grenade | Supremo | 24 | explode a granada do alvo |
-| Blackwall Gateway | Supremo | 12 | só com Militech Canto |
+| Isca (Bait) | Discreto | T1 2, T2–3 3, T4–5 4 | atrai o alvo |
+| Pedir reforços (Request Backup)† | Discreto | T2–3 3, T4 4, T5 6, T5+ 3 | chama aliados do alvo |
+| Memória formatada (Memory Wipe) | Discreto | T3 8, T4 10, T5 32 | **fique no T4**: torna a fila irrastreável; o T5 triplica o custo |
+| Choque sônico (Sonic Shock) | Discreto | T2 3, T3 4, T4 5, T5 6, T5+ 2 | T5: desmaia alvo sob Memória formatada e Reiniciar ópticas |
+| Ciberpsicose (Cyberpsychosis) | Supremo | 22 | alvo ataca aliados; custo cai com Erro de cibernética |
+| Suicida (Suicide) | Supremo | 24 | custo cai após finalizador corpo a corpo |
+| Colapso de sistema (System Collapse) | Supremo | 28 | silencioso e sem rastreio |
+| Detonar granada (Detonate Grenade) | Supremo | 24 | explode a granada do alvo |
+| Portal da barreira negra (Blackwall Gateway) | Supremo | 12 | só com Militech Canto |
 
 ## 9. Armas icônicas
 
 {{ARMAS}}
 
-Overwatch e Her Majesty já vêm silenciadas: ativam Instinto assassino. Herold Lowe, em Dogtown, vende várias icônicas perdidas (Phantom Liberty).
+Sentinela (Overwatch) e Sua Majestade (Her Majesty) já vêm silenciadas: ativam Instinto assassino. Herold Lowe, em Dogtown, vende várias icônicas perdidas (Phantom Liberty).
 
 ## 10. Veículos
 
 Velocidade medida em reta na versão 2.3, sem medir curva. Dirigibilidade é relato de jogadores e varia; opiniões anteriores à 2.0 sobre Javelina e Coyote não valem mais sem teste.
 
 {{CARROS}}
+
+{{MOTOS}}
 
 Para quem prioriza controle: teste primeiro Herrera Outlaw, Rayfield Guinevere e Mizutani Shion MZ2.
 
@@ -176,7 +181,7 @@ Para quem prioriza controle: teste primeiro Herrera Outlaw, Rayfield Guinevere e
 - Vantagens são redistribuíveis fora de combate; atributos, só uma vez. Teste com vantagens, decida com atributos.
 - Suba as cinco habilidades ao nível 35: são 10 pontos de vantagem.
 - Invada todo ponto de acesso: rende componentes e hacks.
-- Compre Memory Wipe entre os níveis 30 e 39, enquanto os vendedores oferecem o T4.
+- Compre Memória formatada entre os níveis 30 e 39, enquanto os vendedores oferecem o T4.
 
 **Cibernética**
 - Melhore a cada troca de tier (10, 20, 30, 40): a armadura perde efeito com o nível.
@@ -187,7 +192,7 @@ Para quem prioriza controle: teste primeiro Herrera Outlaw, Rayfield Guinevere e
 - Mira certeira só vale acima de 85% de vigor: recupere com Morte à distância e Saque rápido, e atire menos vezes.
 - Builds de escopeta funcionam ao contrário: ganham com vigor baixo.
 - Nervos de tungstênio não vale para pistola; Correr e atirar só vale para pistola.
-- Treta em dobro só aceita pistolas e revólveres Power e reduz o dano de cada arma em 37,5%.
+- Treta em dobro só aceita pistolas e revólveres de potência e reduz o dano de cada arma em 37,5%.
 
 ## 12. Divergências e lacunas
 
@@ -199,6 +204,12 @@ Para quem prioriza controle: teste primeiro Herrera Outlaw, Rayfield Guinevere e
 | Teto da armadura | 50% ou 59% | 59%, com ressalva |
 | Escopeta, precisão e Tech | só 2 fontes completas cada | confiança baixa; buscar mais fontes primeiro |
 
-Não confirmados: nomes em pt-BR de armas, cibernéticas e hacks; custo por tier de melhorias; dirigibilidade medida; conteúdo falado dos vídeos; Reddit (bloqueado para leitura automática); Instagram e TikTok (não pesquisados).
+Não confirmados: nomes em pt-BR das 18 cibernéticas e do hack com †; custo por tier de melhorias; dirigibilidade medida; conteúdo falado dos vídeos; Reddit (bloqueado para leitura automática); Instagram e TikTok (não pesquisados).
 
 **Correções sobre o DRAFT.md:** Raio (Bolt) tem 3 ranks e só depois abre Em carga, Relógio interno, Estado de choque e Tempestade de raios; a sequência antiga comprava 1. Especulação, anti-CAI e Sobrecarga de sistema exigem Exploração integrada 2/2, como o jogador observou. Contra-hack, Reciclagem de dados e Ciclo de resposta exigem Hack sequencial 2/2.
+
+## 13. Glossário oficial inglês → pt-BR
+
+Extraído dos textos do planejador oficial nas duas línguas. As 193 vantagens estão na seção 6. O jogo usa **abate** para Takedown (corpo a corpo furtivo) e **neutralizar** para qualquer eliminação.
+
+{{GLOSSARIO}}

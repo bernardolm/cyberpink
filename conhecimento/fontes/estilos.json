@@ -111,7 +111,10 @@
 			"Vulnerability Analytics",
 			"Machine Learning",
 			"Jailbreak",
-			"Data Tunneling"
+			"Data Tunneling",
+			"Spatial Mapping",
+			"Limiter Removal",
+			"Launch Capacity Override"
 		],
 		"classes": [
 			"PREC"
@@ -200,7 +203,7 @@
 			[
 				"Alvo único",
 				"Cyberware Malfunction → Short Circuit → Synapse Burnout",
-				"Malfunction acumula e multiplica o resto"
+				"Erro de cibernética acumula e multiplica o resto"
 			],
 			[
 				"Grupo",
@@ -209,7 +212,7 @@
 			],
 			[
 				"Chefe",
-				"Cyberware Malfunction → 3x Contagion, depois Malfunction → 3x Synapse Burnout",
+				"Cyberware Malfunction → 3x Contagion, depois Cyberware Malfunction → 3x Synapse Burnout",
 				"exige Domínio sequencial"
 			]
 		],
@@ -222,7 +225,10 @@
 			"Jailbreak",
 			"Data Tunneling",
 			"Emergency Cloaking",
-			"Sensory Protocol"
+			"Sensory Protocol",
+			"Spatial Mapping",
+			"Limiter Removal",
+			"Launch Capacity Override"
 		],
 		"classes": []
 	},
@@ -304,23 +310,26 @@
 		"hacks": [],
 		"ciclo": "Subir com pulo duplo → marcar alvos → primeiro tiro silenciado fora de combate → Sandevistan ao ser visto → reposicionar.",
 		"fraco": "Curta distância e grupos grandes; troca de tiros prolongada.",
-		"variante": "Trocar o Sandevistan por ciberdeque mantém Ping e Reboot Optics; veja Atirador fantasma.",
+		"variante": "Trocar o Sandevistan por ciberdeque mantém Ping e Reiniciar ópticas; veja Atirador fantasma.",
 		"relic": [
 			"Vulnerability Analytics",
 			"Machine Learning",
 			"Emergency Cloaking",
 			"Sensory Protocol",
 			"Jailbreak",
-			"Launch Capacity Override"
+			"Launch Capacity Override",
+			"Spatial Mapping",
+			"Limiter Removal",
+			"Data Tunneling"
 		],
 		"classes": [
 			"PREC"
 		]
 	},
 	"tech": {
-		"nome": "Engenheiro Tech",
+		"nome": "Engenheiro",
 		"resumo": "Tiros carregados que atravessam cobertura",
-		"so": "Sandevistan ou Chrome Compressor",
+		"so": "Sandevistan ou Compressor de cromo",
 		"dif": "Alta",
 		"marcos": [
 			[
@@ -395,14 +404,17 @@
 		"hacks": [],
 		"ciclo": "Marcar inimigos atrás da parede → carregar → soltar um instante antes da carga total (Raio) → repetir para acumular Tempestade de raios.",
 		"fraco": "Exige ritmo para acertar o Raio; mais lento contra grupos.",
-		"variante": "Escopeta Order leva o mesmo núcleo para curta distância.",
+		"variante": "Escopeta Ordem leva o mesmo núcleo para curta distância.",
 		"relic": [
 			"Vulnerability Analytics",
 			"Machine Learning",
 			"Emergency Cloaking",
 			"Sensory Protocol",
 			"Jailbreak",
-			"Limiter Removal"
+			"Limiter Removal",
+			"Spatial Mapping",
+			"Launch Capacity Override",
+			"Data Tunneling"
 		],
 		"classes": [
 			"TECH",
@@ -487,14 +499,17 @@
 		"hacks": [],
 		"ciclo": "Vigor cheio → mirar (Foco) → cabeça → abate devolve vigor → avanço com Kerenzikov → trocar de arma em vez de recarregar.",
 		"fraco": "Munição limitada e queda de dano quando erra a cabeça.",
-		"variante": "Duas armas (Treta em dobro) só funciona com pistolas e revólveres Power, com -37,5% de dano por arma. Nervos de tungstênio não vale para pistolas; Correr e atirar só vale para pistolas.",
+		"variante": "Duas armas (Treta em dobro) só funciona com pistolas e revólveres de potência, com -37,5% de dano por arma. Nervos de tungstênio não vale para pistolas; Correr e atirar só vale para pistolas.",
 		"relic": [
 			"Vulnerability Analytics",
 			"Machine Learning",
 			"Jailbreak",
 			"Launch Capacity Override",
 			"Emergency Cloaking",
-			"Sensory Protocol"
+			"Sensory Protocol",
+			"Spatial Mapping",
+			"Limiter Removal",
+			"Data Tunneling"
 		],
 		"classes": [
 			"PREC",
@@ -573,14 +588,17 @@
 		"hacks": [],
 		"ciclo": "Sandevistan → ataque forte salta até o alvo → finalizar com vida baixa (cura) → encadear antes de acabar o tempo lento.",
 		"fraco": "Sem Sandevistan ou contra alvos voando perde força.",
-		"variante": "Lâminas Louva-a-deus usam o mesmo núcleo com Liberação no Relic. Dense Marrow aumenta dano, mas também o custo de vigor.",
+		"variante": "Lâminas Louva-a-deus usam o mesmo núcleo com Liberação no Relic. Medula densa aumenta dano, mas também o custo de vigor.",
 		"relic": [
 			"Vulnerability Analytics",
 			"Machine Learning",
 			"Jailbreak",
 			"Spatial Mapping",
 			"Emergency Cloaking",
-			"Sensory Protocol"
+			"Sensory Protocol",
+			"Limiter Removal",
+			"Launch Capacity Override",
+			"Data Tunneling"
 		],
 		"classes": [
 			"LAM"
@@ -673,14 +691,17 @@
 		],
 		"ciclo": "Aproximar agachado → faca na cabeça zera a recarga → deslizar e arremessar para crítico garantido → sair da vista.",
 		"fraco": "Lutas longas contra chefes; exige acertar a cabeça.",
-		"variante": "Início eficiente: Killer Instinct 4 → Picada de escorpião 9 → Malabarista 15.",
+		"variante": "Início eficiente: Instinto assassino 4 → Picada de escorpião 9 → Malabarista 15.",
 		"relic": [
 			"Emergency Cloaking",
 			"Sensory Protocol",
 			"Vulnerability Analytics",
 			"Machine Learning",
 			"Jailbreak",
-			"Limiter Removal"
+			"Limiter Removal",
+			"Spatial Mapping",
+			"Launch Capacity Override",
+			"Data Tunneling"
 		],
 		"classes": [
 			"ARR"
@@ -688,8 +709,8 @@
 	},
 	"brawler": {
 		"nome": "Brutamontes",
-		"resumo": "Punhos, armas contundentes e Berserk",
-		"so": "Berserk",
+		"resumo": "Punhos, armas contundentes e Frenesi",
+		"so": "Frenesi (Berserk)",
 		"dif": "Baixa",
 		"marcos": [
 			[
@@ -759,7 +780,7 @@
 			"Guts"
 		],
 		"hacks": [],
-		"ciclo": "Avançar bloqueando → Berserk → Tremor no grupo → arremessar um inimigo no outro → item de vida para renovar adrenalina.",
+		"ciclo": "Avançar bloqueando → Frenesi → Tremor no grupo → arremessar um inimigo no outro → ampliador de vida para renovar adrenalina.",
 		"fraco": "Inimigos voando ou distantes; pouca pressão à distância.",
 		"variante": "Uma escopeta de apoio cobre a distância sem gastar vantagens.",
 		"relic": [
@@ -768,7 +789,10 @@
 			"Vulnerability Analytics",
 			"Machine Learning",
 			"Emergency Cloaking",
-			"Sensory Protocol"
+			"Sensory Protocol",
+			"Spatial Mapping",
+			"Launch Capacity Override",
+			"Data Tunneling"
 		],
 		"classes": [
 			"CONT"
@@ -777,7 +801,7 @@
 	"shotgun": {
 		"nome": "Tanque de escopeta",
 		"resumo": "Resistência e dano de perto",
-		"so": "Chrome Compressor, Berserk ou Sandevistan",
+		"so": "Compressor de cromo, Frenesi ou Sandevistan",
 		"dif": "Baixa",
 		"marcos": [
 			[
@@ -850,7 +874,7 @@
 			"The Headsman"
 		],
 		"hacks": [],
-		"ciclo": "Avanço até o alvo → tiro → coronhada (Lacerar e rasgar) → desmembrar para espalhar Sinistro → item de vida mantém a adrenalina.",
+		"ciclo": "Avanço até o alvo → tiro → coronhada (Lacerar e rasgar) → desmembrar para espalhar Sinistro → ampliador de vida mantém a adrenalina.",
 		"fraco": "Longa distância e recarga lenta.",
 		"variante": "Dano escala com vigor baixo: não persiga vigor cheio como nas builds de Moral.",
 		"relic": [
@@ -859,7 +883,10 @@
 			"Jailbreak",
 			"Limiter Removal",
 			"Launch Capacity Override",
-			"Emergency Cloaking"
+			"Emergency Cloaking",
+			"Sensory Protocol",
+			"Spatial Mapping",
+			"Data Tunneling"
 		],
 		"classes": [
 			"ESC"
@@ -944,19 +971,22 @@
 			[
 				"Abertura",
 				"Weapon Glitch → Cyberware Malfunction",
-				"Glitch dá crítico para arma inteligente a partir do T5"
+				"Travar arma dá crítico para arma inteligente a partir do T5"
 			]
 		],
 		"ciclo": "Marcar o grupo → travar alvos → trocar entre duas submetralhadoras em vez de recarregar → Turbinagem para trava instantânea.",
 		"fraco": "Atraso de trava e gasto de munição.",
-		"variante": "Smart Link é obrigatório; sem ele a trava não funciona.",
+		"variante": "SmartLink é obrigatório; sem ele a trava não funciona.",
 		"relic": [
 			"Vulnerability Analytics",
 			"Machine Learning",
 			"Emergency Cloaking",
 			"Sensory Protocol",
 			"Jailbreak",
-			"Data Tunneling"
+			"Data Tunneling",
+			"Spatial Mapping",
+			"Limiter Removal",
+			"Launch Capacity Override"
 		],
 		"classes": [
 			"SMART",
@@ -1048,7 +1078,10 @@
 			"Jailbreak",
 			"Launch Capacity Override",
 			"Emergency Cloaking",
-			"Sensory Protocol"
+			"Sensory Protocol",
+			"Spatial Mapping",
+			"Limiter Removal",
+			"Data Tunneling"
 		],
 		"classes": [
 			"ARSMG"
@@ -1123,7 +1156,7 @@
 			"Shock-n-Awe"
 		],
 		"armas": [
-			"Monofio (cibernética de braço)",
+			"Monofio (cibernética de braços)",
 			"Prototype: Shingen Mark V",
 			"Fenrir"
 		],
@@ -1139,7 +1172,7 @@
 				"finaliza elites"
 			]
 		],
-		"ciclo": "Golpe carregado envia Malfunction → golpes normais espalham com Túnel de dados → fila de Combate → finalizador devolve vida e RAM.",
+		"ciclo": "Golpe carregado envia Erro de cibernética → golpes normais espalham com Túnel de dados → fila de Combate → finalizador devolve vida e RAM.",
 		"fraco": "Fica no meio do combate; precisa de Phantom Liberty para o núcleo do Relic.",
 		"variante": "Militech Paraline troca efeitos do Rippler por dano elétrico em Turbinagem.",
 		"relic": [
@@ -1148,7 +1181,10 @@
 			"Vulnerability Analytics",
 			"Machine Learning",
 			"Emergency Cloaking",
-			"Sensory Protocol"
+			"Sensory Protocol",
+			"Spatial Mapping",
+			"Limiter Removal",
+			"Launch Capacity Override"
 		],
 		"classes": []
 	}

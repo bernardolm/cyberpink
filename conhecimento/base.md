@@ -1,40 +1,43 @@
 # Base de conhecimento — builds de Cyberpunk 2077
 
-> Jogo na versão 2.51 com Phantom Liberty. Pesquisa de 2026-12-25. 193 vantagens, 61 builds de fontes diferentes (31 decodificadas de links do planejador oficial, todas sem violar a árvore), 143 URLs em `bibliografia.md`.
+> Jogo na versão 2.51 com Phantom Liberty. Pesquisa de 2026-12-25. 193 vantagens, 61 builds de fontes diferentes (31 decodificadas de links do planejador oficial, todas sem violar a árvore), 169 URLs em `bibliografia.md`.
 > Arquivo gerado. Não edite aqui: altere `fontes/` e rode `python3 conhecimento/gerar.py`. O processo está em `metodo.md`.
 
 ## 1. Instruções para o agente
 
-**Entrada.** Leia `data/perfil.json`:
+**Entrada.** O JSON que o app copia em **Copiar pedido para o agente**:
 
 | Campo | Significado |
 |---|---|
-| `perfil.nivel`, `perfil.credibilidade` | 1 a 60, 1 a 50 |
-| `perfil.atributos` | valor atual dos 5 atributos (3 a 20) |
-| `perfil.pontosAtributo`, `pontosVantagem`, `pontosRelic` | pontos disponíveis para gastar |
-| `perfil.capacidade` | capacidade cibernética máxima; `null` = desconhecida |
-| `perfil.reset` | `available`, `used` ou `unknown` |
+| `nivel`, `credibilidade` | 1 a 60, 1 a 50 |
+| `atributos` | valor atual dos 5 atributos (3 a 20) |
+| `pontosAtributo` | pontos de atributo ainda não gastos |
+| `pontosVantagem`, `pontosRelic` | total de pontos, contando os já gastos em `vantagens` |
+| `capacidade` | capacidade cibernética máxima; `null` = desconhecida |
+| `reset` | `available`, `used` ou `unknown` |
 | `estilo` | uma das chaves da seção 5 |
-| `concluidos` | passos que o jogador já marcou como feitos |
+| `vantagens`, `implantes`, `armas` | o que o jogador já tem; `vantagens` inclui o Relic |
 
 **Procedimento**
 
 1. Confira se falta dado obrigatório: nível, cinco atributos, pontos e estilo. Se faltar, peça só o que falta.
 2. Trate os atributos atuais como piso. Com `reset` igual a `used` ou `unknown`, nunca proponha reduzir um atributo. Vantagens podem ser redistribuídas.
 3. Distribua os pontos de atributo pelos marcos do estilo, na ordem listada, pulando os já atingidos.
-4. Com os atributos resultantes, ordene as vantagens pela fórmula da seção 4 até acabar os pontos. Confira cada pré-requisito na seção 6.
+4. Calcule as vantagens só com os atributos atuais, nunca com os sugeridos no passo 3. Mantenha as de `vantagens`, desconte o custo delas e ordene o restante pela fórmula da seção 4 até acabar os pontos. Confira cada pré-requisito na seção 6.
 5. Gaste os pontos Relic na ordem do estilo. Marcos do Relic custam 3 de uma vez.
-6. Monte a cibernética pela lista de prioridade até a capacidade informada. Sem capacidade informada, estime pela seção 2 e avise que é estimativa.
+6. Monte a cibernética pela lista de prioridade, com os itens instalados primeiro e só os bônus das vantagens que ele já tem, até a capacidade informada. Sem capacidade informada, estime pela seção 2 e avise que é estimativa.
 7. Indique armas checando disponibilidade: perdível, escolha de missão, final específico ou Phantom Liberty.
 8. Entregue: atributos, vantagens em ordem com rank, Relic, cibernética com soma de custo, armas com rota, hacks em fila, ciclo de combate e o que depende de confirmação no jogo.
 
 **Regras**
 
 - Só cite vantagens, itens e custos que estejam neste arquivo. Se não estiver, diga que não está na base.
-- Use o nome em pt-BR das vantagens (oficial, do planejador da CD PROJEKT RED). Armas, cibernéticas e hacks estão em inglês porque o nome em pt-BR não foi confirmado; não traduza por conta própria.
+- Use o nome em pt-BR das vantagens (oficial, do planejador da CD PROJEKT RED). Para cibernética, hacks e armas, use os nomes das tabelas das seções 7, 8 e 9. Para os demais termos, use o glossário da seção 13. O que não estiver neles fica em inglês; não traduza por conta própria.
 - Cada nó só abre quando o anterior está no **último rank**. Nunca liste um filho antes disso.
 - Explique o motivo de cada escolha em uma linha e informe a adoção entre as fontes quando ela for menor que 70%.
 - Quando as fontes divergirem, mostre as opções e o que cada uma troca. Não apresente gosto como fato.
+- Nunca recomende para agora uma vantagem que os atributos atuais não abrem.
+- Confira os pontos: atributos atuais mais disponíveis não passam de 15 + (nível − 1) + 7. Se passarem, avise e pergunte.
 - Verifique orçamento: a soma dos ranks não pode passar dos pontos informados.
 
 ## 2. Orçamentos e limites
@@ -52,7 +55,7 @@ Confiança: **A** = duas ou mais fontes independentes ou dado oficial; **B** = u
 | Capacidade no nível 60 | 201 de nível; 232 com Engenheiro e 4 atributos em 9; 306 com todos os fragmentos; teto 450 | A |
 | Edgerunner | até +50 acima do limite, −0,5% de vida por ponto excedido | A |
 | Chrome Compressor | +40 a +70 de capacidade, ocupa o sistema operacional | A |
-| Tudo cibernético 2/2 | −20% no custo de Esqueleto e Tegumentar | A |
+| Tudo cibernético 2/2 | −20% no custo de Esqueleto e Pele | A |
 | Tier por nível | T1 1–9, T2 10–19, T3 20–29, T4 30–39, T5 40+ | B |
 
 Três atributos em 20 custam 51 pontos; no nível 60 sobram 15 para os outros dois. Atributo parado entre faixas (10 a 14, 16 a 19) só rende o bônus passivo.
@@ -63,7 +66,7 @@ Três atributos em 20 custam 51 pontos; no nível 60 sobram 15 para os outros do
 
 ## 3. Fórmulas de combate
 
-**Dano médio com crítico (C, sobre valores B):** `dano × (1 + chance crítica × dano crítico)`. Base: 5% de chance e +50% de dano. Exemplo: 40% de chance e +150% → ×1,60. Chance acima de 100% é desperdício; com crítico garantido (Nervos de tungstênio, pontos fracos, Camuflagem com Her Majesty), invista em dano crítico.
+**Dano médio com crítico (C, sobre valores B):** `dano × (1 + chance crítica × dano crítico)`. Base: 5% de chance e +50% de dano. Exemplo: 40% de chance e +150% → ×1,60. Chance acima de 100% é desperdício; com crítico garantido (Nervos de tungstênio, pontos fracos, Camuflagem com Sua Majestade), invista em dano crítico.
 
 **Cabeça (B):** multiplicador padrão de +100%; Foco e Mira certeira somam bônus; Militech Apogee acrescenta 15% a 20%.
 
@@ -111,11 +114,11 @@ Visualizações e likes **não** entram na nota: favorecem vídeos antigos. Serv
 - `ghost`: Atirador fantasma — furtividade, longa distância e hacks
 - `netrunner`: Trilha-rede — controle e dano por hacks rápidos
 - `precision`: Atirador de precisão — fuzis de precisão, um tiro por alvo
-- `tech`: Engenheiro Tech — tiros carregados que atravessam cobertura
+- `tech`: Engenheiro — tiros carregados que atravessam cobertura
 - `gunslinger`: Pistoleiro — pistolas e revólveres, tiros na cabeça
 - `ninja`: Ninja de lâminas — katana, mobilidade e tempo lento
 - `assassin`: Assassino furtivo — facas de arremesso e abates sem alarme
-- `brawler`: Brutamontes — punhos, armas contundentes e berserk
+- `brawler`: Brutamontes — punhos, armas contundentes e frenesi
 - `shotgun`: Tanque de escopeta — resistência e dano de perto
 - `smart`: Armas inteligentes — mira automática com suporte de hacks
 - `assault`: Assalto — fuzis e submetralhadoras em movimento
@@ -123,7 +126,7 @@ Visualizações e likes **não** entram na nota: favorecem vídeos antigos. Serv
 
 ### Vantagens adotadas em quase todos os estilos
 
-Analgésico (Painkiller) 100%; Escorregadio (Slippery) 100%; Tudo cibernético (All Things Cyber) 100%; Punk revitalizado (Renaissance Punk) 98%; Duro na queda (Comeback Kid) 97%; Avanço (Dash) 94%; Licença cromática (License to Chrome) 94%; Avanço aéreo (Air Dash) 93%; Atualização de driver (Driver Update) 93%; Garantia estendida (Extended Warranty) 91%; Edgerunner 90%; Vício em endorfina (Dorph-head) 90%; Constituição do cromo (Chrome Constitution) 88%; Vício em velocidade (Speed Junkie) 87%; Exército de uma pessoa só (Army of One) 87%; Acrobacia aérea (Aerial Acrobat) 84%; Sede de guerra (Glutton for War) 83%; Aberração da vida (Health Freak) 83%; Análise de vulnerabilidade (Vulnerability Analytics) 79%; Comigo ninguém pode (Can't Touch This) 78%; Aprendizado de IA (Machine Learning) 78%; Ciborgue (Cyborg) 77%; Descarga de adrenalina (Adrenaline Rush) 77%; Jamanta (Juggernaut) 77%; Parkour! 73%; Aerodinâmica (Aerodynamic) 73%; Memória muscular (Muscle Memory) 72%; Mente calma (Calm Mind) 71%; Multitarefa (Multitasker) 71%; Força irrefreável (Unstoppable Force) 71%.
+Analgésico (Painkiller) 100%; Escorregadio (Slippery) 100%; Tudo cibernético (All Things Cyber) 100%; Punk revitalizado (Renaissance Punk) 98%; Duro na queda (Comeback Kid) 97%; Avanço (Dash) 94%; Licença cromática (License to Chrome) 94%; Avanço aéreo (Air Dash) 93%; Atualização de driver (Driver Update) 93%; Garantia estendida (Extended Warranty) 91%; Edgerunner 90%; Vício em endorfina (Dorph-head) 90%; Constituição do cromo (Chrome Constitution) 88%; Vício em velocidade (Speed Junkie) 87%; Exército de uma pessoa só (Army of One) 87%; Acrobacia aérea (Aerial Acrobat) 84%; Sede de guerra (Glutton for War) 83%; Aberração da vida (Health Freak) 83%; Análise de vulnerabilidade (Vulnerability Analytics) 79%; Comigo ninguém pode (Can't Touch This) 78%; Aprendizado de IA (Machine Learning) 78%; Descarga de adrenalina (Adrenaline Rush) 77%; Ciborgue (Cyborg) 77%; Jamanta (Juggernaut) 77%; Parkour! 73%; Aerodinâmica (Aerodynamic) 73%; Memória muscular (Muscle Memory) 72%; Mente calma (Calm Mind) 71%; Multitarefa (Multitasker) 71%; Força irrefreável (Unstoppable Force) 71%.
 
 ### Atirador fantasma — `ghost`
 
@@ -140,36 +143,36 @@ Evidência: 3 fontes com build completa e 0 parciais. Confiança média.
 
 **Fontes divergem sobre:** Exército de uma pessoa só 33%; Descarga de adrenalina 33%; Mente calma 33%; Jamanta 33%; Força irrefreável 33%; Multitarefa 33%; Comigo ninguém pode 33%; Acrobacia aérea 33%; Transfusão 33%; Primeiros socorros 33%.
 
-**Relic, em ordem:** Furtividade emergencial (Emergency Cloaking) [3] → Protocolo sensorial (Sensory Protocol) [1] → Análise de vulnerabilidade (Vulnerability Analytics) [3] → Aprendizado de IA (Machine Learning) [1] → Liberação (Jailbreak) [3] → Túnel de dados (Data Tunneling) [1].
+**Relic, em ordem:** Furtividade emergencial (Emergency Cloaking) [3] → Protocolo sensorial (Sensory Protocol) [1] → Análise de vulnerabilidade (Vulnerability Analytics) [3] → Aprendizado de IA (Machine Learning) [1] → Liberação (Jailbreak) [3] → Túnel de dados (Data Tunneling) [1] → Mapeamento espacial (Spatial Mapping) [1] → Remoção de limitador (Limiter Removal) [1] → Adição de lançamentos (Launch Capacity Override) [1].
 
-**Cibernética por prioridade** (custo já com -20% em Esqueleto e Tegumentar; * icônica):
+**Cibernética por prioridade** (custo já com -20% em Esqueleto e Pele; * icônica):
 
 | Item | Espaço | Custo | Acumulado | Função |
 |---|---|---|---|---|
 | Tetratronic Rippler | Sistema operacional | 16 | 16 | mais RAM; +15% dano de arma em alvo sob hack que não seja de Combate |
-| Kiroshi The Oracle Optics | Rosto | 10 | 26 | mostra inimigos atrás de cobertura |
-| Optical Camo | Tegumentar | 16 | 42 | -90% de visibilidade por alguns segundos |
-| Ex-Disk | Córtex frontal | 10 | 52 | +6 RAM e carregamento mais rápido |
-| Reinforced Tendons | Pernas | 8 | 60 | pulo duplo |
+| Óptica Kiroshi "Oráculo" (Kiroshi The Oracle Optics) | Rosto | 10 | 26 | mostra inimigos atrás de cobertura |
+| Camuflagem óptica (Optical Camo) | Pele | 16 | 42 | -90% de visibilidade por alguns segundos |
+| Ex-disco (Ex-Disk) | Córtex frontal | 10 | 52 | +6 RAM e carregamento mais rápido |
+| Tendões reforçados (Reinforced Tendons) | Pernas | 8 | 60 | pulo duplo |
 | Biomonitor | Circulatório | 14 | 74 | cura automática com vida baixa |
-| Camillo RAM Manager | Córtex frontal | 8 | 82 | recupera RAM quando fica baixa |
+| Gerenciamento de RAM Camillo (Camillo RAM Manager) | Córtex frontal | 8 | 82 | recupera RAM quando fica baixa |
 | Kerenzikov | Sistema nervoso | 12 | 94 | tempo lento ao mirar no avanço |
-| Subdermal Armor | Tegumentar | 4 | 98 | armadura barata |
-| Synaptic Accelerator | Sistema nervoso | 5 | 103 | tempo lento ao ser detectado |
-| Reflex Tuner | Sistema nervoso | 5 | 108 | tempo lento com vida baixa |
-| Electrifying Monowire | Braços | 8 | 116 | — |
-| Ballistic Coprocessor | Mãos | 2 | 118 | melhora ricochete de armas Power |
-| Heal-On-Kill | Circulatório | 10 | 128 | cura por abate |
-| Bionic Joints | Esqueleto | 6 | 134 | armadura; preenche espaço barato |
-| Titanium Bones | Esqueleto | 5 | 139 | carga; preenche espaço barato |
-| Blood Pump | Circulatório | 15 | 154 | cura instantânea; ativa Descarga de adrenalina |
-| Epimorphic Skeleton | Esqueleto | 32 | 186 | vida percentual |
-| Defenzikov | Tegumentar | 16 | 202 | defesa após Kerenzikov |
-| Microgenerator | Mãos | 9 | 211 | — |
-| COX-2 Cybersomatic Optimizer* | Córtex frontal | 50 | 261 | hacks sempre críticos; -4 RAM |
+| Armadura subdérmica (Subdermal Armor) | Pele | 4 | 98 | armadura barata |
+| Acelerador sináptico (Synaptic Accelerator)† | Sistema nervoso | 5 | 103 | tempo lento ao ser detectado |
+| Ajustador de reflexo (Reflex Tuner) | Sistema nervoso | 5 | 108 | tempo lento com vida baixa |
+| Monofio elétrico (Electrifying Monowire)† | Braços | 8 | 116 | — |
+| Coprocessador balístico (Ballistic Coprocessor) | Mãos | 2 | 118 | melhora ricochete de armas Power |
+| Cura ao matar (Heal-On-Kill) | Circulatório | 10 | 128 | cura por abate |
+| Juntas biônicas (Bionic Joints) | Esqueleto | 6 | 134 | armadura; preenche espaço barato |
+| Ossos de titânio (Titanium Bones)† | Esqueleto | 5 | 139 | carga; preenche espaço barato |
+| Bomba de sangue (Blood Pump) | Circulatório | 15 | 154 | cura instantânea; ativa Descarga de adrenalina |
+| Esqueleto epimórfico (Epimorphic Skeleton) | Esqueleto | 32 | 186 | vida percentual |
+| Defenzikov | Pele | 16 | 202 | defesa após Kerenzikov |
+| Microgerador (Microgenerator) | Mãos | 9 | 211 | — |
+| Otimizador cibersomático COX-2 (COX-2 Cybersomatic Optimizer)* | Córtex frontal | 50 | 261 | hacks sempre críticos; -4 RAM |
 
-**Armas:** Overwatch (fuzil de alta precisão power, silenciado); Her Majesty (pistola power silenciada); Rasetsu (fuzil de alta precisão tech); Breakthrough (fuzil de alta precisão tech); Ol' Reliable (revólver power com mira); Archangel (revólver power).
-**Hacks:** Fila furtiva: Memory Wipe T4 → Reboot Optics T5 → Sonic Shock T5+ (desmaia o alvo sem rastreio; exige fila de 3). Fila de combate: Cyberware Malfunction → Short Circuit → Reboot Optics → Synapse Burnout (fila de 4, com o hack mais caro por último). Reconhecimento: Ping T3+ (revela rede e dispositivos).
+**Armas:** Sentinela (Overwatch): fuzil de alta precisão de potência, silenciado; Sua Majestade (Her Majesty): pistola de potência silenciada; Rasetsu: fuzil de alta precisão tecnológico; Descoberta (Breakthrough): fuzil de alta precisão tecnológico; Fiel (Ol' Reliable): revólver de potência com mira; Arcanjo (Archangel): revólver de potência.
+**Hacks:** Fila furtiva: Memória formatada T4 → Reiniciar ópticas T5 → Choque sônico T5+ (desmaia o alvo sem rastreio; exige fila de 3). Fila de combate: Erro de cibernética → Curto-circuito → Reiniciar ópticas → Esgotamento de sinapse (fila de 4, com o hack mais caro por último). Reconhecimento: Ping T3+ (revela rede e dispositivos).
 
 **Ciclo de combate:** Reconhecer do alto com Ping → isolar com a fila furtiva → primeiro tiro silenciado na cabeça → mudar de posição agachado → Turbinagem só se detectado → Camuflagem para sair do combate.
 **Ponto fraco:** Fraco depois de detectado, em chefes e em salas pequenas; vida baixa.
@@ -190,36 +193,36 @@ Evidência: 5 fontes com build completa e 4 parciais. Confiança alta.
 
 **Fontes divergem sobre:** Sede de guerra 60%; Aberração da vida 60%; Memória muscular 56%; Pulso firme 56%; Perícia em chips 56%; Descarga de adrenalina 52%; Transfusão 52%; Primeiros socorros 52%; Ciborgue 52%; Recirculação 52%.
 
-**Relic, em ordem:** Análise de vulnerabilidade (Vulnerability Analytics) [3] → Aprendizado de IA (Machine Learning) [1] → Liberação (Jailbreak) [3] → Túnel de dados (Data Tunneling) [1] → Furtividade emergencial (Emergency Cloaking) [3] → Protocolo sensorial (Sensory Protocol) [1].
+**Relic, em ordem:** Análise de vulnerabilidade (Vulnerability Analytics) [3] → Aprendizado de IA (Machine Learning) [1] → Liberação (Jailbreak) [3] → Túnel de dados (Data Tunneling) [1] → Furtividade emergencial (Emergency Cloaking) [3] → Protocolo sensorial (Sensory Protocol) [1] → Mapeamento espacial (Spatial Mapping) [1] → Remoção de limitador (Limiter Removal) [1] → Adição de lançamentos (Launch Capacity Override) [1].
 
-**Cibernética por prioridade** (custo já com -20% em Esqueleto e Tegumentar; * icônica):
+**Cibernética por prioridade** (custo já com -20% em Esqueleto e Pele; * icônica):
 
 | Item | Espaço | Custo | Acumulado | Função |
 |---|---|---|---|---|
 | Tetratronic Rippler | Sistema operacional | 16 | 16 | mais RAM; +15% dano de arma em alvo sob hack que não seja de Combate |
-| Ex-Disk | Córtex frontal | 10 | 26 | +6 RAM e carregamento mais rápido |
-| RAM Upgrade | Córtex frontal | 8 | 34 | aumenta recuperação de RAM |
-| Kiroshi Sentry Optics | Rosto | 2 | 36 | opção barata |
-| Camillo RAM Manager | Córtex frontal | 8 | 44 | recupera RAM quando fica baixa |
+| Ex-disco (Ex-Disk) | Córtex frontal | 10 | 26 | +6 RAM e carregamento mais rápido |
+| Melhoria de RAM (RAM Upgrade) | Córtex frontal | 8 | 34 | aumenta recuperação de RAM |
+| Óptica Kiroshi "Sentinela" (Kiroshi Sentry Optics) | Rosto | 2 | 36 | opção barata |
+| Gerenciamento de RAM Camillo (Camillo RAM Manager) | Córtex frontal | 8 | 44 | recupera RAM quando fica baixa |
 | Biomonitor | Circulatório | 14 | 58 | cura automática com vida baixa |
-| Reinforced Tendons | Pernas | 8 | 66 | pulo duplo |
-| Smart Link | Mãos | 4 | 70 | obrigatório para armas inteligentes |
-| Subdermal Armor | Tegumentar | 4 | 74 | armadura barata |
-| Cogito Lattice | Tegumentar | 10 | 84 | armadura com RAM baixa |
-| Feen-X | Esqueleto | 13 | 97 | recuperação de RAM de emergência |
-| Electrifying Monowire | Braços | 8 | 105 | — |
-| Heal-On-Kill | Circulatório | 10 | 115 | cura por abate |
-| NeoFiber | Sistema nervoso | 14 | 129 | chance e força de mitigação |
-| Reflex Tuner | Sistema nervoso | 5 | 134 | tempo lento com vida baixa |
-| Countershell | Tegumentar | 10 | 144 | +50% chance de mitigação após golpe forte |
-| Titanium Bones | Esqueleto | 5 | 149 | carga; preenche espaço barato |
-| Synaptic Accelerator | Sistema nervoso | 5 | 154 | tempo lento ao ser detectado |
-| Blood Pump | Circulatório | 15 | 169 | cura instantânea; ativa Descarga de adrenalina |
-| RAM Recoup | Esqueleto | 11 | 180 | — |
-| COX-2 Cybersomatic Optimizer* | Córtex frontal | 50 | 230 | hacks sempre críticos; -4 RAM |
+| Tendões reforçados (Reinforced Tendons) | Pernas | 8 | 66 | pulo duplo |
+| SmartLink (Smart Link) | Mãos | 4 | 70 | obrigatório para armas inteligentes |
+| Armadura subdérmica (Subdermal Armor) | Pele | 4 | 74 | armadura barata |
+| Malha Cogito (Cogito Lattice) | Pele | 10 | 84 | armadura com RAM baixa |
+| F-nix (Feen-X) | Esqueleto | 13 | 97 | recuperação de RAM de emergência |
+| Monofio elétrico (Electrifying Monowire)† | Braços | 8 | 105 | — |
+| Cura ao matar (Heal-On-Kill) | Circulatório | 10 | 115 | cura por abate |
+| NeoFibra (NeoFiber) | Sistema nervoso | 14 | 129 | chance e força de mitigação |
+| Ajustador de reflexo (Reflex Tuner) | Sistema nervoso | 5 | 134 | tempo lento com vida baixa |
+| Contracouraça (Countershell)† | Pele | 10 | 144 | +50% chance de mitigação após golpe forte |
+| Ossos de titânio (Titanium Bones)† | Esqueleto | 5 | 149 | carga; preenche espaço barato |
+| Acelerador sináptico (Synaptic Accelerator)† | Sistema nervoso | 5 | 154 | tempo lento ao ser detectado |
+| Bomba de sangue (Blood Pump) | Circulatório | 15 | 169 | cura instantânea; ativa Descarga de adrenalina |
+| Recuperação de RAM (RAM Recoup) | Esqueleto | 11 | 180 | — |
+| Otimizador cibersomático COX-2 (COX-2 Cybersomatic Optimizer)* | Córtex frontal | 50 | 230 | hacks sempre críticos; -4 RAM |
 
-**Armas:** Prototype: Shingen Mark V (submetralhadora smart); Fenrir (submetralhadora power incendiária); Yinglong (submetralhadora smart com pem); Genjiroh (pistola smart).
-**Hacks:** Alvo único: Cyberware Malfunction → Short Circuit → Synapse Burnout (Malfunction acumula e multiplica o resto). Grupo: Contagion → Overheat (veneno se espalha e explode com fogo). Chefe: Cyberware Malfunction → 3x Contagion, depois Malfunction → 3x Synapse Burnout (exige Domínio sequencial).
+**Armas:** Protótipo: Shingen Mark V (Prototype: Shingen Mark V): submetralhadora inteligente; Fenrir: submetralhadora de potência incendiária; Yinglong: submetralhadora inteligente com PEM; Genjiroh: pistola inteligente.
+**Hacks:** Alvo único: Erro de cibernética → Curto-circuito → Esgotamento de sinapse (Erro de cibernética acumula e multiplica o resto). Grupo: Contágio → Superaquecer (veneno se espalha e explode com fogo). Chefe: Erro de cibernética → 3x Contágio, depois Erro de cibernética → 3x Esgotamento de sinapse (exige Domínio sequencial).
 
 **Ciclo de combate:** Marcar por câmera → Controle primeiro, Combate depois → Turbinagem com RAM baixa → encerrar a fila com o hack mais caro.
 **Ponto fraco:** Início lento; gasta vida em Turbinagem; depende de RAM.
@@ -240,40 +243,40 @@ Evidência: 2 fontes com build completa e 1 parciais. Confiança baixa.
 
 **Fontes divergem sobre:** Mente calma 50%; Sequência bruta 50%; Vento a favor 50%; Fogo ainda mais amigo 50%; Cidade para queimar 50%; Promoção-relâmpago 50%; Escudo de calor 50%; Ciborgue 50%; De olho em tudo 50%; Perícia felina 50%.
 
-**Relic, em ordem:** Análise de vulnerabilidade (Vulnerability Analytics) [3] → Aprendizado de IA (Machine Learning) [1] → Furtividade emergencial (Emergency Cloaking) [3] → Protocolo sensorial (Sensory Protocol) [1] → Liberação (Jailbreak) [3] → Adição de lançamentos (Launch Capacity Override) [1].
+**Relic, em ordem:** Análise de vulnerabilidade (Vulnerability Analytics) [3] → Aprendizado de IA (Machine Learning) [1] → Furtividade emergencial (Emergency Cloaking) [3] → Protocolo sensorial (Sensory Protocol) [1] → Liberação (Jailbreak) [3] → Adição de lançamentos (Launch Capacity Override) [1] → Mapeamento espacial (Spatial Mapping) [1] → Remoção de limitador (Limiter Removal) [1] → Túnel de dados (Data Tunneling) [1].
 
-**Cibernética por prioridade** (custo já com -20% em Esqueleto e Tegumentar; * icônica):
+**Cibernética por prioridade** (custo já com -20% em Esqueleto e Pele; * icônica):
 
 | Item | Espaço | Custo | Acumulado | Função |
 |---|---|---|---|---|
-| Militech Apogee* | Sistema operacional | 44 | 44 | tempo 85% mais lento; abates prolongam |
-| Kiroshi The Oracle Optics | Rosto | 10 | 54 | mostra inimigos atrás de cobertura |
-| Optical Camo | Tegumentar | 16 | 70 | -90% de visibilidade por alguns segundos |
+| Militech "Apogeu" Sandevistan (Militech Apogee)* | Sistema operacional | 44 | 44 | tempo 85% mais lento; abates prolongam |
+| Óptica Kiroshi "Oráculo" (Kiroshi The Oracle Optics) | Rosto | 10 | 54 | mostra inimigos atrás de cobertura |
+| Camuflagem óptica (Optical Camo) | Pele | 16 | 70 | -90% de visibilidade por alguns segundos |
 | Kerenzikov | Sistema nervoso | 12 | 82 | tempo lento ao mirar no avanço |
-| Kerenzikov Boost System | Córtex frontal | 3 | 85 | melhora o Kerenzikov por custo mínimo |
-| Shock Absorber | Mãos | 12 | 97 | reduz recuo |
-| Reinforced Tendons | Pernas | 8 | 105 | pulo duplo |
+| Sistema de reforço Kerenzikov (Kerenzikov Boost System) | Córtex frontal | 3 | 85 | melhora o Kerenzikov por custo mínimo |
+| Absorção de choque (Shock Absorber) | Mãos | 12 | 97 | reduz recuo |
+| Tendões reforçados (Reinforced Tendons) | Pernas | 8 | 105 | pulo duplo |
 | Biomonitor | Circulatório | 14 | 119 | cura automática com vida baixa |
-| Subdermal Armor | Tegumentar | 4 | 123 | armadura barata |
-| Epimorphic Skeleton | Esqueleto | 32 | 155 | vida percentual |
-| Synaptic Accelerator | Sistema nervoso | 5 | 160 | tempo lento ao ser detectado |
-| Blood Pump | Circulatório | 15 | 175 | cura instantânea; ativa Descarga de adrenalina |
-| Self-ICE | Córtex frontal | 5 | 180 | bloqueia hack inimigo |
-| Ballistic Coprocessor | Mãos | 2 | 182 | melhora ricochete de armas Power |
-| Spring Joints | Esqueleto | 13 | 195 | força de mitigação |
-| Countershell | Tegumentar | 10 | 205 | +50% chance de mitigação após golpe forte |
-| Kinetic Frame | Esqueleto | 13 | 218 | — |
-| Heal-On-Kill | Circulatório | 10 | 228 | cura por abate |
+| Armadura subdérmica (Subdermal Armor) | Pele | 4 | 123 | armadura barata |
+| Esqueleto epimórfico (Epimorphic Skeleton) | Esqueleto | 32 | 155 | vida percentual |
+| Acelerador sináptico (Synaptic Accelerator)† | Sistema nervoso | 5 | 160 | tempo lento ao ser detectado |
+| Bomba de sangue (Blood Pump) | Circulatório | 15 | 175 | cura instantânea; ativa Descarga de adrenalina |
+| AutoCAI (Self-ICE) | Córtex frontal | 5 | 180 | bloqueia hack inimigo |
+| Coprocessador balístico (Ballistic Coprocessor) | Mãos | 2 | 182 | melhora ricochete de armas Power |
+| Juntas com molas (Spring Joints)† | Esqueleto | 13 | 195 | força de mitigação |
+| Contracouraça (Countershell)† | Pele | 10 | 205 | +50% chance de mitigação após golpe forte |
+| Moldura cinética (Kinetic Frame) | Esqueleto | 13 | 218 | — |
+| Cura ao matar (Heal-On-Kill) | Circulatório | 10 | 228 | cura por abate |
 
-**Armas:** Overwatch (fuzil de alta precisão power, silenciado); O'Five (fuzil de alta precisão power explosivo); Rasetsu (fuzil de alta precisão tech); Breakthrough (fuzil de alta precisão tech); Sparky (fuzil de alta precisão power elétrico); Borzaya (fuzil de alta precisão power incendiário).
+**Armas:** Sentinela (Overwatch): fuzil de alta precisão de potência, silenciado; Zero-Cinco (O'Five): fuzil de alta precisão de potência explosivo; Rasetsu: fuzil de alta precisão tecnológico; Descoberta (Breakthrough): fuzil de alta precisão tecnológico; Faisqueira (Sparky): fuzil de alta precisão de potência elétrico; Borzaya: fuzil de alta precisão de potência incendiário.
 
 **Ciclo de combate:** Subir com pulo duplo → marcar alvos → primeiro tiro silenciado fora de combate → Sandevistan ao ser visto → reposicionar.
 **Ponto fraco:** Curta distância e grupos grandes; troca de tiros prolongada.
-**Variações:** Trocar o Sandevistan por ciberdeque mantém Ping e Reboot Optics; veja Atirador fantasma.
+**Variações:** Trocar o Sandevistan por ciberdeque mantém Ping e Reiniciar ópticas; veja Atirador fantasma.
 
-### Engenheiro Tech — `tech`
+### Engenheiro — `tech`
 
-Tiros carregados que atravessam cobertura. Sistema operacional: Sandevistan ou Chrome Compressor. Dificuldade: alta.
+Tiros carregados que atravessam cobertura. Sistema operacional: Sandevistan ou Compressor de cromo. Dificuldade: alta.
 Evidência: 2 fontes com build completa e 1 parciais. Confiança baixa.
 
 **Atributos no nível 60:** Corpo 15, Reflexos 20, Inteligência 3, Habilidade Técnica 20, Moral 20; 3 pontos livres.
@@ -286,36 +289,36 @@ Evidência: 2 fontes com build completa e 1 parciais. Confiança baixa.
 
 **Fontes divergem sobre:** Vício em velocidade 50%; Exército de uma pessoa só 50%; Estrada da fúria 50%; Descarga de adrenalina 50%; Mente calma 50%; Jamanta 50%; Força irrefreável 50%; Parkour! 50%; Pronto, descansado, recarregado 50%; Pulso firme 50%.
 
-**Relic, em ordem:** Análise de vulnerabilidade (Vulnerability Analytics) [3] → Aprendizado de IA (Machine Learning) [1] → Furtividade emergencial (Emergency Cloaking) [3] → Protocolo sensorial (Sensory Protocol) [1] → Liberação (Jailbreak) [3] → Remoção de limitador (Limiter Removal) [1].
+**Relic, em ordem:** Análise de vulnerabilidade (Vulnerability Analytics) [3] → Aprendizado de IA (Machine Learning) [1] → Furtividade emergencial (Emergency Cloaking) [3] → Protocolo sensorial (Sensory Protocol) [1] → Liberação (Jailbreak) [3] → Remoção de limitador (Limiter Removal) [1] → Mapeamento espacial (Spatial Mapping) [1] → Adição de lançamentos (Launch Capacity Override) [1] → Túnel de dados (Data Tunneling) [1].
 
-**Cibernética por prioridade** (custo já com -20% em Esqueleto e Tegumentar; * icônica):
+**Cibernética por prioridade** (custo já com -20% em Esqueleto e Pele; * icônica):
 
 | Item | Espaço | Custo | Acumulado | Função |
 |---|---|---|---|---|
-| Militech Apogee* | Sistema operacional | 44 | 44 | tempo 85% mais lento; abates prolongam |
-| Kiroshi The Oracle Optics | Rosto | 10 | 54 | mostra inimigos atrás de cobertura |
-| Cellular Adapter | Tegumentar | 8 | 62 | armadura e bônus Tech; exige Eu sou diferente |
-| Shock Absorber | Mãos | 12 | 74 | reduz recuo |
-| Microgenerator | Mãos | 9 | 83 | — |
-| Optical Camo | Tegumentar | 16 | 99 | -90% de visibilidade por alguns segundos |
-| Fortified Ankles | Pernas | 6 | 105 | melhor armadura por ponto de capacidade |
-| Feedback Circuit | Circulatório | 14 | 119 | — |
-| NeoFiber | Sistema nervoso | 14 | 133 | chance e força de mitigação |
-| Newton Module | Córtex frontal | 14 | 147 | — |
-| Kinetic Frame | Esqueleto | 13 | 160 | — |
-| Subdermal Armor | Tegumentar | 4 | 164 | armadura barata |
-| Epimorphic Skeleton | Esqueleto | 32 | 196 | vida percentual |
-| Visual Cortex Support | Sistema nervoso | 20 | 216 | — |
-| Heal-On-Kill | Circulatório | 10 | 226 | cura por abate |
-| Clutch Padding | Circulatório | 12 | 238 | — |
-| Mechatronic Core | Córtex frontal | 5 | 243 | dano contra máquinas |
-| Reflex Tuner | Sistema nervoso | 5 | 248 | tempo lento com vida baixa |
+| Militech "Apogeu" Sandevistan (Militech Apogee)* | Sistema operacional | 44 | 44 | tempo 85% mais lento; abates prolongam |
+| Óptica Kiroshi "Oráculo" (Kiroshi The Oracle Optics) | Rosto | 10 | 54 | mostra inimigos atrás de cobertura |
+| Adaptador celular (Cellular Adapter) | Pele | 8 | 62 | armadura e bônus tecnológico; exige Eu sou diferente |
+| Absorção de choque (Shock Absorber) | Mãos | 12 | 74 | reduz recuo |
+| Microgerador (Microgenerator) | Mãos | 9 | 83 | — |
+| Camuflagem óptica (Optical Camo) | Pele | 16 | 99 | -90% de visibilidade por alguns segundos |
+| Tornozelos fortificados (Fortified Ankles) | Pernas | 6 | 105 | melhor armadura por ponto de capacidade |
+| Circuito de retorno (Feedback Circuit)† | Circulatório | 14 | 119 | — |
+| NeoFibra (NeoFiber) | Sistema nervoso | 14 | 133 | chance e força de mitigação |
+| Módulo Newton (Newton Module) | Córtex frontal | 14 | 147 | — |
+| Moldura cinética (Kinetic Frame) | Esqueleto | 13 | 160 | — |
+| Armadura subdérmica (Subdermal Armor) | Pele | 4 | 164 | armadura barata |
+| Esqueleto epimórfico (Epimorphic Skeleton) | Esqueleto | 32 | 196 | vida percentual |
+| Suporte do córtex visual (Visual Cortex Support)† | Sistema nervoso | 20 | 216 | — |
+| Cura ao matar (Heal-On-Kill) | Circulatório | 10 | 226 | cura por abate |
+| Revestimento de embreagem (Clutch Padding)† | Circulatório | 12 | 238 | — |
+| Núcleo mecatrônico (Mechatronic Core) | Córtex frontal | 5 | 243 | dano contra máquinas |
+| Ajustador de reflexo (Reflex Tuner) | Sistema nervoso | 5 | 248 | tempo lento com vida baixa |
 
-**Armas:** Breakthrough (fuzil de alta precisão tech); Rasetsu (fuzil de alta precisão tech); Widow Maker (fuzil de precisão tech); Comrade's Hammer (revólver tech); Order (escopeta tech de cano duplo); Raiju (submetralhadora tech).
+**Armas:** Descoberta (Breakthrough): fuzil de alta precisão tecnológico; Rasetsu: fuzil de alta precisão tecnológico; Viuveiro (Widow Maker): fuzil de precisão tecnológico; Martelo de Camarada (Comrade's Hammer): revólver tecnológico; Ordem (Order): escopeta tecnológica de cano duplo; Raiju: submetralhadora tecnológica.
 
 **Ciclo de combate:** Marcar inimigos atrás da parede → carregar → soltar um instante antes da carga total (Raio) → repetir para acumular Tempestade de raios.
 **Ponto fraco:** Exige ritmo para acertar o Raio; mais lento contra grupos.
-**Variações:** Escopeta Order leva o mesmo núcleo para curta distância.
+**Variações:** Escopeta Ordem leva o mesmo núcleo para curta distância.
 
 ### Pistoleiro — `gunslinger`
 
@@ -332,36 +335,36 @@ Evidência: 6 fontes com build completa e 1 parciais. Confiança alta.
 
 **Fontes divergem sobre:** Vento a favor 50%; Primeiros socorros 50%; Cidade para queimar 50%; Escudo de calor 50%; Bomba relógio 50%; Guerreiro da estrada 50%; Sacrifício e ganho 33%; Deltajock 33%; Sobras de demolição 33%; Vai com tudo 33%.
 
-**Relic, em ordem:** Análise de vulnerabilidade (Vulnerability Analytics) [3] → Aprendizado de IA (Machine Learning) [1] → Liberação (Jailbreak) [3] → Adição de lançamentos (Launch Capacity Override) [1] → Furtividade emergencial (Emergency Cloaking) [3] → Protocolo sensorial (Sensory Protocol) [1].
+**Relic, em ordem:** Análise de vulnerabilidade (Vulnerability Analytics) [3] → Aprendizado de IA (Machine Learning) [1] → Liberação (Jailbreak) [3] → Adição de lançamentos (Launch Capacity Override) [1] → Furtividade emergencial (Emergency Cloaking) [3] → Protocolo sensorial (Sensory Protocol) [1] → Mapeamento espacial (Spatial Mapping) [1] → Remoção de limitador (Limiter Removal) [1] → Túnel de dados (Data Tunneling) [1].
 
-**Cibernética por prioridade** (custo já com -20% em Esqueleto e Tegumentar; * icônica):
+**Cibernética por prioridade** (custo já com -20% em Esqueleto e Pele; * icônica):
 
 | Item | Espaço | Custo | Acumulado | Função |
 |---|---|---|---|---|
-| Militech Falcon* | Sistema operacional | 39 | 39 | Sandevistan alternativo ao Apogee |
-| Kiroshi Cockatrice Optics* | Rosto | 30 | 69 | chance crítica alta |
+| Militech "Falcon" Sandevistan (Militech Falcon)* | Sistema operacional | 39 | 39 | Sandevistan alternativo ao Apogee |
+| Óptica Kiroshi "Cocatriz" (Kiroshi Cockatrice Optics)* | Rosto | 30 | 69 | chance crítica alta |
 | Kerenzikov | Sistema nervoso | 12 | 81 | tempo lento ao mirar no avanço |
-| Kerenzikov Boost System | Córtex frontal | 3 | 84 | melhora o Kerenzikov por custo mínimo |
-| Shock Absorber | Mãos | 12 | 96 | reduz recuo |
-| Ballistic Coprocessor | Mãos | 2 | 98 | melhora ricochete de armas Power |
-| Reinforced Tendons | Pernas | 8 | 106 | pulo duplo |
-| Blood Pump | Circulatório | 15 | 121 | cura instantânea; ativa Descarga de adrenalina |
+| Sistema de reforço Kerenzikov (Kerenzikov Boost System) | Córtex frontal | 3 | 84 | melhora o Kerenzikov por custo mínimo |
+| Absorção de choque (Shock Absorber) | Mãos | 12 | 96 | reduz recuo |
+| Coprocessador balístico (Ballistic Coprocessor) | Mãos | 2 | 98 | melhora ricochete de armas Power |
+| Tendões reforçados (Reinforced Tendons) | Pernas | 8 | 106 | pulo duplo |
+| Bomba de sangue (Blood Pump) | Circulatório | 15 | 121 | cura instantânea; ativa Descarga de adrenalina |
 | Biomonitor | Circulatório | 14 | 135 | cura automática com vida baixa |
-| Subdermal Armor | Tegumentar | 4 | 139 | armadura barata |
-| Epimorphic Skeleton | Esqueleto | 32 | 171 | vida percentual |
-| NeoFiber | Sistema nervoso | 14 | 185 | chance e força de mitigação |
-| Projectile Launch System | Braços | 8 | 193 | — |
-| Self-ICE | Córtex frontal | 5 | 198 | bloqueia hack inimigo |
-| Mechatronic Core | Córtex frontal | 5 | 203 | dano contra máquinas |
-| Spring Joints | Esqueleto | 13 | 216 | força de mitigação |
-| Countershell | Tegumentar | 10 | 226 | +50% chance de mitigação após golpe forte |
-| Heal-On-Kill | Circulatório | 10 | 236 | cura por abate |
+| Armadura subdérmica (Subdermal Armor) | Pele | 4 | 139 | armadura barata |
+| Esqueleto epimórfico (Epimorphic Skeleton) | Esqueleto | 32 | 171 | vida percentual |
+| NeoFibra (NeoFiber) | Sistema nervoso | 14 | 185 | chance e força de mitigação |
+| Sistema lança-projéteis (Projectile Launch System) | Braços | 8 | 193 | — |
+| AutoCAI (Self-ICE) | Córtex frontal | 5 | 198 | bloqueia hack inimigo |
+| Núcleo mecatrônico (Mechatronic Core) | Córtex frontal | 5 | 203 | dano contra máquinas |
+| Juntas com molas (Spring Joints)† | Esqueleto | 13 | 216 | força de mitigação |
+| Contracouraça (Countershell)† | Pele | 10 | 226 | +50% chance de mitigação após golpe forte |
+| Cura ao matar (Heal-On-Kill) | Circulatório | 10 | 236 | cura por abate |
 
-**Armas:** Malorian Arms 3516 (pistola power); La Chingona Dorada (par de pistolas power); Pride (pistola power); Amnesty (revólver power); Ol' Reliable (revólver power com mira); Archangel (revólver power).
+**Armas:** Malorian Arms 3516: pistola de potência; La Chingona Dorada: par de pistolas de potência; Orgulho (Pride): pistola de potência; Anistia (Amnesty): revólver de potência; Fiel (Ol' Reliable): revólver de potência com mira; Arcanjo (Archangel): revólver de potência.
 
 **Ciclo de combate:** Vigor cheio → mirar (Foco) → cabeça → abate devolve vigor → avanço com Kerenzikov → trocar de arma em vez de recarregar.
 **Ponto fraco:** Munição limitada e queda de dano quando erra a cabeça.
-**Variações:** Duas armas (Treta em dobro) só funciona com pistolas e revólveres Power, com -37,5% de dano por arma. Nervos de tungstênio não vale para pistolas; Correr e atirar só vale para pistolas.
+**Variações:** Duas armas (Treta em dobro) só funciona com pistolas e revólveres de potência, com -37,5% de dano por arma. Nervos de tungstênio não vale para pistolas; Correr e atirar só vale para pistolas.
 
 ### Ninja de lâminas — `ninja`
 
@@ -378,35 +381,35 @@ Evidência: 3 fontes com build completa e 1 parciais. Confiança média.
 
 **Fontes divergem sobre:** Estrada da fúria 33%; Deltajock 33%; Memória muscular 33%; Multitarefa 33%; Balas lentas 33%; Transfusão 33%; Primeiros socorros 33%; Cidade para queimar 33%; Lança-morte 33%; Bomba relógio 33%.
 
-**Relic, em ordem:** Análise de vulnerabilidade (Vulnerability Analytics) [3] → Aprendizado de IA (Machine Learning) [1] → Liberação (Jailbreak) [3] → Mapeamento espacial (Spatial Mapping) [1] → Furtividade emergencial (Emergency Cloaking) [3] → Protocolo sensorial (Sensory Protocol) [1].
+**Relic, em ordem:** Análise de vulnerabilidade (Vulnerability Analytics) [3] → Aprendizado de IA (Machine Learning) [1] → Liberação (Jailbreak) [3] → Mapeamento espacial (Spatial Mapping) [1] → Furtividade emergencial (Emergency Cloaking) [3] → Protocolo sensorial (Sensory Protocol) [1] → Remoção de limitador (Limiter Removal) [1] → Adição de lançamentos (Launch Capacity Override) [1] → Túnel de dados (Data Tunneling) [1].
 
-**Cibernética por prioridade** (custo já com -20% em Esqueleto e Tegumentar; * icônica):
+**Cibernética por prioridade** (custo já com -20% em Esqueleto e Pele; * icônica):
 
 | Item | Espaço | Custo | Acumulado | Função |
 |---|---|---|---|---|
-| Militech Apogee* | Sistema operacional | 44 | 44 | tempo 85% mais lento; abates prolongam |
-| Kiroshi Cockatrice Optics* | Rosto | 30 | 74 | chance crítica alta |
-| Dense Marrow | Esqueleto | 13 | 87 | +dano corpo a corpo, +custo de vigor |
-| Microrotors | Circulatório | 12 | 99 | velocidade de ataque corpo a corpo |
-| Handle Wrap | Mãos | 8 | 107 | — |
-| Stabber | Sistema nervoso | 12 | 119 | crítico com lâminas e arremesso |
-| Reinforced Tendons | Pernas | 8 | 127 | pulo duplo |
-| Subdermal Armor | Tegumentar | 4 | 131 | armadura barata |
-| Epimorphic Skeleton | Esqueleto | 32 | 163 | vida percentual |
-| Adrenaline Booster | Circulatório | 14 | 177 | — |
-| Bionic Joints | Esqueleto | 6 | 183 | armadura; preenche espaço barato |
-| Cellular Adapter | Tegumentar | 8 | 191 | armadura e bônus Tech; exige Eu sou diferente |
-| Reflex Tuner | Sistema nervoso | 5 | 196 | tempo lento com vida baixa |
-| Mechatronic Core | Córtex frontal | 5 | 201 | dano contra máquinas |
-| Second Heart | Circulatório | 30 | 231 | revive uma vez por recarga |
-| Shock-n-Awe | Tegumentar | 20 | 251 | — |
-| Axolotl* | Córtex frontal | 48 | 299 | abates reduzem recargas |
+| Militech "Apogeu" Sandevistan (Militech Apogee)* | Sistema operacional | 44 | 44 | tempo 85% mais lento; abates prolongam |
+| Óptica Kiroshi "Cocatriz" (Kiroshi Cockatrice Optics)* | Rosto | 30 | 74 | chance crítica alta |
+| Medula densa (Dense Marrow) | Esqueleto | 13 | 87 | +dano corpo a corpo, +custo de vigor |
+| Microrrotores (Microrotors)† | Circulatório | 12 | 99 | velocidade de ataque corpo a corpo |
+| Trançado de cabo (Handle Wrap) | Mãos | 8 | 107 | — |
+| Apunhalador (Stabber)† | Sistema nervoso | 12 | 119 | crítico com lâminas e arremesso |
+| Tendões reforçados (Reinforced Tendons) | Pernas | 8 | 127 | pulo duplo |
+| Armadura subdérmica (Subdermal Armor) | Pele | 4 | 131 | armadura barata |
+| Esqueleto epimórfico (Epimorphic Skeleton) | Esqueleto | 32 | 163 | vida percentual |
+| Estimulante de adrenalina (Adrenaline Booster)† | Circulatório | 14 | 177 | — |
+| Juntas biônicas (Bionic Joints) | Esqueleto | 6 | 183 | armadura; preenche espaço barato |
+| Adaptador celular (Cellular Adapter) | Pele | 8 | 191 | armadura e bônus tecnológico; exige Eu sou diferente |
+| Ajustador de reflexo (Reflex Tuner) | Sistema nervoso | 5 | 196 | tempo lento com vida baixa |
+| Núcleo mecatrônico (Mechatronic Core) | Córtex frontal | 5 | 201 | dano contra máquinas |
+| Segundo Fôlego (Second Heart) | Circulatório | 30 | 231 | revive uma vez por recarga |
+| Shock-n-Awe | Pele | 20 | 251 | — |
+| Axolotle (Axolotl)* | Córtex frontal | 48 | 299 | abates reduzem recargas |
 
-**Armas:** Byakko (katana); Errata (katana térmica); Satori (katana); Nehan (faca); Scalpel (katana).
+**Armas:** Byakko: katana; Errata: katana térmica; Satori: katana; Nehan: faca; Bisturi (Scalpel): katana.
 
 **Ciclo de combate:** Sandevistan → ataque forte salta até o alvo → finalizar com vida baixa (cura) → encadear antes de acabar o tempo lento.
 **Ponto fraco:** Sem Sandevistan ou contra alvos voando perde força.
-**Variações:** Lâminas Louva-a-deus usam o mesmo núcleo com Liberação no Relic. Dense Marrow aumenta dano, mas também o custo de vigor.
+**Variações:** Lâminas Louva-a-deus usam o mesmo núcleo com Liberação no Relic. Medula densa aumenta dano, mas também o custo de vigor.
 
 ### Assassino furtivo — `assassin`
 
@@ -423,41 +426,41 @@ Evidência: 3 fontes com build completa e 1 parciais. Confiança média.
 
 **Fontes divergem sobre:** Demolição 33%; Descoberta 33%; Tremor 33%; Epicentro 33%; Pós-choque 33%; Finalizador: arremesso brutal 33%; Vento a favor 33%; Vai com tudo 33%; Dia de sorte 33%; Perícia em chips 33%.
 
-**Relic, em ordem:** Furtividade emergencial (Emergency Cloaking) [3] → Protocolo sensorial (Sensory Protocol) [1] → Análise de vulnerabilidade (Vulnerability Analytics) [3] → Aprendizado de IA (Machine Learning) [1] → Liberação (Jailbreak) [3] → Remoção de limitador (Limiter Removal) [1].
+**Relic, em ordem:** Furtividade emergencial (Emergency Cloaking) [3] → Protocolo sensorial (Sensory Protocol) [1] → Análise de vulnerabilidade (Vulnerability Analytics) [3] → Aprendizado de IA (Machine Learning) [1] → Liberação (Jailbreak) [3] → Remoção de limitador (Limiter Removal) [1] → Mapeamento espacial (Spatial Mapping) [1] → Adição de lançamentos (Launch Capacity Override) [1] → Túnel de dados (Data Tunneling) [1].
 
-**Cibernética por prioridade** (custo já com -20% em Esqueleto e Tegumentar; * icônica):
+**Cibernética por prioridade** (custo já com -20% em Esqueleto e Pele; * icônica):
 
 | Item | Espaço | Custo | Acumulado | Função |
 |---|---|---|---|---|
-| Militech Apogee* | Sistema operacional | 44 | 44 | tempo 85% mais lento; abates prolongam |
-| Kiroshi Clairvoyant Optics | Rosto | 8 | 52 | realça inimigos |
-| Optical Camo | Tegumentar | 16 | 68 | -90% de visibilidade por alguns segundos |
-| Handle Wrap | Mãos | 8 | 76 | — |
-| Stabber | Sistema nervoso | 12 | 88 | crítico com lâminas e arremesso |
+| Militech "Apogeu" Sandevistan (Militech Apogee)* | Sistema operacional | 44 | 44 | tempo 85% mais lento; abates prolongam |
+| Óptica Kiroshi "Clarividente" (Kiroshi Clairvoyant Optics) | Rosto | 8 | 52 | realça inimigos |
+| Camuflagem óptica (Optical Camo) | Pele | 16 | 68 | -90% de visibilidade por alguns segundos |
+| Trançado de cabo (Handle Wrap) | Mãos | 8 | 76 | — |
+| Apunhalador (Stabber)† | Sistema nervoso | 12 | 88 | crítico com lâminas e arremesso |
 | Kerenzikov | Sistema nervoso | 12 | 100 | tempo lento ao mirar no avanço |
-| Blood Pump | Circulatório | 15 | 115 | cura instantânea; ativa Descarga de adrenalina |
+| Bomba de sangue (Blood Pump) | Circulatório | 15 | 115 | cura instantânea; ativa Descarga de adrenalina |
 | Biomonitor | Circulatório | 14 | 129 | cura automática com vida baixa |
-| Reinforced Tendons | Pernas | 8 | 137 | pulo duplo |
-| Lynx Paws | Pernas | 5 | 142 | passos silenciosos |
-| Subdermal Armor | Tegumentar | 4 | 146 | armadura barata |
-| Epimorphic Skeleton | Esqueleto | 32 | 178 | vida percentual |
-| Spring Joints | Esqueleto | 13 | 191 | força de mitigação |
-| Reflex Tuner | Sistema nervoso | 5 | 196 | tempo lento com vida baixa |
-| Self-ICE | Córtex frontal | 5 | 201 | bloqueia hack inimigo |
-| Ballistic Coprocessor | Mãos | 2 | 203 | melhora ricochete de armas Power |
-| Heal-On-Kill | Circulatório | 10 | 213 | cura por abate |
-| Gorilla Arms | Braços | 8 | 221 | — |
+| Tendões reforçados (Reinforced Tendons) | Pernas | 8 | 137 | pulo duplo |
+| Patas de lince (Lynx Paws) | Pernas | 5 | 142 | passos silenciosos |
+| Armadura subdérmica (Subdermal Armor) | Pele | 4 | 146 | armadura barata |
+| Esqueleto epimórfico (Epimorphic Skeleton) | Esqueleto | 32 | 178 | vida percentual |
+| Juntas com molas (Spring Joints)† | Esqueleto | 13 | 191 | força de mitigação |
+| Ajustador de reflexo (Reflex Tuner) | Sistema nervoso | 5 | 196 | tempo lento com vida baixa |
+| AutoCAI (Self-ICE) | Córtex frontal | 5 | 201 | bloqueia hack inimigo |
+| Coprocessador balístico (Ballistic Coprocessor) | Mãos | 2 | 203 | melhora ricochete de armas Power |
+| Cura ao matar (Heal-On-Kill) | Circulatório | 10 | 213 | cura por abate |
+| Braços de gorila (Gorilla Arms) | Braços | 8 | 221 | — |
 
-**Armas:** Headhunter (faca de arremesso); Blue Fang (faca de arremesso); Nehan (faca); Her Majesty (pistola power silenciada); Overwatch (fuzil de alta precisão power, silenciado).
-**Hacks:** Com ciberdeque: Ping → Reboot Optics → Sonic Shock (controle antes da faca).
+**Armas:** Caça-cabeças (Headhunter): faca de arremesso; Presa-azul (Blue Fang): faca de arremesso; Nehan: faca; Sua Majestade (Her Majesty): pistola de potência silenciada; Sentinela (Overwatch): fuzil de alta precisão de potência, silenciado.
+**Hacks:** Com ciberdeque: Ping → Reiniciar ópticas → Choque sônico (controle antes da faca).
 
 **Ciclo de combate:** Aproximar agachado → faca na cabeça zera a recarga → deslizar e arremessar para crítico garantido → sair da vista.
 **Ponto fraco:** Lutas longas contra chefes; exige acertar a cabeça.
-**Variações:** Início eficiente: Killer Instinct 4 → Picada de escorpião 9 → Malabarista 15.
+**Variações:** Início eficiente: Instinto assassino 4 → Picada de escorpião 9 → Malabarista 15.
 
 ### Brutamontes — `brawler`
 
-Punhos, armas contundentes e Berserk. Sistema operacional: Berserk. Dificuldade: baixa.
+Punhos, armas contundentes e Frenesi. Sistema operacional: Frenesi (Berserk). Dificuldade: baixa.
 Evidência: 3 fontes com build completa e 2 parciais. Confiança média.
 
 **Atributos no nível 60:** Corpo 20, Reflexos 20, Inteligência 3, Habilidade Técnica 20, Moral 15; 3 pontos livres.
@@ -470,39 +473,39 @@ Evidência: 3 fontes com build completa e 2 parciais. Confiança média.
 
 **Fontes divergem sobre:** Morre! Morre! Morre! 33%; Balé de balas 33%; Não para, não para, não 33%; Como uma pena 33%; Obliteração espontânea 33%; Descarga de sangue 33%; Rompe-crânio 33%; Sinistro 33%; Carnificina cara a cara 33%; Lacerar e rasgar 33%.
 
-**Relic, em ordem:** Liberação (Jailbreak) [3] → Remoção de limitador (Limiter Removal) [1] → Análise de vulnerabilidade (Vulnerability Analytics) [3] → Aprendizado de IA (Machine Learning) [1] → Furtividade emergencial (Emergency Cloaking) [3] → Protocolo sensorial (Sensory Protocol) [1].
+**Relic, em ordem:** Liberação (Jailbreak) [3] → Remoção de limitador (Limiter Removal) [1] → Análise de vulnerabilidade (Vulnerability Analytics) [3] → Aprendizado de IA (Machine Learning) [1] → Furtividade emergencial (Emergency Cloaking) [3] → Protocolo sensorial (Sensory Protocol) [1] → Mapeamento espacial (Spatial Mapping) [1] → Adição de lançamentos (Launch Capacity Override) [1] → Túnel de dados (Data Tunneling) [1].
 
-**Cibernética por prioridade** (custo já com -20% em Esqueleto e Tegumentar; * icônica):
+**Cibernética por prioridade** (custo já com -20% em Esqueleto e Pele; * icônica):
 
 | Item | Espaço | Custo | Acumulado | Função |
 |---|---|---|---|---|
-| BioDyne Berserk | Sistema operacional | 20 | 20 | Berserk para corpo a corpo |
-| Gorilla Arms | Braços | 8 | 28 | — |
-| Kiroshi Cockatrice Optics* | Rosto | 30 | 58 | chance crítica alta |
-| Dense Marrow | Esqueleto | 13 | 71 | +dano corpo a corpo, +custo de vigor |
-| Microrotors | Circulatório | 12 | 83 | velocidade de ataque corpo a corpo |
-| Blood Pump | Circulatório | 15 | 98 | cura instantânea; ativa Descarga de adrenalina |
-| Subdermal Armor | Tegumentar | 4 | 102 | armadura barata |
-| Cellular Adapter | Tegumentar | 8 | 110 | armadura e bônus Tech; exige Eu sou diferente |
-| Fortified Ankles | Pernas | 6 | 116 | melhor armadura por ponto de capacidade |
-| NeoFiber | Sistema nervoso | 14 | 130 | chance e força de mitigação |
-| Spring Joints | Esqueleto | 13 | 143 | força de mitigação |
-| Heal-On-Kill | Circulatório | 10 | 153 | cura por abate |
-| Reflex Tuner | Sistema nervoso | 5 | 158 | tempo lento com vida baixa |
-| Mechatronic Core | Córtex frontal | 5 | 163 | dano contra máquinas |
-| Epimorphic Skeleton | Esqueleto | 32 | 195 | vida percentual |
-| Handle Wrap | Mãos | 8 | 203 | — |
-| Chitin* | Tegumentar | 40 | 243 | — |
+| Frenesi BioDyne (BioDyne Berserk) | Sistema operacional | 20 | 20 | Frenesi para corpo a corpo |
+| Braços de gorila (Gorilla Arms) | Braços | 8 | 28 | — |
+| Óptica Kiroshi "Cocatriz" (Kiroshi Cockatrice Optics)* | Rosto | 30 | 58 | chance crítica alta |
+| Medula densa (Dense Marrow) | Esqueleto | 13 | 71 | +dano corpo a corpo, +custo de vigor |
+| Microrrotores (Microrotors)† | Circulatório | 12 | 83 | velocidade de ataque corpo a corpo |
+| Bomba de sangue (Blood Pump) | Circulatório | 15 | 98 | cura instantânea; ativa Descarga de adrenalina |
+| Armadura subdérmica (Subdermal Armor) | Pele | 4 | 102 | armadura barata |
+| Adaptador celular (Cellular Adapter) | Pele | 8 | 110 | armadura e bônus tecnológico; exige Eu sou diferente |
+| Tornozelos fortificados (Fortified Ankles) | Pernas | 6 | 116 | melhor armadura por ponto de capacidade |
+| NeoFibra (NeoFiber) | Sistema nervoso | 14 | 130 | chance e força de mitigação |
+| Juntas com molas (Spring Joints)† | Esqueleto | 13 | 143 | força de mitigação |
+| Cura ao matar (Heal-On-Kill) | Circulatório | 10 | 153 | cura por abate |
+| Ajustador de reflexo (Reflex Tuner) | Sistema nervoso | 5 | 158 | tempo lento com vida baixa |
+| Núcleo mecatrônico (Mechatronic Core) | Córtex frontal | 5 | 163 | dano contra máquinas |
+| Esqueleto epimórfico (Epimorphic Skeleton) | Esqueleto | 32 | 195 | vida percentual |
+| Trançado de cabo (Handle Wrap) | Mãos | 8 | 203 | — |
+| Quitina (Chitin)* | Pele | 40 | 243 | — |
 
-**Armas:** Sasquatch's Hammer (martelo); Gold-Plated Baseball Bat (taco); Murphy's Law (contundente de uma mão); Guts (escopeta power).
+**Armas:** Martelo da Sasquatch (Sasquatch's Hammer): martelo; Taco de baseball banhado a ouro (Gold-Plated Baseball Bat): taco; Lei de Murphy (Murphy's Law): contundente de uma mão; Tripa (Guts): escopeta de potência.
 
-**Ciclo de combate:** Avançar bloqueando → Berserk → Tremor no grupo → arremessar um inimigo no outro → item de vida para renovar adrenalina.
+**Ciclo de combate:** Avançar bloqueando → Frenesi → Tremor no grupo → arremessar um inimigo no outro → ampliador de vida para renovar adrenalina.
 **Ponto fraco:** Inimigos voando ou distantes; pouca pressão à distância.
 **Variações:** Uma escopeta de apoio cobre a distância sem gastar vantagens.
 
 ### Tanque de escopeta — `shotgun`
 
-Resistência e dano de perto. Sistema operacional: Chrome Compressor, Berserk ou Sandevistan. Dificuldade: baixa.
+Resistência e dano de perto. Sistema operacional: Compressor de cromo, Frenesi ou Sandevistan. Dificuldade: baixa.
 Evidência: 2 fontes com build completa e 1 parciais. Confiança baixa.
 
 **Atributos no nível 60:** Corpo 20, Reflexos 15, Inteligência 3, Habilidade Técnica 20, Moral 20; 3 pontos livres.
@@ -515,34 +518,34 @@ Evidência: 2 fontes com build completa e 1 parciais. Confiança baixa.
 
 **Fontes divergem sobre:** Super deslizada 50%; Sequência bruta 50%; Aerodinâmica 50%; Sede de guerra 50%; Transfusão 50%; Primeiros socorros 50%; Aberração da vida 50%; Sobras de demolição 50%; Tempo emprestado 50%; Médico de campo 50%.
 
-**Relic, em ordem:** Análise de vulnerabilidade (Vulnerability Analytics) [3] → Aprendizado de IA (Machine Learning) [1] → Liberação (Jailbreak) [3] → Remoção de limitador (Limiter Removal) [1] → Adição de lançamentos (Launch Capacity Override) [1] → Furtividade emergencial (Emergency Cloaking) [3].
+**Relic, em ordem:** Análise de vulnerabilidade (Vulnerability Analytics) [3] → Aprendizado de IA (Machine Learning) [1] → Liberação (Jailbreak) [3] → Remoção de limitador (Limiter Removal) [1] → Adição de lançamentos (Launch Capacity Override) [1] → Furtividade emergencial (Emergency Cloaking) [3] → Protocolo sensorial (Sensory Protocol) [1] → Mapeamento espacial (Spatial Mapping) [1] → Túnel de dados (Data Tunneling) [1].
 
-**Cibernética por prioridade** (custo já com -20% em Esqueleto e Tegumentar; * icônica):
+**Cibernética por prioridade** (custo já com -20% em Esqueleto e Pele; * icônica):
 
 | Item | Espaço | Custo | Acumulado | Função |
 |---|---|---|---|---|
-| Chrome Compressor* | Sistema operacional | 0 | 0 | +40 a +70 de capacidade; ocupa o sistema operacional |
-| Kiroshi Sentry Optics | Rosto | 2 | 2 | opção barata |
-| Blood Pump | Circulatório | 15 | 17 | cura instantânea; ativa Descarga de adrenalina |
+| Compressor de cromo (Chrome Compressor)* | Sistema operacional | 0 | 0 | +40 a +70 de capacidade; ocupa o sistema operacional |
+| Óptica Kiroshi "Sentinela" (Kiroshi Sentry Optics) | Rosto | 2 | 2 | opção barata |
+| Bomba de sangue (Blood Pump) | Circulatório | 15 | 17 | cura instantânea; ativa Descarga de adrenalina |
 | Biomonitor | Circulatório | 14 | 31 | cura automática com vida baixa |
-| Subdermal Armor | Tegumentar | 4 | 35 | armadura barata |
-| Cellular Adapter | Tegumentar | 8 | 43 | armadura e bônus Tech; exige Eu sou diferente |
-| Epimorphic Skeleton | Esqueleto | 32 | 75 | vida percentual |
-| NeoFiber | Sistema nervoso | 14 | 89 | chance e força de mitigação |
-| Reinforced Tendons | Pernas | 8 | 97 | pulo duplo |
-| Spring Joints | Esqueleto | 13 | 110 | força de mitigação |
-| Microgenerator | Mãos | 9 | 119 | — |
-| Shock Absorber | Mãos | 12 | 131 | reduz recuo |
-| Heal-On-Kill | Circulatório | 10 | 141 | cura por abate |
-| Reflex Tuner | Sistema nervoso | 5 | 146 | tempo lento com vida baixa |
-| Gorilla Arms | Braços | 8 | 154 | — |
-| Para Bellum | Esqueleto | 20 | 174 | — |
-| ProxiShield | Tegumentar | 8 | 182 | — |
-| Second Heart | Circulatório | 30 | 212 | revive uma vez por recarga |
+| Armadura subdérmica (Subdermal Armor) | Pele | 4 | 35 | armadura barata |
+| Adaptador celular (Cellular Adapter) | Pele | 8 | 43 | armadura e bônus tecnológico; exige Eu sou diferente |
+| Esqueleto epimórfico (Epimorphic Skeleton) | Esqueleto | 32 | 75 | vida percentual |
+| NeoFibra (NeoFiber) | Sistema nervoso | 14 | 89 | chance e força de mitigação |
+| Tendões reforçados (Reinforced Tendons) | Pernas | 8 | 97 | pulo duplo |
+| Juntas com molas (Spring Joints)† | Esqueleto | 13 | 110 | força de mitigação |
+| Microgerador (Microgenerator) | Mãos | 9 | 119 | — |
+| Absorção de choque (Shock Absorber) | Mãos | 12 | 131 | reduz recuo |
+| Cura ao matar (Heal-On-Kill) | Circulatório | 10 | 141 | cura por abate |
+| Ajustador de reflexo (Reflex Tuner) | Sistema nervoso | 5 | 146 | tempo lento com vida baixa |
+| Braços de gorila (Gorilla Arms) | Braços | 8 | 154 | — |
+| Parabelo (Para Bellum) | Esqueleto | 20 | 174 | — |
+| Proxiescudo (ProxiShield) | Pele | 8 | 182 | — |
+| Segundo Fôlego (Second Heart) | Circulatório | 30 | 212 | revive uma vez por recarga |
 
-**Armas:** Guts (escopeta power); Sovereign (escopeta power de cano duplo); Order (escopeta tech de cano duplo); Bloody Maria (escopeta power); Dezerter (escopeta power de cano duplo); The Headsman (escopeta power).
+**Armas:** Tripa (Guts): escopeta de potência; Soberania (Sovereign): escopeta de potência de cano duplo; Ordem (Order): escopeta tecnológica de cano duplo; Bloody Maria: escopeta de potência; Dezertora (Dezerter): escopeta de potência de cano duplo; O Carrasco (The Headsman): escopeta de potência.
 
-**Ciclo de combate:** Avanço até o alvo → tiro → coronhada (Lacerar e rasgar) → desmembrar para espalhar Sinistro → item de vida mantém a adrenalina.
+**Ciclo de combate:** Avanço até o alvo → tiro → coronhada (Lacerar e rasgar) → desmembrar para espalhar Sinistro → ampliador de vida mantém a adrenalina.
 **Ponto fraco:** Longa distância e recarga lenta.
 **Variações:** Dano escala com vigor baixo: não persiga vigor cheio como nas builds de Moral.
 
@@ -561,37 +564,37 @@ Evidência: 3 fontes com build completa e 1 parciais. Confiança média.
 
 **Fontes divergem sobre:** Morre! Morre! Morre! 33%; Força irrefreável 33%; Super deslizada 33%; Parkour! 33%; Gosto por variedade 33%; Sequência bruta 33%; Sal na ferida 33%; Vento a favor 33%; Tempo emprestado 33%; Médico de campo 33%.
 
-**Relic, em ordem:** Análise de vulnerabilidade (Vulnerability Analytics) [3] → Aprendizado de IA (Machine Learning) [1] → Furtividade emergencial (Emergency Cloaking) [3] → Protocolo sensorial (Sensory Protocol) [1] → Liberação (Jailbreak) [3] → Túnel de dados (Data Tunneling) [1].
+**Relic, em ordem:** Análise de vulnerabilidade (Vulnerability Analytics) [3] → Aprendizado de IA (Machine Learning) [1] → Furtividade emergencial (Emergency Cloaking) [3] → Protocolo sensorial (Sensory Protocol) [1] → Liberação (Jailbreak) [3] → Túnel de dados (Data Tunneling) [1] → Mapeamento espacial (Spatial Mapping) [1] → Remoção de limitador (Limiter Removal) [1] → Adição de lançamentos (Launch Capacity Override) [1].
 
-**Cibernética por prioridade** (custo já com -20% em Esqueleto e Tegumentar; * icônica):
+**Cibernética por prioridade** (custo já com -20% em Esqueleto e Pele; * icônica):
 
 | Item | Espaço | Custo | Acumulado | Função |
 |---|---|---|---|---|
 | Militech Paraline | Sistema operacional | 14 | 14 | versátil e barato; bom com Monofio e armas inteligentes |
-| Smart Link | Mãos | 4 | 18 | obrigatório para armas inteligentes |
-| Kiroshi Clairvoyant Optics | Rosto | 8 | 26 | realça inimigos |
-| RAM Upgrade | Córtex frontal | 8 | 34 | aumenta recuperação de RAM |
-| Memory Boost | Córtex frontal | 18 | 52 | RAM ao abater |
+| SmartLink (Smart Link) | Mãos | 4 | 18 | obrigatório para armas inteligentes |
+| Óptica Kiroshi "Clarividente" (Kiroshi Clairvoyant Optics) | Rosto | 8 | 26 | realça inimigos |
+| Melhoria de RAM (RAM Upgrade) | Córtex frontal | 8 | 34 | aumenta recuperação de RAM |
+| Estimulante de memória (Memory Boost) | Córtex frontal | 18 | 52 | RAM ao abater |
 | Biomonitor | Circulatório | 14 | 66 | cura automática com vida baixa |
-| Blood Pump | Circulatório | 15 | 81 | cura instantânea; ativa Descarga de adrenalina |
-| Reinforced Tendons | Pernas | 8 | 89 | pulo duplo |
-| Subdermal Armor | Tegumentar | 4 | 93 | armadura barata |
-| Spring Joints | Esqueleto | 13 | 106 | força de mitigação |
-| RAM Recoup | Esqueleto | 11 | 117 | — |
-| NeoFiber | Sistema nervoso | 14 | 131 | chance e força de mitigação |
-| Electrifying Monowire | Braços | 8 | 139 | — |
-| Heal-On-Kill | Circulatório | 10 | 149 | cura por abate |
-| Ex-Disk | Córtex frontal | 10 | 159 | +6 RAM e carregamento mais rápido |
-| Titanium Bones | Esqueleto | 5 | 164 | carga; preenche espaço barato |
-| Reflex Tuner | Sistema nervoso | 5 | 169 | tempo lento com vida baixa |
-| Epimorphic Skeleton | Esqueleto | 32 | 201 | vida percentual |
+| Bomba de sangue (Blood Pump) | Circulatório | 15 | 81 | cura instantânea; ativa Descarga de adrenalina |
+| Tendões reforçados (Reinforced Tendons) | Pernas | 8 | 89 | pulo duplo |
+| Armadura subdérmica (Subdermal Armor) | Pele | 4 | 93 | armadura barata |
+| Juntas com molas (Spring Joints)† | Esqueleto | 13 | 106 | força de mitigação |
+| Recuperação de RAM (RAM Recoup) | Esqueleto | 11 | 117 | — |
+| NeoFibra (NeoFiber) | Sistema nervoso | 14 | 131 | chance e força de mitigação |
+| Monofio elétrico (Electrifying Monowire)† | Braços | 8 | 139 | — |
+| Cura ao matar (Heal-On-Kill) | Circulatório | 10 | 149 | cura por abate |
+| Ex-disco (Ex-Disk) | Córtex frontal | 10 | 159 | +6 RAM e carregamento mais rápido |
+| Ossos de titânio (Titanium Bones)† | Esqueleto | 5 | 164 | carga; preenche espaço barato |
+| Ajustador de reflexo (Reflex Tuner) | Sistema nervoso | 5 | 169 | tempo lento com vida baixa |
+| Esqueleto epimórfico (Epimorphic Skeleton) | Esqueleto | 32 | 201 | vida percentual |
 
-**Armas:** Prototype: Shingen Mark V (submetralhadora smart); Yinglong (submetralhadora smart com pem); Pizdets (submetralhadora smart); Chesapeake (submetralhadora smart); Hercules 3AX (fuzil de assalto smart); Ba Xing Chong (escopeta smart).
-**Hacks:** Abertura: Weapon Glitch → Cyberware Malfunction (Glitch dá crítico para arma inteligente a partir do T5).
+**Armas:** Protótipo: Shingen Mark V (Prototype: Shingen Mark V): submetralhadora inteligente; Yinglong: submetralhadora inteligente com PEM; Pizdets: submetralhadora inteligente; Chesapeake: submetralhadora inteligente; Hércules 3AX (Hercules 3AX): fuzil de assalto inteligente; Ba Xing Chong: escopeta inteligente.
+**Hacks:** Abertura: Travar arma → Erro de cibernética (Travar arma dá crítico para arma inteligente a partir do T5).
 
 **Ciclo de combate:** Marcar o grupo → travar alvos → trocar entre duas submetralhadoras em vez de recarregar → Turbinagem para trava instantânea.
 **Ponto fraco:** Atraso de trava e gasto de munição.
-**Variações:** Smart Link é obrigatório; sem ele a trava não funciona.
+**Variações:** SmartLink é obrigatório; sem ele a trava não funciona.
 
 ### Assalto — `assault`
 
@@ -608,32 +611,32 @@ Evidência: 5 fontes com build completa e 1 parciais. Confiança alta.
 
 **Fontes divergem sobre:** Avanço doido 60%; Sequência bruta 60%; Sobras de demolição 60%; Vai com tudo 60%; Cidade para queimar 60%; Bomba relógio 60%; Sacrifício e ganho 40%; Deltajock 40%; Dia de sorte 40%; Fogo ainda mais amigo 40%.
 
-**Relic, em ordem:** Análise de vulnerabilidade (Vulnerability Analytics) [3] → Aprendizado de IA (Machine Learning) [1] → Liberação (Jailbreak) [3] → Adição de lançamentos (Launch Capacity Override) [1] → Furtividade emergencial (Emergency Cloaking) [3] → Protocolo sensorial (Sensory Protocol) [1].
+**Relic, em ordem:** Análise de vulnerabilidade (Vulnerability Analytics) [3] → Aprendizado de IA (Machine Learning) [1] → Liberação (Jailbreak) [3] → Adição de lançamentos (Launch Capacity Override) [1] → Furtividade emergencial (Emergency Cloaking) [3] → Protocolo sensorial (Sensory Protocol) [1] → Mapeamento espacial (Spatial Mapping) [1] → Remoção de limitador (Limiter Removal) [1] → Túnel de dados (Data Tunneling) [1].
 
-**Cibernética por prioridade** (custo já com -20% em Esqueleto e Tegumentar; * icônica):
+**Cibernética por prioridade** (custo já com -20% em Esqueleto e Pele; * icônica):
 
 | Item | Espaço | Custo | Acumulado | Função |
 |---|---|---|---|---|
-| Militech Falcon* | Sistema operacional | 39 | 39 | Sandevistan alternativo ao Apogee |
-| Kiroshi Cockatrice Optics* | Rosto | 30 | 69 | chance crítica alta |
+| Militech "Falcon" Sandevistan (Militech Falcon)* | Sistema operacional | 39 | 39 | Sandevistan alternativo ao Apogee |
+| Óptica Kiroshi "Cocatriz" (Kiroshi Cockatrice Optics)* | Rosto | 30 | 69 | chance crítica alta |
 | Kerenzikov | Sistema nervoso | 12 | 81 | tempo lento ao mirar no avanço |
-| Kerenzikov Boost System | Córtex frontal | 3 | 84 | melhora o Kerenzikov por custo mínimo |
-| Shock Absorber | Mãos | 12 | 96 | reduz recuo |
-| Ballistic Coprocessor | Mãos | 2 | 98 | melhora ricochete de armas Power |
-| Reinforced Tendons | Pernas | 8 | 106 | pulo duplo |
-| Blood Pump | Circulatório | 15 | 121 | cura instantânea; ativa Descarga de adrenalina |
+| Sistema de reforço Kerenzikov (Kerenzikov Boost System) | Córtex frontal | 3 | 84 | melhora o Kerenzikov por custo mínimo |
+| Absorção de choque (Shock Absorber) | Mãos | 12 | 96 | reduz recuo |
+| Coprocessador balístico (Ballistic Coprocessor) | Mãos | 2 | 98 | melhora ricochete de armas Power |
+| Tendões reforçados (Reinforced Tendons) | Pernas | 8 | 106 | pulo duplo |
+| Bomba de sangue (Blood Pump) | Circulatório | 15 | 121 | cura instantânea; ativa Descarga de adrenalina |
 | Biomonitor | Circulatório | 14 | 135 | cura automática com vida baixa |
-| Subdermal Armor | Tegumentar | 4 | 139 | armadura barata |
-| Cellular Adapter | Tegumentar | 8 | 147 | armadura e bônus Tech; exige Eu sou diferente |
-| Epimorphic Skeleton | Esqueleto | 32 | 179 | vida percentual |
-| NeoFiber | Sistema nervoso | 14 | 193 | chance e força de mitigação |
-| Microgenerator | Mãos | 9 | 202 | — |
-| Reflex Tuner | Sistema nervoso | 5 | 207 | tempo lento com vida baixa |
-| Spring Joints | Esqueleto | 13 | 220 | força de mitigação |
-| Heal-On-Kill | Circulatório | 10 | 230 | cura por abate |
-| Projectile Launch System | Braços | 8 | 238 | — |
+| Armadura subdérmica (Subdermal Armor) | Pele | 4 | 139 | armadura barata |
+| Adaptador celular (Cellular Adapter) | Pele | 8 | 147 | armadura e bônus tecnológico; exige Eu sou diferente |
+| Esqueleto epimórfico (Epimorphic Skeleton) | Esqueleto | 32 | 179 | vida percentual |
+| NeoFibra (NeoFiber) | Sistema nervoso | 14 | 193 | chance e força de mitigação |
+| Microgerador (Microgenerator) | Mãos | 9 | 202 | — |
+| Ajustador de reflexo (Reflex Tuner) | Sistema nervoso | 5 | 207 | tempo lento com vida baixa |
+| Juntas com molas (Spring Joints)† | Esqueleto | 13 | 220 | força de mitigação |
+| Cura ao matar (Heal-On-Kill) | Circulatório | 10 | 230 | cura por abate |
+| Sistema lança-projéteis (Projectile Launch System) | Braços | 8 | 238 | — |
 
-**Armas:** Psalm 11:6 (fuzil de assalto power); Carmen (fuzil de assalto power); Fenrir (submetralhadora power incendiária); Problem Solver (submetralhadora power); Buzzsaw (submetralhadora power); Prejudice (fuzil de assalto power).
+**Armas:** Psalm 11:6: fuzil de assalto de potência; Carmen: fuzil de assalto de potência; Fenrir: submetralhadora de potência incendiária; Resolvedora de Problemas (Problem Solver): submetralhadora de potência; Serra Circular (Buzzsaw): submetralhadora de potência; Prejudice: fuzil de assalto de potência.
 
 **Ciclo de combate:** Manter acertos seguidos para 7 cargas de Atirador de elite → avanço para reposicionar → trocar submetralhadora com o pente vazio.
 **Ponto fraco:** Dano por tiro menor; fontes divergem se o fuzil está em nível alto ou baixo.
@@ -654,36 +657,36 @@ Evidência: 5 fontes com build completa e 1 parciais. Confiança alta.
 
 **Fontes divergem sobre:** Vício em endorfina 60%; Descarga de adrenalina 60%; Jamanta 60%; Subordinação 60%; Hack automobilístico 60%; Ciclo de resposta 60%; Sifão 60%; Trilha-oculto 60%; Hack_raiz sequencial 60%; Prioridade sequencial 60%.
 
-**Relic, em ordem:** Liberação (Jailbreak) [3] → Túnel de dados (Data Tunneling) [1] → Análise de vulnerabilidade (Vulnerability Analytics) [3] → Aprendizado de IA (Machine Learning) [1] → Furtividade emergencial (Emergency Cloaking) [3] → Protocolo sensorial (Sensory Protocol) [1].
+**Relic, em ordem:** Liberação (Jailbreak) [3] → Túnel de dados (Data Tunneling) [1] → Análise de vulnerabilidade (Vulnerability Analytics) [3] → Aprendizado de IA (Machine Learning) [1] → Furtividade emergencial (Emergency Cloaking) [3] → Protocolo sensorial (Sensory Protocol) [1] → Mapeamento espacial (Spatial Mapping) [1] → Remoção de limitador (Limiter Removal) [1] → Adição de lançamentos (Launch Capacity Override) [1].
 
-**Cibernética por prioridade** (custo já com -20% em Esqueleto e Tegumentar; * icônica):
+**Cibernética por prioridade** (custo já com -20% em Esqueleto e Pele; * icônica):
 
 | Item | Espaço | Custo | Acumulado | Função |
 |---|---|---|---|---|
 | Tetratronic Rippler | Sistema operacional | 16 | 16 | mais RAM; +15% dano de arma em alvo sob hack que não seja de Combate |
-| Electrifying Monowire | Braços | 8 | 24 | — |
-| Kiroshi Sentry Optics | Rosto | 2 | 26 | opção barata |
-| Ex-Disk | Córtex frontal | 10 | 36 | +6 RAM e carregamento mais rápido |
-| Smart Link | Mãos | 4 | 40 | obrigatório para armas inteligentes |
-| Dense Marrow | Esqueleto | 13 | 53 | +dano corpo a corpo, +custo de vigor |
-| Feen-X | Esqueleto | 13 | 66 | recuperação de RAM de emergência |
-| Blood Pump | Circulatório | 15 | 81 | cura instantânea; ativa Descarga de adrenalina |
+| Monofio elétrico (Electrifying Monowire)† | Braços | 8 | 24 | — |
+| Óptica Kiroshi "Sentinela" (Kiroshi Sentry Optics) | Rosto | 2 | 26 | opção barata |
+| Ex-disco (Ex-Disk) | Córtex frontal | 10 | 36 | +6 RAM e carregamento mais rápido |
+| SmartLink (Smart Link) | Mãos | 4 | 40 | obrigatório para armas inteligentes |
+| Medula densa (Dense Marrow) | Esqueleto | 13 | 53 | +dano corpo a corpo, +custo de vigor |
+| F-nix (Feen-X) | Esqueleto | 13 | 66 | recuperação de RAM de emergência |
+| Bomba de sangue (Blood Pump) | Circulatório | 15 | 81 | cura instantânea; ativa Descarga de adrenalina |
 | Biomonitor | Circulatório | 14 | 95 | cura automática com vida baixa |
-| Reinforced Tendons | Pernas | 8 | 103 | pulo duplo |
-| NeoFiber | Sistema nervoso | 14 | 117 | chance e força de mitigação |
-| Subdermal Armor | Tegumentar | 4 | 121 | armadura barata |
-| Countershell | Tegumentar | 10 | 131 | +50% chance de mitigação após golpe forte |
-| Titanium Bones | Esqueleto | 5 | 136 | carga; preenche espaço barato |
-| Reflex Tuner | Sistema nervoso | 5 | 141 | tempo lento com vida baixa |
-| Synaptic Accelerator | Sistema nervoso | 5 | 146 | tempo lento ao ser detectado |
-| Heal-On-Kill | Circulatório | 10 | 156 | cura por abate |
-| Camillo RAM Manager | Córtex frontal | 8 | 164 | recupera RAM quando fica baixa |
-| Shock-n-Awe | Tegumentar | 20 | 184 | — |
+| Tendões reforçados (Reinforced Tendons) | Pernas | 8 | 103 | pulo duplo |
+| NeoFibra (NeoFiber) | Sistema nervoso | 14 | 117 | chance e força de mitigação |
+| Armadura subdérmica (Subdermal Armor) | Pele | 4 | 121 | armadura barata |
+| Contracouraça (Countershell)† | Pele | 10 | 131 | +50% chance de mitigação após golpe forte |
+| Ossos de titânio (Titanium Bones)† | Esqueleto | 5 | 136 | carga; preenche espaço barato |
+| Ajustador de reflexo (Reflex Tuner) | Sistema nervoso | 5 | 141 | tempo lento com vida baixa |
+| Acelerador sináptico (Synaptic Accelerator)† | Sistema nervoso | 5 | 146 | tempo lento ao ser detectado |
+| Cura ao matar (Heal-On-Kill) | Circulatório | 10 | 156 | cura por abate |
+| Gerenciamento de RAM Camillo (Camillo RAM Manager) | Córtex frontal | 8 | 164 | recupera RAM quando fica baixa |
+| Shock-n-Awe | Pele | 20 | 184 | — |
 
-**Armas:** Monofio (cibernética de braço); Prototype: Shingen Mark V (submetralhadora smart); Fenrir (submetralhadora power incendiária).
-**Hacks:** No Monofio: Cyberware Malfunction (carregar o golpe envia de graça com Liberação). Fila: Cyberware Malfunction → Synapse Burnout (finaliza elites).
+**Armas:** Monofio (cibernética de braços); Protótipo: Shingen Mark V (Prototype: Shingen Mark V): submetralhadora inteligente; Fenrir: submetralhadora de potência incendiária.
+**Hacks:** No Monofio: Erro de cibernética (carregar o golpe envia de graça com Liberação). Fila: Erro de cibernética → Esgotamento de sinapse (finaliza elites).
 
-**Ciclo de combate:** Golpe carregado envia Malfunction → golpes normais espalham com Túnel de dados → fila de Combate → finalizador devolve vida e RAM.
+**Ciclo de combate:** Golpe carregado envia Erro de cibernética → golpes normais espalham com Túnel de dados → fila de Combate → finalizador devolve vida e RAM.
 **Ponto fraco:** Fica no meio do combate; precisa de Phantom Liberty para o núcleo do Relic.
 **Variações:** Militech Paraline troca efeitos do Rippler por dano elétrico em Turbinagem.
 
@@ -700,7 +703,7 @@ Nomes em pt-BR extraídos do planejador oficial. "Requer" exige o último rank d
 | 4 | 1 | Vício em velocidade (Speed Junkie) | Analgésico | todas | +60% regeneração correndo |
 | 4 | 1 | Duro na queda (Comeback Kid) | Analgésico | todas | +1% regeneração por 1% de vida faltante |
 | 4 | 1 | Exército de uma pessoa só (Army of One) | Analgésico | todas | +10% regeneração por inimigo próximo |
-| 4 | 1 | Vício em endorfina (Dorph-head) | Analgésico | todas | item de vida ou Bomba de sangue dá +100% chance de mitigação por 2 s |
+| 4 | 1 | Vício em endorfina (Dorph-head) | Analgésico | todas | ampliador de vida ou Bomba de sangue dá +100% chance de mitigação por 2 s |
 | 4 | 1 | Estrada da fúria (Fury Road) | — | todas | colisão: +50% dano ao alvo, -50% ao seu carro |
 | 9 | 2 | Morre! Morre! Morre! (Die! Die! Die!) | — | escopetas e metralhadoras | N1 +12,5% crítico com vigor baixo; N2 cadência e manejo melhoram sem vigor |
 | 9 | 1 | Balé de balas (Bullet Ballet) | Morre! Morre! Morre! | escopetas e metralhadoras | -25% dispersão em movimento |
@@ -717,7 +720,7 @@ Nomes em pt-BR extraídos do planejador oficial. "Requer" exige o último rank d
 | 15 | 1 | Sinistro (Dread) | Obliteração espontânea | escopetas e metralhadoras | -15% armadura inimiga; desmembrar espalha |
 | 15 | 1 | Carnificina cara a cara (Close-quarters Carnage) | Obliteração espontânea | escopetas e metralhadoras | +chance de obliterar de perto (máx. 10%) |
 | 15 | 1 | Sede de sangue (Bloodlust) | Descarga de sangue; Jamanta | escopetas e metralhadoras | +50 adrenalina ao desmembrar |
-| 15 | 3 | Descarga de adrenalina (Adrenaline Rush) | Analgésico | todas | N1 +35 vida; N2 +20% regeneração; N3 itens de vida e Bomba de sangue dão adrenalina de 30% da vida (teto 50%) |
+| 15 | 3 | Descarga de adrenalina (Adrenaline Rush) | Analgésico | todas | N1 +35 vida; N2 +20% regeneração; N3 ampliadores de vida e Bomba de sangue dão adrenalina de 30% da vida (teto 50%) |
 | 15 | 1 | Mente calma (Calm Mind) | Descarga de adrenalina | todas | adrenalina demora +3 s para cair |
 | 15 | 1 | Jamanta (Juggernaut) | Descarga de adrenalina | todas | com adrenalina: +20% velocidade e +10% dano |
 | 15 | 1 | Força irrefreável (Unstoppable Force) | Descarga de adrenalina | todas | com adrenalina: imune a derrubada, cegueira e lentidão |
@@ -727,7 +730,7 @@ Nomes em pt-BR extraídos do planejador oficial. "Requer" exige o último rank d
 | 15 | 1 | Pós-choque (Aftershock) | Tremor | contundentes | +30 vigor por inimigo atingido |
 | 20 | 1 | Lacerar e rasgar (Rip and Tear) | Obliteração espontânea | escopetas e metralhadoras | alternar escopeta e coronhada: +100% dano no próximo golpe |
 | 20 | 1 | Massacre (Onslaught) | Obliteração espontânea | escopetas e metralhadoras | +20% munição por abate com metralhadora leve |
-| 20 | 1 | Sacrifício e ganho (Pain to Gain) | Descarga de adrenalina | todas | com adrenalina: +20% recarga do item de vida por abate |
+| 20 | 1 | Sacrifício e ganho (Pain to Gain) | Descarga de adrenalina | todas | com adrenalina: +20% recarga do ampliador de vida por abate |
 | 20 | 1 | Finalizador: arremesso brutal (Finisher: Savage Sling) | Tremor | contundentes | finalizador; cura 20% |
 
 ### Reflexos
@@ -794,7 +797,7 @@ Nomes em pt-BR extraídos do planejador oficial. "Requer" exige o último rank d
 | 9 | 1 | Especulação (Speculation) | Exploração integrada | todas | abate por hack de Combate devolve 25% da RAM |
 | 9 | 1 | anti-CAI (ICEpick) | Exploração integrada | todas | -1 RAM em Combate contra alvo já hackeado |
 | 9 | 1 | Sobrecarga de sistema (System Overwhelm) | Exploração integrada | todas | +7% dano de hack por efeito único no alvo |
-| 9 | 1 | Trilha-oculto (Shadowrunner) | Exploração integrada | todas | neutralização corpo a corpo zera o rastreio |
+| 9 | 1 | Trilha-oculto (Shadowrunner) | Exploração integrada | todas | abate corpo a corpo zera o rastreio |
 | 9 | 1 | Recirculação (Recirculation) | Especulação; Sub-rotinas de precisão | inteligentes | abate com arma inteligente: +2 RAM e 50% da RAM no alvo |
 | 9 | 2 | Especialista em aquisição (Acquisition Specialist) | — | inteligentes | N1 +10% mira; N2 trava mais rápida e recarga não perde a trava |
 | 9 | 1 | Sem escapatória (No Escape) | Especialista em aquisição | inteligentes | acertar renova a trava |
@@ -819,20 +822,20 @@ Nomes em pt-BR extraídos do planejador oficial. "Requer" exige o último rank d
 
 | Atrib. | Ranks | Vantagem | Requer (no último rank) | Vale para | Efeito |
 |---|---|---|---|---|---|
-| 4 | 1 | Sede de guerra (Glutton for War) | — | todas | +5% recarga de itens de vida e granadas por abate |
+| 4 | 1 | Sede de guerra (Glutton for War) | — | todas | +5% recarga de ampliadores de vida e granadas por abate |
 | 4 | 1 | Transfusão (Transfusion) | Sede de guerra | todas | +30% cura na última carga |
 | 4 | 1 | Primeiros socorros (First Aid) | Sede de guerra | todas | +15% recarga com 1 carga gasta |
 | 4 | 1 | Automaníaco (Gearhead) | — | todas | +33% vida do veículo; armas do veículo +25% |
-| 9 | 2 | Aberração da vida (Health Freak) | Sede de guerra | todas | N1 +8% recarga; N2 +1 carga de item de vida |
+| 9 | 2 | Aberração da vida (Health Freak) | Sede de guerra | todas | N1 +8% recarga; N2 +1 carga de ampliador de vida |
 | 9 | 1 | Sobras de demolição (Demolitions Surplus) | Aberração da vida | todas | +1 carga de granada |
 | 9 | 1 | Tempo emprestado (Borrowed Time) | Aberração da vida | todas | abate com menos de 25% de vida e sem cargas devolve 1 item |
 | 9 | 1 | Médico de campo (Field Medic) | Aberração da vida | todas | cura 15% mais rápida |
 | 9 | 1 | Vai com tudo (Coming in Hot) | Aberração da vida | todas | +50% recarga de granada sem cargas |
-| 9 | 2 | Tudo cibernético (All Things Cyber) | — | todas | N1 +10% modificadores; N2 -20% custo em Esqueleto e Tegumentar |
+| 9 | 2 | Tudo cibernético (All Things Cyber) | — | todas | N1 +10% modificadores; N2 -20% custo em Esqueleto e Pele |
 | 9 | 1 | Atualização de driver (Driver Update) | Tudo cibernético | todas | cada cibernética ganha 1 modificador |
 | 9 | 1 | Punk revitalizado (Renaissance Punk) | Tudo cibernético | todas | +4 de capacidade por atributo em 9 ou mais |
 | 9 | 1 | Dia de sorte (Lucky Day) | Tudo cibernético | todas | +25% componentes ao saquear |
-| 9 | 1 | Constituição do cromo (Chrome Constitution) | Tudo cibernético | todas | -5% dano recebido com Esqueleto e Tegumentar completos |
+| 9 | 1 | Constituição do cromo (Chrome Constitution) | Tudo cibernético | todas | -5% dano recebido com Esqueleto e Pele completos |
 | 9 | 1 | Perícia em chips (Chipware Connoisseur) | Atualização de driver | todas | escolhe o modificador ao melhorar cibernética |
 | 15 | 3 | Piromania (Pyromania) | Aberração da vida | todas | N3 explosões acumulam até 5 cargas de velocidade e dano |
 | 15 | 1 | Fogo ainda mais amigo (Friendlier Fire) | Piromania | todas | +50% resistência às próprias explosões |
@@ -845,14 +848,14 @@ Nomes em pt-BR extraídos do planejador oficial. "Requer" exige o último rank d
 | 15 | 1 | Ambidestria (Ambidextrous) | Licença cromática | todas | segundo espaço de Mãos |
 | 15 | 1 | Eu sou diferente (Built Different) | Licença cromática | todas | permite o Cellular Adapter |
 | 15 | 1 | Ciborgue (Cyborg) | Licença cromática | todas | -15% recarga com todos os espaços preenchidos |
-| 15 | 3 | Raio (Bolt) | — | Tech | N1 +20% carga; N2 +15% dano carregado; N3 Raio: soltar pouco antes da carga total, +30% dano |
-| 15 | 1 | Em carga (In Charge) | Raio | Tech | arma carregada não dispara sozinha |
-| 15 | 1 | Relógio interno (Internal Clock) | Raio | Tech | janela maior para o Raio |
-| 15 | 1 | Estado de choque (Shock Value) | Raio | Tech | Raio ignora armadura |
-| 15 | 1 | Tempestade de raios (Lightning Storm) | Raio | Tech | +10% carga por Raio, até 3 vezes |
+| 15 | 3 | Raio (Bolt) | — | tecnológicas | N1 +20% carga; N2 +15% dano carregado; N3 Raio: soltar pouco antes da carga total, +30% dano |
+| 15 | 1 | Em carga (In Charge) | Raio | tecnológicas | arma carregada não dispara sozinha |
+| 15 | 1 | Relógio interno (Internal Clock) | Raio | tecnológicas | janela maior para o Raio |
+| 15 | 1 | Estado de choque (Shock Value) | Raio | tecnológicas | Raio ignora armadura |
+| 15 | 1 | Tempestade de raios (Lightning Storm) | Raio | tecnológicas | +10% carga por Raio, até 3 vezes |
 | 20 | 1 | Bomba relógio (Ticking Time Bomb) | Piromania; Licença cromática | todas | ativar sistema operacional solta PEM; -50% dano recebido carregando |
 | 20 | 1 | Edgerunner | Licença cromática | todas | excede a capacidade em até 50 (-0,5% vida por ponto); Fúria: +10% dano, +30% chance e +50% dano crítico |
-| 20 | 1 | Reação em cadeia (Chain Lightning) | Raio | Tech | Raio elétrico atinge até 3 inimigos próximos |
+| 20 | 1 | Reação em cadeia (Chain Lightning) | Raio | tecnológicas | Raio elétrico atinge até 3 inimigos próximos |
 
 ### Moral
 
@@ -872,7 +875,7 @@ Nomes em pt-BR extraídos do planejador oficial. "Requer" exige o último rank d
 | 9 | 1 | Rojão! (Pull!) | Foco | pistolas, revólveres e fuzis de precisão | acertar granadas no ar |
 | 9 | 1 | Molezinha (No Sweat) | Foco | pistolas, revólveres e fuzis de precisão | -50% do custo final do Foco por abate |
 | 9 | 1 | Respiração profunda (Deep Breath) | Mano a mano | pistolas, revólveres e fuzis de precisão | tempo 25% mais lento em Foco |
-| 9 | 2 | Treta em dobro (Double Trouble) | — | pistolas/revólveres | N1 duas pistolas ou revólveres Power, -37,5% dano cada; N2 rajada dupla |
+| 9 | 2 | Treta em dobro (Double Trouble) | — | pistolas/revólveres | N1 duas pistolas ou revólveres de potência, -37,5% dano cada; N2 Furacão Heywood |
 | 9 | 1 | Duas mãos direitas (Two Right Hands) | Treta em dobro | pistolas/revólveres | menos recuo, dispersão e vigor com duas armas |
 | 9 | 1 | Tequila tripla (Triple Tequila) | Treta em dobro | pistolas/revólveres | +10% chance de mitigação por abate, até 3 vezes |
 | 9 | 1 | Pitada de amor (Splash of Love) | Treta em dobro | pistolas/revólveres | rajada dupla +50% cadência |
@@ -918,102 +921,102 @@ Nomes em pt-BR extraídos do planejador oficial. "Requer" exige o último rank d
 
 ## 7. Cibernética
 
-Custo de capacidade, igual em todos os tiers. * = icônica. Terceiro espaço de Esqueleto: Licença cromática 3/3. Segundo espaço de Mãos: Ambidestria.
+Custo de capacidade, igual em todos os tiers. * = icônica. † = tradução livre desta base, sem confirmação no jogo: cite sempre com o nome em inglês. Terceiro espaço de Esqueleto: Licença cromática 3/3. Segundo espaço de Mãos: Ambidestria.
 
 | Espaço (quantidade) | Itens e custo de capacidade |
 |---|---|
-| Sistema operacional (1) | Arasaka Shadow 14; BioDyne Berserk 20; Biotech Σ 16; Chrome Compressor* 0; Dynalar Sandevistan 18; Militech Apogee* 44; Militech Berserk* 35; Militech Canto* 33; Militech Falcon* 39; Militech Paraline 14; Moore Tech Berserk 12; NetWatch Netdriver* 25; QianT Warp Dancer 14; Raven Microcyber 20; Tetratronic Rippler 16; Zetatech Berserk 16; Zetatech Sandevistan 20 |
-| Córtex frontal (3) | Axolotl* 48; Bioconductor 16; Camillo RAM Manager 8; COX-2 Cybersomatic Optimizer* 50; Ex-Disk 10; Kerenzikov Boost System 3; Mechatronic Core 5; Memory Boost 18; Newton Module 14; Quantum Tuner* 45; RAM Reallocator* 40; RAM Upgrade 8; Self-ICE 5 |
-| Braços (1) | Gorilla Arms 8; Mantis Blades 8; Monowire 8; Projectile Launch System 8; Electrifying Monowire 8 |
-| Esqueleto (2) | Bionic Joints 8; Dense Marrow 16; Epimorphic Skeleton 40; Feen-X 16; Kinetic Frame 16; Para Bellum 25; RAM Recoup 14; Rara Avis* 45; Scar Coalescer 20; Scarab 14; Spring Joints 16; Titanium Bones 6; Universal Booster 25 |
-| Sistema nervoso (3) | Adrenaline Converter 6; Adreno-trigger* 20; Atomic Sensors 5; Deep-field Visual Interface* 40; Kerenzikov 12; NeoFiber 14; Reflex Tuner 5; Revulsor* 35; Stabber 12; Synaptic Accelerator 5; Tyrosine Injector 8; Visual Cortex Support 20 |
-| Tegumentar (3) | Carapace 16; Cellular Adapter 10; Chitin* 50; Cogito Lattice 12; Countershell 12; Defenzikov 20; Nano-plating 20; Optical Camo 20; Pain Editor 35; Painducer 30; Peripheral Inverse* 30; ProxiShield 10; RangeGuard 14; Shock-n-Awe 25; Subdermal Armor 5 |
-| Rosto (1) | Kiroshi Clairvoyant Optics 8; Kiroshi Cockatrice Optics* 30; Kiroshi Doomsayer Optics 2; Kiroshi Sentry Optics 2; Kiroshi Stalker Optics 2; Kiroshi The Oracle Optics 10 |
-| Mãos (1) | Ballistic Coprocessor 2; Handle Wrap 8; Immovable Force* 35; Microgenerator 9; Shock Absorber 12; Smart Link 4 |
-| Circulatório (3) | Adrenaline Booster 14; Biomonitor 14; Black Mamba 16; Blood Pump 15; Clutch Padding 12; Electromag Recycler* 40; Feedback Circuit 14; Heal-On-Kill 10; Isometric Stabilizer* 40; Microrotors 12; Second Heart 30; ThreatEvac 5 |
-| Pernas (1) | Fortified Ankles 6; Jenkins' Tendons 6; Leeroy Ligament System* 8; Lynx Paws 5; Reinforced Tendons 8 |
+| Sistema operacional (1) | Arasaka Shadow 14; Frenesi BioDyne (BioDyne Berserk) 20; Biotech Σ 16; Compressor de cromo (Chrome Compressor)* 0; Sandevistan Dynalar (Dynalar Sandevistan) 18; Militech "Apogeu" Sandevistan (Militech Apogee)* 44; Frenesi Militech (Militech Berserk)* 35; Militech Canto* 33; Militech "Falcon" Sandevistan (Militech Falcon)* 39; Militech Paraline 14; Frenesi Moore Technologies (Moore Tech Berserk) 12; NetWatch Netdriver* 25; QianT "Warp Dancer" Sandevistan (QianT Warp Dancer) 14; Raven Microcyber 20; Tetratronic Rippler 16; Frenesi Zetatech (Zetatech Berserk) 16; Sandevistan Zetatech (Zetatech Sandevistan) 20 |
+| Córtex frontal (3) | Axolotle (Axolotl)* 48; Biocondutor (Bioconductor) 16; Gerenciamento de RAM Camillo (Camillo RAM Manager) 8; Otimizador cibersomático COX-2 (COX-2 Cybersomatic Optimizer)* 50; Ex-disco (Ex-Disk) 10; Sistema de reforço Kerenzikov (Kerenzikov Boost System) 3; Núcleo mecatrônico (Mechatronic Core) 5; Estimulante de memória (Memory Boost) 18; Módulo Newton (Newton Module) 14; Ajustador quântico (Quantum Tuner)* 45; Realocador de RAM (RAM Reallocator)* 40; Melhoria de RAM (RAM Upgrade) 8; AutoCAI (Self-ICE) 5 |
+| Braços (1) | Braços de gorila (Gorilla Arms) 8; Lâminas louva-a-deus (Mantis Blades) 8; Monofio (Monowire) 8; Sistema lança-projéteis (Projectile Launch System) 8; Monofio elétrico (Electrifying Monowire)† 8 |
+| Esqueleto (2) | Juntas biônicas (Bionic Joints) 8; Medula densa (Dense Marrow) 16; Esqueleto epimórfico (Epimorphic Skeleton) 40; F-nix (Feen-X) 16; Moldura cinética (Kinetic Frame) 16; Parabelo (Para Bellum) 25; Recuperação de RAM (RAM Recoup) 14; Avis rara (Rara Avis)* 45; Cicatrizador (Scar Coalescer)† 20; Escaravelho (Scarab) 14; Juntas com molas (Spring Joints)† 16; Ossos de titânio (Titanium Bones)† 6; Estimulante universal (Universal Booster) 25 |
+| Sistema nervoso (3) | Conversor de adrenalina (Adrenaline Converter)† 6; Adrenogatilho (Adreno-trigger)* 20; Sensores atômicos (Atomic Sensors) 5; Interface visual de profundidade de campo (Deep-field Visual Interface)* 40; Kerenzikov 12; NeoFibra (NeoFiber) 14; Ajustador de reflexo (Reflex Tuner) 5; Revulsor* 35; Apunhalador (Stabber)† 12; Acelerador sináptico (Synaptic Accelerator)† 5; Injetor de tirosina (Tyrosine Injector)† 8; Suporte do córtex visual (Visual Cortex Support)† 20 |
+| Pele (3) | Carapaça (Carapace)† 16; Adaptador celular (Cellular Adapter) 10; Quitina (Chitin)* 50; Malha Cogito (Cogito Lattice) 12; Contracouraça (Countershell)† 12; Defenzikov 20; Nanorrevestimento (Nano-plating) 20; Camuflagem óptica (Optical Camo) 20; Editor de dor (Pain Editor)† 35; Converte-dor (Painducer) 30; Inversão periférica (Peripheral Inverse)* 30; Proxiescudo (ProxiShield) 10; Proteção de alcance (RangeGuard) 14; Shock-n-Awe 25; Armadura subdérmica (Subdermal Armor) 5 |
+| Rosto (1) | Óptica Kiroshi "Clarividente" (Kiroshi Clairvoyant Optics) 8; Óptica Kiroshi "Cocatriz" (Kiroshi Cockatrice Optics)* 30; Óptica Kiroshi "Profeta" (Kiroshi Doomsayer Optics) 2; Óptica Kiroshi "Sentinela" (Kiroshi Sentry Optics) 2; Óptica Kiroshi "Espreitador" (Kiroshi Stalker Optics) 2; Óptica Kiroshi "Oráculo" (Kiroshi The Oracle Optics) 10 |
+| Mãos (1) | Coprocessador balístico (Ballistic Coprocessor) 2; Trançado de cabo (Handle Wrap) 8; Força imutável (Immovable Force)* 35; Microgerador (Microgenerator) 9; Absorção de choque (Shock Absorber) 12; SmartLink (Smart Link) 4 |
+| Circulatório (3) | Estimulante de adrenalina (Adrenaline Booster)† 14; Biomonitor 14; Mamba-negra (Black Mamba)† 16; Bomba de sangue (Blood Pump) 15; Revestimento de embreagem (Clutch Padding)† 12; Reciclador eletromagnético (Electromag Recycler)* 40; Circuito de retorno (Feedback Circuit)† 14; Cura ao matar (Heal-On-Kill) 10; Estabilizador isométrico (Isometric Stabilizer)* 40; Microrrotores (Microrotors)† 12; Segundo Fôlego (Second Heart) 30; Evasão de ameaças (ThreatEvac)† 5 |
+| Pernas (1) | Tornozelos fortificados (Fortified Ankles) 6; Tendões de Jenkins (Jenkins' Tendons) 6; Sistema de ligamentos Leeroy (Leeroy Ligament System)* 8; Patas de lince (Lynx Paws) 5; Tendões reforçados (Reinforced Tendons) 8 |
 
-**Ciberdeques no tier máximo:** Tetratronic Rippler 20 de RAM e 8 espaços; NetWatch Netdriver 13 e 8; Militech Canto 10 e 4 (libera Blackwall Gateway); Arasaka Shadow, Biotech Σ, Militech Paraline e Raven Microcyber 9 e 8. A RAM do Rippler diverge entre fontes: 13 no T5 e 20 no T5++, já com o bônus próprio.
+**Ciberdeques no tier máximo:** Tetratronic Rippler 20 de RAM e 8 espaços; NetWatch Netdriver 13 e 8; Militech Canto 10 e 4 (libera Portal da barreira negra); Arasaka Shadow, Biotech Σ, Militech Paraline e Raven Microcyber 9 e 8. A RAM do Rippler diverge entre fontes: 13 no T5 e 20 no T5++, já com o bônus próprio.
 
 ## 8. Hacks rápidos
 
-RAM por tier. T5+ = variante icônica.
+RAM por tier. T5+ = variante icônica. † = tradução livre.
 
 | Hack | Categoria | RAM | Efeito que importa |
 |---|---|---|---|
-| Overheat | Combate | T1 3, T2 4, T3 6, T4 7, T5 9 | fogo; derrete armadura a partir do T4 |
-| Short Circuit | Combate | T1 3, T2 4, T3 5, T4 7, T5 10 | elétrico; forte contra máquinas; escala com Cyberware Malfunction |
-| Contagion | Combate | T2 5, T3 6, T4 9, T5 12 | veneno que se espalha; explode com fogo; inútil em máquinas |
-| Synapse Burnout | Combate | T3 10, T4 14, T5 16 | +10% por RAM gasta; dobra em Turbinagem |
-| Reboot Optics | Controle | T1–2 2, T3 5, T4–5 7 | cega; +15% a +30% de dano na cabeça a partir do T3 |
-| Cyberware Malfunction | Controle | T2 3, T3–5 4 | desliga cibernética; aumenta todo dano por carga |
-| Cripple Movement | Controle | T2 3, T3 4, T4–5 6 | imobiliza |
-| Weapon Glitch | Controle | T2 3, T3 4, T4–5 6 | trava ou destrói a arma |
+| Superaquecer (Overheat) | Combate | T1 3, T2 4, T3 6, T4 7, T5 9 | fogo; derrete armadura a partir do T4 |
+| Curto-circuito (Short Circuit) | Combate | T1 3, T2 4, T3 5, T4 7, T5 10 | elétrico; forte contra máquinas; escala com Erro de cibernética |
+| Contágio (Contagion) | Combate | T2 5, T3 6, T4 9, T5 12 | veneno que se espalha; explode com fogo; inútil em máquinas |
+| Esgotamento de sinapse (Synapse Burnout) | Combate | T3 10, T4 14, T5 16 | +10% por RAM gasta; dobra em Turbinagem |
+| Reiniciar ópticas (Reboot Optics) | Controle | T1–2 2, T3 5, T4–5 7 | cega; +15% a +30% de dano na cabeça a partir do T3 |
+| Erro de cibernética (Cyberware Malfunction) | Controle | T2 3, T3–5 4 | desliga cibernética; aumenta todo dano por carga |
+| Prejudicar movimento (Cripple Movement) | Controle | T2 3, T3 4, T4–5 6 | imobiliza |
+| Travar arma (Weapon Glitch) | Controle | T2 3, T3 4, T4–5 6 | trava ou destrói a arma |
 | Ping | Discreto | T1–2 4, T3–4 5, T5 7, T5+ 4 | revela rede; T5 permite hackear dispositivos através de paredes |
-| Bait | Discreto | T1 2, T2–3 3, T4–5 4 | atrai o alvo |
-| Request Backup | Discreto | T2–3 3, T4 4, T5 6, T5+ 3 | chama aliados do alvo |
-| Memory Wipe | Discreto | T3 8, T4 10, T5 32 | **fique no T4**: torna a fila irrastreável; o T5 triplica o custo |
-| Sonic Shock | Discreto | T2 3, T3 4, T4 5, T5 6, T5+ 2 | T5: desmaia alvo sob Memory Wipe e Reboot Optics |
-| Cyberpsychosis | Supremo | 22 | alvo ataca aliados; custo cai com Cyberware Malfunction |
-| Suicide | Supremo | 24 | custo cai após finalizador corpo a corpo |
-| System Collapse | Supremo | 28 | silencioso e sem rastreio |
-| Detonate Grenade | Supremo | 24 | explode a granada do alvo |
-| Blackwall Gateway | Supremo | 12 | só com Militech Canto |
+| Isca (Bait) | Discreto | T1 2, T2–3 3, T4–5 4 | atrai o alvo |
+| Pedir reforços (Request Backup)† | Discreto | T2–3 3, T4 4, T5 6, T5+ 3 | chama aliados do alvo |
+| Memória formatada (Memory Wipe) | Discreto | T3 8, T4 10, T5 32 | **fique no T4**: torna a fila irrastreável; o T5 triplica o custo |
+| Choque sônico (Sonic Shock) | Discreto | T2 3, T3 4, T4 5, T5 6, T5+ 2 | T5: desmaia alvo sob Memória formatada e Reiniciar ópticas |
+| Ciberpsicose (Cyberpsychosis) | Supremo | 22 | alvo ataca aliados; custo cai com Erro de cibernética |
+| Suicida (Suicide) | Supremo | 24 | custo cai após finalizador corpo a corpo |
+| Colapso de sistema (System Collapse) | Supremo | 28 | silencioso e sem rastreio |
+| Detonar granada (Detonate Grenade) | Supremo | 24 | explode a granada do alvo |
+| Portal da barreira negra (Blackwall Gateway) | Supremo | 12 | só com Militech Canto |
 
 ## 9. Armas icônicas
 
 | Arma | Tipo | Como obter | Disponibilidade |
 |---|---|---|---|
-| Overwatch | Fuzil de alta precisão Power, silenciado | Presente da Panam após Riders on the Storm | não perdível |
-| Rasetsu | Fuzil de alta precisão Tech | You Know My Name, no ninho de atirador do Black Sapphire | Phantom Liberty; não perdível |
-| Breakthrough | Fuzil de alta precisão Tech | Projeto de fabricação: Olga Longmead, atividade New Boss, New Rules | não perdível |
-| O'Five | Fuzil de alta precisão Power explosivo | Fazer Buck apostá-lo em Beat on the Brat: Arroyo | não perdível |
-| Borzaya | Fuzil de alta precisão Power incendiário | Suprimento aéreo perto do Brave Atlas, em Dogtown | Phantom Liberty |
-| Sparky | Fuzil de alta precisão Power elétrico | Base Scavenger com nave no telhado, em Terra Cognita | Phantom Liberty |
-| Widow Maker | Fuzil de precisão Tech | Saquear Nash em Ghost Town ou Queen of the Highway | não perdível |
-| Her Majesty | Pistola Power silenciada | Alex entrega em Get It Together | Phantom Liberty; durante a missão |
-| Malorian Arms 3516 | Pistola Power | Tirar de Grayson em Chippin' In | não perdível |
-| La Chingona Dorada | Par de pistolas Power | Ofrenda de Jackie após Heroes; enviar Jackie para casa | depende de escolha; Herold vende |
-| Pride | Pistola Power | Final da Rogue, Knockin' on Heaven's Door | só em final específico |
-| Kongou | Pistola Power | Criado-mudo de Yorinobu em The Heist | perdível; Herold vende |
-| Dying Night | Pistola Power | Wilson, em The Gun | não perdível |
-| Genjiroh | Pistola Smart | Andar 21 em Play It Safe (código 2906) ou Arasaka Estate | não perdível |
-| Archangel | Revólver Power | Presente do Kerry após A Like Supreme | não perdível |
-| Amnesty | Revólver Power | Desafio das garrafas do Cassidy em We Gotta Live Together | só no final da Panam |
-| Ol' Reliable | Revólver Power com mira | Ficar do lado de Bree e matar Dante em Shot by Both Sides | Phantom Liberty; escolha |
-| Comrade's Hammer | Revólver Tech | Projeto de fabricação: Darius Miles, atividade na Hargreaves Street (Arroyo) | não perdível |
-| Mancinella | Revólver Power | Mr. Hands entrega em Run This Town | Phantom Liberty |
-| Fenrir | Submetralhadora Power incendiária | Esconderijo Maelstrom, missão dos monges (Losing My Religion) | não perdível |
-| Prototype: Shingen Mark V | Submetralhadora Smart | Contêiner 667 no Arasaka Industrial Park | não perdível |
-| Yinglong | Submetralhadora Smart com PEM | Projeto de fabricação: Denzel Cryer, atividade em Wellsprings | não perdível |
-| Pizdets | Submetralhadora Smart | Boris Ribakov no trabalho Spy in the Jungle | Phantom Liberty |
-| Chesapeake | Submetralhadora Smart | Suprimentos aéreos de Dogtown a partir do nível 41 | Phantom Liberty |
-| Problem Solver | Submetralhadora Power | Guarda Wraith no portão do acampamento, Riders on the Storm | não perdível |
-| Buzzsaw | Submetralhadora Power | Projeto: atividade atrás da medicânica de Northside | não perdível |
-| Raiju | Submetralhadora Tech | Esconderijo de Ross Ulmer, atividade Kress Street | Phantom Liberty |
-| Hercules 3AX | Fuzil de assalto Smart | Depósito no trabalho Roads to Redemption | Phantom Liberty |
-| Psalm 11:6 | Fuzil de assalto Power | Projeto: Tom Ayer, atividade Just Say No | não perdível |
-| Carmen | Fuzil de assalto Power | Ajudar Paco em Balls to the Wall | Phantom Liberty; escolha |
-| Prejudice | Fuzil de assalto Power | Arsenal do Afterlife em For Whom the Bell Tolls | só no final da Rogue |
-| Ba Xing Chong | Escopeta Smart | Projeto no cofre de Adam Smasher, no Ebunike | pós-jogo |
-| Guts | Escopeta Power | Arbusto no Memorial Park | não perdível |
-| Sovereign | Escopeta Power de cano duplo | Projeto: Shinobu Imai, atividade Modern Labor Market (Japantown) | não perdível |
-| Order | Escopeta Tech de cano duplo | Herold Lowe, no EBM Petrochem Stadium | Phantom Liberty |
-| Bloody Maria | Escopeta Power | Concluir todos os trabalhos de El Capitán | não perdível |
-| Dezerter | Escopeta Power de cano duplo | Poupar Rinder em The Man Who Killed Jason Foreman; garagem 1975 | Phantom Liberty; escolha |
-| The Headsman | Escopeta Power | Projeto: minotauro Militech, atividade em North Oak | não perdível |
+| Sentinela (Overwatch) | Fuzil de alta precisão de potência, silenciado | Presente da Panam após “Colhendo tempestades” | não perdível |
+| Rasetsu | Fuzil de alta precisão tecnológico | “Pense e Dance”, no ninho de atirador do Black Sapphire | Phantom Liberty; não perdível |
+| Descoberta (Breakthrough) | Fuzil de alta precisão tecnológico | Especificação de criação: Olga Longmead, atividade “Novo chefe, novas regras” | não perdível |
+| Zero-Cinco (O'Five) | Fuzil de alta precisão de potência explosivo | Fazer Buck apostá-lo em “Pé na porta, soco na cara” | não perdível |
+| Borzaya | Fuzil de alta precisão de potência incendiário | Carga aérea perto do Brave Atlas, em Dogtown | Phantom Liberty |
+| Faisqueira (Sparky) | Fuzil de alta precisão de potência elétrico | Base Scavenger com nave no telhado, em Terra Cognita | Phantom Liberty |
+| Viuveiro (Widow Maker) | Fuzil de precisão tecnológico | Saquear Nash em “Encruzilhada” | não perdível |
+| Sua Majestade (Her Majesty) | Pistola de potência silenciada | Alex entrega em “Agora só falta você” | Phantom Liberty; durante a missão |
+| Malorian Arms 3516 | Pistola de potência | Tirar de Grayson em “Chippin' In” | não perdível |
+| La Chingona Dorada | Par de pistolas de potência | Ofrenda de Jackie após “Amigo é coisa pra se guardar”; enviar Jackie para casa | depende de escolha; Herold vende |
+| Orgulho (Pride) | Pistola de potência | Final da Rogue, “Batendo na porta do céu” | só em final específico |
+| Kongou | Pistola de potência | Criado-mudo de Yorinobu em “O roubo” | perdível; Herold vende |
+| Noite Macabra (Dying Night) | Pistola de potência | Wilson, em “Tiro ao alvo” | não perdível |
+| Genjiroh | Pistola inteligente | Andar 21 em “Eu quero é botar meu bloco na rua” (código 2906) ou Propriedade Arasaka | não perdível |
+| Arcanjo (Archangel) | Revólver de potência | Presente do Kerry após “A Like Supreme” | não perdível |
+| Anistia (Amnesty) | Revólver de potência | Desafio das garrafas do Cassidy em “Antes da chuva chegar” | só no final da Panam |
+| Fiel (Ol' Reliable) | Revólver de potência com mira | Ficar do lado de Bree e matar Dante em “Erva venenosa” | Phantom Liberty; escolha |
+| Martelo de Camarada (Comrade's Hammer) | Revólver tecnológico | Especificação de criação: Darius Miles, atividade na Hargreaves Street (Arroyo) | não perdível |
+| Mancenilha (Mancinella) | Revólver de potência | Mr. Hands entrega em “O último julgamento” | Phantom Liberty |
+| Fenrir | Submetralhadora de potência incendiária | Esconderijo Maelstrom, missão dos monges (“Sacro profano”) | não perdível |
+| Protótipo: Shingen Mark V (Prototype: Shingen Mark V) | Submetralhadora inteligente | Contêiner 667 no Parque Industrial Arasaka | não perdível |
+| Yinglong | Submetralhadora inteligente com PEM | Especificação de criação: Denzel Cryer, atividade em Wellsprings | não perdível |
+| Pizdets | Submetralhadora inteligente | Boris Ribakov no trabalho O espião e o “jeitinho” | Phantom Liberty |
+| Chesapeake | Submetralhadora inteligente | Cargas aéreas de Dogtown a partir do nível 41 | Phantom Liberty |
+| Resolvedora de Problemas (Problem Solver) | Submetralhadora de potência | Guarda Wraith no portão do acampamento, “Colhendo tempestades” | não perdível |
+| Serra Circular (Buzzsaw) | Submetralhadora de potência | Especificação de criação: atividade atrás da medicânica de Northside | não perdível |
+| Raiju | Submetralhadora tecnológica | Esconderijo de Ross Ulmer, atividade Kress Street | Phantom Liberty |
+| Hércules 3AX (Hercules 3AX) | Fuzil de assalto inteligente | Depósito no trabalho “Jornada da redenção” | Phantom Liberty |
+| Psalm 11:6 | Fuzil de assalto de potência | Especificação de criação: Tom Ayer, atividade “Só dizer não” | não perdível |
+| Carmen | Fuzil de assalto de potência | Ajudar Paco em “Entrei de gaiato no navio” | Phantom Liberty; escolha |
+| Prejudice | Fuzil de assalto de potência | Arsenal do Afterlife em “Bota pra fudê” | só no final da Rogue |
+| Ba Xing Chong | Escopeta inteligente | Especificação de criação no cofre de Adam Smasher, no Ebunike | pós-jogo |
+| Tripa (Guts) | Escopeta de potência | Arbusto no Memorial Park | não perdível |
+| Soberania (Sovereign) | Escopeta de potência de cano duplo | Especificação de criação: Shinobu Imai, atividade “Mercado de trabalho moderno” (Japantown) | não perdível |
+| Ordem (Order) | Escopeta tecnológica de cano duplo | Herold Lowe, no Estádio da EBM Petrochem | Phantom Liberty |
+| Bloody Maria | Escopeta de potência | Concluir todos os trabalhos de El Capitán | não perdível |
+| Dezertora (Dezerter) | Escopeta de potência de cano duplo | Poupar Rinder em “Caubói fora da lei”; garagem 1975 | Phantom Liberty; escolha |
+| O Carrasco (The Headsman) | Escopeta de potência | Especificação de criação: minotauro Militech, atividade em North Oak | não perdível |
 | Byakko | Katana | Concluir todos os trabalhos da Wakako | não perdível |
-| Errata | Katana térmica | Alto-forno em Disasterpiece | não perdível |
-| Satori | Katana | Veículo aéreo de Saburo, telhado do Konpeki, The Heist | perdível; Herold vende |
-| Scalpel | Katana | Recompensa de Big in Japan | não perdível |
-| Nehan | Faca | Corpo de Saburo em The Heist | perdível |
-| Headhunter | Faca de arremesso | Vendedor corpo a corpo de West Wind Estate | não perdível |
-| Blue Fang | Faca de arremesso | Vendedor corpo a corpo de Jackson Plains | não perdível |
-| Sasquatch's Hammer | Martelo | Sasquatch em I Walk the Line | não perdível |
-| Gold-Plated Baseball Bat | Taco | Piscina do Denny em Second Conflict | perdível |
-| Murphy's Law | Contundente de uma mão | Rota da Songbird: Albert Murphy em Firestarter | Phantom Liberty; escolha |
+| Errata | Katana térmica | Alto-forno em “Quem quer criar desordem?” | não perdível |
+| Satori | Katana | Veículo aéreo de Saburo, telhado do Konpeki, “O roubo” | perdível; Herold vende |
+| Bisturi (Scalpel) | Katana | Recompensa de “Vamos virar japonês” | não perdível |
+| Nehan | Faca | Corpo de Saburo em “O roubo” | perdível |
+| Caça-cabeças (Headhunter) | Faca de arremesso | Vendedor corpo a corpo de West Wind Estate | não perdível |
+| Presa-azul (Blue Fang) | Faca de arremesso | Vendedor corpo a corpo de Planícies de Jackson | não perdível |
+| Martelo da Sasquatch (Sasquatch's Hammer) | Martelo | Sasquatch em “Chópis cêntis” | não perdível |
+| Taco de baseball banhado a ouro (Gold-Plated Baseball Bat) | Taco | Piscina do Denny em “Second Conflict” | perdível |
+| Lei de Murphy (Murphy's Law) | Contundente de uma mão | Rota da Songbird: Albert Murphy em “Vai dar merda” | Phantom Liberty; escolha |
 
-Overwatch e Her Majesty já vêm silenciadas: ativam Instinto assassino. Herold Lowe, em Dogtown, vende várias icônicas perdidas (Phantom Liberty).
+Sentinela (Overwatch) e Sua Majestade (Her Majesty) já vêm silenciadas: ativam Instinto assassino. Herold Lowe, em Dogtown, vende várias icônicas perdidas (Phantom Liberty).
 
 ## 10. Veículos
 
@@ -1030,7 +1033,19 @@ Velocidade medida em reta na versão 2.3, sem medir curva. Dirigibilidade é rel
 | Mizutani Shion MZ2 | 175 | direção elogiada por uma fonte; barato | Compra |
 | Quadra Turbo-R V-Tech | 173 | sem relato nas fontes consultadas | Sex on Wheels |
 | Quadra Type-66 640 TS | 158 | sem relato nas fontes consultadas | Compra |
-| Porsche 911 Turbo (930) | 155 | comportamento previsível, final menor | Grátis em Chippin' In |
+| Porsche 911 Turbo (930) | 155 | comportamento previsível, final menor | Grátis em “Chippin' In” |
+
+| Moto | Potência (cv) | Preço | Obtenção |
+|---|---|---|---|
+| Yaiba Kusanagi CT-3X | 183 | 66000 | Autofixer |
+| Yaiba ASM-R250 Muramasa | 187 | 95000 | Compra na loja Nitro (Youth Energy); atualização 2.3 |
+| ARCH Nazaré | 170 | 71000 | Autofixer |
+| ARCH Nazaré "Racer" | 170 | 74000 | Autofixer |
+| ARCH Nazaré "Itsumade" | 170 | grátis | Missão The Highwayman: garagem ao lado da All Foods, em Northside, código 0214 |
+| ARCH do Jackie | 170 | grátis | Mamá Welles entrega a chave em “Amigo é coisa pra se guardar”; já vem no início pela opção Phantom Liberty |
+| Brennan Apollo 650-S | 99 | 36000 | Autofixer |
+| Brennan Apollo | 94 | 30000 | Autofixer; feita para terra |
+| Apollo do Scorpion | 94 | grátis | Presente da Panam ao fim da missão Life During Wartime |
 
 Para quem prioriza controle: teste primeiro Herrera Outlaw, Rayfield Guinevere e Mizutani Shion MZ2.
 
@@ -1041,7 +1056,7 @@ Para quem prioriza controle: teste primeiro Herrera Outlaw, Rayfield Guinevere e
 - Vantagens são redistribuíveis fora de combate; atributos, só uma vez. Teste com vantagens, decida com atributos.
 - Suba as cinco habilidades ao nível 35: são 10 pontos de vantagem.
 - Invada todo ponto de acesso: rende componentes e hacks.
-- Compre Memory Wipe entre os níveis 30 e 39, enquanto os vendedores oferecem o T4.
+- Compre Memória formatada entre os níveis 30 e 39, enquanto os vendedores oferecem o T4.
 
 **Cibernética**
 - Melhore a cada troca de tier (10, 20, 30, 40): a armadura perde efeito com o nível.
@@ -1052,7 +1067,7 @@ Para quem prioriza controle: teste primeiro Herrera Outlaw, Rayfield Guinevere e
 - Mira certeira só vale acima de 85% de vigor: recupere com Morte à distância e Saque rápido, e atire menos vezes.
 - Builds de escopeta funcionam ao contrário: ganham com vigor baixo.
 - Nervos de tungstênio não vale para pistola; Correr e atirar só vale para pistola.
-- Treta em dobro só aceita pistolas e revólveres Power e reduz o dano de cada arma em 37,5%.
+- Treta em dobro só aceita pistolas e revólveres de potência e reduz o dano de cada arma em 37,5%.
 
 ## 12. Divergências e lacunas
 
@@ -1064,6 +1079,20 @@ Para quem prioriza controle: teste primeiro Herrera Outlaw, Rayfield Guinevere e
 | Teto da armadura | 50% ou 59% | 59%, com ressalva |
 | Escopeta, precisão e Tech | só 2 fontes completas cada | confiança baixa; buscar mais fontes primeiro |
 
-Não confirmados: nomes em pt-BR de armas, cibernéticas e hacks; custo por tier de melhorias; dirigibilidade medida; conteúdo falado dos vídeos; Reddit (bloqueado para leitura automática); Instagram e TikTok (não pesquisados).
+Não confirmados: nomes em pt-BR das 18 cibernéticas e do hack com †; custo por tier de melhorias; dirigibilidade medida; conteúdo falado dos vídeos; Reddit (bloqueado para leitura automática); Instagram e TikTok (não pesquisados).
 
 **Correções sobre o DRAFT.md:** Raio (Bolt) tem 3 ranks e só depois abre Em carga, Relógio interno, Estado de choque e Tempestade de raios; a sequência antiga comprava 1. Especulação, anti-CAI e Sobrecarga de sistema exigem Exploração integrada 2/2, como o jogador observou. Contra-hack, Reciclagem de dados e Ciclo de resposta exigem Hack sequencial 2/2.
+
+## 13. Glossário oficial inglês → pt-BR
+
+Extraído dos textos do planejador oficial nas duas línguas. As 193 vantagens estão na seção 6. O jogo usa **abate** para Takedown (corpo a corpo furtivo) e **neutralizar** para qualquer eliminação.
+
+- **Interface:** Build planner = Planejador de build; attribute points = pontos de atributo; perk points = pontos de vantagem; relic points = pontos do Relic; Level = Nível; Requires = Requer; Buy = Comprar; Refund = Reembolsar; Reset = Redefinir; Share build = Compartilhar build.
+- **Atributos:** Body = Corpo; Reflexes = Reflexos; Intelligence = Inteligência; Technical Ability = Habilidade técnica; Cool = Moral; Relic = Relic.
+- **Armas:** Pistols, Handguns = pistolas; Precision Rifles = fuzis de precisão; Sniper Rifles = fuzis de alta precisão; Assault Rifles = fuzis de assalto; Submachine Guns = submetralhadoras; Shotguns = escopetas; Light Machine Guns = metralhadoras leves; Heavy Machine Guns = metralhadoras pesadas; Blunt Weapons = armas contundentes; Blades = lâminas; Throwable Weapons = armas de arremesso; Tech weapons = armas tecnológicas; Smart weapons = armas inteligentes; Dual wield = empunhadura dupla; Power weapons = armas de potência; Iconic weapon = arma icônica.
+- **Cibernética:** Cyberware = cibernética; Cyberware Capacity = capacidade de cibernética; stat modifier = modificador de atributo; Ripperdoc = medicânico; Operating System = sistema operacional; Skeleton = esqueleto; Integumentary System = pele; Hands = mãos; Arm cyberware = cibernéticas de braços; Combat Gadget = acessório de combate; Cyberdeck = ciberdeque; Berserk = Frenesi; Sandevistan = Sandevistan; Kerenzikov = Kerenzikov; Blood Pump = Bomba de sangue; Optical Camo = Camuflagem óptica; Cellular Adapter = adaptador celular; Mantis Blades = lâminas louva-a-deus; Gorilla Arms = braços de gorila; Projectile Launch System = sistema lança-projéteis; Monowire = monofio; Frontal Cortex = córtex frontal; Face = rosto; Nervous System = sistema nervoso; Circulatory System = sistema circulatório; Legs = pernas.
+- **Hacks:** Netrunner = trilha-rede; Quickhack = hack rápido; Combat quickhack = hack rápido de combate; Control quickhack = hack rápido de controle; Covert quickhack = hack rápido discreto; Distract Enemies = Distrair inimigos; Vehicle quickhack = hack rápido de veículo; quickhack queue = hacks rápidos sequenciais; Access Point = ponto de acesso; Max RAM = máximo de RAM; RAM recovery rate = taxa de recuperação de RAM; traceability = rastreabilidade; trace progress = progresso de rastreamento; target lock = travamento no alvo; Overclock = Turbinagem.
+- **Combate:** Stamina = vigor; Health Item = ampliador de vida; Health Regen = regeneração de vida; Mitigation Chance = chance de mitigação; Mitigation Strength = força de mitigação; Armor penetration = penetração de armadura; Crit Chance = chance de crítico; Crit Damage = dano de acerto crítico; Headshot = tiro na cabeça; Weak spot = ponto fraco; Vulnerability = vulnerabilidade; Takedown = abate; Neutralize = neutralizar; Finisher = finalizador; Quick Melee Attack = ataque corpo a corpo rápido; Strong Attack = ataque forte; Leap Attack = ataque de salto; Counterattack = contra-ataque; Defensive Attack = ataque defensivo; Hip-fire = atirar sem mirar; Reload speed = velocidade de recarga; Fire rate = cadência de tiro; Recoil = recuo; Bullet spread = dispersão de balas; Effective range = alcance efetivo; Heywood Hurricane = Furacão Heywood; Bolt shot = disparo de Raio; Fury = Fúria; Obliterate = Obliteração; Grenades (Flash, Smoke, Recon) = granadas (luz, fumaça, reconhecimento); Crafting components = componentes de criação.
+- **Estados e movimento:** Bleeding = sangramento; Poison = veneno; Stun = atordoamento; Blinding = ofuscamento; Knockdown = derrubada; Stagger = desnorteio; Dismemberment = desmembramento; EMP = PEM; Damage over time = dano contínuo; Electrical damage = dano elétrico; Dash = Avanço; Dodge = esquiva; Slide = deslizada; Vault = salto; Crouch-sprint = correr agachado; Midair = no ar; Cooldown = recarga; Duration = duração.
+- **Hacks rápidos:** Overheat = Superaquecer; Short Circuit = Curto-circuito; Contagion = Contágio; Synapse Burnout = Esgotamento de sinapse; Reboot Optics = Reiniciar ópticas; Cyberware Malfunction = Erro de cibernética; Cripple Movement = Prejudicar movimento; Weapon Glitch = Travar arma; Ping = Ping; Bait = Isca; Request Backup = Pedir reforços (tradução livre); Memory Wipe = Memória formatada; Sonic Shock = Choque sônico; Cyberpsychosis = Ciberpsicose; Suicide = Suicida; System Collapse = Colapso de sistema; Detonate Grenade = Detonar granada; Blackwall Gateway = Portal da barreira negra; Blackwall = barreira negra.
+- **Missões citadas nas rotas:** Riders on the Storm = Colhendo tempestades; You Know My Name = Pense e Dance; New Boss, New Rules = Novo chefe, novas regras; Beat on the Brat: Arroyo = Pé na porta, soco na cara; Get It Together = Agora só falta você; Heroes = Amigo é coisa pra se guardar; Knockin' on Heaven's Door = Batendo na porta do céu; The Heist = O roubo; The Gun = Tiro ao alvo; Play It Safe = Eu quero é botar meu bloco na rua; We Gotta Live Together = Antes da chuva chegar; Shot by Both Sides = Erva venenosa; Run This Town = O último julgamento; Losing My Religion = Sacro profano; Spy in the Jungle = O espião e o “jeitinho”; Roads to Redemption = Jornada da redenção; Just Say No = Só dizer não; Balls to the Wall = Entrei de gaiato no navio; For Whom the Bell Tolls = Bota pra fudê; Modern Labor Market = Mercado de trabalho moderno; The Man Who Killed Jason Foreman = Caubói fora da lei; Disasterpiece = Quem quer criar desordem?; Big in Japan = Vamos virar japonês; I Walk the Line = Chópis cêntis; Firestarter = Vai dar merda; Chippin' In = Chippin' In; A Like Supreme = A Like Supreme; Second Conflict = Second Conflict.

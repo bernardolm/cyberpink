@@ -10,9 +10,11 @@ Este processo mantém a base no mesmo padrão a cada atualização. Vale para pe
 | `fontes/builds.json` | uma entrada por build encontrada | sim |
 | `fontes/estilos.json` | marcos, cibernética, armas, hacks e textos por estilo | sim |
 | `fontes/equipamento.json` | armas, custos de cibernética, carros | sim |
+| `fontes/glossario.json` | termos inglês → pt-BR do planejador oficial | sim |
+| `fontes/imagens.json` | arquivo da Cyberpunk Wiki que ilustra cada item; o gerador exige um para todos | sim |
 | `fontes/bibliografia.json` | toda URL consultada | sim |
 | `fontes/base.modelo.md` | texto fixo da base | sim |
-| `base.md`, `bibliografia.md`, `web/data/conhecimento.json` | gerados | não |
+| `base.md`, `bibliografia.md`, `cyberpink/dados/catalogo.json` | gerados | não |
 
 A ordem das linhas em `vantagens.txt` é a ordem do link do planejador oficial. Não reordene; novos nós entram na posição em que o planejador os coloca.
 
@@ -76,8 +78,17 @@ A validação para se houver: pré-requisito inexistente, build que viola a árv
 - Popularidade orienta a busca, não a nota.
 - Os pesos da fórmula ficam no topo de `gerar.py`. Mudou peso, registre o motivo no commit.
 - Builds de versões antigas ficam enquanto passarem na validação e não contrariarem mudança registrada no passo 1. Se contrariarem, remova de `builds.json` e mantenha a URL na bibliografia.
-- Nome em pt-BR só entra com fonte oficial ou captura do jogo.
+- Nome em pt-BR só entra com fonte oficial ou captura do jogo. Cibernética sem fonte recebe tradução livre com `"livre": true` em `equipamento.json`; troque quando achar o nome do jogo. Listas de tradução automática não valem. A cada versão, compare os textos do planejador oficial em `/en/` e `/pt-br/` e atualize `glossario.json` e `vantagens.txt`.
 
 ## Prompt para um agente executar a atualização
 
 > Atualize a base em `conhecimento/` seguindo `conhecimento/metodo.md` do passo 1 ao 8. Priorize os estilos com confiança baixa. Não edite arquivos gerados. Ao final, liste versão do jogo, fontes novas, fontes rejeitadas e o que mudou no núcleo de cada estilo.
+
+## Planejador oficial: formato do link
+
+`https://www.cyberpunk.net/pt-br/build-planner?a=&b=&r=&i=&t=&c=&e=` abre já preenchido. Testado em 2026-12-25.
+
+- `a`: Corpo, Reflexos, Inteligência, Habilidade Técnica e Moral, um caractere cada, de `3` a `k` (10 = `a`, 15 = `f`, 20 = `k`).
+- `b`, `r`, `i`, `t`, `c`, `e`: pontos gastos por vantagem em Corpo, Reflexos, Inteligência, Habilidade Técnica, Moral e Relic, na ordem de `fontes/vantagens.txt`. Zeros finais são removidos.
+- Limites: assume nível 60, 66 pontos de atributo, 80 de vantagem e 15 de Relic. Link inválido é zerado sem mensagem; 81 pontos já é inválido. Ninjutsu exige Perícia felina, o que o jogo 2.5 dispensa.
+- Não pode ser embutido em outra página (`X-Frame-Options: SAMEORIGIN`).

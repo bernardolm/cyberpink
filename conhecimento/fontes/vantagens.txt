@@ -3,7 +3,7 @@
 4|1|Speed Junkie|Vício em velocidade|Painkiller||+60% regeneração correndo
 4|1|Comeback Kid|Duro na queda|Painkiller||+1% regeneração por 1% de vida faltante
 4|1|Army of One|Exército de uma pessoa só|Painkiller||+10% regeneração por inimigo próximo
-4|1|Dorph-head|Vício em endorfina|Painkiller||item de vida ou Bomba de sangue dá +100% chance de mitigação por 2 s
+4|1|Dorph-head|Vício em endorfina|Painkiller||ampliador de vida ou Bomba de sangue dá +100% chance de mitigação por 2 s
 4|1|Fury Road|Estrada da fúria|||colisão: +50% dano ao alvo, -50% ao seu carro
 9|2|Die! Die! Die!|Morre! Morre! Morre!||ESC|N1 +12,5% crítico com vigor baixo; N2 cadência e manejo melhoram sem vigor
 9|1|Bullet Ballet|Balé de balas|Die! Die! Die!|ESC|-25% dispersão em movimento
@@ -20,7 +20,7 @@
 15|1|Dread|Sinistro|Spontaneous Obliteration|ESC|-15% armadura inimiga; desmembrar espalha
 15|1|Close-quarters Carnage|Carnificina cara a cara|Spontaneous Obliteration|ESC|+chance de obliterar de perto (máx. 10%)
 15|1|Bloodlust|Sede de sangue|Rush of Blood;Juggernaut|ESC|+50 adrenalina ao desmembrar
-15|3|Adrenaline Rush|Descarga de adrenalina|Painkiller||N1 +35 vida; N2 +20% regeneração; N3 itens de vida e Bomba de sangue dão adrenalina de 30% da vida (teto 50%)
+15|3|Adrenaline Rush|Descarga de adrenalina|Painkiller||N1 +35 vida; N2 +20% regeneração; N3 ampliadores de vida e Bomba de sangue dão adrenalina de 30% da vida (teto 50%)
 15|1|Calm Mind|Mente calma|Adrenaline Rush||adrenalina demora +3 s para cair
 15|1|Juggernaut|Jamanta|Adrenaline Rush||com adrenalina: +20% velocidade e +10% dano
 15|1|Unstoppable Force|Força irrefreável|Adrenaline Rush||com adrenalina: imune a derrubada, cegueira e lentidão
@@ -30,7 +30,7 @@
 15|1|Aftershock|Pós-choque|Quake|CONT|+30 vigor por inimigo atingido
 20|1|Rip and Tear|Lacerar e rasgar|Spontaneous Obliteration|ESC|alternar escopeta e coronhada: +100% dano no próximo golpe
 20|1|Onslaught|Massacre|Spontaneous Obliteration|ESC|+20% munição por abate com metralhadora leve
-20|1|Pain to Gain|Sacrifício e ganho|Adrenaline Rush||com adrenalina: +20% recarga do item de vida por abate
+20|1|Pain to Gain|Sacrifício e ganho|Adrenaline Rush||com adrenalina: +20% recarga do ampliador de vida por abate
 20|1|Finisher: Savage Sling|Finalizador: arremesso brutal|Quake|CONT|finalizador; cura 20%
 #Reflexos
 4|1|Stuntjock|Deltajock|||saltar do veículo atirando; -50% dispersão dirigindo
@@ -71,20 +71,20 @@
 20|1|Tailwind|Vento a favor|Air Dash||+25 vigor por avanço aéreo ou pulo duplo
 20|1|Slaughterhouse|Sanguinário|Finisher: Bladerunner|LAM|todo golpe aplica sangramento; +25 vigor ao desmembrar
 #Habilidade Técnica
-4|1|Glutton for War|Sede de guerra|||+5% recarga de itens de vida e granadas por abate
+4|1|Glutton for War|Sede de guerra|||+5% recarga de ampliadores de vida e granadas por abate
 4|1|Transfusion|Transfusão|Glutton for War||+30% cura na última carga
 4|1|First Aid|Primeiros socorros|Glutton for War||+15% recarga com 1 carga gasta
 4|1|Gearhead|Automaníaco|||+33% vida do veículo; armas do veículo +25%
-9|2|Health Freak|Aberração da vida|Glutton for War||N1 +8% recarga; N2 +1 carga de item de vida
+9|2|Health Freak|Aberração da vida|Glutton for War||N1 +8% recarga; N2 +1 carga de ampliador de vida
 9|1|Demolitions Surplus|Sobras de demolição|Health Freak||+1 carga de granada
 9|1|Borrowed Time|Tempo emprestado|Health Freak||abate com menos de 25% de vida e sem cargas devolve 1 item
 9|1|Field Medic|Médico de campo|Health Freak||cura 15% mais rápida
 9|1|Coming in Hot|Vai com tudo|Health Freak||+50% recarga de granada sem cargas
-9|2|All Things Cyber|Tudo cibernético|||N1 +10% modificadores; N2 -20% custo em Esqueleto e Tegumentar
+9|2|All Things Cyber|Tudo cibernético|||N1 +10% modificadores; N2 -20% custo em Esqueleto e Pele
 9|1|Driver Update|Atualização de driver|All Things Cyber||cada cibernética ganha 1 modificador
 9|1|Renaissance Punk|Punk revitalizado|All Things Cyber||+4 de capacidade por atributo em 9 ou mais
 9|1|Lucky Day|Dia de sorte|All Things Cyber||+25% componentes ao saquear
-9|1|Chrome Constitution|Constituição do cromo|All Things Cyber||-5% dano recebido com Esqueleto e Tegumentar completos
+9|1|Chrome Constitution|Constituição do cromo|All Things Cyber||-5% dano recebido com Esqueleto e Pele completos
 9|1|Chipware Connoisseur|Perícia em chips|Driver Update||escolhe o modificador ao melhorar cibernética
 15|3|Pyromania|Piromania|Health Freak||N3 explosões acumulam até 5 cargas de velocidade e dano
 15|1|Friendlier Fire|Fogo ainda mais amigo|Pyromania||+50% resistência às próprias explosões
@@ -124,7 +124,7 @@
 9|1|Speculation|Especulação|Embedded Exploit||abate por hack de Combate devolve 25% da RAM
 9|1|ICEpick|anti-CAI|Embedded Exploit||-1 RAM em Combate contra alvo já hackeado
 9|1|System Overwhelm|Sobrecarga de sistema|Embedded Exploit||+7% dano de hack por efeito único no alvo
-9|1|Shadowrunner|Trilha-oculto|Embedded Exploit||neutralização corpo a corpo zera o rastreio
+9|1|Shadowrunner|Trilha-oculto|Embedded Exploit||abate corpo a corpo zera o rastreio
 9|1|Recirculation|Recirculação|Speculation;Precision Subroutines|SMART|abate com arma inteligente: +2 RAM e 50% da RAM no alvo
 9|2|Acquisition Specialist|Especialista em aquisição||SMART|N1 +10% mira; N2 trava mais rápida e recarga não perde a trava
 9|1|No Escape|Sem escapatória|Acquisition Specialist|SMART|acertar renova a trava
@@ -159,7 +159,7 @@
 9|1|Pull!|Rojão!|Focus|PREC|acertar granadas no ar
 9|1|No Sweat|Molezinha|Focus|PREC|-50% do custo final do Foco por abate
 9|1|Deep Breath|Respiração profunda|Head to Head|PREC|tempo 25% mais lento em Foco
-9|2|Double Trouble|Treta em dobro||PIST|N1 duas pistolas ou revólveres Power, -37,5% dano cada; N2 rajada dupla
+9|2|Double Trouble|Treta em dobro||PIST|N1 duas pistolas ou revólveres de potência, -37,5% dano cada; N2 Furacão Heywood
 9|1|Two Right Hands|Duas mãos direitas|Double Trouble|PIST|menos recuo, dispersão e vigor com duas armas
 9|1|Triple Tequila|Tequila tripla|Double Trouble|PIST|+10% chance de mitigação por abate, até 3 vezes
 9|1|Splash of Love|Pitada de amor|Double Trouble|PIST|rajada dupla +50% cadência

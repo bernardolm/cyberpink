@@ -36,6 +36,34 @@
 			"uso": "citada pelo repositório acima; não aberta diretamente"
 		},
 		{
+			"tipo": "Oficial",
+			"titulo": "CD PROJEKT RED — Diretrizes de conteúdo de fãs",
+			"url": "https://cdprojektred.com/fan-content/",
+			"situacao": "lida",
+			"uso": "uso não comercial das imagens; aviso no rodapé do app"
+		},
+		{
+			"tipo": "Dados",
+			"titulo": "Cyberpunk Wiki — Cibernética",
+			"url": "https://cyberpunk.fandom.com/wiki/Cyberpunk_2077_Cyberware",
+			"situacao": "lida",
+			"uso": "imagens das cibernéticas"
+		},
+		{
+			"tipo": "Dados",
+			"titulo": "Cyberpunk Wiki — Hacks rápidos",
+			"url": "https://cyberpunk.fandom.com/wiki/Cyberpunk_2077_Quickhacks",
+			"situacao": "lida",
+			"uso": "imagens dos hacks"
+		},
+		{
+			"tipo": "Dados",
+			"titulo": "Cyberpunk Wiki — API de páginas",
+			"url": "https://cyberpunk.fandom.com/api.php",
+			"situacao": "lida",
+			"uso": "imagens de armas, vantagens, atributos, carros e motos; potência, preço e rota das motos"
+		},
+		{
 			"tipo": "Dados",
 			"titulo": "REDmodding — Weapon BaseStats",
 			"url": "https://wiki.redmodding.org/cyberpunk-2077-modding/for-mod-creators-theory/references-lists-and-overviews/cheat-sheet-tweak-ids/weapons/cheat-sheet-weapon-basestats",
@@ -650,6 +678,160 @@
 			"url": "https://alcasthq.com/cp2077-david-martinez-build/",
 			"situacao": "lida",
 			"uso": "atributos, vantagens, cibernéticas"
+		},
+		{
+			"tipo": "Oficial",
+			"titulo": "CD PROJEKT RED — Notas da Atualização 2.1 (pt-BR)",
+			"url": "https://www.cyberpunk.net/pt-br/news/49654/notas-da-atualizacao-2-1",
+			"situacao": "lida",
+			"uso": "nomes oficiais de cibernéticas em pt-BR"
+		},
+		{
+			"tipo": "Guia",
+			"titulo": "SoloJugadores — Capacidade de cibernética",
+			"url": "https://www.solojugadores.com/pt/cyberpunk-2077-capacidade-de-cibernetica/",
+			"situacao": "lida",
+			"uso": "nomes do jogo em pt-BR"
+		},
+		{
+			"tipo": "Guia",
+			"titulo": "SoloJugadores — Cibernética e implantes",
+			"url": "https://www.solojugadores.com/pt/cyberpunk-2077-ciberneticas-e-implantes/",
+			"situacao": "lida",
+			"uso": "nomes do jogo em pt-BR"
+		},
+		{
+			"tipo": "Guia",
+			"titulo": "SoloJugadores — Cibernética icônica",
+			"url": "https://www.solojugadores.com/pt/cyberpunk-2077-cibernetica-iconica-gratis/",
+			"situacao": "lida",
+			"uso": "nomes do jogo em pt-BR"
+		},
+		{
+			"tipo": "Guia",
+			"titulo": "SoloJugadores — Pernas",
+			"url": "https://www.solojugadores.com/pt/cyberpunk-2077-cibernetica-de-pernas/",
+			"situacao": "lida",
+			"uso": "nomes do jogo em pt-BR"
+		},
+		{
+			"tipo": "Guia",
+			"titulo": "SoloJugadores — Corpo e Kerenzikov",
+			"url": "https://www.solojugadores.com/pt/cyberpunk-2077-cibernetica-de-corpo-kerenzikov/",
+			"situacao": "lida",
+			"uso": "nomes do jogo em pt-BR"
+		},
+		{
+			"tipo": "Guia",
+			"titulo": "SoloJugadores — Olhos e lobo frontal",
+			"url": "https://www.solojugadores.com/pt/cyberpunk-2077-cibernetica-de-olhos/",
+			"situacao": "lida",
+			"uso": "nomes do jogo em pt-BR"
+		},
+		{
+			"tipo": "Guia",
+			"titulo": "SoloJugadores — Build brawler",
+			"url": "https://www.solojugadores.com/pt/cyberpunk-2077-build-brawler-corpo-frenesi/",
+			"situacao": "lida",
+			"uso": "nomes do jogo em pt-BR"
+		},
+		{
+			"tipo": "Guia",
+			"titulo": "SoloJugadores — Build de Trilha-rede",
+			"url": "https://www.solojugadores.com/pt/cyberpunk-2077-build-trilha-rede/",
+			"situacao": "lida",
+			"uso": "nomes do jogo em pt-BR"
+		},
+		{
+			"tipo": "Wiki",
+			"titulo": "Cyberpunk Wiki pt-BR — Armas",
+			"url": "https://cyberpunk.fandom.com/pt-br/wiki/Armas_em_Cyberpunk_2077",
+			"situacao": "trecho",
+			"uso": "nome do Coprocessador balístico"
+		},
+		{
+			"tipo": "Guia",
+			"titulo": "PSX Brasil — notas da 2.1",
+			"url": "https://psxbrasil.com.br/veja-os-patch-notes-da-atualizacao-2-1-de-cyberpunk-2077/",
+			"situacao": "lida",
+			"uso": "conferência dos nomes oficiais"
+		},
+		{
+			"tipo": "Rejeitada",
+			"titulo": "Scribd — Cyberware e Habilidades",
+			"url": "https://pt.scribd.com/document/961152767/cyberpunk-2077",
+			"situacao": "rejeitada",
+			"uso": "descartada: tradução automática"
+		},
+		{
+			"tipo": "Guia",
+			"titulo": "keymap.io — planejador 2.0+",
+			"url": "https://keymap.io/games/cyberpunk-2077/",
+			"situacao": "trecho",
+			"uso": "81 pontos de atributo no nível 60; sem fragmentos de atributo"
+		},
+		{
+			"tipo": "Guia",
+			"titulo": "SoloJugadores — Melhores hacks rápidos",
+			"url": "https://www.solojugadores.com/pt/cyberpunk-2077-melhores-hacks-rapidos/",
+			"situacao": "lida",
+			"uso": "nomes do jogo em pt-BR"
+		},
+		{
+			"tipo": "Guia",
+			"titulo": "SoloJugadores — Todas as armas icônicas",
+			"url": "https://www.solojugadores.com/pt/cyberpunk-2077-todas-as-armas-iconicas/",
+			"situacao": "lida",
+			"uso": "nomes do jogo em pt-BR"
+		},
+		{
+			"tipo": "Guia",
+			"titulo": "SoloJugadores — Armas icônicas de Phantom Liberty",
+			"url": "https://www.solojugadores.com/pt/phantom-liberty-armas-iconicas-como-conseguir/",
+			"situacao": "lida",
+			"uso": "nomes do jogo em pt-BR"
+		},
+		{
+			"tipo": "Guia",
+			"titulo": "SoloJugadores — Pistolas e revólveres",
+			"url": "https://www.solojugadores.com/pt/cyberpunk-2077-melhores-pistolas-e-revolveres/",
+			"situacao": "lida",
+			"uso": "nomes do jogo em pt-BR"
+		},
+		{
+			"tipo": "Guia",
+			"titulo": "SoloJugadores — Fuzis de assalto e submetralhadoras",
+			"url": "https://www.solojugadores.com/pt/cyberpunk-2077-fuzis-de-assalto/",
+			"situacao": "lida",
+			"uso": "nomes do jogo em pt-BR"
+		},
+		{
+			"tipo": "Guia",
+			"titulo": "SoloJugadores — Fuzis de precisão",
+			"url": "https://www.solojugadores.com/pt/cyberpunk-2077-fuzis-de-precisao/",
+			"situacao": "lida",
+			"uso": "nomes do jogo em pt-BR"
+		},
+		{
+			"tipo": "Guia",
+			"titulo": "SoloJugadores — Escopetas e metralhadoras",
+			"url": "https://www.solojugadores.com/pt/cyberpunk-2077-escopetas-metralhadoras/",
+			"situacao": "lida",
+			"uso": "nomes do jogo em pt-BR"
+		},
+		{
+			"tipo": "Guia",
+			"titulo": "SoloJugadores — Lâminas e arremesso",
+			"url": "https://www.solojugadores.com/pt/cyberpunk-2077-laminas-armas-de-arremesso/",
+			"situacao": "lida",
+			"uso": "nomes do jogo em pt-BR"
+		},
+		{
+			"tipo": "Guia",
+			"titulo": "SoloJugadores — Katanas",
+			"url": "https://www.solojugadores.com/pt/cyberpunk-2077-katanas-guia/",
+			"situacao": "lida",
+			"uso": "nomes do jogo em pt-BR"
 		}
 	],
 	"videos": [

@@ -10,6 +10,8 @@ Situação: **lida** = página aberta e dados extraídos; **trecho** = só o tre
 |---|---|---|
 | [CD PROJEKT RED — Planejador de build (pt-BR)](https://www.cyberpunk.net/pt-br/build-planner) | lida | nomes oficiais em pt-BR, textos e ordem das vantagens |
 | [CD PROJEKT RED — Hack-&-Slash Netrunner](https://www.cyberpunk.net/en/news/50026/hack-slash-netrunner-build-breakdown/) | lida | build, ordem de vantagens, combos |
+| [CD PROJEKT RED — Diretrizes de conteúdo de fãs](https://cdprojektred.com/fan-content/) | lida | uso não comercial das imagens; aviso no rodapé do app |
+| [CD PROJEKT RED — Notas da Atualização 2.1 (pt-BR)](https://www.cyberpunk.net/pt-br/news/49654/notas-da-atualizacao-2-1) | lida | nomes oficiais de cibernéticas em pt-BR |
 
 ## Dados
 
@@ -18,6 +20,9 @@ Situação: **lida** = página aberta e dados extraídos; **trecho** = só o tre
 | [cyberpunk2077-build-planner (MIT), dados na 2.51](https://github.com/nyiriattila88/cyberpunk2077-build-planner) | lida | árvore, ranks, pré-requisitos, custos de cibernética, hacks, orçamentos |
 | [cp77planner (MIT)](https://github.com/viv4-web/cp77planner) | lida | só dados de exemplo; não usado |
 | [Cyberpunk Wiki (Fandom)](https://cyberpunk.fandom.com/wiki/Cyberpunk_2077_Stats) | indireta | citada pelo repositório acima; não aberta diretamente |
+| [Cyberpunk Wiki — Cibernética](https://cyberpunk.fandom.com/wiki/Cyberpunk_2077_Cyberware) | lida | imagens das cibernéticas |
+| [Cyberpunk Wiki — Hacks rápidos](https://cyberpunk.fandom.com/wiki/Cyberpunk_2077_Quickhacks) | lida | imagens dos hacks |
+| [Cyberpunk Wiki — API de páginas](https://cyberpunk.fandom.com/api.php) | lida | imagens de armas, vantagens, atributos, carros e motos; potência, preço e rota das motos |
 | [REDmodding — Weapon BaseStats](https://wiki.redmodding.org/cyberpunk-2077-modding/for-mod-creators-theory/references-lists-and-overviews/cheat-sheet-tweak-ids/weapons/cheat-sheet-weapon-basestats) | trecho | multiplicador de cabeça e penetração |
 
 ## Mecânica
@@ -65,6 +70,25 @@ Situação: **lida** = página aberta e dados extraídos; **trecho** = só o tre
 | [Dexerto — Builds 2.1](https://dexerto.com/cyberpunk-2077/best-cyberpunk-2077-builds-for-2-0-update-2305263) | trecho | panorama |
 | [GINX — Katana / Sandevistan](https://www.ginx.tv/en/katana-build) | trecho | panorama |
 | [Critical Hits (pt-BR) — Melhores builds](https://criticalhits.com.br/dicas/cyberpunk-2077-melhores-builds/) | trecho | panorama em português |
+| [SoloJugadores — Capacidade de cibernética](https://www.solojugadores.com/pt/cyberpunk-2077-capacidade-de-cibernetica/) | lida | nomes do jogo em pt-BR |
+| [SoloJugadores — Cibernética e implantes](https://www.solojugadores.com/pt/cyberpunk-2077-ciberneticas-e-implantes/) | lida | nomes do jogo em pt-BR |
+| [SoloJugadores — Cibernética icônica](https://www.solojugadores.com/pt/cyberpunk-2077-cibernetica-iconica-gratis/) | lida | nomes do jogo em pt-BR |
+| [SoloJugadores — Pernas](https://www.solojugadores.com/pt/cyberpunk-2077-cibernetica-de-pernas/) | lida | nomes do jogo em pt-BR |
+| [SoloJugadores — Corpo e Kerenzikov](https://www.solojugadores.com/pt/cyberpunk-2077-cibernetica-de-corpo-kerenzikov/) | lida | nomes do jogo em pt-BR |
+| [SoloJugadores — Olhos e lobo frontal](https://www.solojugadores.com/pt/cyberpunk-2077-cibernetica-de-olhos/) | lida | nomes do jogo em pt-BR |
+| [SoloJugadores — Build brawler](https://www.solojugadores.com/pt/cyberpunk-2077-build-brawler-corpo-frenesi/) | lida | nomes do jogo em pt-BR |
+| [SoloJugadores — Build de Trilha-rede](https://www.solojugadores.com/pt/cyberpunk-2077-build-trilha-rede/) | lida | nomes do jogo em pt-BR |
+| [PSX Brasil — notas da 2.1](https://psxbrasil.com.br/veja-os-patch-notes-da-atualizacao-2-1-de-cyberpunk-2077/) | lida | conferência dos nomes oficiais |
+| [keymap.io — planejador 2.0+](https://keymap.io/games/cyberpunk-2077/) | trecho | 81 pontos de atributo no nível 60; sem fragmentos de atributo |
+| [SoloJugadores — Melhores hacks rápidos](https://www.solojugadores.com/pt/cyberpunk-2077-melhores-hacks-rapidos/) | lida | nomes do jogo em pt-BR |
+| [SoloJugadores — Todas as armas icônicas](https://www.solojugadores.com/pt/cyberpunk-2077-todas-as-armas-iconicas/) | lida | nomes do jogo em pt-BR |
+| [SoloJugadores — Armas icônicas de Phantom Liberty](https://www.solojugadores.com/pt/phantom-liberty-armas-iconicas-como-conseguir/) | lida | nomes do jogo em pt-BR |
+| [SoloJugadores — Pistolas e revólveres](https://www.solojugadores.com/pt/cyberpunk-2077-melhores-pistolas-e-revolveres/) | lida | nomes do jogo em pt-BR |
+| [SoloJugadores — Fuzis de assalto e submetralhadoras](https://www.solojugadores.com/pt/cyberpunk-2077-fuzis-de-assalto/) | lida | nomes do jogo em pt-BR |
+| [SoloJugadores — Fuzis de precisão](https://www.solojugadores.com/pt/cyberpunk-2077-fuzis-de-precisao/) | lida | nomes do jogo em pt-BR |
+| [SoloJugadores — Escopetas e metralhadoras](https://www.solojugadores.com/pt/cyberpunk-2077-escopetas-metralhadoras/) | lida | nomes do jogo em pt-BR |
+| [SoloJugadores — Lâminas e arremesso](https://www.solojugadores.com/pt/cyberpunk-2077-laminas-armas-de-arremesso/) | lida | nomes do jogo em pt-BR |
+| [SoloJugadores — Katanas](https://www.solojugadores.com/pt/cyberpunk-2077-katanas-guia/) | lida | nomes do jogo em pt-BR |
 
 ## Comunidade
 
@@ -114,6 +138,7 @@ Situação: **lida** = página aberta e dados extraídos; **trecho** = só o tre
 | [PlayNews (pt-BR) — 5 melhores builds](https://www.playnews.gg/pt-br/guias/cyberpunk-2077-os-5-melhores-builds-de-v-em-2026) | rejeitada | atributos e vantagens com nomes que não existem no jogo em pt-BR |
 | [Página hospedada em umd.edu — carros](https://s3.it-eng-sandbox2.aws.umd.edu/cyberpunk-2077-fastest-cars) | rejeitada | lista carros que não existem no jogo |
 | [Critical Hits — builds do início (2020)](https://criticalhits.com.br/games/cyberpunk-2077-melhores-builds-e-vantagens-para-o-inicio-do-jogo/) | rejeitada | anterior à 2.0; árvore antiga |
+| [Scribd — Cyberware e Habilidades](https://pt.scribd.com/document/961152767/cyberpunk-2077) | rejeitada | descartada: tradução automática |
 
 ## Build
 
@@ -146,6 +171,12 @@ Situação: **lida** = página aberta e dados extraídos; **trecho** = só o tre
 | [AlcastHQ — Terminator (2.51)](https://alcasthq.com/cp2077-terminator-build/) | lida | atributos, vantagens, cibernéticas |
 | [AlcastHQ — Adam Smasher (2.51)](https://alcasthq.com/cp2077-adam-smasher-build/) | lida | atributos, vantagens, cibernéticas |
 | [AlcastHQ — David Martinez (2.51)](https://alcasthq.com/cp2077-david-martinez-build/) | lida | atributos, vantagens, cibernéticas |
+
+## Wiki
+
+| Fonte | Situação | Uso |
+|---|---|---|
+| [Cyberpunk Wiki pt-BR — Armas](https://cyberpunk.fandom.com/pt-br/wiki/Armas_em_Cyberpunk_2077) | trecho | nome do Coprocessador balístico |
 
 ## Vídeos (YouTube)
 

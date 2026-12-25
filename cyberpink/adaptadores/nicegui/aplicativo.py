@@ -52,10 +52,10 @@ class Aplicativo:
         ui.page("/", title="Cyberpink")(self._inicial)
         ui.page("/personagem/{id}")(self._personagem)
 
-    def servir(self, porta: int, abrir_navegador: bool = True) -> None:
-        # Só esta máquina acessa, e só pelo endereço local.
+    def servir(self, host: str, porta: int) -> None:
+        # Recusa outros nomes: um site aberto no navegador não alcança o app por DNS forjado.
         app.add_middleware(TrustedHostMiddleware, allowed_hosts=["localhost", "127.0.0.1"])
-        ui.run(host="127.0.0.1", port=porta, title="Cyberpink", dark=True, language="pt-BR", reload=False, show=abrir_navegador, favicon="🎯")
+        ui.run(host=host, port=porta, title="Cyberpink", dark=True, language="pt-BR", reload=False, show=False, favicon="🎯")
 
     def _inicial(self) -> None:
         with self._moldura("Cyberpink", "Planeje builds de Cyberpunk 2077. Diga onde V está e como quer jogar; o roteiro sai em ordem de compra."):

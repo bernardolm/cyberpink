@@ -1,0 +1,29 @@
+services:
+  app:
+    image: cyberpink
+    build:
+      context: .
+      target: app
+    user: "${USUARIO:-1000:1000}"
+    init: true
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:${PORTA:-2077}:2077" # só esta máquina acessa
+    volumes:
+      - ./data:/app/data
+    healthcheck:
+      test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://localhost:2077', timeout=3)"]
+      interval: 30s
+      timeout: 5s
+      start_period: 20s
+      start_interval: 1s
+
+  ferramentas:
+    image: cyberpink-ferramentas
+    build:
+      context: .
+      target: ferramentas
+    user: "${USUARIO:-1000:1000}"
+    profiles: [ferramentas]
+    volumes:
+      - .:/app

@@ -1,0 +1,7 @@
+*
+!pyproject.toml
+!uv.lock
+!cyberpink
+!design-system/fontes
+**/__pycache__
+**/.DS_Store

@@ -3,25 +3,25 @@
 		"Overwatch": {
 			"pt": "Sentinela",
 			"kind": "Fuzil de alta precisão de potência, silenciado",
-			"obtain": "Presente da Panam após “Colhendo tempestades”",
+			"obtain": "Presente da Panam após “Colhendo tempestades” (Riders on the Storm)",
 			"availability": "não perdível"
 		},
 		"Rasetsu": {
 			"pt": "Rasetsu",
 			"kind": "Fuzil de alta precisão tecnológico",
-			"obtain": "“Pense e Dance”, no ninho de atirador do Black Sapphire",
+			"obtain": "“Pense e Dance” (You Know My Name), no ninho de atirador do Black Sapphire",
 			"availability": "Phantom Liberty; não perdível"
 		},
 		"Breakthrough": {
 			"pt": "Descoberta",
 			"kind": "Fuzil de alta precisão tecnológico",
-			"obtain": "Especificação de criação: Olga Longmead, atividade “Novo chefe, novas regras”",
+			"obtain": "Especificação de criação: Olga Longmead, atividade “Novo chefe, novas regras” (New Boss, New Rules)",
 			"availability": "não perdível"
 		},
 		"O'Five": {
 			"pt": "Zero-Cinco",
 			"kind": "Fuzil de alta precisão de potência explosivo",
-			"obtain": "Fazer Buck apostá-lo em “Pé na porta, soco na cara”",
+			"obtain": "Fazer Buck apostá-lo em “Pé na porta, soco na cara” (Beat on the Brat: Arroyo)",
 			"availability": "não perdível"
 		},
 		"Borzaya": {
@@ -39,13 +39,13 @@
 		"Widow Maker": {
 			"pt": "Viuveiro",
 			"kind": "Fuzil de precisão tecnológico",
-			"obtain": "Saquear Nash em “Encruzilhada”",
+			"obtain": "Saquear Nash em “Encruzilhada” (Ghost Town)",
 			"availability": "não perdível"
 		},
 		"Her Majesty": {
 			"pt": "Sua Majestade",
 			"kind": "Pistola de potência silenciada",
-			"obtain": "Alex entrega em “Agora só falta você”",
+			"obtain": "Alex entrega em “Agora só falta você” (Get It Together)",
 			"availability": "Phantom Liberty; durante a missão"
 		},
 		"Malorian Arms 3516": {
@@ -57,31 +57,31 @@
 		"La Chingona Dorada": {
 			"pt": "La Chingona Dorada",
 			"kind": "Par de pistolas de potência",
-			"obtain": "Ofrenda de Jackie após “Amigo é coisa pra se guardar”; enviar Jackie para casa",
+			"obtain": "Ofrenda de Jackie após “Amigo é coisa pra se guardar” (Heroes); enviar Jackie para casa",
 			"availability": "depende de escolha; Herold vende"
 		},
 		"Pride": {
 			"pt": "Orgulho",
 			"kind": "Pistola de potência",
-			"obtain": "Final da Rogue, “Batendo na porta do céu”",
+			"obtain": "Final da Rogue, “Batendo na porta do céu” (Knockin' on Heaven's Door)",
 			"availability": "só em final específico"
 		},
 		"Kongou": {
 			"pt": "Kongou",
 			"kind": "Pistola de potência",
-			"obtain": "Criado-mudo de Yorinobu em “O roubo”",
+			"obtain": "Criado-mudo de Yorinobu em “O roubo” (The Heist)",
 			"availability": "perdível; Herold vende"
 		},
 		"Dying Night": {
 			"pt": "Noite Macabra",
 			"kind": "Pistola de potência",
-			"obtain": "Wilson, em “Tiro ao alvo”",
+			"obtain": "Wilson, em “Tiro ao alvo” (The Gun)",
 			"availability": "não perdível"
 		},
 		"Genjiroh": {
 			"pt": "Genjiroh",
 			"kind": "Pistola inteligente",
-			"obtain": "Andar 21 em “Eu quero é botar meu bloco na rua” (código 2906) ou Propriedade Arasaka",
+			"obtain": "Andar 21 em “Eu quero é botar meu bloco na rua” (Play It Safe) (código 2906) ou Propriedade Arasaka",
 			"availability": "não perdível"
 		},
 		"Archangel": {
@@ -93,13 +93,13 @@
 		"Amnesty": {
 			"pt": "Anistia",
 			"kind": "Revólver de potência",
-			"obtain": "Desafio das garrafas do Cassidy em “Antes da chuva chegar”",
+			"obtain": "Desafio das garrafas do Cassidy em “Antes da chuva chegar” (We Gotta Live Together)",
 			"availability": "só no final da Panam"
 		},
 		"Ol' Reliable": {
 			"pt": "Fiel",
 			"kind": "Revólver de potência com mira",
-			"obtain": "Ficar do lado de Bree e matar Dante em “Erva venenosa”",
+			"obtain": "Ficar do lado de Bree e matar Dante em “Erva venenosa” (Shot by Both Sides)",
 			"availability": "Phantom Liberty; escolha"
 		},
 		"Comrade's Hammer": {
@@ -111,13 +111,13 @@
 		"Mancinella": {
 			"pt": "Mancenilha",
 			"kind": "Revólver de potência",
-			"obtain": "Mr. Hands entrega em “O último julgamento”",
+			"obtain": "Mr. Hands entrega em “O último julgamento” (Run This Town)",
 			"availability": "Phantom Liberty"
 		},
 		"Fenrir": {
 			"pt": "Fenrir",
 			"kind": "Submetralhadora de potência incendiária",
-			"obtain": "Esconderijo Maelstrom, missão dos monges (“Sacro profano”)",
+			"obtain": "Esconderijo Maelstrom, missão dos monges (“Sacro profano” (Sacrum Profanum))",
 			"availability": "não perdível"
 		},
 		"Prototype: Shingen Mark V": {
@@ -135,7 +135,7 @@
 		"Pizdets": {
 			"pt": "Pizdets",
 			"kind": "Submetralhadora inteligente",
-			"obtain": "Boris Ribakov no trabalho O espião e o “jeitinho”",
+			"obtain": "Boris Ribakov no trabalho O espião e o “jeitinho” (Spy in the Jungle)",
 			"availability": "Phantom Liberty"
 		},
 		"Chesapeake": {
@@ -147,7 +147,7 @@
 		"Problem Solver": {
 			"pt": "Resolvedora de Problemas",
 			"kind": "Submetralhadora de potência",
-			"obtain": "Guarda Wraith no portão do acampamento, “Colhendo tempestades”",
+			"obtain": "Guarda Wraith no portão do acampamento, “Colhendo tempestades” (Riders on the Storm)",
 			"availability": "não perdível"
 		},
 		"Buzzsaw": {
@@ -165,25 +165,25 @@
 		"Hercules 3AX": {
 			"pt": "Hércules 3AX",
 			"kind": "Fuzil de assalto inteligente",
-			"obtain": "Depósito no trabalho “Jornada da redenção”",
+			"obtain": "Depósito no trabalho “Jornada da redenção” (Roads to Redemption)",
 			"availability": "Phantom Liberty"
 		},
 		"Psalm 11:6": {
 			"pt": "Psalm 11:6",
 			"kind": "Fuzil de assalto de potência",
-			"obtain": "Especificação de criação: Tom Ayer, atividade “Só dizer não”",
+			"obtain": "Especificação de criação: Tom Ayer, atividade “Só dizer não” (Just Say No)",
 			"availability": "não perdível"
 		},
 		"Carmen": {
 			"pt": "Carmen",
 			"kind": "Fuzil de assalto de potência",
-			"obtain": "Ajudar Paco em “Entrei de gaiato no navio”",
+			"obtain": "Ajudar Paco em “Entrei de gaiato no navio” (Balls to the Wall)",
 			"availability": "Phantom Liberty; escolha"
 		},
 		"Prejudice": {
 			"pt": "Prejudice",
 			"kind": "Fuzil de assalto de potência",
-			"obtain": "Arsenal do Afterlife em “Bota pra fudê”",
+			"obtain": "Arsenal do Afterlife em “Bota pra fudê” (For Whom the Bell Tolls)",
 			"availability": "só no final da Rogue"
 		},
 		"Ba Xing Chong": {
@@ -201,7 +201,7 @@
 		"Sovereign": {
 			"pt": "Soberania",
 			"kind": "Escopeta de potência de cano duplo",
-			"obtain": "Especificação de criação: Shinobu Imai, atividade “Mercado de trabalho moderno” (Japantown)",
+			"obtain": "Especificação de criação: Shinobu Imai, atividade “Mercado de trabalho moderno” (Modern Labor Market) (Japantown)",
 			"availability": "não perdível"
 		},
 		"Order": {
@@ -219,7 +219,7 @@
 		"Dezerter": {
 			"pt": "Dezertora",
 			"kind": "Escopeta de potência de cano duplo",
-			"obtain": "Poupar Rinder em “Caubói fora da lei”; garagem 1975",
+			"obtain": "Poupar Rinder em “Caubói fora da lei” (The Man Who Killed Jason Foreman); garagem 1975",
 			"availability": "Phantom Liberty; escolha"
 		},
 		"The Headsman": {
@@ -237,25 +237,25 @@
 		"Errata": {
 			"pt": "Errata",
 			"kind": "Katana térmica",
-			"obtain": "Alto-forno em “Quem quer criar desordem?”",
+			"obtain": "Alto-forno em “Quem quer criar desordem?” (Disasterpiece)",
 			"availability": "não perdível"
 		},
 		"Satori": {
 			"pt": "Satori",
 			"kind": "Katana",
-			"obtain": "Veículo aéreo de Saburo, telhado do Konpeki, “O roubo”",
+			"obtain": "Veículo aéreo de Saburo, telhado do Konpeki, “O roubo” (The Heist)",
 			"availability": "perdível; Herold vende"
 		},
 		"Scalpel": {
 			"pt": "Bisturi",
 			"kind": "Katana",
-			"obtain": "Recompensa de “Vamos virar japonês”",
+			"obtain": "Recompensa de “Vamos virar japonês” (Big in Japan)",
 			"availability": "não perdível"
 		},
 		"Nehan": {
 			"pt": "Nehan",
 			"kind": "Faca",
-			"obtain": "Corpo de Saburo em “O roubo”",
+			"obtain": "Corpo de Saburo em “O roubo” (The Heist)",
 			"availability": "perdível"
 		},
 		"Headhunter": {
@@ -273,7 +273,7 @@
 		"Sasquatch's Hammer": {
 			"pt": "Martelo da Sasquatch",
 			"kind": "Martelo",
-			"obtain": "Sasquatch em “Chópis cêntis”",
+			"obtain": "Sasquatch em “Chópis cêntis” (I Walk the Line)",
 			"availability": "não perdível"
 		},
 		"Gold-Plated Baseball Bat": {
@@ -285,7 +285,7 @@
 		"Murphy's Law": {
 			"pt": "Lei de Murphy",
 			"kind": "Contundente de uma mão",
-			"obtain": "Rota da Songbird: Albert Murphy em “Vai dar merda”",
+			"obtain": "Rota da Songbird: Albert Murphy em “Vai dar merda” (Firestarter)",
 			"availability": "Phantom Liberty; escolha"
 		}
 	},
@@ -1055,14 +1055,14 @@
 			"pt": "Yaiba ARV-Q340 \"Semimaru\"",
 			"mph": 210,
 			"handling": "rápido e de reação direta; bom para derrapar",
-			"obtain": "Atualização 2.3; missão após The Hunt e The Beast in Me"
+			"obtain": "Atualização 2.3; missão “Máquina” (Motorbreath), depois de “The Hunt” e “Velozes e furiosos” (The Beast in Me)"
 		},
 		{
 			"en": "Rayfield Caliburn (e Murkmobile, Mordred)",
 			"pt": "Rayfield Caliburn (e Murkmobile, Mordred)",
 			"mph": 210,
 			"handling": "maior final e aceleração; freios criticados por parte dos jogadores",
-			"obtain": "Murkmobile grátis após Ghost Town; Mordred na missão Freedom"
+			"obtain": "Murkmobile grátis em “Homem das trevas volta de uma vez por todas” (Murk Man Returns Again Once More Forever), depois de “Encruzilhada” (Ghost Town) e com 40 de credibilidade; Mordred na missão “Nome aos bois” (Freedom)"
 		},
 		{
 			"en": "Rayfield Aerondight \"Guinevere\"",
@@ -1090,7 +1090,7 @@
 			"pt": "Herrera Outlaw / Weiler",
 			"mph": 183,
 			"handling": "citado por várias fontes como o melhor controle na cidade",
-			"obtain": "Compra; Weiler na missão Baby Let Me Take You"
+			"obtain": "Compra; Weiler na missão “Baby Let Me Take You”"
 		},
 		{
 			"en": "Mizutani Shion MZ2",
@@ -1104,7 +1104,7 @@
 			"pt": "Quadra Turbo-R V-Tech",
 			"mph": 173,
 			"handling": "sem relato nas fontes consultadas",
-			"obtain": "Sex on Wheels"
+			"obtain": "Missão “Sexo em quatro rodas” (Sex on Wheels), liberada depois do serviço “Trabalho da vida” (Life's Work)"
 		},
 		{
 			"en": "Quadra Type-66 640 TS",
@@ -1191,7 +1191,7 @@
 			"pt": "Yaiba ASM-R250 Muramasa",
 			"hp": 187,
 			"price": 95000,
-			"obtain": "Compra na loja Nitro (Youth Energy); atualização 2.3"
+			"obtain": "Compra na loja Nitro, durante a missão “Vital e sua moto” (Nitro (Youth Energy)); atualização 2.3"
 		},
 		{
 			"en": "ARCH Nazaré",
@@ -1212,14 +1212,14 @@
 			"pt": "ARCH Nazaré \"Itsumade\"",
 			"hp": 170,
 			"price": 0,
-			"obtain": "Missão The Highwayman: garagem ao lado da All Foods, em Northside, código 0214"
+			"obtain": "Missão “Homem na estrada” (The Highwayman): garagem ao lado da All Foods, em Northside, código 0214"
 		},
 		{
 			"en": "ARCH do Jackie",
 			"pt": "ARCH do Jackie",
 			"hp": 170,
 			"price": 0,
-			"obtain": "Mamá Welles entrega a chave em “Amigo é coisa pra se guardar”; já vem no início pela opção Phantom Liberty"
+			"obtain": "Mamá Welles entrega a chave em “Amigo é coisa pra se guardar” (Heroes); já vem no início pela opção Phantom Liberty"
 		},
 		{
 			"en": "Brennan Apollo 650-S",
@@ -1240,7 +1240,7 @@
 			"pt": "Apollo do Scorpion",
 			"hp": 94,
 			"price": 0,
-			"obtain": "Presente da Panam ao fim da missão Life During Wartime"
+			"obtain": "Presente da Panam ao fim da missão “Peguem o pombo!” (Life During Wartime)"
 		}
 	]
 }

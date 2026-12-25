@@ -1,0 +1,369 @@
+{
+	"Yaiba ARV-Q340 \"Semimaru\"": {
+		"quests": [
+			{
+				"en": "The Hunt",
+				"pt": "The Hunt"
+			},
+			{
+				"en": "The Beast in Me",
+				"pt": "Velozes e furiosos"
+			},
+			{
+				"en": "Motorbreath",
+				"pt": "Máquina"
+			}
+		],
+		"manual": "Disponível desde a atualização 2.3. Termine as missões paralelas The Hunt e Velozes e furiosos (com River Ward e Claire); depois a missão menor Motorbreath, de River Ward, libera o carro automaticamente. A sequência seguinte, Where Eagles Dare, só dá o CrystalCoat do carro.",
+		"guides": [
+			{
+				"type": "video",
+				"title": "Como pegar o NOVO CARRO Yaiba ARV-Q340 Semimaru no Patch 2.3",
+				"url": "https://www.youtube.com/watch?v=6wuJgIpR_wM"
+			},
+			{
+				"type": "text",
+				"title": "Yaiba ARV-Q340 Semimaru – Cyberpunk Wiki (Fandom)",
+				"url": "https://cyberpunk.fandom.com/wiki/Yaiba_ARV-Q340_Semimaru"
+			}
+		]
+	},
+	"Rayfield Caliburn (e Murkmobile, Mordred)": {
+		"quests": [
+			{
+				"en": "Ghost Town",
+				"pt": "Encruzilhada"
+			},
+			{
+				"en": "Murk Man Returns Again Once More Forever",
+				"pt": "Homem das trevas volta de uma vez por todas"
+			},
+			{
+				"en": "Freedom",
+				"pt": "Nome aos bois"
+			},
+			{
+				"en": "The Beast in Me",
+				"pt": "Velozes e furiosos"
+			}
+		],
+		"manual": "O Caliburn comum compra-se no Autofixer por €$135.000 (50 de Street Cred). A Murkmobile é de graça: depois de Encruzilhada e com 40 de Street Cred, visite a mina Corp-Bud nas Terras Baldias e a missão começa sozinha. A Mordred sai da missão Nome aos bois (Muamar Reyes, atualização 2.3), que exige antes Transmission, Search and Destroy e Velozes e furiosos; o prêmio depende de como você a conclui.",
+		"guides": [
+			{
+				"type": "video",
+				"title": "Cyberpunk 2077 Missão Secundária \"Liberdade\" (MORDRED CALIBURN!)",
+				"url": "https://www.youtube.com/watch?v=MtMj50BrBPQ"
+			},
+			{
+				"type": "text",
+				"title": "Rayfield Caliburn – Cyberpunk Wiki (Fandom)",
+				"url": "https://cyberpunk.fandom.com/wiki/Rayfield_Caliburn"
+			}
+		]
+	},
+	"Rayfield Aerondight \"Guinevere\"": {
+		"quests": [],
+		"manual": "Só por compra: site Autofixer, €$155.000, exige 50 de Street Cred. Não há missão para desbloquear. Antes da 1.5 custava €$225.000.",
+		"guides": [
+			{
+				"type": "video",
+				"title": "Cyberpunk 2077 Rayfield Aerondight \"Guinevere\" 155000 Eurodollars best car you can buy",
+				"url": "https://www.youtube.com/watch?v=lGUw9hgEE3M"
+			},
+			{
+				"type": "text",
+				"title": "Rayfield Aerondight Guinevere – Cyberpunk Wiki (Fandom)",
+				"url": "https://cyberpunk.fandom.com/wiki/Rayfield_Aerondight_%22Guinevere%22"
+			}
+		]
+	},
+	"Quadra Type-66 \"Javelina\"": {
+		"quests": [],
+		"manual": "Só por compra: Autofixer, €$99.000, exige 42 de Street Cred. Não há missão para desbloquear.",
+		"guides": [
+			{
+				"type": "video",
+				"title": "Guia do carro Quadra Type 66 'Javelina' Cyberpunk 2077",
+				"url": "https://www.youtube.com/watch?v=z4qMNGQg5kU"
+			},
+			{
+				"type": "text",
+				"title": "Quadra Type-66 Javelina – Cyberpunk Wiki (Fandom)",
+				"url": "https://cyberpunk.fandom.com/wiki/Quadra_Type-66_%22Javelina%22"
+			}
+		]
+	},
+	"Mizutani Shion \"Coyote\"": {
+		"quests": [],
+		"manual": "Só por compra: Autofixer, €$77.000. Não há missão para desbloquear.",
+		"guides": [
+			{
+				"type": "text",
+				"title": "Mizutani Shion Coyote – Cyberpunk Wiki (Fandom)",
+				"url": "https://cyberpunk.fandom.com/wiki/Mizutani_Shion_%22Coyote%22"
+			}
+		]
+	},
+	"Herrera Outlaw / Weiler": {
+		"quests": [
+			{
+				"en": "Baby Let Me Take You",
+				"pt": "Baby Let Me Take You"
+			},
+			{
+				"en": "Just Another Story",
+				"pt": "Just Another Story"
+			}
+		],
+		"manual": "A Outlaw comum compra-se no Autofixer. A Weiler exige Phantom Liberty: a paralela Baby Let Me Take You, de Muamar Reyes, só aparece depois de concluir Just Another Story (entregas) pelo menos 7 vezes. O carro é entregue no fim da missão.",
+		"guides": [
+			{
+				"type": "video",
+				"title": "Cyberpunk 2077 Phantom Liberty - Trabalho Paralelo: Baby Let Me Take You - Guia Completo",
+				"url": "https://www.youtube.com/watch?v=iH8iiIDyE7s"
+			},
+			{
+				"type": "video",
+				"title": "HERRERA OUTLAW 'WEILER' GRÁTIS, Baseado em missão Cyberpunk 2077",
+				"url": "https://www.youtube.com/watch?v=k3VxSjCPpsA"
+			},
+			{
+				"type": "text",
+				"title": "Herrera Outlaw Weiler – Cyberpunk Wiki (Fandom)",
+				"url": "https://cyberpunk.fandom.com/wiki/Herrera_Outlaw_%22Weiler%22"
+			}
+		]
+	},
+	"Mizutani Shion MZ2": {
+		"quests": [],
+		"manual": "Só por compra: Autofixer, €$57.000. Não há missão para desbloquear.",
+		"guides": [
+			{
+				"type": "text",
+				"title": "Mizutani Shion MZ2 – Cyberpunk Wiki (Fandom)",
+				"url": "https://cyberpunk.fandom.com/wiki/Mizutani_Shion_MZ2"
+			}
+		]
+	},
+	"Quadra Turbo-R V-Tech": {
+		"quests": [
+			{
+				"en": "Life's Work",
+				"pt": "Trabalho da vida"
+			},
+			{
+				"en": "Sex on Wheels",
+				"pt": "Sexo em quatro rodas"
+			}
+		],
+		"manual": "Carro grátis. Conclua o serviço Trabalho de Vida (Sebastian Ibarra); cerca de um dia depois Jake Estevez (ou Muamar Reyes) chama V para a missão Sexo em quatro rodas, que entrega o V-Tech no fim.",
+		"guides": [
+			{
+				"type": "video",
+				"title": "Cyberpunk 2077: Como pegar o Quadra Turbo-R V-Tech de GRAÇA",
+				"url": "https://www.youtube.com/watch?v=XCznGZRyrJw"
+			},
+			{
+				"type": "video",
+				"title": "Recompensa da Missão Sexo Sobre Rodas em Cyberpunk 2077",
+				"url": "https://www.youtube.com/watch?v=dzE0bjXytfc"
+			},
+			{
+				"type": "text",
+				"title": "Quadra Turbo-R V-Tech – Cyberpunk Wiki (Fandom)",
+				"url": "https://cyberpunk.fandom.com/wiki/Quadra_Turbo-R_V-Tech"
+			}
+		]
+	},
+	"Quadra Type-66 640 TS": {
+		"quests": [],
+		"manual": "Só por compra: Autofixer, €$40.000. Não há missão para desbloquear.",
+		"guides": [
+			{
+				"type": "text",
+				"title": "Quadra Type-66 640 TS – Cyberpunk Wiki (Fandom)",
+				"url": "https://cyberpunk.fandom.com/wiki/Quadra_Type-66_640_TS"
+			}
+		]
+	},
+	"Porsche 911 Turbo (930)": {
+		"quests": [
+			{
+				"en": "Chippin' In",
+				"pt": "Chippin' In"
+			}
+		],
+		"manual": "Carro do Johnny, grátis na missão Chippin' In. Depois de enfrentar Jeremiah Grayson no navio, poupe-o (ele entrega a chave) ou pegue a chave do corpo; o carro está num contêiner nas Docas Ebunike. Se perder, dá para pegá-lo depois (veja o vídeo).",
+		"guides": [
+			{
+				"type": "video",
+				"title": "COMO PEGAR O PORSCHE DO JOHNNY SILVERHAND, CASO TENHA PERDIDO NA MISSÃO CHIPPIN'IN",
+				"url": "https://www.youtube.com/watch?v=gS6yxdCIFNo"
+			},
+			{
+				"type": "video",
+				"title": "Como desbloquear o Porsche 911 de graça - Detonado da missão Chippin' In",
+				"url": "https://www.youtube.com/watch?v=mpGHe9C9VUw"
+			},
+			{
+				"type": "text",
+				"title": "Porsche 911 Turbo (930) – Cyberpunk Wiki (Fandom)",
+				"url": "https://cyberpunk.fandom.com/wiki/Porsche_911_Turbo_(930)"
+			}
+		]
+	},
+	"Yaiba Kusanagi CT-3X": {
+		"quests": [],
+		"manual": "Só por compra: Autofixer, €$66.000. Não há missão para desbloquear.",
+		"guides": [
+			{
+				"type": "text",
+				"title": "Yaiba Kusanagi CT-3X – Cyberpunk Wiki (Fandom)",
+				"url": "https://cyberpunk.fandom.com/wiki/Yaiba_Kusanagi_CT-3X"
+			}
+		]
+	},
+	"Yaiba ASM-R250 Muramasa": {
+		"quests": [
+			{
+				"en": "Nitro (Youth Energy)",
+				"pt": "Vital e sua moto"
+			}
+		],
+		"manual": "Atualização 2.3. Compra pura na loja Nitro (Youth Energy), por €$95.000, onde dá para montar a configuração; não há missão a concluir. Se o gatilho da loja falhar, veja o vídeo de solução.",
+		"guides": [
+			{
+				"type": "video",
+				"title": "Como pegar a NOVA MOTO Yaiba ASM-R250 Muramasa No Patch 2.3",
+				"url": "https://www.youtube.com/watch?v=re4pxRE3Oz8"
+			},
+			{
+				"type": "video",
+				"title": "Como conseguir a moto ESCONDIDA Muramasa em Cyberpunk 2077",
+				"url": "https://www.youtube.com/watch?v=dPo7T_Zocxc"
+			},
+			{
+				"type": "text",
+				"title": "Yaiba ASM-R250 Muramasa – Cyberpunk Wiki (Fandom)",
+				"url": "https://cyberpunk.fandom.com/wiki/Yaiba_ASM-R250_Muramasa"
+			}
+		]
+	},
+	"ARCH Nazaré": {
+		"quests": [],
+		"manual": "Só por compra: Autofixer, €$71.000. Não há missão para desbloquear.",
+		"guides": [
+			{
+				"type": "text",
+				"title": "ARCH Nazaré – Cyberpunk Wiki (Fandom)",
+				"url": "https://cyberpunk.fandom.com/wiki/ARCH_Nazar%C3%A9"
+			}
+		]
+	},
+	"ARCH Nazaré \"Racer\"": {
+		"quests": [],
+		"manual": "Só por compra: Autofixer, €$74.000. Não há missão para desbloquear.",
+		"guides": [
+			{
+				"type": "text",
+				"title": "ARCH Nazaré Racer – Cyberpunk Wiki (Fandom)",
+				"url": "https://cyberpunk.fandom.com/wiki/ARCH_Nazar%C3%A9_%22Racer%22"
+			}
+		]
+	},
+	"ARCH Nazaré \"Itsumade\"": {
+		"quests": [
+			{
+				"en": "The Highwayman",
+				"pt": "Homem na estrada"
+			}
+		],
+		"manual": "Moto grátis na missão secreta The Highwayman (James e Josie, atrás da Gun-O-Rama em Rancho Coronado). A moto fica numa garagem em Northside, ao lado da fábrica All Foods; digite o código 0214 no teclado. Se pegar no Ato 1, ela só aparece na garagem de V no Ato 2.",
+		"guides": [
+			{
+				"type": "video",
+				"title": "Como pegar a melhor moto do jogo (NAZARÉ \"Itsumade\")",
+				"url": "https://www.youtube.com/watch?v=cZBS_6oT9cQ"
+			},
+			{
+				"type": "video",
+				"title": "Guia da Missão The Highwayman (Moto \"Itsumade\")",
+				"url": "https://www.youtube.com/watch?v=uTn6-cSGpFo"
+			},
+			{
+				"type": "text",
+				"title": "ARCH Nazaré Itsumade – Cyberpunk Wiki (Fandom)",
+				"url": "https://cyberpunk.fandom.com/wiki/ARCH_Nazar%C3%A9_%22Itsumade%22"
+			}
+		]
+	},
+	"ARCH do Jackie": {
+		"quests": [
+			{
+				"en": "Heroes",
+				"pt": "Amigo é coisa pra se guardar"
+			}
+		],
+		"manual": "A forma de obter depende da escolha feita em The Heist. Na variante alternativa, Mamá Welles avisa que deixou uma caixa com a chave no apartamento de V ao fim de Amigo é coisa pra se guardar. Quem começa o jogo pela opção Phantom Liberty já tem a moto.",
+		"guides": [
+			{
+				"type": "video",
+				"title": "AMIGO É COISA PARA SE GUARDAR (como conseguir as armas e a moto do Jackie Welles)",
+				"url": "https://www.youtube.com/watch?v=fUxh6s6wpKQ"
+			},
+			{
+				"type": "video",
+				"title": "COMO PEGAR A ARMA E A MOTO DO JACKIE - AMIGO É COISA PRA SE GUARDAR",
+				"url": "https://www.youtube.com/watch?v=0XB5h2Dh76o"
+			},
+			{
+				"type": "text",
+				"title": "Jackie's ARCH – Cyberpunk Wiki (Fandom)",
+				"url": "https://cyberpunk.fandom.com/wiki/Jackie%27s_ARCH"
+			}
+		]
+	},
+	"Brennan Apollo 650-S": {
+		"quests": [],
+		"manual": "Só por compra: Autofixer, €$36.000. Não há missão para desbloquear; vem com a atualização 2.0 e Phantom Liberty.",
+		"guides": [
+			{
+				"type": "text",
+				"title": "Brennan Apollo 650-S – Cyberpunk Wiki (Fandom)",
+				"url": "https://cyberpunk.fandom.com/wiki/Brennan_Apollo_650-S"
+			}
+		]
+	},
+	"Brennan Apollo": {
+		"quests": [],
+		"manual": "Só por compra: Autofixer, €$30.000. Não há missão para desbloquear; moto para terra.",
+		"guides": [
+			{
+				"type": "text",
+				"title": "Brennan Apollo – Cyberpunk Wiki (Fandom)",
+				"url": "https://cyberpunk.fandom.com/wiki/Brennan_Apollo"
+			}
+		]
+	},
+	"Apollo do Scorpion": {
+		"quests": [
+			{
+				"en": "Life During Wartime",
+				"pt": "Peguem o pombo!"
+			}
+		],
+		"manual": "Presente da Panam no fim de Peguem o pombo!, tendo V pilotado as motos ou não. A missão começa sozinha depois de Lightning Breaks.",
+		"guides": [
+			{
+				"type": "text",
+				"title": "Scorpion's Apollo – Cyberpunk Wiki (Fandom)",
+				"url": "https://cyberpunk.fandom.com/wiki/Scorpion%27s_Apollo"
+			},
+			{
+				"type": "text",
+				"title": "Life During Wartime – Cyberpunk Wiki (Fandom)",
+				"url": "https://cyberpunk.fandom.com/wiki/Life_During_Wartime"
+			}
+		]
+	}
+}

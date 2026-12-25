@@ -1,6 +1,6 @@
 # Bibliografia
 
-Gerada por `gerar.py` a partir de `fontes/bibliografia.json`. Pesquisa de 2026-12-25, jogo na versão 2.51.
+Gerada por `generate.py` a partir de `sources/bibliography.json`. Pesquisa de 2026-12-25, jogo na versão 2.51.
 
 Situação: **lida** = página aberta e dados extraídos; **trecho** = só o trecho devolvido pela busca; **indireta** = citada por outra fonte; **bloqueada** / **não aberta** = sem leitura, não sustenta nada na base; **rejeitada** = consultada e descartada.
 

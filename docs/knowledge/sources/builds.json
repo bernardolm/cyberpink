@@ -1,202 +1,202 @@
 [
 	{
-		"estilo": "ghost",
-		"fonte": "https://www.youtube.com/watch?v=NxmnsDZmYRE",
-		"tipo": "planejador",
+		"style": "ghost",
+		"source": "https://www.youtube.com/watch?v=NxmnsDZmYRE",
+		"kind": "planner",
 		"link": "https://www.cyberpunk.net/build-planner?a=ffg9f&b=1111100000000000000003111&r=0101110000200010000000000031&i=10011111211110211100000311013111&t=111020110201&c=0100011100000020000000001301113011&e=31"
 	},
 	{
-		"estilo": "ghost",
-		"fonte": "https://www.youtube.com/watch?v=C-wkR2yuN2w",
-		"tipo": "planejador",
+		"style": "ghost",
+		"source": "https://www.youtube.com/watch?v=C-wkR2yuN2w",
+		"kind": "planner",
 		"link": "https://www.cyberpunk.net/build-planner?a=4hkkk&b=11101&r=01011&i=1011011121111021110000031101311100011&t=0001000002110110000003101131101011&c=01011000211011000003011003111000001&e=313001131"
 	},
 	{
-		"estilo": "netrunner",
-		"fonte": "https://www.youtube.com/watch?v=LvMub14piQM",
-		"tipo": "planejador",
+		"style": "netrunner",
+		"source": "https://www.youtube.com/watch?v=LvMub14piQM",
+		"kind": "planner",
 		"link": "https://www.cyberpunk.net/build-planner?a=gfkf3&b=1101&r=0101110000201010000000000031&i=10010111201011211101201311113111311111&t=11102010021101100000031001&c=&e=003000131"
 	},
 	{
-		"estilo": "netrunner",
-		"fonte": "https://www.youtube.com/watch?v=LvMub14piQM",
-		"tipo": "planejador",
+		"style": "netrunner",
+		"source": "https://www.youtube.com/watch?v=LvMub14piQM",
+		"kind": "planner",
 		"link": "https://www.cyberpunk.net/build-planner?a=gfkff&b=1101&r=0110100000201000000000000031&i=1001111121111021111000031111311100011&t=10002000021100100000031001&c=0111111100000000000000001311&e=313000131"
 	},
 	{
-		"estilo": "netrunner",
-		"fonte": "https://www.youtube.com/watch?v=LvMub14piQM",
-		"tipo": "planejador",
+		"style": "netrunner",
+		"source": "https://www.youtube.com/watch?v=LvMub14piQM",
+		"kind": "planner",
 		"link": "https://www.cyberpunk.net/build-planner?a=gfkff&b=1111100000000000000003111&r=01111100002110100000000000311&i=1001010120101121110000031111311100011&t=111020100211011000000311&c=&e=313000131"
 	},
 	{
-		"estilo": "netrunner",
-		"fonte": "https://www.youtube.com/watch?v=LvMub14piQM",
-		"tipo": "planejador",
+		"style": "netrunner",
+		"source": "https://www.youtube.com/watch?v=LvMub14piQM",
+		"kind": "planner",
 		"link": "https://www.cyberpunk.net/build-planner?a=gfkk3&b=1101100000000000000003&r=01011100002010100000000000311&i=10010001211110211101201311013111300111&t=111020000211001000000310000000001&c=&e=313000131"
 	},
 	{
-		"estilo": "netrunner",
-		"fonte": "https://www.youtube.com/watch?v=LvMub14piQM",
-		"tipo": "planejador",
+		"style": "netrunner",
+		"source": "https://www.youtube.com/watch?v=LvMub14piQM",
+		"kind": "planner",
 		"link": "https://www.cyberpunk.net/build-planner?a=gfkff&b=1111000000000000000003&r=0101010000201010000000000031&i=10010101211111211101201311113111310111&t=10002010021101000000031001&c=&e=313000131"
 	},
 	{
-		"estilo": "netrunner",
-		"fonte": "https://www.youtube.com/watch?v=B_gze35o8pw",
-		"tipo": "planejador",
+		"style": "netrunner",
+		"source": "https://www.youtube.com/watch?v=B_gze35o8pw",
+		"kind": "planner",
 		"link": "https://www.cyberpunk.net/build-planner?a=4kkhk&b=1&r=1110110000210001211000000031031110011&i=100111012010102110100003111031110001&t=0000000002&c=0100011121010120000300000301103001101&e="
 	},
 	{
-		"estilo": "netrunner",
-		"fonte": "https://www.youtube.com/watch?v=fWQpoJIYpBI",
-		"tipo": "planejador",
+		"style": "netrunner",
+		"source": "https://www.youtube.com/watch?v=fWQpoJIYpBI",
+		"kind": "planner",
 		"link": "https://www.cyberpunk.net/build-planner?a=khkk4&b=11111000000000000000031110000001&r=01001000002011000000000000311&i=1011011120101121110000031111311100011&t=111021111211011310000310010000011&c=&e="
 	},
 	{
-		"estilo": "netrunner",
-		"fonte": "https://www.youtube.com/watch?v=xdDdgLIVoSg",
-		"tipo": "planejador",
+		"style": "netrunner",
+		"source": "https://www.youtube.com/watch?v=xdDdgLIVoSg",
+		"kind": "planner",
 		"link": "https://www.cyberpunk.net/build-planner?a=ffkkb&b=11111&r=010101000020101000000000003&i=11111111211111211111211311113111311111&t=000100000211111000000311110000001&c=01001&e=003000131"
 	},
 	{
-		"estilo": "precision",
-		"fonte": "https://www.youtube.com/watch?v=Bxlhnq0tNIs",
-		"tipo": "planejador",
+		"style": "precision",
+		"source": "https://www.youtube.com/watch?v=Bxlhnq0tNIs",
+		"kind": "planner",
 		"link": "https://www.cyberpunk.net/build-planner?a=ik3kk&b=1111100000000000000003111&r=011111000021111000000000003110000001&i=&t=111021111211010311010311010000001&c=00000000211111000003111100000000001&e=003000031"
 	},
 	{
-		"estilo": "tech",
-		"fonte": "https://www.youtube.com/watch?v=1vzR0bQXQok",
-		"tipo": "planejador",
+		"style": "tech",
+		"source": "https://www.youtube.com/watch?v=1vzR0bQXQok",
+		"kind": "planner",
 		"link": "https://www.cyberpunk.net/build-planner?a=ik3kk&b=1010110000000000000002&r=010111000020100000000000003010000001&i=&t=1111201102110113110013111131111011&c=01111000211011000003111103111000001&e=310000031"
 	},
 	{
-		"estilo": "smart",
-		"fonte": "https://www.youtube.com/watch?v=ld3zWL8oznA",
-		"tipo": "planejador",
+		"style": "smart",
+		"source": "https://www.youtube.com/watch?v=ld3zWL8oznA",
+		"kind": "planner",
 		"link": "https://www.cyberpunk.net/build-planner?a=ikkk3&b=1111100000000000000003111&r=010101200120111000003111103100000111&i=10010010200000200000211000003011311011&t=111020010211010300010310010000001&c=&e="
 	},
 	{
-		"estilo": "smart",
-		"fonte": "https://www.youtube.com/watch?v=FO54jFELBaU",
-		"tipo": "planejador",
+		"style": "smart",
+		"source": "https://www.youtube.com/watch?v=FO54jFELBaU",
+		"kind": "planner",
 		"link": "https://www.cyberpunk.net/build-planner?a=bfkkf&b=1011102&r=01010120002000000000300000311&i=1001011020101021010121130100301131111&t=111020000211000310001301000000001&c=01110000000000000000000003&e=313111131"
 	},
 	{
-		"estilo": "assassin",
-		"fonte": "https://www.youtube.com/watch?v=Em112ZxClHQ",
-		"tipo": "planejador",
+		"style": "assassin",
+		"source": "https://www.youtube.com/watch?v=Em112ZxClHQ",
+		"kind": "planner",
 		"link": "https://www.cyberpunk.net/build-planner?a=443kk&b=1111&r=01&i=&t=110020110211010300000310010000011&c=0100011100000021111000001301013111001&e="
 	},
 	{
-		"estilo": "assassin",
-		"fonte": "https://www.youtube.com/watch?v=qIt8OdDhy6w",
-		"tipo": "planejador",
+		"style": "assassin",
+		"source": "https://www.youtube.com/watch?v=qIt8OdDhy6w",
+		"kind": "planner",
 		"link": "https://www.cyberpunk.net/build-planner?a=kk3fk&b=111110000020001000000311103110011&r=111111000021111000000000003110000001&i=&t=11102011020100000000031&c=000001112110112000131111000001301111&e=00301"
 	},
 	{
-		"estilo": "brawler",
-		"fonte": "https://www.youtube.com/watch?v=lGUy-OqoVRE",
-		"tipo": "planejador",
+		"style": "brawler",
+		"source": "https://www.youtube.com/watch?v=lGUy-OqoVRE",
+		"kind": "planner",
 		"link": "https://www.cyberpunk.net/build-planner?a=kk3ki&b=111111000021111000000311113110011&r=011010000021110000000000003110000001&i=&t=111021110211010301110310010000011&c=&e=003010031"
 	},
 	{
-		"estilo": "brawler",
-		"fonte": "https://www.youtube.com/watch?v=xdDdgLIVoSg",
-		"tipo": "planejador",
+		"style": "brawler",
+		"source": "https://www.youtube.com/watch?v=xdDdgLIVoSg",
+		"kind": "planner",
 		"link": "https://www.cyberpunk.net/build-planner?a=kk3ki&b=111111211121111311110311113111011&r=01100000002000000000000000311&i=&t=111021111211111311110311110000011&c=&e=003010031"
 	},
 	{
-		"estilo": "gunslinger",
-		"fonte": "https://www.youtube.com/watch?v=6nRzp6Bf7Xo",
-		"tipo": "planejador",
+		"style": "gunslinger",
+		"source": "https://www.youtube.com/watch?v=6nRzp6Bf7Xo",
+		"kind": "planner",
 		"link": "https://www.cyberpunk.net/build-planner?a=fk6kk&b=1111100000000000000003111&r=11111120002011000000310001311&i=&t=111120110211111311011311110000001&c=100000002111110000031111000000000011&e=003001031"
 	},
 	{
-		"estilo": "gunslinger",
-		"fonte": "https://www.youtube.com/watch?v=gB3E1cGxRAw",
-		"tipo": "planejador",
+		"style": "gunslinger",
+		"source": "https://www.youtube.com/watch?v=gB3E1cGxRAw",
+		"kind": "planner",
 		"link": "https://www.cyberpunk.net/build-planner?a=fk6kk&b=1111100000000000000003111&r=111111000021111000000000003110000001&i=&t=110020110211111000000310110000001&c=111111112111110000031111131110000011&e=310000031"
 	},
 	{
-		"estilo": "gunslinger",
-		"fonte": "https://www.youtube.com/watch?v=-vabWdY3aZE",
-		"tipo": "planejador",
+		"style": "gunslinger",
+		"source": "https://www.youtube.com/watch?v=-vabWdY3aZE",
+		"kind": "planner",
 		"link": "https://www.cyberpunk.net/build-planner?a=ik3kk&b=1111100000000000000003111&r=011111000021111000000000003110000001&i=&t=000000000211111000000311110000001&c=00000000211111211110000031111000000000001&e=003001031"
 	},
 	{
-		"estilo": "gunslinger",
-		"fonte": "https://www.youtube.com/watch?v=xdDdgLIVoSg",
-		"tipo": "planejador",
+		"style": "gunslinger",
+		"source": "https://www.youtube.com/watch?v=xdDdgLIVoSg",
+		"kind": "planner",
 		"link": "https://www.cyberpunk.net/build-planner?a=ik3kk&b=1111100000000000000003111&r=011111000021111000000000003110000001&i=&t=100020000211111310001311110000011&c=011110002111110000031111131110000011&e=313001"
 	},
 	{
-		"estilo": "ninja",
-		"fonte": "https://www.youtube.com/watch?v=AXMiUGxWfjQ",
-		"tipo": "planejador",
+		"style": "ninja",
+		"source": "https://www.youtube.com/watch?v=AXMiUGxWfjQ",
+		"kind": "planner",
 		"link": "https://www.cyberpunk.net/build-planner?a=kk3ki&b=11111000000000000000031110000001&r=1111110000211111211000000031131110011&i=&t=111020110211011310010310010000001&c=0000010000000020001000000000013011&e=000000031"
 	},
 	{
-		"estilo": "ninja",
-		"fonte": "https://www.youtube.com/watch?v=xdDdgLIVoSg",
-		"tipo": "planejador",
+		"style": "ninja",
+		"source": "https://www.youtube.com/watch?v=xdDdgLIVoSg",
+		"kind": "planner",
 		"link": "https://www.cyberpunk.net/build-planner?a=kk3ki&b=11111000000000000000031110000001&r=0110100000211101211100000031131110011&i=&t=100020000211111100000311110000001&c=0000011100000021111000000000013111&e=003100031"
 	},
 	{
-		"estilo": "assault",
-		"fonte": "https://www.youtube.com/watch?v=4OHzVj6FaBk",
-		"tipo": "planejador",
+		"style": "assault",
+		"source": "https://www.youtube.com/watch?v=4OHzVj6FaBk",
+		"kind": "planner",
 		"link": "https://www.cyberpunk.net/build-planner?a=kk3ki&b=11111000000000000000031110000001&r=111111211120101000003111113110000111&i=&t=111021111211010301010311010000001&c=&e=003010031"
 	},
 	{
-		"estilo": "assault",
-		"fonte": "https://www.youtube.com/watch?v=Yz9VctuM1RE",
-		"tipo": "planejador",
+		"style": "assault",
+		"source": "https://www.youtube.com/watch?v=Yz9VctuM1RE",
+		"kind": "planner",
 		"link": "https://www.cyberpunk.net/build-planner?a=kk3ki&b=11111000000000000000031110000001&r=011111211121111000003111113110000101&i=&t=111020110211010301010311010000001&c=&e=000000031"
 	},
 	{
-		"estilo": "assault",
-		"fonte": "https://www.youtube.com/watch?v=SiHdIS99IFE",
-		"tipo": "planejador",
+		"style": "assault",
+		"source": "https://www.youtube.com/watch?v=SiHdIS99IFE",
+		"kind": "planner",
 		"link": "https://www.cyberpunk.net/build-planner?a=fk3k3&b=1111000000000000000003111&r=010101210120001000003101013110000111&i=&t=111021111211010300010310000000011&c=&e="
 	},
 	{
-		"estilo": "assault",
-		"fonte": "https://www.youtube.com/watch?v=xdDdgLIVoSg",
-		"tipo": "planejador",
+		"style": "assault",
+		"source": "https://www.youtube.com/watch?v=xdDdgLIVoSg",
+		"kind": "planner",
 		"link": "https://www.cyberpunk.net/build-planner?a=ik3kk&b=1111100000000000000003111&r=011111211121111000003111113110000111&i=&t=1000200102111103100113111131111111&c=00000000200000000001&e=003001031"
 	},
 	{
-		"estilo": "monowire",
-		"fonte": "https://www.youtube.com/watch?v=nuuafbqTupQ",
-		"tipo": "planejador",
+		"style": "monowire",
+		"source": "https://www.youtube.com/watch?v=nuuafbqTupQ",
+		"kind": "planner",
 		"link": "https://www.cyberpunk.net/build-planner?a=kfkk6&b=101000000000000000000301&r=01000000002&i=11111101211111211111201311113111301111&t=000000000211111000000311110000001&c=&e=003000131"
 	},
 	{
-		"estilo": "monowire",
-		"fonte": "https://www.youtube.com/watch?v=Ef8tC-eQkbY",
-		"tipo": "planejador",
+		"style": "monowire",
+		"source": "https://www.youtube.com/watch?v=Ef8tC-eQkbY",
+		"kind": "planner",
 		"link": "https://www.cyberpunk.net/build-planner?a=6kkkf&b=11111&r=010101000021101000000000003110000001&i=00010110000001211101211000003111311011&t=111020110211010300010311010000011&c=000000002100100000030111&e="
 	},
 	{
-		"estilo": "monowire",
-		"fonte": "https://www.youtube.com/watch?v=DTcQSsAecUo",
-		"tipo": "planejador",
+		"style": "monowire",
+		"source": "https://www.youtube.com/watch?v=DTcQSsAecUo",
+		"kind": "planner",
 		"link": "https://www.cyberpunk.net/build-planner?a=fff9h&b=111100000000000000000311&r=0100110000200000200000000031&i=10010001211100210010000300103111&t=000000000211001&c=0111100000000000000000001301&e="
 	},
 	{
-		"estilo": "ghost",
-		"fonte": "https://alcasthq.com/cp2077-ghost-netrunner-build/",
-		"tipo": "completa",
-		"atributos": {
-			"Corpo": 6,
-			"Reflexos": 15,
-			"Inteligência": 20,
-			"Habilidade Técnica": 20,
-			"Moral": 20
+		"style": "ghost",
+		"source": "https://alcasthq.com/cp2077-ghost-netrunner-build/",
+		"kind": "complete",
+		"attributes": {
+			"Body": 6,
+			"Reflexes": 15,
+			"Intelligence": 20,
+			"Technical Ability": 20,
+			"Cool": 20
 		},
-		"vantagens": [
+		"perks": [
 			"Eye in the Sky",
 			"Optimization",
 			"Encryption",
@@ -267,17 +267,17 @@
 		]
 	},
 	{
-		"estilo": "netrunner",
-		"fonte": "https://alcasthq.com/cp2077-contagion-build/",
-		"tipo": "completa",
-		"atributos": {
-			"Corpo": 15,
-			"Reflexos": 17,
-			"Inteligência": 20,
-			"Habilidade Técnica": 20,
-			"Moral": 9
+		"style": "netrunner",
+		"source": "https://alcasthq.com/cp2077-contagion-build/",
+		"kind": "complete",
+		"attributes": {
+			"Body": 15,
+			"Reflexes": 17,
+			"Intelligence": 20,
+			"Technical Ability": 20,
+			"Cool": 9
 		},
-		"vantagens": [
+		"perks": [
 			"Eye in the Sky",
 			"Optimization",
 			"Proximate Propagation",
@@ -347,17 +347,17 @@
 		]
 	},
 	{
-		"estilo": "precision",
-		"fonte": "https://alcasthq.com/cp2077-sniper-build/",
-		"tipo": "completa",
-		"atributos": {
-			"Corpo": 15,
-			"Reflexos": 17,
-			"Inteligência": 9,
-			"Habilidade Técnica": 20,
-			"Moral": 20
+		"style": "precision",
+		"source": "https://alcasthq.com/cp2077-sniper-build/",
+		"kind": "complete",
+		"attributes": {
+			"Body": 15,
+			"Reflexes": 17,
+			"Intelligence": 9,
+			"Technical Ability": 20,
+			"Cool": 20
 		},
-		"vantagens": [
+		"perks": [
 			"Feline Footwork",
 			"Unexposed",
 			"Small Target",
@@ -427,17 +427,17 @@
 		]
 	},
 	{
-		"estilo": "tech",
-		"fonte": "https://alcasthq.com/cp2077-tech-sniper-build/",
-		"tipo": "completa",
-		"atributos": {
-			"Corpo": 18,
-			"Reflexos": 20,
-			"Inteligência": 3,
-			"Habilidade Técnica": 20,
-			"Moral": 20
+		"style": "tech",
+		"source": "https://alcasthq.com/cp2077-tech-sniper-build/",
+		"kind": "complete",
+		"attributes": {
+			"Body": 18,
+			"Reflexes": 20,
+			"Intelligence": 3,
+			"Technical Ability": 20,
+			"Cool": 20
 		},
-		"vantagens": [
+		"perks": [
 			"Feline Footwork",
 			"Blind Spot",
 			"Unexposed",
@@ -508,17 +508,17 @@
 		]
 	},
 	{
-		"estilo": "ninja",
-		"fonte": "https://alcasthq.com/cp2077-cyber-ninja-build/",
-		"tipo": "completa",
-		"atributos": {
-			"Corpo": 20,
-			"Reflexos": 20,
-			"Inteligência": 3,
-			"Habilidade Técnica": 20,
-			"Moral": 18
+		"style": "ninja",
+		"source": "https://alcasthq.com/cp2077-cyber-ninja-build/",
+		"kind": "complete",
+		"attributes": {
+			"Body": 20,
+			"Reflexes": 20,
+			"Intelligence": 3,
+			"Technical Ability": 20,
+			"Cool": 18
 		},
-		"vantagens": [
+		"perks": [
 			"Slippery",
 			"Power Slide",
 			"Parkour!",
@@ -587,17 +587,17 @@
 		]
 	},
 	{
-		"estilo": "assassin",
-		"fonte": "https://alcasthq.com/cp2077-throwing-knife-build/",
-		"tipo": "completa",
-		"atributos": {
-			"Corpo": 20,
-			"Reflexos": 18,
-			"Inteligência": 3,
-			"Habilidade Técnica": 20,
-			"Moral": 20
+		"style": "assassin",
+		"source": "https://alcasthq.com/cp2077-throwing-knife-build/",
+		"kind": "complete",
+		"attributes": {
+			"Body": 20,
+			"Reflexes": 18,
+			"Intelligence": 3,
+			"Technical Ability": 20,
+			"Cool": 20
 		},
-		"vantagens": [
+		"perks": [
 			"Killer Instinct",
 			"Feline Footwork",
 			"Gag Order",
@@ -671,17 +671,17 @@
 		]
 	},
 	{
-		"estilo": "brawler",
-		"fonte": "https://alcasthq.com/cp2077-gorilla-arms-build/",
-		"tipo": "completa",
-		"atributos": {
-			"Corpo": 20,
-			"Reflexos": 20,
-			"Inteligência": 3,
-			"Habilidade Técnica": 20,
-			"Moral": 18
+		"style": "brawler",
+		"source": "https://alcasthq.com/cp2077-gorilla-arms-build/",
+		"kind": "complete",
+		"attributes": {
+			"Body": 20,
+			"Reflexes": 20,
+			"Intelligence": 3,
+			"Technical Ability": 20,
+			"Cool": 18
 		},
-		"vantagens": [
+		"perks": [
 			"Painkiller",
 			"Comeback Kid",
 			"Speed Junkie",
@@ -742,17 +742,17 @@
 		]
 	},
 	{
-		"estilo": "shotgun",
-		"fonte": "https://alcasthq.com/cp2077-double-barrel-shotgun-build/",
-		"tipo": "completa",
-		"atributos": {
-			"Corpo": 20,
-			"Reflexos": 18,
-			"Inteligência": 3,
-			"Habilidade Técnica": 20,
-			"Moral": 20
+		"style": "shotgun",
+		"source": "https://alcasthq.com/cp2077-double-barrel-shotgun-build/",
+		"kind": "complete",
+		"attributes": {
+			"Body": 20,
+			"Reflexes": 18,
+			"Intelligence": 3,
+			"Technical Ability": 20,
+			"Cool": 20
 		},
-		"vantagens": [
+		"perks": [
 			"Painkiller",
 			"Comeback Kid",
 			"Speed Junkie",
@@ -824,17 +824,17 @@
 		]
 	},
 	{
-		"estilo": "shotgun",
-		"fonte": "https://alcasthq.com/cp2077-rebecca-build/",
-		"tipo": "completa",
-		"atributos": {
-			"Corpo": 20,
-			"Reflexos": 18,
-			"Inteligência": 3,
-			"Habilidade Técnica": 20,
-			"Moral": 20
+		"style": "shotgun",
+		"source": "https://alcasthq.com/cp2077-rebecca-build/",
+		"kind": "complete",
+		"attributes": {
+			"Body": 20,
+			"Reflexes": 18,
+			"Intelligence": 3,
+			"Technical Ability": 20,
+			"Cool": 20
 		},
-		"vantagens": [
+		"perks": [
 			"Painkiller",
 			"Comeback Kid",
 			"Dorph-head",
@@ -899,17 +899,17 @@
 		]
 	},
 	{
-		"estilo": "smart",
-		"fonte": "https://alcasthq.com/cp2077-smart-submachine-gun-build/",
-		"tipo": "completa",
-		"atributos": {
-			"Corpo": 15,
-			"Reflexos": 20,
-			"Inteligência": 20,
-			"Habilidade Técnica": 20,
-			"Moral": 6
+		"style": "smart",
+		"source": "https://alcasthq.com/cp2077-smart-submachine-gun-build/",
+		"kind": "complete",
+		"attributes": {
+			"Body": 15,
+			"Reflexes": 20,
+			"Intelligence": 20,
+			"Technical Ability": 20,
+			"Cool": 6
 		},
-		"vantagens": [
+		"perks": [
 			"Slippery",
 			"Multitasker",
 			"Power Slide",
@@ -979,17 +979,17 @@
 		]
 	},
 	{
-		"estilo": "gunslinger",
-		"fonte": "https://alcasthq.com/cp2077-dual-wield-build/",
-		"tipo": "completa",
-		"atributos": {
-			"Corpo": 20,
-			"Reflexos": 18,
-			"Inteligência": 3,
-			"Habilidade Técnica": 20,
-			"Moral": 20
+		"style": "gunslinger",
+		"source": "https://alcasthq.com/cp2077-dual-wield-build/",
+		"kind": "complete",
+		"attributes": {
+			"Body": 20,
+			"Reflexes": 18,
+			"Intelligence": 3,
+			"Technical Ability": 20,
+			"Cool": 20
 		},
-		"vantagens": [
+		"perks": [
 			"Road Warrior",
 			"Glutton for War",
 			"First Aid",
@@ -1062,17 +1062,17 @@
 		]
 	},
 	{
-		"estilo": "gunslinger",
-		"fonte": "https://alcasthq.com/cp2077-revolver-build/",
-		"tipo": "completa",
-		"atributos": {
-			"Corpo": 20,
-			"Reflexos": 18,
-			"Inteligência": 3,
-			"Habilidade Técnica": 20,
-			"Moral": 20
+		"style": "gunslinger",
+		"source": "https://alcasthq.com/cp2077-revolver-build/",
+		"kind": "complete",
+		"attributes": {
+			"Body": 20,
+			"Reflexes": 18,
+			"Intelligence": 3,
+			"Technical Ability": 20,
+			"Cool": 20
 		},
-		"vantagens": [
+		"perks": [
 			"Glutton for War",
 			"First Aid",
 			"Transfusion",
@@ -1138,17 +1138,17 @@
 		]
 	},
 	{
-		"estilo": "assault",
-		"fonte": "https://alcasthq.com/cp2077-assault-rifle-build/",
-		"tipo": "completa",
-		"atributos": {
-			"Corpo": 18,
-			"Reflexos": 20,
-			"Inteligência": 3,
-			"Habilidade Técnica": 20,
-			"Moral": 20
+		"style": "assault",
+		"source": "https://alcasthq.com/cp2077-assault-rifle-build/",
+		"kind": "complete",
+		"attributes": {
+			"Body": 18,
+			"Reflexes": 20,
+			"Intelligence": 3,
+			"Technical Ability": 20,
+			"Cool": 20
 		},
-		"vantagens": [
+		"perks": [
 			"Slippery",
 			"Multitasker",
 			"Muscle Memory",
@@ -1222,17 +1222,17 @@
 		]
 	},
 	{
-		"estilo": "monowire",
-		"fonte": "https://alcasthq.com/cp2077-monowire-build/",
-		"tipo": "completa",
-		"atributos": {
-			"Corpo": 20,
-			"Reflexos": 15,
-			"Inteligência": 20,
-			"Habilidade Técnica": 20,
-			"Moral": 6
+		"style": "monowire",
+		"source": "https://alcasthq.com/cp2077-monowire-build/",
+		"kind": "complete",
+		"attributes": {
+			"Body": 20,
+			"Reflexes": 15,
+			"Intelligence": 20,
+			"Technical Ability": 20,
+			"Cool": 6
 		},
-		"vantagens": [
+		"perks": [
 			"Eye in the Sky",
 			"ForceKill Cypher",
 			"Optimization",
@@ -1303,17 +1303,17 @@
 		]
 	},
 	{
-		"estilo": "monowire",
-		"fonte": "https://alcasthq.com/cp2077-lucy-netrunner-build/",
-		"tipo": "completa",
-		"atributos": {
-			"Corpo": 11,
-			"Reflexos": 15,
-			"Inteligência": 20,
-			"Habilidade Técnica": 20,
-			"Moral": 15
+		"style": "monowire",
+		"source": "https://alcasthq.com/cp2077-lucy-netrunner-build/",
+		"kind": "complete",
+		"attributes": {
+			"Body": 11,
+			"Reflexes": 15,
+			"Intelligence": 20,
+			"Technical Ability": 20,
+			"Cool": 15
 		},
-		"vantagens": [
+		"perks": [
 			"Eye in the Sky",
 			"Optimization",
 			"Proximate Propagation",
@@ -1370,17 +1370,17 @@
 		]
 	},
 	{
-		"estilo": "ninja",
-		"fonte": "https://www.g2a.com/news/features/guide/best-cyberpunk-2077-builds-after-update-2-5/",
-		"tipo": "parcial",
-		"atributos": {
-			"Corpo": 20,
-			"Reflexos": 20,
-			"Inteligência": 3,
-			"Habilidade Técnica": 20,
-			"Moral": 18
+		"style": "ninja",
+		"source": "https://www.g2a.com/news/features/guide/best-cyberpunk-2077-builds-after-update-2-5/",
+		"kind": "partial",
+		"attributes": {
+			"Body": 20,
+			"Reflexes": 20,
+			"Intelligence": 3,
+			"Technical Ability": 20,
+			"Cool": 18
 		},
-		"vantagens": [
+		"perks": [
 			"Dash",
 			"Air Dash",
 			"Lead and Steel",
@@ -1392,17 +1392,17 @@
 		]
 	},
 	{
-		"estilo": "netrunner",
-		"fonte": "https://www.g2a.com/news/features/guide/best-cyberpunk-2077-builds-after-update-2-5/",
-		"tipo": "parcial",
-		"atributos": {
-			"Corpo": 20,
-			"Reflexos": 18,
-			"Inteligência": 20,
-			"Habilidade Técnica": 20,
-			"Moral": 3
+		"style": "netrunner",
+		"source": "https://www.g2a.com/news/features/guide/best-cyberpunk-2077-builds-after-update-2-5/",
+		"kind": "partial",
+		"attributes": {
+			"Body": 20,
+			"Reflexes": 18,
+			"Intelligence": 20,
+			"Technical Ability": 20,
+			"Cool": 3
 		},
-		"vantagens": [
+		"perks": [
 			"Optimization",
 			"Hack Queue",
 			"Data Recycler",
@@ -1414,17 +1414,17 @@
 		]
 	},
 	{
-		"estilo": "gunslinger",
-		"fonte": "https://www.g2a.com/news/features/guide/best-cyberpunk-2077-builds-after-update-2-5/",
-		"tipo": "parcial",
-		"atributos": {
-			"Corpo": 18,
-			"Reflexos": 20,
-			"Inteligência": 3,
-			"Habilidade Técnica": 20,
-			"Moral": 20
+		"style": "gunslinger",
+		"source": "https://www.g2a.com/news/features/guide/best-cyberpunk-2077-builds-after-update-2-5/",
+		"kind": "partial",
+		"attributes": {
+			"Body": 18,
+			"Reflexes": 20,
+			"Intelligence": 3,
+			"Technical Ability": 20,
+			"Cool": 20
 		},
-		"vantagens": [
+		"perks": [
 			"Double Trouble",
 			"Focus",
 			"Deadeye",
@@ -1436,17 +1436,17 @@
 		]
 	},
 	{
-		"estilo": "brawler",
-		"fonte": "https://www.g2a.com/news/features/guide/best-cyberpunk-2077-builds-after-update-2-5/",
-		"tipo": "parcial",
-		"atributos": {
-			"Corpo": 20,
-			"Reflexos": 20,
-			"Inteligência": 3,
-			"Habilidade Técnica": 20,
-			"Moral": 18
+		"style": "brawler",
+		"source": "https://www.g2a.com/news/features/guide/best-cyberpunk-2077-builds-after-update-2-5/",
+		"kind": "partial",
+		"attributes": {
+			"Body": 20,
+			"Reflexes": 20,
+			"Intelligence": 3,
+			"Technical Ability": 20,
+			"Cool": 18
 		},
-		"vantagens": [
+		"perks": [
 			"Adrenaline Rush",
 			"Quake",
 			"Wrecking Ball",
@@ -1458,17 +1458,17 @@
 		]
 	},
 	{
-		"estilo": "assassin",
-		"fonte": "https://www.g2a.com/news/features/guide/best-cyberpunk-2077-builds-after-update-2-5/",
-		"tipo": "parcial",
-		"atributos": {
-			"Corpo": 3,
-			"Reflexos": 18,
-			"Inteligência": 20,
-			"Habilidade Técnica": 20,
-			"Moral": 20
+		"style": "assassin",
+		"source": "https://www.g2a.com/news/features/guide/best-cyberpunk-2077-builds-after-update-2-5/",
+		"kind": "partial",
+		"attributes": {
+			"Body": 3,
+			"Reflexes": 18,
+			"Intelligence": 20,
+			"Technical Ability": 20,
+			"Cool": 20
 		},
-		"vantagens": [
+		"perks": [
 			"Killer Instinct",
 			"Gag Order",
 			"Feline Footwork",
@@ -1480,17 +1480,17 @@
 		]
 	},
 	{
-		"estilo": "shotgun",
-		"fonte": "https://www.g2a.com/news/features/guide/best-cyberpunk-2077-builds-after-update-2-5/",
-		"tipo": "parcial",
-		"atributos": {
-			"Corpo": 20,
-			"Reflexos": 20,
-			"Inteligência": 3,
-			"Habilidade Técnica": 20,
-			"Moral": 18
+		"style": "shotgun",
+		"source": "https://www.g2a.com/news/features/guide/best-cyberpunk-2077-builds-after-update-2-5/",
+		"kind": "partial",
+		"attributes": {
+			"Body": 20,
+			"Reflexes": 20,
+			"Intelligence": 3,
+			"Technical Ability": 20,
+			"Cool": 18
 		},
-		"vantagens": [
+		"perks": [
 			"Die! Die! Die!",
 			"Spontaneous Obliteration",
 			"Dread",
@@ -1502,17 +1502,17 @@
 		]
 	},
 	{
-		"estilo": "smart",
-		"fonte": "https://www.g2a.com/news/features/guide/best-cyberpunk-2077-builds-after-update-2-5/",
-		"tipo": "parcial",
-		"atributos": {
-			"Corpo": 18,
-			"Reflexos": 20,
-			"Inteligência": 20,
-			"Habilidade Técnica": 20,
-			"Moral": 3
+		"style": "smart",
+		"source": "https://www.g2a.com/news/features/guide/best-cyberpunk-2077-builds-after-update-2-5/",
+		"kind": "partial",
+		"attributes": {
+			"Body": 18,
+			"Reflexes": 20,
+			"Intelligence": 20,
+			"Technical Ability": 20,
+			"Cool": 3
 		},
-		"vantagens": [
+		"perks": [
 			"Acquisition Specialist",
 			"Recirculation",
 			"Optimization",
@@ -1523,17 +1523,17 @@
 		]
 	},
 	{
-		"estilo": "precision",
-		"fonte": "https://www.g2a.com/news/features/guide/best-cyberpunk-2077-builds-after-update-2-5/",
-		"tipo": "parcial",
-		"atributos": {
-			"Corpo": 18,
-			"Reflexos": 20,
-			"Inteligência": 3,
-			"Habilidade Técnica": 20,
-			"Moral": 20
+		"style": "precision",
+		"source": "https://www.g2a.com/news/features/guide/best-cyberpunk-2077-builds-after-update-2-5/",
+		"kind": "partial",
+		"attributes": {
+			"Body": 18,
+			"Reflexes": 20,
+			"Intelligence": 3,
+			"Technical Ability": 20,
+			"Cool": 20
 		},
-		"vantagens": [
+		"perks": [
 			"Focus",
 			"Deep Breath",
 			"Deadeye",
@@ -1544,17 +1544,17 @@
 		]
 	},
 	{
-		"estilo": "tech",
-		"fonte": "https://www.g2a.com/news/features/guide/best-cyberpunk-2077-builds-after-update-2-5/",
-		"tipo": "parcial",
-		"atributos": {
-			"Corpo": 20,
-			"Reflexos": 18,
-			"Inteligência": 3,
-			"Habilidade Técnica": 20,
-			"Moral": 20
+		"style": "tech",
+		"source": "https://www.g2a.com/news/features/guide/best-cyberpunk-2077-builds-after-update-2-5/",
+		"kind": "partial",
+		"attributes": {
+			"Body": 20,
+			"Reflexes": 18,
+			"Intelligence": 3,
+			"Technical Ability": 20,
+			"Cool": 20
 		},
-		"vantagens": [
+		"perks": [
 			"Bolt",
 			"Chain Lightning",
 			"License to Chrome",
@@ -1565,17 +1565,17 @@
 		]
 	},
 	{
-		"estilo": "assault",
-		"fonte": "https://www.g2a.com/news/features/guide/best-cyberpunk-2077-builds-after-update-2-5/",
-		"tipo": "parcial",
-		"atributos": {
-			"Corpo": 20,
-			"Reflexos": 20,
-			"Inteligência": 3,
-			"Habilidade Técnica": 20,
-			"Moral": 18
+		"style": "assault",
+		"source": "https://www.g2a.com/news/features/guide/best-cyberpunk-2077-builds-after-update-2-5/",
+		"kind": "partial",
+		"attributes": {
+			"Body": 20,
+			"Reflexes": 20,
+			"Intelligence": 3,
+			"Technical Ability": 20,
+			"Cool": 18
 		},
-		"vantagens": [
+		"perks": [
 			"Dash",
 			"Air Dash",
 			"Sharpshooter",
@@ -1586,17 +1586,17 @@
 		]
 	},
 	{
-		"estilo": "netrunner",
-		"fonte": "https://www.gamesradar.com/cyberpunk-2077-builds/",
-		"tipo": "parcial",
-		"atributos": {
-			"Corpo": 15,
-			"Reflexos": 9,
-			"Inteligência": 20,
-			"Habilidade Técnica": 20,
-			"Moral": 17
+		"style": "netrunner",
+		"source": "https://www.gamesradar.com/cyberpunk-2077-builds/",
+		"kind": "partial",
+		"attributes": {
+			"Body": 15,
+			"Reflexes": 9,
+			"Intelligence": 20,
+			"Technical Ability": 20,
+			"Cool": 17
 		},
-		"vantagens": [
+		"perks": [
 			"Slippery",
 			"Muscle Memory",
 			"Dash",
@@ -1624,17 +1624,17 @@
 		]
 	},
 	{
-		"estilo": "brawler",
-		"fonte": "https://www.gamesradar.com/cyberpunk-2077-builds/",
-		"tipo": "parcial",
-		"atributos": {
-			"Corpo": 20,
-			"Reflexos": 15,
-			"Inteligência": 3,
-			"Habilidade Técnica": 20,
-			"Moral": 15
+		"style": "brawler",
+		"source": "https://www.gamesradar.com/cyberpunk-2077-builds/",
+		"kind": "partial",
+		"attributes": {
+			"Body": 20,
+			"Reflexes": 15,
+			"Intelligence": 3,
+			"Technical Ability": 20,
+			"Cool": 15
 		},
-		"vantagens": [
+		"perks": [
 			"Parkour!",
 			"Dash",
 			"Can't Touch This",
@@ -1659,11 +1659,11 @@
 		]
 	},
 	{
-		"estilo": "netrunner",
-		"fonte": "https://www.cyberpunk.net/en/news/50026/hack-slash-netrunner-build-breakdown/",
-		"tipo": "parcial",
-		"atributos": null,
-		"vantagens": [
+		"style": "netrunner",
+		"source": "https://www.cyberpunk.net/en/news/50026/hack-slash-netrunner-build-breakdown/",
+		"kind": "partial",
+		"attributes": null,
+		"perks": [
 			"Optimization",
 			"Hack Queue",
 			"Data Recycler",
@@ -1675,11 +1675,11 @@
 		]
 	},
 	{
-		"estilo": "monowire",
-		"fonte": "https://www.cyberpunk.net/en/news/50026/hack-slash-netrunner-build-breakdown/",
-		"tipo": "parcial",
-		"atributos": null,
-		"vantagens": [
+		"style": "monowire",
+		"source": "https://www.cyberpunk.net/en/news/50026/hack-slash-netrunner-build-breakdown/",
+		"kind": "partial",
+		"attributes": null,
+		"perks": [
 			"Optimization",
 			"Hack Queue",
 			"Data Recycler",
@@ -1693,11 +1693,11 @@
 		]
 	},
 	{
-		"estilo": "netrunner",
-		"fonte": "https://howtovideogame.com/cyberpunk-2077-best-netrunner-build/",
-		"tipo": "parcial",
-		"atributos": null,
-		"vantagens": [
+		"style": "netrunner",
+		"source": "https://howtovideogame.com/cyberpunk-2077-best-netrunner-build/",
+		"kind": "partial",
+		"attributes": null,
+		"perks": [
 			"Optimization",
 			"Eye in the Sky",
 			"Hack Queue",

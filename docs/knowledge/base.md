@@ -1,7 +1,7 @@
 # Base de conhecimento — builds de Cyberpunk 2077
 
-> Jogo na versão 2.51 com Phantom Liberty. Pesquisa de 2026-12-25. 193 vantagens, 61 builds de fontes diferentes (31 decodificadas de links do planejador oficial, todas sem violar a árvore), 169 URLs em `bibliografia.md`.
-> Arquivo gerado. Não edite aqui: altere `fontes/` e rode `python3 conhecimento/gerar.py`. O processo está em `metodo.md`.
+> Jogo na versão 2.51 com Phantom Liberty. Pesquisa de 2026-12-25. 193 vantagens, 61 builds de fontes diferentes (31 decodificadas de links do planejador oficial, todas sem violar a árvore), 169 URLs em `bibliography.md`.
+> Arquivo gerado. Não edite aqui: altere `sources/` e rode `python3 docs/knowledge/generate.py`. O processo está em `method.md`.
 
 ## 1. Instruções para o agente
 
@@ -9,21 +9,21 @@
 
 | Campo | Significado |
 |---|---|
-| `nivel`, `credibilidade` | 1 a 60, 1 a 50 |
-| `atributos` | valor atual dos 5 atributos (3 a 20) |
-| `pontosAtributo` | pontos de atributo ainda não gastos |
-| `pontosVantagem`, `pontosRelic` | total de pontos, contando os já gastos em `vantagens` |
-| `capacidade` | capacidade cibernética máxima; `null` = desconhecida |
+| `level`, `streetCred` | 1 a 60, 1 a 50 |
+| `attributes` | valor atual dos 5 atributos (3 a 20) |
+| `attributePoints` | pontos de atributo ainda não gastos |
+| `perkPoints`, `relicPoints` | total de pontos, contando os já gastos em `perks` |
+| `capacity` | capacidade cibernética máxima; `null` = desconhecida |
 | `reset` | `available`, `used` ou `unknown` |
-| `estilo` | uma das chaves da seção 5 |
-| `vantagens`, `implantes`, `armas` | o que o jogador já tem; `vantagens` inclui o Relic |
+| `style` | uma das chaves da seção 5 |
+| `perks`, `implants`, `weapons` | o que o jogador já tem; `perks` inclui o Relic |
 
 **Procedimento**
 
 1. Confira se falta dado obrigatório: nível, cinco atributos, pontos e estilo. Se faltar, peça só o que falta.
 2. Trate os atributos atuais como piso. Com `reset` igual a `used` ou `unknown`, nunca proponha reduzir um atributo. Vantagens podem ser redistribuídas.
 3. Distribua os pontos de atributo pelos marcos do estilo, na ordem listada, pulando os já atingidos.
-4. Calcule as vantagens só com os atributos atuais, nunca com os sugeridos no passo 3. Mantenha as de `vantagens`, desconte o custo delas e ordene o restante pela fórmula da seção 4 até acabar os pontos. Confira cada pré-requisito na seção 6.
+4. Calcule as vantagens só com os atributos atuais, nunca com os sugeridos no passo 3. Mantenha as de `perks`, desconte o custo delas e ordene o restante pela fórmula da seção 4 até acabar os pontos. Confira cada pré-requisito na seção 6.
 5. Gaste os pontos Relic na ordem do estilo. Marcos do Relic custam 3 de uma vez.
 6. Monte a cibernética pela lista de prioridade, com os itens instalados primeiro e só os bônus das vantagens que ele já tem, até a capacidade informada. Sem capacidade informada, estime pela seção 2 e avise que é estimativa.
 7. Indique armas checando disponibilidade: perdível, escolha de missão, final específico ou Phantom Liberty.

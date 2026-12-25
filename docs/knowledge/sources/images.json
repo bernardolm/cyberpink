@@ -1,5 +1,5 @@
 {
-	"vantagens": {
+	"perks": {
 		"Painkiller": "Painkiller.png",
 		"Speed Junkie": "Speed_Junkie.png",
 		"Comeback Kid": "Comeback_Kid.png",
@@ -194,7 +194,7 @@
 		"Vulnerability Analytics": "Vulnerability_Analytics.png",
 		"Machine Learning": "Machine_Learning.png"
 	},
-	"cibernetica": {
+	"cyberware": {
 		"Arasaka Shadow": "ArasakaShadow.png",
 		"BioDyne Berserk": "BerserkC2.png",
 		"Biotech Σ": "BiotechSigma.png",
@@ -300,7 +300,7 @@
 		"Lynx Paws": "CatPaws.png",
 		"Reinforced Tendons": "BoostedTendons.png"
 	},
-	"armas": {
+	"weapons": {
 		"Overwatch": "Grad_Panam.png",
 		"Rasetsu": "Rasetsu_Prototype.png",
 		"Breakthrough": "Nekomata_Breakthrough.png",
@@ -370,15 +370,15 @@
 		"Detonate Grenade": "GrenadeExplodeProgram.png",
 		"Blackwall Gateway": "GenericProgram.png"
 	},
-	"atributos": {
-		"Corpo": "Attribute_Body.png",
-		"Reflexos": "Attribute_Reflexes.png",
-		"Inteligência": "Attribute_Intelligence.png",
-		"Habilidade Técnica": "Attribute_Technical_Ability.png",
-		"Moral": "Attribute_Cool.png",
+	"attributes": {
+		"Body": "Attribute_Body.png",
+		"Reflexes": "Attribute_Reflexes.png",
+		"Intelligence": "Attribute_Intelligence.png",
+		"Technical Ability": "Attribute_Technical_Ability.png",
+		"Cool": "Attribute_Cool.png",
 		"Relic": "Attribute_Relic.png"
 	},
-	"veiculos": {
+	"vehicles": {
 		"Yaiba ARV-Q340 \"Semimaru\"": "Yaiba_ARV-Q340_Semimaru_Database_CP2077.png",
 		"Rayfield Caliburn (e Murkmobile, Mordred)": "Rayfield_Caliburn_Database_CP2077.png",
 		"Rayfield Aerondight \"Guinevere\"": "Rayfield_Aerondight_\"Guinevere\"_Database_CP2077.png",

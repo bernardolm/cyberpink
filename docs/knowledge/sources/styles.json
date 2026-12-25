@@ -1,60 +1,60 @@
 {
 	"ghost": {
-		"nome": "Atirador fantasma",
-		"resumo": "Furtividade, longa distância e hacks",
-		"so": "Ciberdeque",
-		"dif": "Média",
-		"marcos": [
+		"name": "Atirador fantasma",
+		"summary": "Furtividade, longa distância e hacks",
+		"os": "Ciberdeque",
+		"difficulty": "Média",
+		"milestones": [
 			[
-				"Inteligência",
+				"Intelligence",
 				9
 			],
 			[
-				"Moral",
+				"Cool",
 				9
 			],
 			[
-				"Habilidade Técnica",
+				"Technical Ability",
 				9
 			],
 			[
-				"Inteligência",
+				"Intelligence",
 				15
 			],
 			[
-				"Moral",
+				"Cool",
 				15
 			],
 			[
-				"Inteligência",
+				"Intelligence",
 				20
 			],
 			[
-				"Moral",
+				"Cool",
 				20
 			],
 			[
-				"Habilidade Técnica",
+				"Technical Ability",
 				15
 			],
 			[
-				"Reflexos",
+				"Reflexes",
 				9
 			],
 			[
-				"Habilidade Técnica",
+				"Technical Ability",
 				20
 			],
 			[
-				"Reflexos",
+				"Reflexes",
 				15
 			],
 			[
-				"Corpo",
+				"Body",
 				6
 			]
 		],
-		"ciber": [
+		"cyberware": [
 			"Tetratronic Rippler",
 			"Kiroshi The Oracle Optics",
 			"Optical Camo",
@@ -77,7 +77,7 @@
 			"Microgenerator",
 			"COX-2 Cybersomatic Optimizer"
 		],
-		"armas": [
+		"weapons": [
 			"Overwatch",
 			"Her Majesty",
 			"Rasetsu",
@@ -102,9 +102,9 @@
 				"revela rede e dispositivos"
 			]
 		],
-		"ciclo": "Reconhecer do alto com Ping → isolar com a fila furtiva → primeiro tiro silenciado na cabeça → mudar de posição agachado → Turbinagem só se detectado → Camuflagem para sair do combate.",
-		"fraco": "Fraco depois de detectado, em chefes e em salas pequenas; vida baixa.",
-		"variante": "Sem os pontos para tudo: hacks primeiro (Int 20) mantém dano constante; Moral 20 primeiro favorece tiro único.",
+		"cycle": "Reconhecer do alto com Ping → isolar com a fila furtiva → primeiro tiro silenciado na cabeça → mudar de posição agachado → Turbinagem só se detectado → Camuflagem para sair do combate.",
+		"weakness": "Fraco depois de detectado, em chefes e em salas pequenas; vida baixa.",
+		"variation": "Sem os pontos para tudo: hacks primeiro (Int 20) mantém dano constante; Moral 20 primeiro favorece tiro único.",
 		"relic": [
 			"Emergency Cloaking",
 			"Sensory Protocol",
@@ -119,58 +119,58 @@
 		"classes": [
 			"PREC"
 		],
-		"mistura": {
+		"blend": {
 			"precision": 0.35
 		}
 	},
 	"netrunner": {
-		"nome": "Trilha-rede",
-		"resumo": "Controle e dano por hacks rápidos",
-		"so": "Ciberdeque",
-		"dif": "Alta",
-		"marcos": [
+		"name": "Trilha-rede",
+		"summary": "Controle e dano por hacks rápidos",
+		"os": "Ciberdeque",
+		"difficulty": "Alta",
+		"milestones": [
 			[
-				"Inteligência",
+				"Intelligence",
 				9
 			],
 			[
-				"Habilidade Técnica",
+				"Technical Ability",
 				9
 			],
 			[
-				"Inteligência",
+				"Intelligence",
 				15
 			],
 			[
-				"Inteligência",
+				"Intelligence",
 				20
 			],
 			[
-				"Reflexos",
+				"Reflexes",
 				9
 			],
 			[
-				"Corpo",
+				"Body",
 				15
 			],
 			[
-				"Habilidade Técnica",
+				"Technical Ability",
 				15
 			],
 			[
-				"Reflexos",
+				"Reflexes",
 				15
 			],
 			[
-				"Habilidade Técnica",
+				"Technical Ability",
 				20
 			],
 			[
-				"Moral",
+				"Cool",
 				9
 			]
 		],
-		"ciber": [
+		"cyberware": [
 			"Tetratronic Rippler",
 			"Ex-Disk",
 			"RAM Upgrade",
@@ -193,7 +193,7 @@
 			"RAM Recoup",
 			"COX-2 Cybersomatic Optimizer"
 		],
-		"armas": [
+		"weapons": [
 			"Prototype: Shingen Mark V",
 			"Fenrir",
 			"Yinglong",
@@ -216,9 +216,9 @@
 				"exige Domínio sequencial"
 			]
 		],
-		"ciclo": "Marcar por câmera → Controle primeiro, Combate depois → Turbinagem com RAM baixa → encerrar a fila com o hack mais caro.",
-		"fraco": "Início lento; gasta vida em Turbinagem; depende de RAM.",
-		"variante": "Paraline no lugar do Rippler se usar Monofio e armas inteligentes; Netdriver para hackear por câmeras.",
+		"cycle": "Marcar por câmera → Controle primeiro, Combate depois → Turbinagem com RAM baixa → encerrar a fila com o hack mais caro.",
+		"weakness": "Início lento; gasta vida em Turbinagem; depende de RAM.",
+		"variation": "Paraline no lugar do Rippler se usar Monofio e armas inteligentes; Netdriver para hackear por câmeras.",
 		"relic": [
 			"Vulnerability Analytics",
 			"Machine Learning",
@@ -233,53 +233,53 @@
 		"classes": []
 	},
 	"precision": {
-		"nome": "Atirador de precisão",
-		"resumo": "Fuzis de precisão, um tiro por alvo",
-		"so": "Sandevistan",
-		"dif": "Média",
-		"marcos": [
+		"name": "Atirador de precisão",
+		"summary": "Fuzis de precisão, um tiro por alvo",
+		"os": "Sandevistan",
+		"difficulty": "Média",
+		"milestones": [
 			[
-				"Moral",
+				"Cool",
 				9
 			],
 			[
-				"Habilidade Técnica",
+				"Technical Ability",
 				9
 			],
 			[
-				"Moral",
+				"Cool",
 				15
 			],
 			[
-				"Reflexos",
+				"Reflexes",
 				9
 			],
 			[
-				"Moral",
+				"Cool",
 				20
 			],
 			[
-				"Habilidade Técnica",
+				"Technical Ability",
 				15
 			],
 			[
-				"Corpo",
+				"Body",
 				15
 			],
 			[
-				"Habilidade Técnica",
+				"Technical Ability",
 				20
 			],
 			[
-				"Reflexos",
+				"Reflexes",
 				15
 			],
 			[
-				"Reflexos",
+				"Reflexes",
 				20
 			]
 		],
-		"ciber": [
+		"cyberware": [
 			"Militech Apogee",
 			"Kiroshi The Oracle Optics",
 			"Optical Camo",
@@ -299,7 +299,7 @@
 			"Kinetic Frame",
 			"Heal-On-Kill"
 		],
-		"armas": [
+		"weapons": [
 			"Overwatch",
 			"O'Five",
 			"Rasetsu",
@@ -308,9 +308,9 @@
 			"Borzaya"
 		],
 		"hacks": [],
-		"ciclo": "Subir com pulo duplo → marcar alvos → primeiro tiro silenciado fora de combate → Sandevistan ao ser visto → reposicionar.",
-		"fraco": "Curta distância e grupos grandes; troca de tiros prolongada.",
-		"variante": "Trocar o Sandevistan por ciberdeque mantém Ping e Reiniciar ópticas; veja Atirador fantasma.",
+		"cycle": "Subir com pulo duplo → marcar alvos → primeiro tiro silenciado fora de combate → Sandevistan ao ser visto → reposicionar.",
+		"weakness": "Curta distância e grupos grandes; troca de tiros prolongada.",
+		"variation": "Trocar o Sandevistan por ciberdeque mantém Ping e Reiniciar ópticas; veja Atirador fantasma.",
 		"relic": [
 			"Vulnerability Analytics",
 			"Machine Learning",
@@ -327,53 +327,53 @@
 		]
 	},
 	"tech": {
-		"nome": "Engenheiro",
-		"resumo": "Tiros carregados que atravessam cobertura",
-		"so": "Sandevistan ou Compressor de cromo",
-		"dif": "Alta",
-		"marcos": [
+		"name": "Engenheiro",
+		"summary": "Tiros carregados que atravessam cobertura",
+		"os": "Sandevistan ou Compressor de cromo",
+		"difficulty": "Alta",
+		"milestones": [
 			[
-				"Habilidade Técnica",
+				"Technical Ability",
 				9
 			],
 			[
-				"Moral",
+				"Cool",
 				9
 			],
 			[
-				"Habilidade Técnica",
+				"Technical Ability",
 				15
 			],
 			[
-				"Moral",
+				"Cool",
 				15
 			],
 			[
-				"Reflexos",
+				"Reflexes",
 				9
 			],
 			[
-				"Habilidade Técnica",
+				"Technical Ability",
 				20
 			],
 			[
-				"Moral",
+				"Cool",
 				20
 			],
 			[
-				"Corpo",
+				"Body",
 				15
 			],
 			[
-				"Reflexos",
+				"Reflexes",
 				15
 			],
 			[
-				"Reflexos",
+				"Reflexes",
 				20
 			]
 		],
-		"ciber": [
+		"cyberware": [
 			"Militech Apogee",
 			"Kiroshi The Oracle Optics",
 			"Cellular Adapter",
@@ -393,7 +393,7 @@
 			"Mechatronic Core",
 			"Reflex Tuner"
 		],
-		"armas": [
+		"weapons": [
 			"Breakthrough",
 			"Rasetsu",
 			"Widow Maker",
@@ -402,9 +402,9 @@
 			"Raiju"
 		],
 		"hacks": [],
-		"ciclo": "Marcar inimigos atrás da parede → carregar → soltar um instante antes da carga total (Raio) → repetir para acumular Tempestade de raios.",
-		"fraco": "Exige ritmo para acertar o Raio; mais lento contra grupos.",
-		"variante": "Escopeta Ordem leva o mesmo núcleo para curta distância.",
+		"cycle": "Marcar inimigos atrás da parede → carregar → soltar um instante antes da carga total (Raio) → repetir para acumular Tempestade de raios.",
+		"weakness": "Exige ritmo para acertar o Raio; mais lento contra grupos.",
+		"variation": "Escopeta Ordem leva o mesmo núcleo para curta distância.",
 		"relic": [
 			"Vulnerability Analytics",
 			"Machine Learning",
@@ -422,53 +422,53 @@
 		]
 	},
 	"gunslinger": {
-		"nome": "Pistoleiro",
-		"resumo": "Pistolas e revólveres, tiros na cabeça",
-		"so": "Sandevistan",
-		"dif": "Média",
-		"marcos": [
+		"name": "Pistoleiro",
+		"summary": "Pistolas e revólveres, tiros na cabeça",
+		"os": "Sandevistan",
+		"difficulty": "Média",
+		"milestones": [
 			[
-				"Moral",
+				"Cool",
 				9
 			],
 			[
-				"Reflexos",
+				"Reflexes",
 				9
 			],
 			[
-				"Habilidade Técnica",
+				"Technical Ability",
 				9
 			],
 			[
-				"Moral",
+				"Cool",
 				15
 			],
 			[
-				"Corpo",
+				"Body",
 				15
 			],
 			[
-				"Habilidade Técnica",
+				"Technical Ability",
 				15
 			],
 			[
-				"Moral",
+				"Cool",
 				20
 			],
 			[
-				"Reflexos",
+				"Reflexes",
 				15
 			],
 			[
-				"Habilidade Técnica",
+				"Technical Ability",
 				20
 			],
 			[
-				"Reflexos",
+				"Reflexes",
 				20
 			]
 		],
-		"ciber": [
+		"cyberware": [
 			"Militech Falcon",
 			"Kiroshi Cockatrice Optics",
 			"Kerenzikov",
@@ -488,7 +488,7 @@
 			"Countershell",
 			"Heal-On-Kill"
 		],
-		"armas": [
+		"weapons": [
 			"Malorian Arms 3516",
 			"La Chingona Dorada",
 			"Pride",
@@ -497,9 +497,9 @@
 			"Archangel"
 		],
 		"hacks": [],
-		"ciclo": "Vigor cheio → mirar (Foco) → cabeça → abate devolve vigor → avanço com Kerenzikov → trocar de arma em vez de recarregar.",
-		"fraco": "Munição limitada e queda de dano quando erra a cabeça.",
-		"variante": "Duas armas (Treta em dobro) só funciona com pistolas e revólveres de potência, com -37,5% de dano por arma. Nervos de tungstênio não vale para pistolas; Correr e atirar só vale para pistolas.",
+		"cycle": "Vigor cheio → mirar (Foco) → cabeça → abate devolve vigor → avanço com Kerenzikov → trocar de arma em vez de recarregar.",
+		"weakness": "Munição limitada e queda de dano quando erra a cabeça.",
+		"variation": "Duas armas (Treta em dobro) só funciona com pistolas e revólveres de potência, com -37,5% de dano por arma. Nervos de tungstênio não vale para pistolas; Correr e atirar só vale para pistolas.",
 		"relic": [
 			"Vulnerability Analytics",
 			"Machine Learning",
@@ -517,49 +517,49 @@
 		]
 	},
 	"ninja": {
-		"nome": "Ninja de lâminas",
-		"resumo": "Katana, mobilidade e tempo lento",
-		"so": "Sandevistan",
-		"dif": "Média",
-		"marcos": [
+		"name": "Ninja de lâminas",
+		"summary": "Katana, mobilidade e tempo lento",
+		"os": "Sandevistan",
+		"difficulty": "Média",
+		"milestones": [
 			[
-				"Reflexos",
+				"Reflexes",
 				9
 			],
 			[
-				"Habilidade Técnica",
+				"Technical Ability",
 				9
 			],
 			[
-				"Reflexos",
+				"Reflexes",
 				15
 			],
 			[
-				"Corpo",
+				"Body",
 				15
 			],
 			[
-				"Reflexos",
+				"Reflexes",
 				20
 			],
 			[
-				"Habilidade Técnica",
+				"Technical Ability",
 				15
 			],
 			[
-				"Habilidade Técnica",
+				"Technical Ability",
 				20
 			],
 			[
-				"Corpo",
+				"Body",
 				20
 			],
 			[
-				"Moral",
+				"Cool",
 				15
 			]
 		],
-		"ciber": [
+		"cyberware": [
 			"Militech Apogee",
 			"Kiroshi Cockatrice Optics",
 			"Dense Marrow",
@@ -578,7 +578,7 @@
 			"Shock-n-Awe",
 			"Axolotl"
 		],
-		"armas": [
+		"weapons": [
 			"Byakko",
 			"Errata",
 			"Satori",
@@ -586,9 +586,9 @@
 			"Scalpel"
 		],
 		"hacks": [],
-		"ciclo": "Sandevistan → ataque forte salta até o alvo → finalizar com vida baixa (cura) → encadear antes de acabar o tempo lento.",
-		"fraco": "Sem Sandevistan ou contra alvos voando perde força.",
-		"variante": "Lâminas Louva-a-deus usam o mesmo núcleo com Liberação no Relic. Medula densa aumenta dano, mas também o custo de vigor.",
+		"cycle": "Sandevistan → ataque forte salta até o alvo → finalizar com vida baixa (cura) → encadear antes de acabar o tempo lento.",
+		"weakness": "Sem Sandevistan ou contra alvos voando perde força.",
+		"variation": "Lâminas Louva-a-deus usam o mesmo núcleo com Liberação no Relic. Medula densa aumenta dano, mas também o custo de vigor.",
 		"relic": [
 			"Vulnerability Analytics",
 			"Machine Learning",
@@ -605,57 +605,57 @@
 		]
 	},
 	"assassin": {
-		"nome": "Assassino furtivo",
-		"resumo": "Facas de arremesso e abates sem alarme",
-		"so": "Sandevistan ou ciberdeque Arasaka",
-		"dif": "Média",
-		"marcos": [
+		"name": "Assassino furtivo",
+		"summary": "Facas de arremesso e abates sem alarme",
+		"os": "Sandevistan ou ciberdeque Arasaka",
+		"difficulty": "Média",
+		"milestones": [
 			[
-				"Moral",
+				"Cool",
 				4
 			],
 			[
-				"Moral",
+				"Cool",
 				9
 			],
 			[
-				"Moral",
+				"Cool",
 				15
 			],
 			[
-				"Reflexos",
+				"Reflexes",
 				9
 			],
 			[
-				"Habilidade Técnica",
+				"Technical Ability",
 				9
 			],
 			[
-				"Moral",
+				"Cool",
 				20
 			],
 			[
-				"Habilidade Técnica",
+				"Technical Ability",
 				15
 			],
 			[
-				"Corpo",
+				"Body",
 				15
 			],
 			[
-				"Reflexos",
+				"Reflexes",
 				15
 			],
 			[
-				"Habilidade Técnica",
+				"Technical Ability",
 				20
 			],
 			[
-				"Corpo",
+				"Body",
 				20
 			]
 		],
-		"ciber": [
+		"cyberware": [
 			"Militech Apogee",
 			"Kiroshi Clairvoyant Optics",
 			"Optical Camo",
@@ -675,7 +675,7 @@
 			"Heal-On-Kill",
 			"Gorilla Arms"
 		],
-		"armas": [
+		"weapons": [
 			"Headhunter",
 			"Blue Fang",
 			"Nehan",
@@ -689,9 +689,9 @@
 				"controle antes da faca"
 			]
 		],
-		"ciclo": "Aproximar agachado → faca na cabeça zera a recarga → deslizar e arremessar para crítico garantido → sair da vista.",
-		"fraco": "Lutas longas contra chefes; exige acertar a cabeça.",
-		"variante": "Início eficiente: Instinto assassino 4 → Picada de escorpião 9 → Malabarista 15.",
+		"cycle": "Aproximar agachado → faca na cabeça zera a recarga → deslizar e arremessar para crítico garantido → sair da vista.",
+		"weakness": "Lutas longas contra chefes; exige acertar a cabeça.",
+		"variation": "Início eficiente: Instinto assassino 4 → Picada de escorpião 9 → Malabarista 15.",
 		"relic": [
 			"Emergency Cloaking",
 			"Sensory Protocol",
@@ -708,53 +708,53 @@
 		]
 	},
 	"brawler": {
-		"nome": "Brutamontes",
-		"resumo": "Punhos, armas contundentes e Frenesi",
-		"so": "Frenesi (Berserk)",
-		"dif": "Baixa",
-		"marcos": [
+		"name": "Brutamontes",
+		"summary": "Punhos, armas contundentes e Frenesi",
+		"os": "Frenesi (Berserk)",
+		"difficulty": "Baixa",
+		"milestones": [
 			[
-				"Corpo",
+				"Body",
 				9
 			],
 			[
-				"Corpo",
+				"Body",
 				15
 			],
 			[
-				"Habilidade Técnica",
+				"Technical Ability",
 				9
 			],
 			[
-				"Reflexos",
+				"Reflexes",
 				9
 			],
 			[
-				"Corpo",
+				"Body",
 				20
 			],
 			[
-				"Habilidade Técnica",
+				"Technical Ability",
 				15
 			],
 			[
-				"Reflexos",
+				"Reflexes",
 				15
 			],
 			[
-				"Habilidade Técnica",
+				"Technical Ability",
 				20
 			],
 			[
-				"Reflexos",
+				"Reflexes",
 				20
 			],
 			[
-				"Moral",
+				"Cool",
 				15
 			]
 		],
-		"ciber": [
+		"cyberware": [
 			"BioDyne Berserk",
 			"Gorilla Arms",
 			"Kiroshi Cockatrice Optics",
@@ -773,16 +773,16 @@
 			"Handle Wrap",
 			"Chitin"
 		],
-		"armas": [
+		"weapons": [
 			"Sasquatch's Hammer",
 			"Gold-Plated Baseball Bat",
 			"Murphy's Law",
 			"Guts"
 		],
 		"hacks": [],
-		"ciclo": "Avançar bloqueando → Frenesi → Tremor no grupo → arremessar um inimigo no outro → ampliador de vida para renovar adrenalina.",
-		"fraco": "Inimigos voando ou distantes; pouca pressão à distância.",
-		"variante": "Uma escopeta de apoio cobre a distância sem gastar vantagens.",
+		"cycle": "Avançar bloqueando → Frenesi → Tremor no grupo → arremessar um inimigo no outro → ampliador de vida para renovar adrenalina.",
+		"weakness": "Inimigos voando ou distantes; pouca pressão à distância.",
+		"variation": "Uma escopeta de apoio cobre a distância sem gastar vantagens.",
 		"relic": [
 			"Jailbreak",
 			"Limiter Removal",
@@ -799,53 +799,53 @@
 		]
 	},
 	"shotgun": {
-		"nome": "Tanque de escopeta",
-		"resumo": "Resistência e dano de perto",
-		"so": "Compressor de cromo, Frenesi ou Sandevistan",
-		"dif": "Baixa",
-		"marcos": [
+		"name": "Tanque de escopeta",
+		"summary": "Resistência e dano de perto",
+		"os": "Compressor de cromo, Frenesi ou Sandevistan",
+		"difficulty": "Baixa",
+		"milestones": [
 			[
-				"Corpo",
+				"Body",
 				9
 			],
 			[
-				"Corpo",
+				"Body",
 				15
 			],
 			[
-				"Habilidade Técnica",
+				"Technical Ability",
 				9
 			],
 			[
-				"Reflexos",
+				"Reflexes",
 				9
 			],
 			[
-				"Corpo",
+				"Body",
 				20
 			],
 			[
-				"Habilidade Técnica",
+				"Technical Ability",
 				15
 			],
 			[
-				"Reflexos",
+				"Reflexes",
 				15
 			],
 			[
-				"Habilidade Técnica",
+				"Technical Ability",
 				20
 			],
 			[
-				"Moral",
+				"Cool",
 				15
 			],
 			[
-				"Moral",
+				"Cool",
 				20
 			]
 		],
-		"ciber": [
+		"cyberware": [
 			"Chrome Compressor",
 			"Kiroshi Sentry Optics",
 			"Blood Pump",
@@ -865,7 +865,7 @@
 			"ProxiShield",
 			"Second Heart"
 		],
-		"armas": [
+		"weapons": [
 			"Guts",
 			"Sovereign",
 			"Order",
@@ -874,9 +874,9 @@
 			"The Headsman"
 		],
 		"hacks": [],
-		"ciclo": "Avanço até o alvo → tiro → coronhada (Lacerar e rasgar) → desmembrar para espalhar Sinistro → ampliador de vida mantém a adrenalina.",
-		"fraco": "Longa distância e recarga lenta.",
-		"variante": "Dano escala com vigor baixo: não persiga vigor cheio como nas builds de Moral.",
+		"cycle": "Avanço até o alvo → tiro → coronhada (Lacerar e rasgar) → desmembrar para espalhar Sinistro → ampliador de vida mantém a adrenalina.",
+		"weakness": "Longa distância e recarga lenta.",
+		"variation": "Dano escala com vigor baixo: não persiga vigor cheio como nas builds de Moral.",
 		"relic": [
 			"Vulnerability Analytics",
 			"Machine Learning",
@@ -893,53 +893,53 @@
 		]
 	},
 	"smart": {
-		"nome": "Armas inteligentes",
-		"resumo": "Mira automática com suporte de hacks",
-		"so": "Ciberdeque",
-		"dif": "Baixa",
-		"marcos": [
+		"name": "Armas inteligentes",
+		"summary": "Mira automática com suporte de hacks",
+		"os": "Ciberdeque",
+		"difficulty": "Baixa",
+		"milestones": [
 			[
-				"Reflexos",
+				"Reflexes",
 				9
 			],
 			[
-				"Inteligência",
+				"Intelligence",
 				9
 			],
 			[
-				"Habilidade Técnica",
+				"Technical Ability",
 				9
 			],
 			[
-				"Reflexos",
+				"Reflexes",
 				15
 			],
 			[
-				"Inteligência",
+				"Intelligence",
 				15
 			],
 			[
-				"Corpo",
+				"Body",
 				15
 			],
 			[
-				"Habilidade Técnica",
+				"Technical Ability",
 				15
 			],
 			[
-				"Inteligência",
+				"Intelligence",
 				20
 			],
 			[
-				"Reflexos",
+				"Reflexes",
 				20
 			],
 			[
-				"Habilidade Técnica",
+				"Technical Ability",
 				20
 			]
 		],
-		"ciber": [
+		"cyberware": [
 			"Militech Paraline",
 			"Smart Link",
 			"Kiroshi Clairvoyant Optics",
@@ -959,7 +959,7 @@
 			"Reflex Tuner",
 			"Epimorphic Skeleton"
 		],
-		"armas": [
+		"weapons": [
 			"Prototype: Shingen Mark V",
 			"Yinglong",
 			"Pizdets",
@@ -974,9 +974,9 @@
 				"Travar arma dá crítico para arma inteligente a partir do T5"
 			]
 		],
-		"ciclo": "Marcar o grupo → travar alvos → trocar entre duas submetralhadoras em vez de recarregar → Turbinagem para trava instantânea.",
-		"fraco": "Atraso de trava e gasto de munição.",
-		"variante": "SmartLink é obrigatório; sem ele a trava não funciona.",
+		"cycle": "Marcar o grupo → travar alvos → trocar entre duas submetralhadoras em vez de recarregar → Turbinagem para trava instantânea.",
+		"weakness": "Atraso de trava e gasto de munição.",
+		"variation": "SmartLink é obrigatório; sem ele a trava não funciona.",
 		"relic": [
 			"Vulnerability Analytics",
 			"Machine Learning",
@@ -994,53 +994,53 @@
 		]
 	},
 	"assault": {
-		"nome": "Assalto",
-		"resumo": "Fuzis e submetralhadoras em movimento",
-		"so": "Sandevistan",
-		"dif": "Baixa",
-		"marcos": [
+		"name": "Assalto",
+		"summary": "Fuzis e submetralhadoras em movimento",
+		"os": "Sandevistan",
+		"difficulty": "Baixa",
+		"milestones": [
 			[
-				"Reflexos",
+				"Reflexes",
 				9
 			],
 			[
-				"Habilidade Técnica",
+				"Technical Ability",
 				9
 			],
 			[
-				"Reflexos",
+				"Reflexes",
 				15
 			],
 			[
-				"Corpo",
+				"Body",
 				15
 			],
 			[
-				"Habilidade Técnica",
+				"Technical Ability",
 				15
 			],
 			[
-				"Reflexos",
+				"Reflexes",
 				20
 			],
 			[
-				"Habilidade Técnica",
+				"Technical Ability",
 				20
 			],
 			[
-				"Corpo",
+				"Body",
 				20
 			],
 			[
-				"Moral",
+				"Cool",
 				9
 			],
 			[
-				"Moral",
+				"Cool",
 				15
 			]
 		],
-		"ciber": [
+		"cyberware": [
 			"Militech Falcon",
 			"Kiroshi Cockatrice Optics",
 			"Kerenzikov",
@@ -1060,7 +1060,7 @@
 			"Heal-On-Kill",
 			"Projectile Launch System"
 		],
-		"armas": [
+		"weapons": [
 			"Psalm 11:6",
 			"Carmen",
 			"Fenrir",
@@ -1069,9 +1069,9 @@
 			"Prejudice"
 		],
 		"hacks": [],
-		"ciclo": "Manter acertos seguidos para 7 cargas de Atirador de elite → avanço para reposicionar → trocar submetralhadora com o pente vazio.",
-		"fraco": "Dano por tiro menor; fontes divergem se o fuzil está em nível alto ou baixo.",
-		"variante": "Sal na ferida vale só para fuzil de assalto; Submetraca só para submetralhadora.",
+		"cycle": "Manter acertos seguidos para 7 cargas de Atirador de elite → avanço para reposicionar → trocar submetralhadora com o pente vazio.",
+		"weakness": "Dano por tiro menor; fontes divergem se o fuzil está em nível alto ou baixo.",
+		"variation": "Sal na ferida vale só para fuzil de assalto; Submetraca só para submetralhadora.",
 		"relic": [
 			"Vulnerability Analytics",
 			"Machine Learning",
@@ -1088,53 +1088,53 @@
 		]
 	},
 	"monowire": {
-		"nome": "Samurai da rede",
-		"resumo": "Monofio e hacks a curta distância",
-		"so": "Ciberdeque",
-		"dif": "Alta",
-		"marcos": [
+		"name": "Samurai da rede",
+		"summary": "Monofio e hacks a curta distância",
+		"os": "Ciberdeque",
+		"difficulty": "Alta",
+		"milestones": [
 			[
-				"Inteligência",
+				"Intelligence",
 				9
 			],
 			[
-				"Habilidade Técnica",
+				"Technical Ability",
 				9
 			],
 			[
-				"Inteligência",
+				"Intelligence",
 				15
 			],
 			[
-				"Reflexos",
+				"Reflexes",
 				9
 			],
 			[
-				"Corpo",
+				"Body",
 				15
 			],
 			[
-				"Habilidade Técnica",
+				"Technical Ability",
 				15
 			],
 			[
-				"Reflexos",
+				"Reflexes",
 				15
 			],
 			[
-				"Inteligência",
+				"Intelligence",
 				20
 			],
 			[
-				"Habilidade Técnica",
+				"Technical Ability",
 				20
 			],
 			[
-				"Corpo",
+				"Body",
 				20
 			]
 		],
-		"ciber": [
+		"cyberware": [
 			"Tetratronic Rippler",
 			"Electrifying Monowire",
 			"Kiroshi Sentry Optics",
@@ -1155,7 +1155,7 @@
 			"Camillo RAM Manager",
 			"Shock-n-Awe"
 		],
-		"armas": [
+		"weapons": [
 			"Monofio (cibernética de braços)",
 			"Prototype: Shingen Mark V",
 			"Fenrir"
@@ -1172,9 +1172,9 @@
 				"finaliza elites"
 			]
 		],
-		"ciclo": "Golpe carregado envia Erro de cibernética → golpes normais espalham com Túnel de dados → fila de Combate → finalizador devolve vida e RAM.",
-		"fraco": "Fica no meio do combate; precisa de Phantom Liberty para o núcleo do Relic.",
-		"variante": "Militech Paraline troca efeitos do Rippler por dano elétrico em Turbinagem.",
+		"cycle": "Golpe carregado envia Erro de cibernética → golpes normais espalham com Túnel de dados → fila de Combate → finalizador devolve vida e RAM.",
+		"weakness": "Fica no meio do combate; precisa de Phantom Liberty para o núcleo do Relic.",
+		"variation": "Militech Paraline troca efeitos do Rippler por dano elétrico em Turbinagem.",
 		"relic": [
 			"Jailbreak",
 			"Data Tunneling",

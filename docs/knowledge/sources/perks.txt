@@ -1,4 +1,4 @@
-#Corpo
+#Body
 4|1|Painkiller|Analgésico|||regenera vida lentamente em combate
 4|1|Speed Junkie|Vício em velocidade|Painkiller||+60% regeneração correndo
 4|1|Comeback Kid|Duro na queda|Painkiller||+1% regeneração por 1% de vida faltante
@@ -32,7 +32,7 @@
 20|1|Onslaught|Massacre|Spontaneous Obliteration|ESC|+20% munição por abate com metralhadora leve
 20|1|Pain to Gain|Sacrifício e ganho|Adrenaline Rush||com adrenalina: +20% recarga do ampliador de vida por abate
 20|1|Finisher: Savage Sling|Finalizador: arremesso brutal|Quake|CONT|finalizador; cura 20%
-#Reflexos
+#Reflexes
 4|1|Stuntjock|Deltajock|||saltar do veículo atirando; -50% dispersão dirigindo
 4|1|Slippery|Escorregadio|||mais difícil de ser atingido em movimento
 4|1|Power Slide|Super deslizada|Slippery||deslize mais longo
@@ -70,7 +70,7 @@
 20|1|Submachine Fun|Submetraca|Sharpshooter|ARSMG|trocar submetralhadora recarrega; +22% cadência
 20|1|Tailwind|Vento a favor|Air Dash||+25 vigor por avanço aéreo ou pulo duplo
 20|1|Slaughterhouse|Sanguinário|Finisher: Bladerunner|LAM|todo golpe aplica sangramento; +25 vigor ao desmembrar
-#Habilidade Técnica
+#Technical Ability
 4|1|Glutton for War|Sede de guerra|||+5% recarga de ampliadores de vida e granadas por abate
 4|1|Transfusion|Transfusão|Glutton for War||+30% cura na última carga
 4|1|First Aid|Primeiros socorros|Glutton for War||+15% recarga com 1 carga gasta
@@ -105,7 +105,7 @@
 20|1|Ticking Time Bomb|Bomba relógio|Pyromania;License to Chrome||ativar sistema operacional solta PEM; -50% dano recebido carregando
 20|1|Edgerunner|Edgerunner|License to Chrome||excede a capacidade em até 50 (-0,5% vida por ponto); Fúria: +10% dano, +30% chance e +50% dano crítico
 20|1|Chain Lightning|Reação em cadeia|Bolt|TECH|Raio elétrico atinge até 3 inimigos próximos
-#Inteligência
+#Intelligence
 4|1|Eye in the Sky|De olho em tudo|||realça câmeras; hacks por câmera custam -1 RAM e duram +50%
 4|1|Warning: Explosion Hazard|Aviso: perigo de explosão|Eye in the Sky||+40% explosão de dispositivos; +80% em alvos hackeados
 4|1|ForceKill Cypher|Cypher_AbateForçado|Eye in the Sky||-1 na sequência de invasão
@@ -144,7 +144,7 @@
 20|1|Queue Mastery|Domínio sequencial|Queue Acceleration||fila de 4; último hack custa -50% RAM; +15% dano com fila travada
 20|1|Spillover|Transbordamento|Overclock||em Turbinagem: 50% de chance de espalhar o hack
 20|1|Smart Synergy|Sinergia inteligente|Overclock;Target Lock Transfer|SMART|em Turbinagem: trava instantânea e +25% em alvo hackeado
-#Moral
+#Cool
 4|1|Road Warrior|Guerreiro da estrada|||Sandevistan e Kerenzikov dirigindo
 4|1|Feline Footwork|Perícia felina|||agachado: +15% velocidade e +15% chance de mitigação
 4|1|Unexposed|Acobertado|Feline Footwork||+20% chance de mitigação mirando de cobertura

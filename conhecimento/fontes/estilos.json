@@ -1,0 +1,1155 @@
+{
+	"ghost": {
+		"nome": "Atirador fantasma",
+		"resumo": "Furtividade, longa distância e hacks",
+		"so": "Ciberdeque",
+		"dif": "Média",
+		"marcos": [
+			[
+				"Inteligência",
+				9
+			],
+			[
+				"Moral",
+				9
+			],
+			[
+				"Habilidade Técnica",
+				9
+			],
+			[
+				"Inteligência",
+				15
+			],
+			[
+				"Moral",
+				15
+			],
+			[
+				"Inteligência",
+				20
+			],
+			[
+				"Moral",
+				20
+			],
+			[
+				"Habilidade Técnica",
+				15
+			],
+			[
+				"Reflexos",
+				9
+			],
+			[
+				"Habilidade Técnica",
+				20
+			],
+			[
+				"Reflexos",
+				15
+			],
+			[
+				"Corpo",
+				6
+			]
+		],
+		"ciber": [
+			"Tetratronic Rippler",
+			"Kiroshi The Oracle Optics",
+			"Optical Camo",
+			"Ex-Disk",
+			"Reinforced Tendons",
+			"Biomonitor",
+			"Camillo RAM Manager",
+			"Kerenzikov",
+			"Subdermal Armor",
+			"Synaptic Accelerator",
+			"Reflex Tuner",
+			"Electrifying Monowire",
+			"Ballistic Coprocessor",
+			"Heal-On-Kill",
+			"Bionic Joints",
+			"Titanium Bones",
+			"Blood Pump",
+			"Epimorphic Skeleton",
+			"Defenzikov",
+			"Microgenerator",
+			"COX-2 Cybersomatic Optimizer"
+		],
+		"armas": [
+			"Overwatch",
+			"Her Majesty",
+			"Rasetsu",
+			"Breakthrough",
+			"Ol' Reliable",
+			"Archangel"
+		],
+		"hacks": [
+			[
+				"Fila furtiva",
+				"Memory Wipe T4 → Reboot Optics T5 → Sonic Shock T5+",
+				"desmaia o alvo sem rastreio; exige fila de 3"
+			],
+			[
+				"Fila de combate",
+				"Cyberware Malfunction → Short Circuit → Reboot Optics → Synapse Burnout",
+				"fila de 4, com o hack mais caro por último"
+			],
+			[
+				"Reconhecimento",
+				"Ping T3+",
+				"revela rede e dispositivos"
+			]
+		],
+		"ciclo": "Reconhecer do alto com Ping → isolar com a fila furtiva → primeiro tiro silenciado na cabeça → mudar de posição agachado → Turbinagem só se detectado → Camuflagem para sair do combate.",
+		"fraco": "Fraco depois de detectado, em chefes e em salas pequenas; vida baixa.",
+		"variante": "Sem os pontos para tudo: hacks primeiro (Int 20) mantém dano constante; Moral 20 primeiro favorece tiro único.",
+		"relic": [
+			"Emergency Cloaking",
+			"Sensory Protocol",
+			"Vulnerability Analytics",
+			"Machine Learning",
+			"Jailbreak",
+			"Data Tunneling"
+		],
+		"classes": [
+			"PREC"
+		],
+		"mistura": {
+			"precision": 0.35
+		}
+	},
+	"netrunner": {
+		"nome": "Trilha-rede",
+		"resumo": "Controle e dano por hacks rápidos",
+		"so": "Ciberdeque",
+		"dif": "Alta",
+		"marcos": [
+			[
+				"Inteligência",
+				9
+			],
+			[
+				"Habilidade Técnica",
+				9
+			],
+			[
+				"Inteligência",
+				15
+			],
+			[
+				"Inteligência",
+				20
+			],
+			[
+				"Reflexos",
+				9
+			],
+			[
+				"Corpo",
+				15
+			],
+			[
+				"Habilidade Técnica",
+				15
+			],
+			[
+				"Reflexos",
+				15
+			],
+			[
+				"Habilidade Técnica",
+				20
+			],
+			[
+				"Moral",
+				9
+			]
+		],
+		"ciber": [
+			"Tetratronic Rippler",
+			"Ex-Disk",
+			"RAM Upgrade",
+			"Kiroshi Sentry Optics",
+			"Camillo RAM Manager",
+			"Biomonitor",
+			"Reinforced Tendons",
+			"Smart Link",
+			"Subdermal Armor",
+			"Cogito Lattice",
+			"Feen-X",
+			"Electrifying Monowire",
+			"Heal-On-Kill",
+			"NeoFiber",
+			"Reflex Tuner",
+			"Countershell",
+			"Titanium Bones",
+			"Synaptic Accelerator",
+			"Blood Pump",
+			"RAM Recoup",
+			"COX-2 Cybersomatic Optimizer"
+		],
+		"armas": [
+			"Prototype: Shingen Mark V",
+			"Fenrir",
+			"Yinglong",
+			"Genjiroh"
+		],
+		"hacks": [
+			[
+				"Alvo único",
+				"Cyberware Malfunction → Short Circuit → Synapse Burnout",
+				"Malfunction acumula e multiplica o resto"
+			],
+			[
+				"Grupo",
+				"Contagion → Overheat",
+				"veneno se espalha e explode com fogo"
+			],
+			[
+				"Chefe",
+				"Cyberware Malfunction → 3x Contagion, depois Malfunction → 3x Synapse Burnout",
+				"exige Domínio sequencial"
+			]
+		],
+		"ciclo": "Marcar por câmera → Controle primeiro, Combate depois → Turbinagem com RAM baixa → encerrar a fila com o hack mais caro.",
+		"fraco": "Início lento; gasta vida em Turbinagem; depende de RAM.",
+		"variante": "Paraline no lugar do Rippler se usar Monofio e armas inteligentes; Netdriver para hackear por câmeras.",
+		"relic": [
+			"Vulnerability Analytics",
+			"Machine Learning",
+			"Jailbreak",
+			"Data Tunneling",
+			"Emergency Cloaking",
+			"Sensory Protocol"
+		],
+		"classes": []
+	},
+	"precision": {
+		"nome": "Atirador de precisão",
+		"resumo": "Fuzis de precisão, um tiro por alvo",
+		"so": "Sandevistan",
+		"dif": "Média",
+		"marcos": [
+			[
+				"Moral",
+				9
+			],
+			[
+				"Habilidade Técnica",
+				9
+			],
+			[
+				"Moral",
+				15
+			],
+			[
+				"Reflexos",
+				9
+			],
+			[
+				"Moral",
+				20
+			],
+			[
+				"Habilidade Técnica",
+				15
+			],
+			[
+				"Corpo",
+				15
+			],
+			[
+				"Habilidade Técnica",
+				20
+			],
+			[
+				"Reflexos",
+				15
+			],
+			[
+				"Reflexos",
+				20
+			]
+		],
+		"ciber": [
+			"Militech Apogee",
+			"Kiroshi The Oracle Optics",
+			"Optical Camo",
+			"Kerenzikov",
+			"Kerenzikov Boost System",
+			"Shock Absorber",
+			"Reinforced Tendons",
+			"Biomonitor",
+			"Subdermal Armor",
+			"Epimorphic Skeleton",
+			"Synaptic Accelerator",
+			"Blood Pump",
+			"Self-ICE",
+			"Ballistic Coprocessor",
+			"Spring Joints",
+			"Countershell",
+			"Kinetic Frame",
+			"Heal-On-Kill"
+		],
+		"armas": [
+			"Overwatch",
+			"O'Five",
+			"Rasetsu",
+			"Breakthrough",
+			"Sparky",
+			"Borzaya"
+		],
+		"hacks": [],
+		"ciclo": "Subir com pulo duplo → marcar alvos → primeiro tiro silenciado fora de combate → Sandevistan ao ser visto → reposicionar.",
+		"fraco": "Curta distância e grupos grandes; troca de tiros prolongada.",
+		"variante": "Trocar o Sandevistan por ciberdeque mantém Ping e Reboot Optics; veja Atirador fantasma.",
+		"relic": [
+			"Vulnerability Analytics",
+			"Machine Learning",
+			"Emergency Cloaking",
+			"Sensory Protocol",
+			"Jailbreak",
+			"Launch Capacity Override"
+		],
+		"classes": [
+			"PREC"
+		]
+	},
+	"tech": {
+		"nome": "Engenheiro Tech",
+		"resumo": "Tiros carregados que atravessam cobertura",
+		"so": "Sandevistan ou Chrome Compressor",
+		"dif": "Alta",
+		"marcos": [
+			[
+				"Habilidade Técnica",
+				9
+			],
+			[
+				"Moral",
+				9
+			],
+			[
+				"Habilidade Técnica",
+				15
+			],
+			[
+				"Moral",
+				15
+			],
+			[
+				"Reflexos",
+				9
+			],
+			[
+				"Habilidade Técnica",
+				20
+			],
+			[
+				"Moral",
+				20
+			],
+			[
+				"Corpo",
+				15
+			],
+			[
+				"Reflexos",
+				15
+			],
+			[
+				"Reflexos",
+				20
+			]
+		],
+		"ciber": [
+			"Militech Apogee",
+			"Kiroshi The Oracle Optics",
+			"Cellular Adapter",
+			"Shock Absorber",
+			"Microgenerator",
+			"Optical Camo",
+			"Fortified Ankles",
+			"Feedback Circuit",
+			"NeoFiber",
+			"Newton Module",
+			"Kinetic Frame",
+			"Subdermal Armor",
+			"Epimorphic Skeleton",
+			"Visual Cortex Support",
+			"Heal-On-Kill",
+			"Clutch Padding",
+			"Mechatronic Core",
+			"Reflex Tuner"
+		],
+		"armas": [
+			"Breakthrough",
+			"Rasetsu",
+			"Widow Maker",
+			"Comrade's Hammer",
+			"Order",
+			"Raiju"
+		],
+		"hacks": [],
+		"ciclo": "Marcar inimigos atrás da parede → carregar → soltar um instante antes da carga total (Raio) → repetir para acumular Tempestade de raios.",
+		"fraco": "Exige ritmo para acertar o Raio; mais lento contra grupos.",
+		"variante": "Escopeta Order leva o mesmo núcleo para curta distância.",
+		"relic": [
+			"Vulnerability Analytics",
+			"Machine Learning",
+			"Emergency Cloaking",
+			"Sensory Protocol",
+			"Jailbreak",
+			"Limiter Removal"
+		],
+		"classes": [
+			"TECH",
+			"PREC"
+		]
+	},
+	"gunslinger": {
+		"nome": "Pistoleiro",
+		"resumo": "Pistolas e revólveres, tiros na cabeça",
+		"so": "Sandevistan",
+		"dif": "Média",
+		"marcos": [
+			[
+				"Moral",
+				9
+			],
+			[
+				"Reflexos",
+				9
+			],
+			[
+				"Habilidade Técnica",
+				9
+			],
+			[
+				"Moral",
+				15
+			],
+			[
+				"Corpo",
+				15
+			],
+			[
+				"Habilidade Técnica",
+				15
+			],
+			[
+				"Moral",
+				20
+			],
+			[
+				"Reflexos",
+				15
+			],
+			[
+				"Habilidade Técnica",
+				20
+			],
+			[
+				"Reflexos",
+				20
+			]
+		],
+		"ciber": [
+			"Militech Falcon",
+			"Kiroshi Cockatrice Optics",
+			"Kerenzikov",
+			"Kerenzikov Boost System",
+			"Shock Absorber",
+			"Ballistic Coprocessor",
+			"Reinforced Tendons",
+			"Blood Pump",
+			"Biomonitor",
+			"Subdermal Armor",
+			"Epimorphic Skeleton",
+			"NeoFiber",
+			"Projectile Launch System",
+			"Self-ICE",
+			"Mechatronic Core",
+			"Spring Joints",
+			"Countershell",
+			"Heal-On-Kill"
+		],
+		"armas": [
+			"Malorian Arms 3516",
+			"La Chingona Dorada",
+			"Pride",
+			"Amnesty",
+			"Ol' Reliable",
+			"Archangel"
+		],
+		"hacks": [],
+		"ciclo": "Vigor cheio → mirar (Foco) → cabeça → abate devolve vigor → avanço com Kerenzikov → trocar de arma em vez de recarregar.",
+		"fraco": "Munição limitada e queda de dano quando erra a cabeça.",
+		"variante": "Duas armas (Treta em dobro) só funciona com pistolas e revólveres Power, com -37,5% de dano por arma. Nervos de tungstênio não vale para pistolas; Correr e atirar só vale para pistolas.",
+		"relic": [
+			"Vulnerability Analytics",
+			"Machine Learning",
+			"Jailbreak",
+			"Launch Capacity Override",
+			"Emergency Cloaking",
+			"Sensory Protocol"
+		],
+		"classes": [
+			"PREC",
+			"PIST"
+		]
+	},
+	"ninja": {
+		"nome": "Ninja de lâminas",
+		"resumo": "Katana, mobilidade e tempo lento",
+		"so": "Sandevistan",
+		"dif": "Média",
+		"marcos": [
+			[
+				"Reflexos",
+				9
+			],
+			[
+				"Habilidade Técnica",
+				9
+			],
+			[
+				"Reflexos",
+				15
+			],
+			[
+				"Corpo",
+				15
+			],
+			[
+				"Reflexos",
+				20
+			],
+			[
+				"Habilidade Técnica",
+				15
+			],
+			[
+				"Habilidade Técnica",
+				20
+			],
+			[
+				"Corpo",
+				20
+			],
+			[
+				"Moral",
+				15
+			]
+		],
+		"ciber": [
+			"Militech Apogee",
+			"Kiroshi Cockatrice Optics",
+			"Dense Marrow",
+			"Microrotors",
+			"Handle Wrap",
+			"Stabber",
+			"Reinforced Tendons",
+			"Subdermal Armor",
+			"Epimorphic Skeleton",
+			"Adrenaline Booster",
+			"Bionic Joints",
+			"Cellular Adapter",
+			"Reflex Tuner",
+			"Mechatronic Core",
+			"Second Heart",
+			"Shock-n-Awe",
+			"Axolotl"
+		],
+		"armas": [
+			"Byakko",
+			"Errata",
+			"Satori",
+			"Nehan",
+			"Scalpel"
+		],
+		"hacks": [],
+		"ciclo": "Sandevistan → ataque forte salta até o alvo → finalizar com vida baixa (cura) → encadear antes de acabar o tempo lento.",
+		"fraco": "Sem Sandevistan ou contra alvos voando perde força.",
+		"variante": "Lâminas Louva-a-deus usam o mesmo núcleo com Liberação no Relic. Dense Marrow aumenta dano, mas também o custo de vigor.",
+		"relic": [
+			"Vulnerability Analytics",
+			"Machine Learning",
+			"Jailbreak",
+			"Spatial Mapping",
+			"Emergency Cloaking",
+			"Sensory Protocol"
+		],
+		"classes": [
+			"LAM"
+		]
+	},
+	"assassin": {
+		"nome": "Assassino furtivo",
+		"resumo": "Facas de arremesso e abates sem alarme",
+		"so": "Sandevistan ou ciberdeque Arasaka",
+		"dif": "Média",
+		"marcos": [
+			[
+				"Moral",
+				4
+			],
+			[
+				"Moral",
+				9
+			],
+			[
+				"Moral",
+				15
+			],
+			[
+				"Reflexos",
+				9
+			],
+			[
+				"Habilidade Técnica",
+				9
+			],
+			[
+				"Moral",
+				20
+			],
+			[
+				"Habilidade Técnica",
+				15
+			],
+			[
+				"Corpo",
+				15
+			],
+			[
+				"Reflexos",
+				15
+			],
+			[
+				"Habilidade Técnica",
+				20
+			],
+			[
+				"Corpo",
+				20
+			]
+		],
+		"ciber": [
+			"Militech Apogee",
+			"Kiroshi Clairvoyant Optics",
+			"Optical Camo",
+			"Handle Wrap",
+			"Stabber",
+			"Kerenzikov",
+			"Blood Pump",
+			"Biomonitor",
+			"Reinforced Tendons",
+			"Lynx Paws",
+			"Subdermal Armor",
+			"Epimorphic Skeleton",
+			"Spring Joints",
+			"Reflex Tuner",
+			"Self-ICE",
+			"Ballistic Coprocessor",
+			"Heal-On-Kill",
+			"Gorilla Arms"
+		],
+		"armas": [
+			"Headhunter",
+			"Blue Fang",
+			"Nehan",
+			"Her Majesty",
+			"Overwatch"
+		],
+		"hacks": [
+			[
+				"Com ciberdeque",
+				"Ping → Reboot Optics → Sonic Shock",
+				"controle antes da faca"
+			]
+		],
+		"ciclo": "Aproximar agachado → faca na cabeça zera a recarga → deslizar e arremessar para crítico garantido → sair da vista.",
+		"fraco": "Lutas longas contra chefes; exige acertar a cabeça.",
+		"variante": "Início eficiente: Killer Instinct 4 → Picada de escorpião 9 → Malabarista 15.",
+		"relic": [
+			"Emergency Cloaking",
+			"Sensory Protocol",
+			"Vulnerability Analytics",
+			"Machine Learning",
+			"Jailbreak",
+			"Limiter Removal"
+		],
+		"classes": [
+			"ARR"
+		]
+	},
+	"brawler": {
+		"nome": "Brutamontes",
+		"resumo": "Punhos, armas contundentes e Berserk",
+		"so": "Berserk",
+		"dif": "Baixa",
+		"marcos": [
+			[
+				"Corpo",
+				9
+			],
+			[
+				"Corpo",
+				15
+			],
+			[
+				"Habilidade Técnica",
+				9
+			],
+			[
+				"Reflexos",
+				9
+			],
+			[
+				"Corpo",
+				20
+			],
+			[
+				"Habilidade Técnica",
+				15
+			],
+			[
+				"Reflexos",
+				15
+			],
+			[
+				"Habilidade Técnica",
+				20
+			],
+			[
+				"Reflexos",
+				20
+			],
+			[
+				"Moral",
+				15
+			]
+		],
+		"ciber": [
+			"BioDyne Berserk",
+			"Gorilla Arms",
+			"Kiroshi Cockatrice Optics",
+			"Dense Marrow",
+			"Microrotors",
+			"Blood Pump",
+			"Subdermal Armor",
+			"Cellular Adapter",
+			"Fortified Ankles",
+			"NeoFiber",
+			"Spring Joints",
+			"Heal-On-Kill",
+			"Reflex Tuner",
+			"Mechatronic Core",
+			"Epimorphic Skeleton",
+			"Handle Wrap",
+			"Chitin"
+		],
+		"armas": [
+			"Sasquatch's Hammer",
+			"Gold-Plated Baseball Bat",
+			"Murphy's Law",
+			"Guts"
+		],
+		"hacks": [],
+		"ciclo": "Avançar bloqueando → Berserk → Tremor no grupo → arremessar um inimigo no outro → item de vida para renovar adrenalina.",
+		"fraco": "Inimigos voando ou distantes; pouca pressão à distância.",
+		"variante": "Uma escopeta de apoio cobre a distância sem gastar vantagens.",
+		"relic": [
+			"Jailbreak",
+			"Limiter Removal",
+			"Vulnerability Analytics",
+			"Machine Learning",
+			"Emergency Cloaking",
+			"Sensory Protocol"
+		],
+		"classes": [
+			"CONT"
+		]
+	},
+	"shotgun": {
+		"nome": "Tanque de escopeta",
+		"resumo": "Resistência e dano de perto",
+		"so": "Chrome Compressor, Berserk ou Sandevistan",
+		"dif": "Baixa",
+		"marcos": [
+			[
+				"Corpo",
+				9
+			],
+			[
+				"Corpo",
+				15
+			],
+			[
+				"Habilidade Técnica",
+				9
+			],
+			[
+				"Reflexos",
+				9
+			],
+			[
+				"Corpo",
+				20
+			],
+			[
+				"Habilidade Técnica",
+				15
+			],
+			[
+				"Reflexos",
+				15
+			],
+			[
+				"Habilidade Técnica",
+				20
+			],
+			[
+				"Moral",
+				15
+			],
+			[
+				"Moral",
+				20
+			]
+		],
+		"ciber": [
+			"Chrome Compressor",
+			"Kiroshi Sentry Optics",
+			"Blood Pump",
+			"Biomonitor",
+			"Subdermal Armor",
+			"Cellular Adapter",
+			"Epimorphic Skeleton",
+			"NeoFiber",
+			"Reinforced Tendons",
+			"Spring Joints",
+			"Microgenerator",
+			"Shock Absorber",
+			"Heal-On-Kill",
+			"Reflex Tuner",
+			"Gorilla Arms",
+			"Para Bellum",
+			"ProxiShield",
+			"Second Heart"
+		],
+		"armas": [
+			"Guts",
+			"Sovereign",
+			"Order",
+			"Bloody Maria",
+			"Dezerter",
+			"The Headsman"
+		],
+		"hacks": [],
+		"ciclo": "Avanço até o alvo → tiro → coronhada (Lacerar e rasgar) → desmembrar para espalhar Sinistro → item de vida mantém a adrenalina.",
+		"fraco": "Longa distância e recarga lenta.",
+		"variante": "Dano escala com vigor baixo: não persiga vigor cheio como nas builds de Moral.",
+		"relic": [
+			"Vulnerability Analytics",
+			"Machine Learning",
+			"Jailbreak",
+			"Limiter Removal",
+			"Launch Capacity Override",
+			"Emergency Cloaking"
+		],
+		"classes": [
+			"ESC"
+		]
+	},
+	"smart": {
+		"nome": "Armas inteligentes",
+		"resumo": "Mira automática com suporte de hacks",
+		"so": "Ciberdeque",
+		"dif": "Baixa",
+		"marcos": [
+			[
+				"Reflexos",
+				9
+			],
+			[
+				"Inteligência",
+				9
+			],
+			[
+				"Habilidade Técnica",
+				9
+			],
+			[
+				"Reflexos",
+				15
+			],
+			[
+				"Inteligência",
+				15
+			],
+			[
+				"Corpo",
+				15
+			],
+			[
+				"Habilidade Técnica",
+				15
+			],
+			[
+				"Inteligência",
+				20
+			],
+			[
+				"Reflexos",
+				20
+			],
+			[
+				"Habilidade Técnica",
+				20
+			]
+		],
+		"ciber": [
+			"Militech Paraline",
+			"Smart Link",
+			"Kiroshi Clairvoyant Optics",
+			"RAM Upgrade",
+			"Memory Boost",
+			"Biomonitor",
+			"Blood Pump",
+			"Reinforced Tendons",
+			"Subdermal Armor",
+			"Spring Joints",
+			"RAM Recoup",
+			"NeoFiber",
+			"Electrifying Monowire",
+			"Heal-On-Kill",
+			"Ex-Disk",
+			"Titanium Bones",
+			"Reflex Tuner",
+			"Epimorphic Skeleton"
+		],
+		"armas": [
+			"Prototype: Shingen Mark V",
+			"Yinglong",
+			"Pizdets",
+			"Chesapeake",
+			"Hercules 3AX",
+			"Ba Xing Chong"
+		],
+		"hacks": [
+			[
+				"Abertura",
+				"Weapon Glitch → Cyberware Malfunction",
+				"Glitch dá crítico para arma inteligente a partir do T5"
+			]
+		],
+		"ciclo": "Marcar o grupo → travar alvos → trocar entre duas submetralhadoras em vez de recarregar → Turbinagem para trava instantânea.",
+		"fraco": "Atraso de trava e gasto de munição.",
+		"variante": "Smart Link é obrigatório; sem ele a trava não funciona.",
+		"relic": [
+			"Vulnerability Analytics",
+			"Machine Learning",
+			"Emergency Cloaking",
+			"Sensory Protocol",
+			"Jailbreak",
+			"Data Tunneling"
+		],
+		"classes": [
+			"SMART",
+			"ARSMG"
+		]
+	},
+	"assault": {
+		"nome": "Assalto",
+		"resumo": "Fuzis e submetralhadoras em movimento",
+		"so": "Sandevistan",
+		"dif": "Baixa",
+		"marcos": [
+			[
+				"Reflexos",
+				9
+			],
+			[
+				"Habilidade Técnica",
+				9
+			],
+			[
+				"Reflexos",
+				15
+			],
+			[
+				"Corpo",
+				15
+			],
+			[
+				"Habilidade Técnica",
+				15
+			],
+			[
+				"Reflexos",
+				20
+			],
+			[
+				"Habilidade Técnica",
+				20
+			],
+			[
+				"Corpo",
+				20
+			],
+			[
+				"Moral",
+				9
+			],
+			[
+				"Moral",
+				15
+			]
+		],
+		"ciber": [
+			"Militech Falcon",
+			"Kiroshi Cockatrice Optics",
+			"Kerenzikov",
+			"Kerenzikov Boost System",
+			"Shock Absorber",
+			"Ballistic Coprocessor",
+			"Reinforced Tendons",
+			"Blood Pump",
+			"Biomonitor",
+			"Subdermal Armor",
+			"Cellular Adapter",
+			"Epimorphic Skeleton",
+			"NeoFiber",
+			"Microgenerator",
+			"Reflex Tuner",
+			"Spring Joints",
+			"Heal-On-Kill",
+			"Projectile Launch System"
+		],
+		"armas": [
+			"Psalm 11:6",
+			"Carmen",
+			"Fenrir",
+			"Problem Solver",
+			"Buzzsaw",
+			"Prejudice"
+		],
+		"hacks": [],
+		"ciclo": "Manter acertos seguidos para 7 cargas de Atirador de elite → avanço para reposicionar → trocar submetralhadora com o pente vazio.",
+		"fraco": "Dano por tiro menor; fontes divergem se o fuzil está em nível alto ou baixo.",
+		"variante": "Sal na ferida vale só para fuzil de assalto; Submetraca só para submetralhadora.",
+		"relic": [
+			"Vulnerability Analytics",
+			"Machine Learning",
+			"Jailbreak",
+			"Launch Capacity Override",
+			"Emergency Cloaking",
+			"Sensory Protocol"
+		],
+		"classes": [
+			"ARSMG"
+		]
+	},
+	"monowire": {
+		"nome": "Samurai da rede",
+		"resumo": "Monofio e hacks a curta distância",
+		"so": "Ciberdeque",
+		"dif": "Alta",
+		"marcos": [
+			[
+				"Inteligência",
+				9
+			],
+			[
+				"Habilidade Técnica",
+				9
+			],
+			[
+				"Inteligência",
+				15
+			],
+			[
+				"Reflexos",
+				9
+			],
+			[
+				"Corpo",
+				15
+			],
+			[
+				"Habilidade Técnica",
+				15
+			],
+			[
+				"Reflexos",
+				15
+			],
+			[
+				"Inteligência",
+				20
+			],
+			[
+				"Habilidade Técnica",
+				20
+			],
+			[
+				"Corpo",
+				20
+			]
+		],
+		"ciber": [
+			"Tetratronic Rippler",
+			"Electrifying Monowire",
+			"Kiroshi Sentry Optics",
+			"Ex-Disk",
+			"Smart Link",
+			"Dense Marrow",
+			"Feen-X",
+			"Blood Pump",
+			"Biomonitor",
+			"Reinforced Tendons",
+			"NeoFiber",
+			"Subdermal Armor",
+			"Countershell",
+			"Titanium Bones",
+			"Reflex Tuner",
+			"Synaptic Accelerator",
+			"Heal-On-Kill",
+			"Camillo RAM Manager",
+			"Shock-n-Awe"
+		],
+		"armas": [
+			"Monofio (cibernética de braço)",
+			"Prototype: Shingen Mark V",
+			"Fenrir"
+		],
+		"hacks": [
+			[
+				"No Monofio",
+				"Cyberware Malfunction",
+				"carregar o golpe envia de graça com Liberação"
+			],
+			[
+				"Fila",
+				"Cyberware Malfunction → Synapse Burnout",
+				"finaliza elites"
+			]
+		],
+		"ciclo": "Golpe carregado envia Malfunction → golpes normais espalham com Túnel de dados → fila de Combate → finalizador devolve vida e RAM.",
+		"fraco": "Fica no meio do combate; precisa de Phantom Liberty para o núcleo do Relic.",
+		"variante": "Militech Paraline troca efeitos do Rippler por dano elétrico em Turbinagem.",
+		"relic": [
+			"Jailbreak",
+			"Data Tunneling",
+			"Vulnerability Analytics",
+			"Machine Learning",
+			"Emergency Cloaking",
+			"Sensory Protocol"
+		],
+		"classes": []
+	}
+}

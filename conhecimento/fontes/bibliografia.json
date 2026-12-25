@@ -1,0 +1,1107 @@
+{
+	"fontes": [
+		{
+			"tipo": "Oficial",
+			"titulo": "CD PROJEKT RED — Planejador de build (pt-BR)",
+			"url": "https://www.cyberpunk.net/pt-br/build-planner",
+			"situacao": "lida",
+			"uso": "nomes oficiais em pt-BR, textos e ordem das vantagens"
+		},
+		{
+			"tipo": "Oficial",
+			"titulo": "CD PROJEKT RED — Hack-&-Slash Netrunner",
+			"url": "https://www.cyberpunk.net/en/news/50026/hack-slash-netrunner-build-breakdown/",
+			"situacao": "lida",
+			"uso": "build, ordem de vantagens, combos"
+		},
+		{
+			"tipo": "Dados",
+			"titulo": "cyberpunk2077-build-planner (MIT), dados na 2.51",
+			"url": "https://github.com/nyiriattila88/cyberpunk2077-build-planner",
+			"situacao": "lida",
+			"uso": "árvore, ranks, pré-requisitos, custos de cibernética, hacks, orçamentos"
+		},
+		{
+			"tipo": "Dados",
+			"titulo": "cp77planner (MIT)",
+			"url": "https://github.com/viv4-web/cp77planner",
+			"situacao": "lida",
+			"uso": "só dados de exemplo; não usado"
+		},
+		{
+			"tipo": "Dados",
+			"titulo": "Cyberpunk Wiki (Fandom)",
+			"url": "https://cyberpunk.fandom.com/wiki/Cyberpunk_2077_Stats",
+			"situacao": "indireta",
+			"uso": "citada pelo repositório acima; não aberta diretamente"
+		},
+		{
+			"tipo": "Dados",
+			"titulo": "REDmodding — Weapon BaseStats",
+			"url": "https://wiki.redmodding.org/cyberpunk-2077-modding/for-mod-creators-theory/references-lists-and-overviews/cheat-sheet-tweak-ids/weapons/cheat-sheet-weapon-basestats",
+			"situacao": "trecho",
+			"uso": "multiplicador de cabeça e penetração"
+		},
+		{
+			"tipo": "Mecânica",
+			"titulo": "Gamestegy — Armor and Mitigation Explained",
+			"url": "https://gamestegy.com/post/cyberpunk-2077/1875/armor-and-mitigation-explained",
+			"situacao": "lida",
+			"uso": "armadura, mitigação, metas de sobrevivência"
+		},
+		{
+			"tipo": "Mecânica",
+			"titulo": "reyn.gg — Armor stat guide",
+			"url": "https://reyn.gg/cyberpunk/mechanics/armor-stat-guide",
+			"situacao": "trecho",
+			"uso": "teto de armadura"
+		},
+		{
+			"tipo": "Mecânica",
+			"titulo": "reyn.gg — Headshot Damage Multiplier",
+			"url": "https://reyn.gg/cyberpunk/mechanics/headshot-damage-multiplier-stat-guide",
+			"situacao": "lida",
+			"uso": "multiplicador de cabeça"
+		},
+		{
+			"tipo": "Mecânica",
+			"titulo": "Steam — How to survive on Very Hard",
+			"url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3355980141",
+			"situacao": "lida",
+			"uso": "sobrevivência; 49 avaliações"
+		},
+		{
+			"tipo": "Mecânica",
+			"titulo": "Steam — How does Armor work",
+			"url": "https://steamcommunity.com/app/1091500/discussions/0/3957036254250601918/",
+			"situacao": "trecho",
+			"uso": "armadura"
+		},
+		{
+			"tipo": "Mecânica",
+			"titulo": "Steam — Armor doesn't do anything?",
+			"url": "https://steamcommunity.com/app/1091500/discussions/0/3875967397724000928",
+			"situacao": "trecho",
+			"uso": "armadura por nível"
+		},
+		{
+			"tipo": "Mecânica",
+			"titulo": "Steam — Armor vs mitigation",
+			"url": "https://steamcommunity.com/app/1091500/discussions/0/3878221733390308768",
+			"situacao": "trecho",
+			"uso": "armadura e mitigação"
+		},
+		{
+			"tipo": "Mecânica",
+			"titulo": "Steam — How helpful is high armor",
+			"url": "https://steamcommunity.com/app/1091500/discussions/0/4029095281636348700",
+			"situacao": "trecho",
+			"uso": "armadura e Chitin"
+		},
+		{
+			"tipo": "Mecânica",
+			"titulo": "Steam — Health or Armor",
+			"url": "https://steamcommunity.com/app/1091500/discussions/0/4140563392629386777",
+			"situacao": "trecho",
+			"uso": "Edgerunner e vida"
+		},
+		{
+			"tipo": "Ranking",
+			"titulo": "Gamestegy — Best Builds Tierlist (2.5)",
+			"url": "https://gamestegy.com/post/cyberpunk-2077/1033/best-builds-tierlist",
+			"situacao": "lida",
+			"uso": "ranking; 151 likes, 3 dislikes"
+		},
+		{
+			"tipo": "Ranking",
+			"titulo": "AlcastHQ — Builds Tier List (2.51)",
+			"url": "https://alcasthq.com/cp2077-builds-tier-list/",
+			"situacao": "lida",
+			"uso": "ranking de 27 builds"
+		},
+		{
+			"tipo": "Ranking",
+			"titulo": "G2A News — 10 builds após a 2.5",
+			"url": "https://www.g2a.com/news/features/guide/best-cyberpunk-2077-builds-after-update-2-5/",
+			"situacao": "lida",
+			"uso": "atributos e núcleo de 10 estilos"
+		},
+		{
+			"tipo": "Ranking",
+			"titulo": "GeekyInc — Best Builds 2026",
+			"url": "https://www.geekyinc.com/cyberpunk-2077-best-builds-update-2-5-2026/",
+			"situacao": "trecho",
+			"uso": "ranking"
+		},
+		{
+			"tipo": "Ranking",
+			"titulo": "GamerBlurb — 6 setups 2.5",
+			"url": "https://gamerblurb.com/guides/cyberpunk-2077-25-best-builds-6-setups-for-every-playstyle",
+			"situacao": "trecho",
+			"uso": "atributos no nível 50"
+		},
+		{
+			"tipo": "Ranking",
+			"titulo": "That Love Podcast — 10 builds 2.5",
+			"url": "https://www.thatlovepodcast.com/post/10-best-cyberpunk-2077-builds-for-update-2-5-ranked/",
+			"situacao": "trecho",
+			"uso": "ranking"
+		},
+		{
+			"tipo": "Guia",
+			"titulo": "GamesRadar — Best builds",
+			"url": "https://www.gamesradar.com/cyberpunk-2077-builds/",
+			"situacao": "lida",
+			"uso": "netrunner, corpo a corpo e furtiva"
+		},
+		{
+			"tipo": "Guia",
+			"titulo": "games.gg — Build Planner guide",
+			"url": "https://games.gg/cyberpunk-2077/guides/cyberpunk-2077-build-planner-attributes-perks-guide/",
+			"situacao": "trecho",
+			"uso": "marcos 9 e 15"
+		},
+		{
+			"tipo": "Guia",
+			"titulo": "games.gg — Netrunner",
+			"url": "https://games.gg/cyberpunk-2077/guides/cyberpunk-2077-netrunner-build-best-perks-cyberware/",
+			"situacao": "trecho",
+			"uso": "netrunner"
+		},
+		{
+			"tipo": "Guia",
+			"titulo": "How To Video Game — Netrunner 2.5",
+			"url": "https://howtovideogame.com/cyberpunk-2077-best-netrunner-build/",
+			"situacao": "trecho",
+			"uso": "netrunner"
+		},
+		{
+			"tipo": "Guia",
+			"titulo": "KeenGamer — Dual-Wield 2.5",
+			"url": "https://www.keengamer.com/articles/guides/cyberpunk-2077-best-dual-wield-build-weapons-perks-cyberware/",
+			"situacao": "trecho",
+			"uso": "duas armas"
+		},
+		{
+			"tipo": "Guia",
+			"titulo": "G2A News — Dual-Wield 2.5",
+			"url": "https://www.g2a.com/news/features/guide/cyberpunk-2077-dual-wield-build/",
+			"situacao": "trecho",
+			"uso": "duas armas"
+		},
+		{
+			"tipo": "Guia",
+			"titulo": "The Click — Dual-Wield",
+			"url": "https://www.theclick.gg/cyberpunk-2077-best-dual-wield-build/",
+			"situacao": "trecho",
+			"uso": "duas armas"
+		},
+		{
+			"tipo": "Guia",
+			"titulo": "RPG Site — Cyberdecks 2.0",
+			"url": "https://rpgsite.net/feature/15004-the-best-cyberdecks-in-cyberpunk-2077-20-are-all-about-your-netrunning-build",
+			"situacao": "trecho",
+			"uso": "ciberdeques"
+		},
+		{
+			"tipo": "Guia",
+			"titulo": "NoobFeed — 7 builds 2.3",
+			"url": "https://noobfeed.com/articles/cyberpunk-2077-guide-7-overpowered-builds",
+			"situacao": "trecho",
+			"uso": "panorama"
+		},
+		{
+			"tipo": "Guia",
+			"titulo": "Game8 — Netrunner",
+			"url": "https://game8.co/games/Cyberpunk-2077/archives/314513",
+			"situacao": "trecho",
+			"uso": "netrunner"
+		},
+		{
+			"tipo": "Guia",
+			"titulo": "GameSkinny — 2.0 builds",
+			"url": "https://www.gameskinny.com/tips/cyberpunk-2077-2-0-best-builds-detailed/",
+			"situacao": "trecho",
+			"uso": "panorama"
+		},
+		{
+			"tipo": "Guia",
+			"titulo": "Den of Geek — Broken builds",
+			"url": "https://www.denofgeek.com/games/cyberpunk-2077-best-broken-builds-edgerunner",
+			"situacao": "trecho",
+			"uso": "panorama"
+		},
+		{
+			"tipo": "Guia",
+			"titulo": "EarlyGame (es)",
+			"url": "https://earlygame.com/es/gaming/cyberpunk-2077-2-0-mejores-configuraciones",
+			"situacao": "trecho",
+			"uso": "panorama"
+		},
+		{
+			"tipo": "Guia",
+			"titulo": "Dexerto — Builds 2.1",
+			"url": "https://dexerto.com/cyberpunk-2077/best-cyberpunk-2077-builds-for-2-0-update-2305263",
+			"situacao": "trecho",
+			"uso": "panorama"
+		},
+		{
+			"tipo": "Guia",
+			"titulo": "GINX — Katana / Sandevistan",
+			"url": "https://www.ginx.tv/en/katana-build",
+			"situacao": "trecho",
+			"uso": "panorama"
+		},
+		{
+			"tipo": "Guia",
+			"titulo": "Critical Hits (pt-BR) — Melhores builds",
+			"url": "https://criticalhits.com.br/dicas/cyberpunk-2077-melhores-builds/",
+			"situacao": "trecho",
+			"uso": "panorama em português"
+		},
+		{
+			"tipo": "Comunidade",
+			"titulo": "NukesDragons — Basic stealth sniper",
+			"url": "https://nukesdragons.com/@bdo/cyberpunk-2077/character/basic-sniper",
+			"situacao": "trecho",
+			"uso": "build de jogador"
+		},
+		{
+			"tipo": "Comunidade",
+			"titulo": "NukesDragons — Stealthrunner",
+			"url": "https://nukesdragons.com/@syldana/cyberpunk-2077/character/stealthrunner",
+			"situacao": "trecho",
+			"uso": "build de jogador"
+		},
+		{
+			"tipo": "Comunidade",
+			"titulo": "NukesDragons — Stealth runner",
+			"url": "https://nukesdragons.com/@rafa/cyberpunk-2077/character/stealth-runner",
+			"situacao": "trecho",
+			"uso": "build de jogador"
+		},
+		{
+			"tipo": "Comunidade",
+			"titulo": "NukesDragons — Basic Stealth netrunner",
+			"url": "https://nukesdragons.com/@bdo/cyberpunk-2077/character/netrunner",
+			"situacao": "trecho",
+			"uso": "build de jogador"
+		},
+		{
+			"tipo": "Comunidade",
+			"titulo": "Reddit — Netrunner with snipers and/or pistols",
+			"url": "https://www.reddit.com/r/cyberpunkgame/comments/1xhmsok/netrunner_with_snipers_andor_pistols_build/",
+			"situacao": "bloqueada",
+			"uso": "acesso automático recusado; abrir manualmente"
+		},
+		{
+			"tipo": "Comunidade",
+			"titulo": "Reddit — Cool + Technical Ability + Intelligence",
+			"url": "https://www.reddit.com/r/cyberpunkgame/comments/1v9544z",
+			"situacao": "não aberta",
+			"uso": "já citada no app; mesmo domínio bloqueado"
+		},
+		{
+			"tipo": "Armas",
+			"titulo": "AlcastHQ — 116 icônicas e locais (2.51)",
+			"url": "https://alcasthq.com/cp2077-iconic-weapons-locations/",
+			"situacao": "lida",
+			"uso": "como obter"
+		},
+		{
+			"tipo": "Armas",
+			"titulo": "9th Impact — Iconic Weapons (2.5)",
+			"url": "https://9thimpact.com/cyberpunk-2077-iconic-weapons/",
+			"situacao": "lida",
+			"uso": "como obter e o que é perdível"
+		},
+		{
+			"tipo": "Armas",
+			"titulo": "AlcastHQ — Weapons Tier List",
+			"url": "https://alcasthq.com/cp2077-weapons-tier-list/",
+			"situacao": "trecho",
+			"uso": "ranking"
+		},
+		{
+			"tipo": "Armas",
+			"titulo": "GeekyInc — Weapons Tier List 2.5",
+			"url": "https://www.geekyinc.com/cyberpunk-2077-best-weapons-tier-list-update-2-5-2026/",
+			"situacao": "trecho",
+			"uso": "ranking"
+		},
+		{
+			"tipo": "Armas",
+			"titulo": "WotPack — Iconic weapons",
+			"url": "https://wotpack.ru/en/vse-kultovoe-i-legendarnoe-oruzhie-v-cyberpunk-2077-i-kak-ego-poluchit/",
+			"situacao": "trecho",
+			"uso": "como obter"
+		},
+		{
+			"tipo": "Armas",
+			"titulo": "Fextralife — Iconic Weapons",
+			"url": "https://cyberpunk2077.wiki.fextralife.com/Iconic_Weapons",
+			"situacao": "trecho",
+			"uso": "atributos"
+		},
+		{
+			"tipo": "Armas",
+			"titulo": "Gamers Wiki — Mid-to-late iconics",
+			"url": "https://gamers.wiki/en/games/cyberpunk-2077/guides/cyberpunk-2077-best-mid-to-late-iconic-weapons-guide",
+			"situacao": "trecho",
+			"uso": "indicação por build"
+		},
+		{
+			"tipo": "Veículos",
+			"titulo": "Game Whisper — velocidade de 74 carros (2.3)",
+			"url": "https://game-whisper.com/2024/02/13/cyberpunk-2077-all-car-top-speeds/",
+			"situacao": "lida",
+			"uso": "velocidade final medida em reta de 2,5 km"
+		},
+		{
+			"tipo": "Veículos",
+			"titulo": "Game Rant — veículos mais rápidos",
+			"url": "https://gamerant.com/cyberpunk-2077-fastest-vehicles-how-to-get/",
+			"situacao": "trecho",
+			"uso": "obtenção"
+		},
+		{
+			"tipo": "Veículos",
+			"titulo": "The Nerd Stash — Top 10 carros 2.0",
+			"url": "https://thenerdstash.com/top-10-best-cars-in-cyberpunk-2077-2-0-ranked/",
+			"situacao": "trecho",
+			"uso": "dirigibilidade"
+		},
+		{
+			"tipo": "Veículos",
+			"titulo": "The Game Slayer — Top 15 carros",
+			"url": "https://thegameslayer.com/guides/top-15-fastest-cars-in-cyberpunk-2077-where-to-get-them/",
+			"situacao": "trecho",
+			"uso": "dirigibilidade"
+		},
+		{
+			"tipo": "Veículos",
+			"titulo": "VCGamers — carros mais rápidos",
+			"url": "https://www.vcgamers.com/news/en/fastest-car-in-cyberpunk/",
+			"situacao": "trecho",
+			"uso": "dirigibilidade"
+		},
+		{
+			"tipo": "Veículos",
+			"titulo": "The News Wheel — melhores carros",
+			"url": "https://thenewswheel.com/the-best-cars-in-cyberpunk-2077/",
+			"situacao": "trecho",
+			"uso": "anterior à 2.0"
+		},
+		{
+			"tipo": "Veículos",
+			"titulo": "Steam — Best handling cars",
+			"url": "https://steamcommunity.com/app/1091500/discussions/0/4040355933309158459",
+			"situacao": "trecho",
+			"uso": "dirigibilidade"
+		},
+		{
+			"tipo": "Veículos",
+			"titulo": "Steam — carros piorados na 2.0",
+			"url": "https://steamcommunity.com/app/1091500/discussions/0/7098294290814278790",
+			"situacao": "trecho",
+			"uso": "mudança na 2.0"
+		},
+		{
+			"tipo": "Veículos",
+			"titulo": "Steam — Best car, motorcycle, tank",
+			"url": "https://steamcommunity.com/app/1091500/discussions/0/4354491520964134263",
+			"situacao": "trecho",
+			"uso": "dirigibilidade"
+		},
+		{
+			"tipo": "Veículos",
+			"titulo": "GameFAQs — Best handling",
+			"url": "https://gamefaqs.gamespot.com/boards/778998-cyberpunk-2077/79220348",
+			"situacao": "trecho",
+			"uso": "anterior à 2.0"
+		},
+		{
+			"tipo": "Rejeitada",
+			"titulo": "cyberpunk2077.wiki — Builds",
+			"url": "https://cyberpunk2077.wiki/builds",
+			"situacao": "rejeitada",
+			"uso": "cita vantagens que não existem (Dead Silence, True Aim)"
+		},
+		{
+			"tipo": "Rejeitada",
+			"titulo": "cyberpunk2077.wiki — Netrunner",
+			"url": "https://cyberpunk2077.wiki/builds/netrunner",
+			"situacao": "rejeitada",
+			"uso": "cita vantagens que não existem (Queue Scaling, Hack Ramp-Up)"
+		},
+		{
+			"tipo": "Rejeitada",
+			"titulo": "cyberpunk2077wiki.com — Netrunner",
+			"url": "https://cyberpunk2077wiki.com/netrunner-build-2-0-with-quickhacks-and-cyberware/",
+			"situacao": "rejeitada",
+			"uso": "mesmas vantagens inexistentes"
+		},
+		{
+			"tipo": "Rejeitada",
+			"titulo": "PlayNews (pt-BR) — 5 melhores builds",
+			"url": "https://www.playnews.gg/pt-br/guias/cyberpunk-2077-os-5-melhores-builds-de-v-em-2026",
+			"situacao": "rejeitada",
+			"uso": "atributos e vantagens com nomes que não existem no jogo em pt-BR"
+		},
+		{
+			"tipo": "Rejeitada",
+			"titulo": "Página hospedada em umd.edu — carros",
+			"url": "https://s3.it-eng-sandbox2.aws.umd.edu/cyberpunk-2077-fastest-cars",
+			"situacao": "rejeitada",
+			"uso": "lista carros que não existem no jogo"
+		},
+		{
+			"tipo": "Rejeitada",
+			"titulo": "Critical Hits — builds do início (2020)",
+			"url": "https://criticalhits.com.br/games/cyberpunk-2077-melhores-builds-e-vantagens-para-o-inicio-do-jogo/",
+			"situacao": "rejeitada",
+			"uso": "anterior à 2.0; árvore antiga"
+		},
+		{
+			"tipo": "Build",
+			"titulo": "AlcastHQ — Ghost Netrunner (2.51)",
+			"url": "https://alcasthq.com/cp2077-ghost-netrunner-build/",
+			"situacao": "lida",
+			"uso": "atributos, vantagens, cibernéticas"
+		},
+		{
+			"tipo": "Build",
+			"titulo": "AlcastHQ — Contagion (2.51)",
+			"url": "https://alcasthq.com/cp2077-contagion-build/",
+			"situacao": "lida",
+			"uso": "atributos, vantagens, cibernéticas"
+		},
+		{
+			"tipo": "Build",
+			"titulo": "AlcastHQ — Lucy Netrunner (2.51)",
+			"url": "https://alcasthq.com/cp2077-lucy-netrunner-build/",
+			"situacao": "lida",
+			"uso": "atributos, vantagens, cibernéticas"
+		},
+		{
+			"tipo": "Build",
+			"titulo": "AlcastHQ — Monowire (2.51)",
+			"url": "https://alcasthq.com/cp2077-monowire-build/",
+			"situacao": "lida",
+			"uso": "atributos, vantagens, cibernéticas"
+		},
+		{
+			"tipo": "Build",
+			"titulo": "AlcastHQ — D Netrunner (2.51)",
+			"url": "https://alcasthq.com/cp2077-d-netrunner-build/",
+			"situacao": "lida",
+			"uso": "atributos, vantagens, cibernéticas"
+		},
+		{
+			"tipo": "Build",
+			"titulo": "AlcastHQ — Sniper (2.51)",
+			"url": "https://alcasthq.com/cp2077-sniper-build/",
+			"situacao": "lida",
+			"uso": "atributos, vantagens, cibernéticas"
+		},
+		{
+			"tipo": "Build",
+			"titulo": "AlcastHQ — Tech Sniper (2.51)",
+			"url": "https://alcasthq.com/cp2077-tech-sniper-build/",
+			"situacao": "lida",
+			"uso": "atributos, vantagens, cibernéticas"
+		},
+		{
+			"tipo": "Build",
+			"titulo": "AlcastHQ — Cyber Ninja (2.51)",
+			"url": "https://alcasthq.com/cp2077-cyber-ninja-build/",
+			"situacao": "lida",
+			"uso": "atributos, vantagens, cibernéticas"
+		},
+		{
+			"tipo": "Build",
+			"titulo": "AlcastHQ — Mantis Blades (2.51)",
+			"url": "https://alcasthq.com/cp2077-mantis-blades-build/",
+			"situacao": "lida",
+			"uso": "atributos, vantagens, cibernéticas"
+		},
+		{
+			"tipo": "Build",
+			"titulo": "AlcastHQ — Throwing Knife (2.51)",
+			"url": "https://alcasthq.com/cp2077-throwing-knife-build/",
+			"situacao": "lida",
+			"uso": "atributos, vantagens, cibernéticas"
+		},
+		{
+			"tipo": "Build",
+			"titulo": "AlcastHQ — Gorilla Arms (2.51)",
+			"url": "https://alcasthq.com/cp2077-gorilla-arms-build/",
+			"situacao": "lida",
+			"uso": "atributos, vantagens, cibernéticas"
+		},
+		{
+			"tipo": "Build",
+			"titulo": "AlcastHQ — Talia Yang (2.51)",
+			"url": "https://alcasthq.com/cp2077-talia-yang-build/",
+			"situacao": "lida",
+			"uso": "atributos, vantagens, cibernéticas"
+		},
+		{
+			"tipo": "Build",
+			"titulo": "AlcastHQ — Hammer (2.51)",
+			"url": "https://alcasthq.com/cp2077-hammer-build/",
+			"situacao": "lida",
+			"uso": "atributos, vantagens, cibernéticas"
+		},
+		{
+			"tipo": "Build",
+			"titulo": "AlcastHQ — Smart Submachine Gun (2.51)",
+			"url": "https://alcasthq.com/cp2077-smart-submachine-gun-build/",
+			"situacao": "lida",
+			"uso": "atributos, vantagens, cibernéticas"
+		},
+		{
+			"tipo": "Build",
+			"titulo": "AlcastHQ — Morgan Blackhand (2.51)",
+			"url": "https://alcasthq.com/cp2077-morgan-blackhand-build/",
+			"situacao": "lida",
+			"uso": "atributos, vantagens, cibernéticas"
+		},
+		{
+			"tipo": "Build",
+			"titulo": "AlcastHQ — Dual Wield (2.51)",
+			"url": "https://alcasthq.com/cp2077-dual-wield-build/",
+			"situacao": "lida",
+			"uso": "atributos, vantagens, cibernéticas"
+		},
+		{
+			"tipo": "Build",
+			"titulo": "AlcastHQ — Revolver (2.51)",
+			"url": "https://alcasthq.com/cp2077-revolver-build/",
+			"situacao": "lida",
+			"uso": "atributos, vantagens, cibernéticas"
+		},
+		{
+			"tipo": "Build",
+			"titulo": "AlcastHQ — John Wick (2.51)",
+			"url": "https://alcasthq.com/cp2077-john-wick-build/",
+			"situacao": "lida",
+			"uso": "atributos, vantagens, cibernéticas"
+		},
+		{
+			"tipo": "Build",
+			"titulo": "AlcastHQ — Johnny Silverhand (2.51)",
+			"url": "https://alcasthq.com/cp2077-johnny-silverhand-build/",
+			"situacao": "lida",
+			"uso": "atributos, vantagens, cibernéticas"
+		},
+		{
+			"tipo": "Build",
+			"titulo": "AlcastHQ — Weak Kingsley (2.51)",
+			"url": "https://alcasthq.com/cp2077-weak-kingsley-build/",
+			"situacao": "lida",
+			"uso": "atributos, vantagens, cibernéticas"
+		},
+		{
+			"tipo": "Build",
+			"titulo": "AlcastHQ — Assault Rifle (2.51)",
+			"url": "https://alcasthq.com/cp2077-assault-rifle-build/",
+			"situacao": "lida",
+			"uso": "atributos, vantagens, cibernéticas"
+		},
+		{
+			"tipo": "Build",
+			"titulo": "AlcastHQ — Smg (2.51)",
+			"url": "https://alcasthq.com/cp2077-smg-build/",
+			"situacao": "lida",
+			"uso": "atributos, vantagens, cibernéticas"
+		},
+		{
+			"tipo": "Build",
+			"titulo": "AlcastHQ — Double Barrel Shotgun (2.51)",
+			"url": "https://alcasthq.com/cp2077-double-barrel-shotgun-build/",
+			"situacao": "lida",
+			"uso": "atributos, vantagens, cibernéticas"
+		},
+		{
+			"tipo": "Build",
+			"titulo": "AlcastHQ — Rebecca (2.51)",
+			"url": "https://alcasthq.com/cp2077-rebecca-build/",
+			"situacao": "lida",
+			"uso": "atributos, vantagens, cibernéticas"
+		},
+		{
+			"tipo": "Build",
+			"titulo": "AlcastHQ — Terminator (2.51)",
+			"url": "https://alcasthq.com/cp2077-terminator-build/",
+			"situacao": "lida",
+			"uso": "atributos, vantagens, cibernéticas"
+		},
+		{
+			"tipo": "Build",
+			"titulo": "AlcastHQ — Adam Smasher (2.51)",
+			"url": "https://alcasthq.com/cp2077-adam-smasher-build/",
+			"situacao": "lida",
+			"uso": "atributos, vantagens, cibernéticas"
+		},
+		{
+			"tipo": "Build",
+			"titulo": "AlcastHQ — David Martinez (2.51)",
+			"url": "https://alcasthq.com/cp2077-david-martinez-build/",
+			"situacao": "lida",
+			"uso": "atributos, vantagens, cibernéticas"
+		}
+	],
+	"videos": [
+		{
+			"url": "https://www.youtube.com/watch?v=LvMub14piQM",
+			"titulo": "Netrunner para cada ciberdeque",
+			"canal": "Sam Bram",
+			"data": "2024-02",
+			"visualizacoes": 2001826,
+			"likes": 33251,
+			"situacao": "build decodificada"
+		},
+		{
+			"url": "https://www.youtube.com/watch?v=NxmnsDZmYRE",
+			"titulo": "Ultimate Stealth Netrunner",
+			"canal": "Envenom",
+			"data": "2025-03",
+			"visualizacoes": 576825,
+			"likes": 9702,
+			"situacao": "build decodificada"
+		},
+		{
+			"url": "https://www.youtube.com/watch?v=B_gze35o8pw",
+			"titulo": "Ultimate Netrunner",
+			"canal": "Blur.",
+			"data": "2024-10",
+			"visualizacoes": 384031,
+			"likes": 9296,
+			"situacao": "build decodificada"
+		},
+		{
+			"url": "https://www.youtube.com/watch?v=fWQpoJIYpBI",
+			"titulo": "Cyberpsycho vs 11 MaxTac",
+			"canal": "Blur.",
+			"data": "2025-04",
+			"visualizacoes": 1584724,
+			"likes": 25149,
+			"situacao": "build decodificada"
+		},
+		{
+			"url": "https://www.youtube.com/watch?v=O3UoEb1BGsM",
+			"titulo": "My favourite way to play",
+			"canal": "Blur.",
+			"data": "2024-09",
+			"visualizacoes": 1107205,
+			"likes": 22675,
+			"situacao": "só título e métricas"
+		},
+		{
+			"url": "https://www.youtube.com/watch?v=AXMiUGxWfjQ",
+			"titulo": "Ultimate Katana Build",
+			"canal": "Envenom",
+			"data": "2024-09",
+			"visualizacoes": 1047584,
+			"likes": 21454,
+			"situacao": "build decodificada"
+		},
+		{
+			"url": "https://www.youtube.com/watch?v=xdDdgLIVoSg",
+			"titulo": "5 Most Broken Builds",
+			"canal": "NorZZa",
+			"data": "2026-01",
+			"visualizacoes": 615294,
+			"likes": 7605,
+			"situacao": "build decodificada"
+		},
+		{
+			"url": "https://www.youtube.com/watch?v=gB3E1cGxRAw",
+			"titulo": "John Wick Pistol & Revolver",
+			"canal": "Rhoku",
+			"data": "2023-09",
+			"visualizacoes": 360872,
+			"likes": 5567,
+			"situacao": "build decodificada"
+		},
+		{
+			"url": "https://www.youtube.com/watch?v=-vabWdY3aZE",
+			"titulo": "Dual Pistols 2.5",
+			"canal": "NorZZa",
+			"data": "2026-10",
+			"visualizacoes": 341223,
+			"likes": 3368,
+			"situacao": "build decodificada"
+		},
+		{
+			"url": "https://www.youtube.com/watch?v=4OHzVj6FaBk",
+			"titulo": "Cyber Commando AR & SMG",
+			"canal": "Dalfang",
+			"data": "2023-11",
+			"visualizacoes": 330129,
+			"likes": 5076,
+			"situacao": "build decodificada"
+		},
+		{
+			"url": "https://www.youtube.com/watch?v=nuuafbqTupQ",
+			"titulo": "Lucy Monowire",
+			"canal": "NorZZa",
+			"data": "2023-09",
+			"visualizacoes": 240600,
+			"likes": 3721,
+			"situacao": "build decodificada"
+		},
+		{
+			"url": "https://www.youtube.com/watch?v=6nRzp6Bf7Xo",
+			"titulo": "Johnny Silverhand Deadeye",
+			"canal": "NorZZa",
+			"data": "2023-09",
+			"visualizacoes": 186117,
+			"likes": 2649,
+			"situacao": "build decodificada"
+		},
+		{
+			"url": "https://www.youtube.com/watch?v=qIt8OdDhy6w",
+			"titulo": "Stealth builds",
+			"canal": "Envenom",
+			"data": "2025-11",
+			"visualizacoes": 148882,
+			"likes": 1755,
+			"situacao": "build decodificada"
+		},
+		{
+			"url": "https://www.youtube.com/watch?v=DTcQSsAecUo",
+			"titulo": "Monowire e Netrunner",
+			"canal": "Swift Media",
+			"data": "2023-09",
+			"visualizacoes": 106282,
+			"likes": 1415,
+			"situacao": "build decodificada"
+		},
+		{
+			"url": "https://www.youtube.com/watch?v=lGUy-OqoVRE",
+			"titulo": "Thundering Berserker",
+			"canal": "Dalfang",
+			"data": "2024-01",
+			"visualizacoes": 93599,
+			"likes": 1859,
+			"situacao": "build decodificada"
+		},
+		{
+			"url": "https://www.youtube.com/watch?v=ld3zWL8oznA",
+			"titulo": "Smart Commando",
+			"canal": "Dalfang",
+			"data": "2024-06",
+			"visualizacoes": 86398,
+			"likes": 1592,
+			"situacao": "build decodificada"
+		},
+		{
+			"url": "https://www.youtube.com/watch?v=Em112ZxClHQ",
+			"titulo": "Throwing Knife",
+			"canal": "Swift Media",
+			"data": "2023-09",
+			"visualizacoes": 70821,
+			"likes": 773,
+			"situacao": "build decodificada"
+		},
+		{
+			"url": "https://www.youtube.com/watch?v=Yz9VctuM1RE",
+			"titulo": "MaxTac Assault Operator",
+			"canal": "Dalfang",
+			"data": "2024-09",
+			"visualizacoes": 57456,
+			"likes": 1016,
+			"situacao": "build decodificada"
+		},
+		{
+			"url": "https://www.youtube.com/watch?v=Ef8tC-eQkbY",
+			"titulo": "Monowire Assassin",
+			"canal": "Dalfang",
+			"data": "2025-05",
+			"visualizacoes": 52682,
+			"likes": 1239,
+			"situacao": "build decodificada"
+		},
+		{
+			"url": "https://www.youtube.com/watch?v=SiHdIS99IFE",
+			"titulo": "SMG / Rifle",
+			"canal": "Swift Media",
+			"data": "2023-09",
+			"visualizacoes": 49945,
+			"likes": 399,
+			"situacao": "build decodificada"
+		},
+		{
+			"url": "https://www.youtube.com/watch?v=Bxlhnq0tNIs",
+			"titulo": "Explosive Sniper",
+			"canal": "Dalfang",
+			"data": "2024-05",
+			"visualizacoes": 23330,
+			"likes": 529,
+			"situacao": "build decodificada"
+		},
+		{
+			"url": "https://www.youtube.com/watch?v=C-wkR2yuN2w",
+			"titulo": "Hack N' Snipe",
+			"canal": "Sheyde Gaming",
+			"data": "2023-10",
+			"visualizacoes": 20761,
+			"likes": 284,
+			"situacao": "build decodificada"
+		},
+		{
+			"url": "https://www.youtube.com/watch?v=1vzR0bQXQok",
+			"titulo": "Tech Sniper",
+			"canal": "Sheyde Gaming",
+			"data": "2023-10",
+			"visualizacoes": 14744,
+			"likes": 150,
+			"situacao": "build decodificada"
+		},
+		{
+			"url": "https://www.youtube.com/watch?v=FO54jFELBaU",
+			"titulo": "Netrunner / Smart",
+			"canal": "Proc Level Crit",
+			"data": "2025-11",
+			"visualizacoes": 1651,
+			"likes": 15,
+			"situacao": "build decodificada"
+		},
+		{
+			"url": "https://www.youtube.com/watch?v=9ylXa7MdX_4",
+			"titulo": "Pure Netrunner",
+			"canal": "Envenom",
+			"data": "2026-07",
+			"visualizacoes": 2414470,
+			"likes": 20772,
+			"situacao": "só título e métricas"
+		},
+		{
+			"url": "https://www.youtube.com/watch?v=X449rXEXObI",
+			"titulo": "Most Overpowered Netrunner",
+			"canal": "Astrosive",
+			"data": "2025-06",
+			"visualizacoes": 1905451,
+			"likes": 33992,
+			"situacao": "só título e métricas"
+		},
+		{
+			"url": "https://www.youtube.com/watch?v=5mhb5cQWtlo",
+			"titulo": "Most Broken Build (katana)",
+			"canal": "Astrosive",
+			"data": "2025-01",
+			"visualizacoes": 1796526,
+			"likes": 30868,
+			"situacao": "só título e métricas"
+		},
+		{
+			"url": "https://www.youtube.com/watch?v=9X73LofS7WQ",
+			"titulo": "Iconic Cyberware ranked",
+			"canal": "Sam Bram",
+			"data": "2023-10",
+			"visualizacoes": 1696366,
+			"likes": 25969,
+			"situacao": "só título e métricas"
+		},
+		{
+			"url": "https://www.youtube.com/watch?v=4zqGZxcYSv0",
+			"titulo": "7 Overpowered Builds 2.3",
+			"canal": "KhrazeGaming",
+			"data": "2025-08",
+			"visualizacoes": 1260401,
+			"likes": 15050,
+			"situacao": "só título e métricas"
+		},
+		{
+			"url": "https://www.youtube.com/watch?v=YVtVTc_j_9w",
+			"titulo": "Gunslinger Build",
+			"canal": "AbraHamSandwich",
+			"data": "2023-10",
+			"visualizacoes": 867219,
+			"likes": 14897,
+			"situacao": "só título e métricas"
+		},
+		{
+			"url": "https://www.youtube.com/watch?v=RwigdXcEwOs",
+			"titulo": "Dual Wield 2.5",
+			"canal": "KhrazeGaming",
+			"data": "2026-10",
+			"visualizacoes": 750583,
+			"likes": 7230,
+			"situacao": "só título e métricas"
+		},
+		{
+			"url": "https://www.youtube.com/watch?v=cCxApLcXD3c",
+			"titulo": "Snipers ranked",
+			"canal": "Sam Bram",
+			"data": "2024-01",
+			"visualizacoes": 605957,
+			"likes": 11048,
+			"situacao": "só título e métricas"
+		},
+		{
+			"url": "https://www.youtube.com/watch?v=SVFwwN52pWU",
+			"titulo": "10 Best Builds 2.3",
+			"canal": "Big Dan Gaming",
+			"data": "2025-07",
+			"visualizacoes": 475322,
+			"likes": 5335,
+			"situacao": "só título e métricas"
+		},
+		{
+			"url": "https://www.youtube.com/watch?v=MCQSFZvvh3U",
+			"titulo": "Overpowered Netrunner 2.31",
+			"canal": "Blur.",
+			"data": "2025-11",
+			"visualizacoes": 450038,
+			"likes": 10585,
+			"situacao": "só título e métricas"
+		},
+		{
+			"url": "https://www.youtube.com/watch?v=i7aPuFd-LiQ",
+			"titulo": "Melhores builds (pt-BR)",
+			"canal": "Gameplay Underground",
+			"data": "2025-02",
+			"visualizacoes": 422512,
+			"likes": 13750,
+			"situacao": "só título e métricas"
+		},
+		{
+			"url": "https://www.youtube.com/watch?v=zL62sav3ybc",
+			"titulo": "Dual Wielding Stealth 2.5",
+			"canal": "AbraHamSandwich",
+			"data": "2026-10",
+			"visualizacoes": 411783,
+			"likes": 5159,
+			"situacao": "só título e métricas"
+		},
+		{
+			"url": "https://www.youtube.com/watch?v=Cuc5rPfyHC0",
+			"titulo": "Capacidade cibernética 424",
+			"canal": "T7 PDM",
+			"data": "2024-01",
+			"visualizacoes": 332279,
+			"likes": 4733,
+			"situacao": "só título e métricas"
+		},
+		{
+			"url": "https://www.youtube.com/watch?v=pa_F5o-ph9U",
+			"titulo": "Top 10 Weapons",
+			"canal": "NorZZa",
+			"data": "2025-12",
+			"visualizacoes": 327265,
+			"likes": 4295,
+			"situacao": "só título e métricas"
+		},
+		{
+			"url": "https://www.youtube.com/watch?v=fQueIlGoHn0",
+			"titulo": "David Martinez Sandevistan",
+			"canal": "Blur.",
+			"data": "2026-07",
+			"visualizacoes": 266109,
+			"likes": 5182,
+			"situacao": "só título e métricas"
+		},
+		{
+			"url": "https://www.youtube.com/watch?v=az-223HO4os",
+			"titulo": "Silent Deadeye",
+			"canal": "Fextralife",
+			"data": "2023-09",
+			"visualizacoes": 226640,
+			"likes": 3060,
+			"situacao": "só título e métricas"
+		},
+		{
+			"url": "https://www.youtube.com/watch?v=oiZZrIwhtbs",
+			"titulo": "Dicas para iniciantes (pt-BR)",
+			"canal": "JHONPRIME",
+			"data": "2025-10",
+			"visualizacoes": 222592,
+			"likes": 8784,
+			"situacao": "só título e métricas"
+		},
+		{
+			"url": "https://www.youtube.com/watch?v=RrRu4Z7bEmI",
+			"titulo": "Increase Cyberware Capacity",
+			"canal": "CerealOverdrive",
+			"data": "2023-10",
+			"visualizacoes": 209783,
+			"likes": 3533,
+			"situacao": "só título e métricas"
+		},
+		{
+			"url": "https://www.youtube.com/watch?v=iCBIYXqxlCg",
+			"titulo": "Ghost Netrunner Guide",
+			"canal": "Dessloch",
+			"data": "2026-08",
+			"visualizacoes": 162575,
+			"likes": 2246,
+			"situacao": "só título e métricas"
+		},
+		{
+			"url": "https://www.youtube.com/watch?v=DEV5PQqPrxI",
+			"titulo": "Sniper/Runner",
+			"canal": "buildmakerbaby",
+			"data": "2023-12",
+			"visualizacoes": 111985,
+			"likes": 1952,
+			"situacao": "só título e métricas"
+		},
+		{
+			"url": "https://www.youtube.com/watch?v=L1zVjDkwlSo",
+			"titulo": "Best Shotgun Build",
+			"canal": "MinMaxer's Paradise",
+			"data": "2024-09",
+			"visualizacoes": 118095,
+			"likes": 1833,
+			"situacao": "só título e métricas"
+		},
+		{
+			"url": "https://www.youtube.com/watch?v=pdHRWea2YJ8",
+			"titulo": "Stealth Netrunner 2.5",
+			"canal": "Dopamine Hunter",
+			"data": "2026-11",
+			"visualizacoes": 42271,
+			"likes": 419,
+			"situacao": "só título e métricas"
+		},
+		{
+			"url": "https://www.youtube.com/watch?v=c_WRDevpwCI",
+			"titulo": "Overclock Netrunner 2.5",
+			"canal": "Cope and Son",
+			"data": "2026-11",
+			"visualizacoes": 11534,
+			"likes": 172,
+			"situacao": "só título e métricas"
+		},
+		{
+			"url": "https://www.youtube.com/watch?v=HwcmkQ90-6Q",
+			"titulo": "Atributos e habilidades (pt-BR)",
+			"canal": "Arikelzinea",
+			"data": "2024-08",
+			"visualizacoes": 63912,
+			"likes": 2693,
+			"situacao": "só título e métricas"
+		},
+		{
+			"url": "https://www.youtube.com/watch?v=5Nk3mw7uwc8",
+			"titulo": "Cibernética (pt-BR)",
+			"canal": "Arikelzinea",
+			"data": "2025-01",
+			"visualizacoes": 59729,
+			"likes": 2464,
+			"situacao": "só título e métricas"
+		},
+		{
+			"url": "https://www.youtube.com/watch?v=sCGOTIfyOUg",
+			"titulo": "Build furtiva (pt-BR)",
+			"canal": "MrBonze GamePlay",
+			"data": "2024-07",
+			"visualizacoes": 52373,
+			"likes": 1577,
+			"situacao": "só título e métricas"
+		}
+	]
+}

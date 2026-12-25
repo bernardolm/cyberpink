@@ -1,0 +1,944 @@
+{
+	"armas": {
+		"Overwatch": [
+			"Fuzil de alta precisão Power, silenciado",
+			"Presente da Panam após Riders on the Storm",
+			"não perdível"
+		],
+		"Rasetsu": [
+			"Fuzil de alta precisão Tech",
+			"You Know My Name, no ninho de atirador do Black Sapphire",
+			"Phantom Liberty; não perdível"
+		],
+		"Breakthrough": [
+			"Fuzil de alta precisão Tech",
+			"Projeto de fabricação: Olga Longmead, atividade New Boss, New Rules",
+			"não perdível"
+		],
+		"O'Five": [
+			"Fuzil de alta precisão Power explosivo",
+			"Fazer Buck apostá-lo em Beat on the Brat: Arroyo",
+			"não perdível"
+		],
+		"Borzaya": [
+			"Fuzil de alta precisão Power incendiário",
+			"Suprimento aéreo perto do Brave Atlas, em Dogtown",
+			"Phantom Liberty"
+		],
+		"Sparky": [
+			"Fuzil de alta precisão Power elétrico",
+			"Base Scavenger com nave no telhado, em Terra Cognita",
+			"Phantom Liberty"
+		],
+		"Widow Maker": [
+			"Fuzil de precisão Tech",
+			"Saquear Nash em Ghost Town ou Queen of the Highway",
+			"não perdível"
+		],
+		"Her Majesty": [
+			"Pistola Power silenciada",
+			"Alex entrega em Get It Together",
+			"Phantom Liberty; durante a missão"
+		],
+		"Malorian Arms 3516": [
+			"Pistola Power",
+			"Tirar de Grayson em Chippin' In",
+			"não perdível"
+		],
+		"La Chingona Dorada": [
+			"Par de pistolas Power",
+			"Ofrenda de Jackie após Heroes; enviar Jackie para casa",
+			"depende de escolha; Herold vende"
+		],
+		"Pride": [
+			"Pistola Power",
+			"Final da Rogue, Knockin' on Heaven's Door",
+			"só em final específico"
+		],
+		"Kongou": [
+			"Pistola Power",
+			"Criado-mudo de Yorinobu em The Heist",
+			"perdível; Herold vende"
+		],
+		"Dying Night": [
+			"Pistola Power",
+			"Wilson, em The Gun",
+			"não perdível"
+		],
+		"Genjiroh": [
+			"Pistola Smart",
+			"Andar 21 em Play It Safe (código 2906) ou Arasaka Estate",
+			"não perdível"
+		],
+		"Archangel": [
+			"Revólver Power",
+			"Presente do Kerry após A Like Supreme",
+			"não perdível"
+		],
+		"Amnesty": [
+			"Revólver Power",
+			"Desafio das garrafas do Cassidy em We Gotta Live Together",
+			"só no final da Panam"
+		],
+		"Ol' Reliable": [
+			"Revólver Power com mira",
+			"Ficar do lado de Bree e matar Dante em Shot by Both Sides",
+			"Phantom Liberty; escolha"
+		],
+		"Comrade's Hammer": [
+			"Revólver Tech",
+			"Projeto de fabricação: Darius Miles, atividade na Hargreaves Street (Arroyo)",
+			"não perdível"
+		],
+		"Mancinella": [
+			"Revólver Power",
+			"Mr. Hands entrega em Run This Town",
+			"Phantom Liberty"
+		],
+		"Fenrir": [
+			"Submetralhadora Power incendiária",
+			"Esconderijo Maelstrom, missão dos monges (Losing My Religion)",
+			"não perdível"
+		],
+		"Prototype: Shingen Mark V": [
+			"Submetralhadora Smart",
+			"Contêiner 667 no Arasaka Industrial Park",
+			"não perdível"
+		],
+		"Yinglong": [
+			"Submetralhadora Smart com PEM",
+			"Projeto de fabricação: Denzel Cryer, atividade em Wellsprings",
+			"não perdível"
+		],
+		"Pizdets": [
+			"Submetralhadora Smart",
+			"Boris Ribakov no trabalho Spy in the Jungle",
+			"Phantom Liberty"
+		],
+		"Chesapeake": [
+			"Submetralhadora Smart",
+			"Suprimentos aéreos de Dogtown a partir do nível 41",
+			"Phantom Liberty"
+		],
+		"Problem Solver": [
+			"Submetralhadora Power",
+			"Guarda Wraith no portão do acampamento, Riders on the Storm",
+			"não perdível"
+		],
+		"Buzzsaw": [
+			"Submetralhadora Power",
+			"Projeto: atividade atrás da medicânica de Northside",
+			"não perdível"
+		],
+		"Raiju": [
+			"Submetralhadora Tech",
+			"Esconderijo de Ross Ulmer, atividade Kress Street",
+			"Phantom Liberty"
+		],
+		"Hercules 3AX": [
+			"Fuzil de assalto Smart",
+			"Depósito no trabalho Roads to Redemption",
+			"Phantom Liberty"
+		],
+		"Psalm 11:6": [
+			"Fuzil de assalto Power",
+			"Projeto: Tom Ayer, atividade Just Say No",
+			"não perdível"
+		],
+		"Carmen": [
+			"Fuzil de assalto Power",
+			"Ajudar Paco em Balls to the Wall",
+			"Phantom Liberty; escolha"
+		],
+		"Prejudice": [
+			"Fuzil de assalto Power",
+			"Arsenal do Afterlife em For Whom the Bell Tolls",
+			"só no final da Rogue"
+		],
+		"Ba Xing Chong": [
+			"Escopeta Smart",
+			"Projeto no cofre de Adam Smasher, no Ebunike",
+			"pós-jogo"
+		],
+		"Guts": [
+			"Escopeta Power",
+			"Arbusto no Memorial Park",
+			"não perdível"
+		],
+		"Sovereign": [
+			"Escopeta Power de cano duplo",
+			"Projeto: Shinobu Imai, atividade Modern Labor Market (Japantown)",
+			"não perdível"
+		],
+		"Order": [
+			"Escopeta Tech de cano duplo",
+			"Herold Lowe, no EBM Petrochem Stadium",
+			"Phantom Liberty"
+		],
+		"Bloody Maria": [
+			"Escopeta Power",
+			"Concluir todos os trabalhos de El Capitán",
+			"não perdível"
+		],
+		"Dezerter": [
+			"Escopeta Power de cano duplo",
+			"Poupar Rinder em The Man Who Killed Jason Foreman; garagem 1975",
+			"Phantom Liberty; escolha"
+		],
+		"The Headsman": [
+			"Escopeta Power",
+			"Projeto: minotauro Militech, atividade em North Oak",
+			"não perdível"
+		],
+		"Byakko": [
+			"Katana",
+			"Concluir todos os trabalhos da Wakako",
+			"não perdível"
+		],
+		"Errata": [
+			"Katana térmica",
+			"Alto-forno em Disasterpiece",
+			"não perdível"
+		],
+		"Satori": [
+			"Katana",
+			"Veículo aéreo de Saburo, telhado do Konpeki, The Heist",
+			"perdível; Herold vende"
+		],
+		"Scalpel": [
+			"Katana",
+			"Recompensa de Big in Japan",
+			"não perdível"
+		],
+		"Nehan": [
+			"Faca",
+			"Corpo de Saburo em The Heist",
+			"perdível"
+		],
+		"Headhunter": [
+			"Faca de arremesso",
+			"Vendedor corpo a corpo de West Wind Estate",
+			"não perdível"
+		],
+		"Blue Fang": [
+			"Faca de arremesso",
+			"Vendedor corpo a corpo de Jackson Plains",
+			"não perdível"
+		],
+		"Sasquatch's Hammer": [
+			"Martelo",
+			"Sasquatch em I Walk the Line",
+			"não perdível"
+		],
+		"Gold-Plated Baseball Bat": [
+			"Taco",
+			"Piscina do Denny em Second Conflict",
+			"perdível"
+		],
+		"Murphy's Law": [
+			"Contundente de uma mão",
+			"Rota da Songbird: Albert Murphy em Firestarter",
+			"Phantom Liberty; escolha"
+		]
+	},
+	"cibernetica": {
+		"Arasaka Shadow": {
+			"espaco": "Sistema operacional",
+			"custo": 14,
+			"iconica": false,
+			"funcao": ""
+		},
+		"BioDyne Berserk": {
+			"espaco": "Sistema operacional",
+			"custo": 20,
+			"iconica": false,
+			"funcao": "Berserk para corpo a corpo"
+		},
+		"Biotech Σ": {
+			"espaco": "Sistema operacional",
+			"custo": 16,
+			"iconica": false,
+			"funcao": ""
+		},
+		"Chrome Compressor": {
+			"espaco": "Sistema operacional",
+			"custo": 0,
+			"iconica": true,
+			"funcao": "+40 a +70 de capacidade; ocupa o sistema operacional"
+		},
+		"Dynalar Sandevistan": {
+			"espaco": "Sistema operacional",
+			"custo": 18,
+			"iconica": false,
+			"funcao": ""
+		},
+		"Militech Apogee": {
+			"espaco": "Sistema operacional",
+			"custo": 44,
+			"iconica": true,
+			"funcao": "tempo 85% mais lento; abates prolongam"
+		},
+		"Militech Berserk": {
+			"espaco": "Sistema operacional",
+			"custo": 35,
+			"iconica": true,
+			"funcao": ""
+		},
+		"Militech Canto": {
+			"espaco": "Sistema operacional",
+			"custo": 33,
+			"iconica": true,
+			"funcao": ""
+		},
+		"Militech Falcon": {
+			"espaco": "Sistema operacional",
+			"custo": 39,
+			"iconica": true,
+			"funcao": "Sandevistan alternativo ao Apogee"
+		},
+		"Militech Paraline": {
+			"espaco": "Sistema operacional",
+			"custo": 14,
+			"iconica": false,
+			"funcao": "versátil e barato; bom com Monofio e armas inteligentes"
+		},
+		"Moore Tech Berserk": {
+			"espaco": "Sistema operacional",
+			"custo": 12,
+			"iconica": false,
+			"funcao": ""
+		},
+		"NetWatch Netdriver": {
+			"espaco": "Sistema operacional",
+			"custo": 25,
+			"iconica": true,
+			"funcao": ""
+		},
+		"QianT Warp Dancer": {
+			"espaco": "Sistema operacional",
+			"custo": 14,
+			"iconica": false,
+			"funcao": ""
+		},
+		"Raven Microcyber": {
+			"espaco": "Sistema operacional",
+			"custo": 20,
+			"iconica": false,
+			"funcao": ""
+		},
+		"Tetratronic Rippler": {
+			"espaco": "Sistema operacional",
+			"custo": 16,
+			"iconica": false,
+			"funcao": "mais RAM; +15% dano de arma em alvo sob hack que não seja de Combate"
+		},
+		"Zetatech Berserk": {
+			"espaco": "Sistema operacional",
+			"custo": 16,
+			"iconica": false,
+			"funcao": ""
+		},
+		"Zetatech Sandevistan": {
+			"espaco": "Sistema operacional",
+			"custo": 20,
+			"iconica": false,
+			"funcao": ""
+		},
+		"Axolotl": {
+			"espaco": "Córtex frontal",
+			"custo": 48,
+			"iconica": true,
+			"funcao": "abates reduzem recargas"
+		},
+		"Bioconductor": {
+			"espaco": "Córtex frontal",
+			"custo": 16,
+			"iconica": false,
+			"funcao": ""
+		},
+		"Camillo RAM Manager": {
+			"espaco": "Córtex frontal",
+			"custo": 8,
+			"iconica": false,
+			"funcao": "recupera RAM quando fica baixa"
+		},
+		"COX-2 Cybersomatic Optimizer": {
+			"espaco": "Córtex frontal",
+			"custo": 50,
+			"iconica": true,
+			"funcao": "hacks sempre críticos; -4 RAM"
+		},
+		"Ex-Disk": {
+			"espaco": "Córtex frontal",
+			"custo": 10,
+			"iconica": false,
+			"funcao": "+6 RAM e carregamento mais rápido"
+		},
+		"Kerenzikov Boost System": {
+			"espaco": "Córtex frontal",
+			"custo": 3,
+			"iconica": false,
+			"funcao": "melhora o Kerenzikov por custo mínimo"
+		},
+		"Mechatronic Core": {
+			"espaco": "Córtex frontal",
+			"custo": 5,
+			"iconica": false,
+			"funcao": "dano contra máquinas"
+		},
+		"Memory Boost": {
+			"espaco": "Córtex frontal",
+			"custo": 18,
+			"iconica": false,
+			"funcao": "RAM ao abater"
+		},
+		"Newton Module": {
+			"espaco": "Córtex frontal",
+			"custo": 14,
+			"iconica": false,
+			"funcao": ""
+		},
+		"Quantum Tuner": {
+			"espaco": "Córtex frontal",
+			"custo": 45,
+			"iconica": true,
+			"funcao": ""
+		},
+		"RAM Reallocator": {
+			"espaco": "Córtex frontal",
+			"custo": 40,
+			"iconica": true,
+			"funcao": ""
+		},
+		"RAM Upgrade": {
+			"espaco": "Córtex frontal",
+			"custo": 8,
+			"iconica": false,
+			"funcao": "aumenta recuperação de RAM"
+		},
+		"Self-ICE": {
+			"espaco": "Córtex frontal",
+			"custo": 5,
+			"iconica": false,
+			"funcao": "bloqueia hack inimigo"
+		},
+		"Gorilla Arms": {
+			"espaco": "Braços",
+			"custo": 8,
+			"iconica": false,
+			"funcao": ""
+		},
+		"Mantis Blades": {
+			"espaco": "Braços",
+			"custo": 8,
+			"iconica": false,
+			"funcao": ""
+		},
+		"Monowire": {
+			"espaco": "Braços",
+			"custo": 8,
+			"iconica": false,
+			"funcao": ""
+		},
+		"Projectile Launch System": {
+			"espaco": "Braços",
+			"custo": 8,
+			"iconica": false,
+			"funcao": ""
+		},
+		"Electrifying Monowire": {
+			"espaco": "Braços",
+			"custo": 8,
+			"iconica": false,
+			"funcao": ""
+		},
+		"Bionic Joints": {
+			"espaco": "Esqueleto",
+			"custo": 8,
+			"iconica": false,
+			"funcao": "armadura; preenche espaço barato"
+		},
+		"Dense Marrow": {
+			"espaco": "Esqueleto",
+			"custo": 16,
+			"iconica": false,
+			"funcao": "+dano corpo a corpo, +custo de vigor"
+		},
+		"Epimorphic Skeleton": {
+			"espaco": "Esqueleto",
+			"custo": 40,
+			"iconica": false,
+			"funcao": "vida percentual"
+		},
+		"Feen-X": {
+			"espaco": "Esqueleto",
+			"custo": 16,
+			"iconica": false,
+			"funcao": "recuperação de RAM de emergência"
+		},
+		"Kinetic Frame": {
+			"espaco": "Esqueleto",
+			"custo": 16,
+			"iconica": false,
+			"funcao": ""
+		},
+		"Para Bellum": {
+			"espaco": "Esqueleto",
+			"custo": 25,
+			"iconica": false,
+			"funcao": ""
+		},
+		"RAM Recoup": {
+			"espaco": "Esqueleto",
+			"custo": 14,
+			"iconica": false,
+			"funcao": ""
+		},
+		"Rara Avis": {
+			"espaco": "Esqueleto",
+			"custo": 45,
+			"iconica": true,
+			"funcao": ""
+		},
+		"Scar Coalescer": {
+			"espaco": "Esqueleto",
+			"custo": 20,
+			"iconica": false,
+			"funcao": ""
+		},
+		"Scarab": {
+			"espaco": "Esqueleto",
+			"custo": 14,
+			"iconica": false,
+			"funcao": ""
+		},
+		"Spring Joints": {
+			"espaco": "Esqueleto",
+			"custo": 16,
+			"iconica": false,
+			"funcao": "força de mitigação"
+		},
+		"Titanium Bones": {
+			"espaco": "Esqueleto",
+			"custo": 6,
+			"iconica": false,
+			"funcao": "carga; preenche espaço barato"
+		},
+		"Universal Booster": {
+			"espaco": "Esqueleto",
+			"custo": 25,
+			"iconica": false,
+			"funcao": ""
+		},
+		"Adrenaline Converter": {
+			"espaco": "Sistema nervoso",
+			"custo": 6,
+			"iconica": false,
+			"funcao": ""
+		},
+		"Adreno-trigger": {
+			"espaco": "Sistema nervoso",
+			"custo": 20,
+			"iconica": true,
+			"funcao": ""
+		},
+		"Atomic Sensors": {
+			"espaco": "Sistema nervoso",
+			"custo": 5,
+			"iconica": false,
+			"funcao": ""
+		},
+		"Deep-field Visual Interface": {
+			"espaco": "Sistema nervoso",
+			"custo": 40,
+			"iconica": true,
+			"funcao": ""
+		},
+		"Kerenzikov": {
+			"espaco": "Sistema nervoso",
+			"custo": 12,
+			"iconica": false,
+			"funcao": "tempo lento ao mirar no avanço"
+		},
+		"NeoFiber": {
+			"espaco": "Sistema nervoso",
+			"custo": 14,
+			"iconica": false,
+			"funcao": "chance e força de mitigação"
+		},
+		"Reflex Tuner": {
+			"espaco": "Sistema nervoso",
+			"custo": 5,
+			"iconica": false,
+			"funcao": "tempo lento com vida baixa"
+		},
+		"Revulsor": {
+			"espaco": "Sistema nervoso",
+			"custo": 35,
+			"iconica": true,
+			"funcao": ""
+		},
+		"Stabber": {
+			"espaco": "Sistema nervoso",
+			"custo": 12,
+			"iconica": false,
+			"funcao": "crítico com lâminas e arremesso"
+		},
+		"Synaptic Accelerator": {
+			"espaco": "Sistema nervoso",
+			"custo": 5,
+			"iconica": false,
+			"funcao": "tempo lento ao ser detectado"
+		},
+		"Tyrosine Injector": {
+			"espaco": "Sistema nervoso",
+			"custo": 8,
+			"iconica": false,
+			"funcao": ""
+		},
+		"Visual Cortex Support": {
+			"espaco": "Sistema nervoso",
+			"custo": 20,
+			"iconica": false,
+			"funcao": ""
+		},
+		"Carapace": {
+			"espaco": "Tegumentar",
+			"custo": 16,
+			"iconica": false,
+			"funcao": ""
+		},
+		"Cellular Adapter": {
+			"espaco": "Tegumentar",
+			"custo": 10,
+			"iconica": false,
+			"funcao": "armadura e bônus Tech; exige Eu sou diferente"
+		},
+		"Chitin": {
+			"espaco": "Tegumentar",
+			"custo": 50,
+			"iconica": true,
+			"funcao": ""
+		},
+		"Cogito Lattice": {
+			"espaco": "Tegumentar",
+			"custo": 12,
+			"iconica": false,
+			"funcao": "armadura com RAM baixa"
+		},
+		"Countershell": {
+			"espaco": "Tegumentar",
+			"custo": 12,
+			"iconica": false,
+			"funcao": "+50% chance de mitigação após golpe forte"
+		},
+		"Defenzikov": {
+			"espaco": "Tegumentar",
+			"custo": 20,
+			"iconica": false,
+			"funcao": "defesa após Kerenzikov"
+		},
+		"Nano-plating": {
+			"espaco": "Tegumentar",
+			"custo": 20,
+			"iconica": false,
+			"funcao": ""
+		},
+		"Optical Camo": {
+			"espaco": "Tegumentar",
+			"custo": 20,
+			"iconica": false,
+			"funcao": "-90% de visibilidade por alguns segundos"
+		},
+		"Pain Editor": {
+			"espaco": "Tegumentar",
+			"custo": 35,
+			"iconica": false,
+			"funcao": ""
+		},
+		"Painducer": {
+			"espaco": "Tegumentar",
+			"custo": 30,
+			"iconica": false,
+			"funcao": ""
+		},
+		"Peripheral Inverse": {
+			"espaco": "Tegumentar",
+			"custo": 30,
+			"iconica": true,
+			"funcao": ""
+		},
+		"ProxiShield": {
+			"espaco": "Tegumentar",
+			"custo": 10,
+			"iconica": false,
+			"funcao": ""
+		},
+		"RangeGuard": {
+			"espaco": "Tegumentar",
+			"custo": 14,
+			"iconica": false,
+			"funcao": ""
+		},
+		"Shock-n-Awe": {
+			"espaco": "Tegumentar",
+			"custo": 25,
+			"iconica": false,
+			"funcao": ""
+		},
+		"Subdermal Armor": {
+			"espaco": "Tegumentar",
+			"custo": 5,
+			"iconica": false,
+			"funcao": "armadura barata"
+		},
+		"Kiroshi Clairvoyant Optics": {
+			"espaco": "Rosto",
+			"custo": 8,
+			"iconica": false,
+			"funcao": "realça inimigos"
+		},
+		"Kiroshi Cockatrice Optics": {
+			"espaco": "Rosto",
+			"custo": 30,
+			"iconica": true,
+			"funcao": "chance crítica alta"
+		},
+		"Kiroshi Doomsayer Optics": {
+			"espaco": "Rosto",
+			"custo": 2,
+			"iconica": false,
+			"funcao": ""
+		},
+		"Kiroshi Sentry Optics": {
+			"espaco": "Rosto",
+			"custo": 2,
+			"iconica": false,
+			"funcao": "opção barata"
+		},
+		"Kiroshi Stalker Optics": {
+			"espaco": "Rosto",
+			"custo": 2,
+			"iconica": false,
+			"funcao": ""
+		},
+		"Kiroshi The Oracle Optics": {
+			"espaco": "Rosto",
+			"custo": 10,
+			"iconica": false,
+			"funcao": "mostra inimigos atrás de cobertura"
+		},
+		"Ballistic Coprocessor": {
+			"espaco": "Mãos",
+			"custo": 2,
+			"iconica": false,
+			"funcao": "melhora ricochete de armas Power"
+		},
+		"Handle Wrap": {
+			"espaco": "Mãos",
+			"custo": 8,
+			"iconica": false,
+			"funcao": ""
+		},
+		"Immovable Force": {
+			"espaco": "Mãos",
+			"custo": 35,
+			"iconica": true,
+			"funcao": ""
+		},
+		"Microgenerator": {
+			"espaco": "Mãos",
+			"custo": 9,
+			"iconica": false,
+			"funcao": ""
+		},
+		"Shock Absorber": {
+			"espaco": "Mãos",
+			"custo": 12,
+			"iconica": false,
+			"funcao": "reduz recuo"
+		},
+		"Smart Link": {
+			"espaco": "Mãos",
+			"custo": 4,
+			"iconica": false,
+			"funcao": "obrigatório para armas inteligentes"
+		},
+		"Adrenaline Booster": {
+			"espaco": "Circulatório",
+			"custo": 14,
+			"iconica": false,
+			"funcao": ""
+		},
+		"Biomonitor": {
+			"espaco": "Circulatório",
+			"custo": 14,
+			"iconica": false,
+			"funcao": "cura automática com vida baixa"
+		},
+		"Black Mamba": {
+			"espaco": "Circulatório",
+			"custo": 16,
+			"iconica": false,
+			"funcao": ""
+		},
+		"Blood Pump": {
+			"espaco": "Circulatório",
+			"custo": 15,
+			"iconica": false,
+			"funcao": "cura instantânea; ativa Descarga de adrenalina"
+		},
+		"Clutch Padding": {
+			"espaco": "Circulatório",
+			"custo": 12,
+			"iconica": false,
+			"funcao": ""
+		},
+		"Electromag Recycler": {
+			"espaco": "Circulatório",
+			"custo": 40,
+			"iconica": true,
+			"funcao": ""
+		},
+		"Feedback Circuit": {
+			"espaco": "Circulatório",
+			"custo": 14,
+			"iconica": false,
+			"funcao": ""
+		},
+		"Heal-On-Kill": {
+			"espaco": "Circulatório",
+			"custo": 10,
+			"iconica": false,
+			"funcao": "cura por abate"
+		},
+		"Isometric Stabilizer": {
+			"espaco": "Circulatório",
+			"custo": 40,
+			"iconica": true,
+			"funcao": ""
+		},
+		"Microrotors": {
+			"espaco": "Circulatório",
+			"custo": 12,
+			"iconica": false,
+			"funcao": "velocidade de ataque corpo a corpo"
+		},
+		"Second Heart": {
+			"espaco": "Circulatório",
+			"custo": 30,
+			"iconica": false,
+			"funcao": "revive uma vez por recarga"
+		},
+		"ThreatEvac": {
+			"espaco": "Circulatório",
+			"custo": 5,
+			"iconica": false,
+			"funcao": ""
+		},
+		"Fortified Ankles": {
+			"espaco": "Pernas",
+			"custo": 6,
+			"iconica": false,
+			"funcao": "melhor armadura por ponto de capacidade"
+		},
+		"Jenkins' Tendons": {
+			"espaco": "Pernas",
+			"custo": 6,
+			"iconica": false,
+			"funcao": ""
+		},
+		"Leeroy Ligament System": {
+			"espaco": "Pernas",
+			"custo": 8,
+			"iconica": true,
+			"funcao": ""
+		},
+		"Lynx Paws": {
+			"espaco": "Pernas",
+			"custo": 5,
+			"iconica": false,
+			"funcao": "passos silenciosos"
+		},
+		"Reinforced Tendons": {
+			"espaco": "Pernas",
+			"custo": 8,
+			"iconica": false,
+			"funcao": "pulo duplo"
+		}
+	},
+	"espacos": {
+		"Sistema operacional": 1,
+		"Córtex frontal": 3,
+		"Braços": 1,
+		"Esqueleto": 2,
+		"Sistema nervoso": 3,
+		"Tegumentar": 3,
+		"Rosto": 1,
+		"Mãos": 1,
+		"Circulatório": 3,
+		"Pernas": 1
+	},
+	"carros": [
+		[
+			"Yaiba ARV-Q340 \"Semimaru\"",
+			210,
+			"rápido e de reação direta; bom para derrapar",
+			"Atualização 2.3; missão após The Hunt e The Beast in Me"
+		],
+		[
+			"Rayfield Caliburn (e Murkmobile, Mordred)",
+			210,
+			"maior final e aceleração; freios criticados por parte dos jogadores",
+			"Murkmobile grátis após Ghost Town; Mordred na missão Freedom"
+		],
+		[
+			"Rayfield Aerondight \"Guinevere\"",
+			191,
+			"direção e freios elogiados; costuma ser vista como mais controlável que o Caliburn",
+			"Compra"
+		],
+		[
+			"Quadra Type-66 \"Javelina\"",
+			196,
+			"preferida antiga; parte dos jogadores relata piora no asfalto após a 2.0",
+			"Compra; forte em terra"
+		],
+		[
+			"Mizutani Shion \"Coyote\"",
+			187,
+			"mesma ressalva da Javelina após a 2.0",
+			"Compra; forte em terra"
+		],
+		[
+			"Herrera Outlaw / Weiler",
+			183,
+			"citado por várias fontes como o melhor controle na cidade",
+			"Compra; Weiler na missão Baby Let Me Take You"
+		],
+		[
+			"Mizutani Shion MZ2",
+			175,
+			"direção elogiada por uma fonte; barato",
+			"Compra"
+		],
+		[
+			"Quadra Turbo-R V-Tech",
+			173,
+			"sem relato nas fontes consultadas",
+			"Sex on Wheels"
+		],
+		[
+			"Quadra Type-66 640 TS",
+			158,
+			"sem relato nas fontes consultadas",
+			"Compra"
+		],
+		[
+			"Porsche 911 Turbo (930)",
+			155,
+			"comportamento previsível, final menor",
+			"Grátis em Chippin' In"
+		]
+	]
+}

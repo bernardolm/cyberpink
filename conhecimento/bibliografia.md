@@ -1,0 +1,205 @@
+# Bibliografia
+
+Gerada por `gerar.py` a partir de `fontes/bibliografia.json`. Pesquisa de 2026-12-25, jogo na versão 2.51.
+
+Situação: **lida** = página aberta e dados extraídos; **trecho** = só o trecho devolvido pela busca; **indireta** = citada por outra fonte; **bloqueada** / **não aberta** = sem leitura, não sustenta nada na base; **rejeitada** = consultada e descartada.
+
+## Oficial
+
+| Fonte | Situação | Uso |
+|---|---|---|
+| [CD PROJEKT RED — Planejador de build (pt-BR)](https://www.cyberpunk.net/pt-br/build-planner) | lida | nomes oficiais em pt-BR, textos e ordem das vantagens |
+| [CD PROJEKT RED — Hack-&-Slash Netrunner](https://www.cyberpunk.net/en/news/50026/hack-slash-netrunner-build-breakdown/) | lida | build, ordem de vantagens, combos |
+
+## Dados
+
+| Fonte | Situação | Uso |
+|---|---|---|
+| [cyberpunk2077-build-planner (MIT), dados na 2.51](https://github.com/nyiriattila88/cyberpunk2077-build-planner) | lida | árvore, ranks, pré-requisitos, custos de cibernética, hacks, orçamentos |
+| [cp77planner (MIT)](https://github.com/viv4-web/cp77planner) | lida | só dados de exemplo; não usado |
+| [Cyberpunk Wiki (Fandom)](https://cyberpunk.fandom.com/wiki/Cyberpunk_2077_Stats) | indireta | citada pelo repositório acima; não aberta diretamente |
+| [REDmodding — Weapon BaseStats](https://wiki.redmodding.org/cyberpunk-2077-modding/for-mod-creators-theory/references-lists-and-overviews/cheat-sheet-tweak-ids/weapons/cheat-sheet-weapon-basestats) | trecho | multiplicador de cabeça e penetração |
+
+## Mecânica
+
+| Fonte | Situação | Uso |
+|---|---|---|
+| [Gamestegy — Armor and Mitigation Explained](https://gamestegy.com/post/cyberpunk-2077/1875/armor-and-mitigation-explained) | lida | armadura, mitigação, metas de sobrevivência |
+| [reyn.gg — Armor stat guide](https://reyn.gg/cyberpunk/mechanics/armor-stat-guide) | trecho | teto de armadura |
+| [reyn.gg — Headshot Damage Multiplier](https://reyn.gg/cyberpunk/mechanics/headshot-damage-multiplier-stat-guide) | lida | multiplicador de cabeça |
+| [Steam — How to survive on Very Hard](https://steamcommunity.com/sharedfiles/filedetails/?id=3355980141) | lida | sobrevivência; 49 avaliações |
+| [Steam — How does Armor work](https://steamcommunity.com/app/1091500/discussions/0/3957036254250601918/) | trecho | armadura |
+| [Steam — Armor doesn't do anything?](https://steamcommunity.com/app/1091500/discussions/0/3875967397724000928) | trecho | armadura por nível |
+| [Steam — Armor vs mitigation](https://steamcommunity.com/app/1091500/discussions/0/3878221733390308768) | trecho | armadura e mitigação |
+| [Steam — How helpful is high armor](https://steamcommunity.com/app/1091500/discussions/0/4029095281636348700) | trecho | armadura e Chitin |
+| [Steam — Health or Armor](https://steamcommunity.com/app/1091500/discussions/0/4140563392629386777) | trecho | Edgerunner e vida |
+
+## Ranking
+
+| Fonte | Situação | Uso |
+|---|---|---|
+| [Gamestegy — Best Builds Tierlist (2.5)](https://gamestegy.com/post/cyberpunk-2077/1033/best-builds-tierlist) | lida | ranking; 151 likes, 3 dislikes |
+| [AlcastHQ — Builds Tier List (2.51)](https://alcasthq.com/cp2077-builds-tier-list/) | lida | ranking de 27 builds |
+| [G2A News — 10 builds após a 2.5](https://www.g2a.com/news/features/guide/best-cyberpunk-2077-builds-after-update-2-5/) | lida | atributos e núcleo de 10 estilos |
+| [GeekyInc — Best Builds 2026](https://www.geekyinc.com/cyberpunk-2077-best-builds-update-2-5-2026/) | trecho | ranking |
+| [GamerBlurb — 6 setups 2.5](https://gamerblurb.com/guides/cyberpunk-2077-25-best-builds-6-setups-for-every-playstyle) | trecho | atributos no nível 50 |
+| [That Love Podcast — 10 builds 2.5](https://www.thatlovepodcast.com/post/10-best-cyberpunk-2077-builds-for-update-2-5-ranked/) | trecho | ranking |
+
+## Guia
+
+| Fonte | Situação | Uso |
+|---|---|---|
+| [GamesRadar — Best builds](https://www.gamesradar.com/cyberpunk-2077-builds/) | lida | netrunner, corpo a corpo e furtiva |
+| [games.gg — Build Planner guide](https://games.gg/cyberpunk-2077/guides/cyberpunk-2077-build-planner-attributes-perks-guide/) | trecho | marcos 9 e 15 |
+| [games.gg — Netrunner](https://games.gg/cyberpunk-2077/guides/cyberpunk-2077-netrunner-build-best-perks-cyberware/) | trecho | netrunner |
+| [How To Video Game — Netrunner 2.5](https://howtovideogame.com/cyberpunk-2077-best-netrunner-build/) | trecho | netrunner |
+| [KeenGamer — Dual-Wield 2.5](https://www.keengamer.com/articles/guides/cyberpunk-2077-best-dual-wield-build-weapons-perks-cyberware/) | trecho | duas armas |
+| [G2A News — Dual-Wield 2.5](https://www.g2a.com/news/features/guide/cyberpunk-2077-dual-wield-build/) | trecho | duas armas |
+| [The Click — Dual-Wield](https://www.theclick.gg/cyberpunk-2077-best-dual-wield-build/) | trecho | duas armas |
+| [RPG Site — Cyberdecks 2.0](https://rpgsite.net/feature/15004-the-best-cyberdecks-in-cyberpunk-2077-20-are-all-about-your-netrunning-build) | trecho | ciberdeques |
+| [NoobFeed — 7 builds 2.3](https://noobfeed.com/articles/cyberpunk-2077-guide-7-overpowered-builds) | trecho | panorama |
+| [Game8 — Netrunner](https://game8.co/games/Cyberpunk-2077/archives/314513) | trecho | netrunner |
+| [GameSkinny — 2.0 builds](https://www.gameskinny.com/tips/cyberpunk-2077-2-0-best-builds-detailed/) | trecho | panorama |
+| [Den of Geek — Broken builds](https://www.denofgeek.com/games/cyberpunk-2077-best-broken-builds-edgerunner) | trecho | panorama |
+| [EarlyGame (es)](https://earlygame.com/es/gaming/cyberpunk-2077-2-0-mejores-configuraciones) | trecho | panorama |
+| [Dexerto — Builds 2.1](https://dexerto.com/cyberpunk-2077/best-cyberpunk-2077-builds-for-2-0-update-2305263) | trecho | panorama |
+| [GINX — Katana / Sandevistan](https://www.ginx.tv/en/katana-build) | trecho | panorama |
+| [Critical Hits (pt-BR) — Melhores builds](https://criticalhits.com.br/dicas/cyberpunk-2077-melhores-builds/) | trecho | panorama em português |
+
+## Comunidade
+
+| Fonte | Situação | Uso |
+|---|---|---|
+| [NukesDragons — Basic stealth sniper](https://nukesdragons.com/@bdo/cyberpunk-2077/character/basic-sniper) | trecho | build de jogador |
+| [NukesDragons — Stealthrunner](https://nukesdragons.com/@syldana/cyberpunk-2077/character/stealthrunner) | trecho | build de jogador |
+| [NukesDragons — Stealth runner](https://nukesdragons.com/@rafa/cyberpunk-2077/character/stealth-runner) | trecho | build de jogador |
+| [NukesDragons — Basic Stealth netrunner](https://nukesdragons.com/@bdo/cyberpunk-2077/character/netrunner) | trecho | build de jogador |
+| [Reddit — Netrunner with snipers and/or pistols](https://www.reddit.com/r/cyberpunkgame/comments/1xhmsok/netrunner_with_snipers_andor_pistols_build/) | bloqueada | acesso automático recusado; abrir manualmente |
+| [Reddit — Cool + Technical Ability + Intelligence](https://www.reddit.com/r/cyberpunkgame/comments/1v9544z) | não aberta | já citada no app; mesmo domínio bloqueado |
+
+## Armas
+
+| Fonte | Situação | Uso |
+|---|---|---|
+| [AlcastHQ — 116 icônicas e locais (2.51)](https://alcasthq.com/cp2077-iconic-weapons-locations/) | lida | como obter |
+| [9th Impact — Iconic Weapons (2.5)](https://9thimpact.com/cyberpunk-2077-iconic-weapons/) | lida | como obter e o que é perdível |
+| [AlcastHQ — Weapons Tier List](https://alcasthq.com/cp2077-weapons-tier-list/) | trecho | ranking |
+| [GeekyInc — Weapons Tier List 2.5](https://www.geekyinc.com/cyberpunk-2077-best-weapons-tier-list-update-2-5-2026/) | trecho | ranking |
+| [WotPack — Iconic weapons](https://wotpack.ru/en/vse-kultovoe-i-legendarnoe-oruzhie-v-cyberpunk-2077-i-kak-ego-poluchit/) | trecho | como obter |
+| [Fextralife — Iconic Weapons](https://cyberpunk2077.wiki.fextralife.com/Iconic_Weapons) | trecho | atributos |
+| [Gamers Wiki — Mid-to-late iconics](https://gamers.wiki/en/games/cyberpunk-2077/guides/cyberpunk-2077-best-mid-to-late-iconic-weapons-guide) | trecho | indicação por build |
+
+## Veículos
+
+| Fonte | Situação | Uso |
+|---|---|---|
+| [Game Whisper — velocidade de 74 carros (2.3)](https://game-whisper.com/2024/02/13/cyberpunk-2077-all-car-top-speeds/) | lida | velocidade final medida em reta de 2,5 km |
+| [Game Rant — veículos mais rápidos](https://gamerant.com/cyberpunk-2077-fastest-vehicles-how-to-get/) | trecho | obtenção |
+| [The Nerd Stash — Top 10 carros 2.0](https://thenerdstash.com/top-10-best-cars-in-cyberpunk-2077-2-0-ranked/) | trecho | dirigibilidade |
+| [The Game Slayer — Top 15 carros](https://thegameslayer.com/guides/top-15-fastest-cars-in-cyberpunk-2077-where-to-get-them/) | trecho | dirigibilidade |
+| [VCGamers — carros mais rápidos](https://www.vcgamers.com/news/en/fastest-car-in-cyberpunk/) | trecho | dirigibilidade |
+| [The News Wheel — melhores carros](https://thenewswheel.com/the-best-cars-in-cyberpunk-2077/) | trecho | anterior à 2.0 |
+| [Steam — Best handling cars](https://steamcommunity.com/app/1091500/discussions/0/4040355933309158459) | trecho | dirigibilidade |
+| [Steam — carros piorados na 2.0](https://steamcommunity.com/app/1091500/discussions/0/7098294290814278790) | trecho | mudança na 2.0 |
+| [Steam — Best car, motorcycle, tank](https://steamcommunity.com/app/1091500/discussions/0/4354491520964134263) | trecho | dirigibilidade |
+| [GameFAQs — Best handling](https://gamefaqs.gamespot.com/boards/778998-cyberpunk-2077/79220348) | trecho | anterior à 2.0 |
+
+## Rejeitada
+
+| Fonte | Situação | Uso |
+|---|---|---|
+| [cyberpunk2077.wiki — Builds](https://cyberpunk2077.wiki/builds) | rejeitada | cita vantagens que não existem (Dead Silence, True Aim) |
+| [cyberpunk2077.wiki — Netrunner](https://cyberpunk2077.wiki/builds/netrunner) | rejeitada | cita vantagens que não existem (Queue Scaling, Hack Ramp-Up) |
+| [cyberpunk2077wiki.com — Netrunner](https://cyberpunk2077wiki.com/netrunner-build-2-0-with-quickhacks-and-cyberware/) | rejeitada | mesmas vantagens inexistentes |
+| [PlayNews (pt-BR) — 5 melhores builds](https://www.playnews.gg/pt-br/guias/cyberpunk-2077-os-5-melhores-builds-de-v-em-2026) | rejeitada | atributos e vantagens com nomes que não existem no jogo em pt-BR |
+| [Página hospedada em umd.edu — carros](https://s3.it-eng-sandbox2.aws.umd.edu/cyberpunk-2077-fastest-cars) | rejeitada | lista carros que não existem no jogo |
+| [Critical Hits — builds do início (2020)](https://criticalhits.com.br/games/cyberpunk-2077-melhores-builds-e-vantagens-para-o-inicio-do-jogo/) | rejeitada | anterior à 2.0; árvore antiga |
+
+## Build
+
+| Fonte | Situação | Uso |
+|---|---|---|
+| [AlcastHQ — Ghost Netrunner (2.51)](https://alcasthq.com/cp2077-ghost-netrunner-build/) | lida | atributos, vantagens, cibernéticas |
+| [AlcastHQ — Contagion (2.51)](https://alcasthq.com/cp2077-contagion-build/) | lida | atributos, vantagens, cibernéticas |
+| [AlcastHQ — Lucy Netrunner (2.51)](https://alcasthq.com/cp2077-lucy-netrunner-build/) | lida | atributos, vantagens, cibernéticas |
+| [AlcastHQ — Monowire (2.51)](https://alcasthq.com/cp2077-monowire-build/) | lida | atributos, vantagens, cibernéticas |
+| [AlcastHQ — D Netrunner (2.51)](https://alcasthq.com/cp2077-d-netrunner-build/) | lida | atributos, vantagens, cibernéticas |
+| [AlcastHQ — Sniper (2.51)](https://alcasthq.com/cp2077-sniper-build/) | lida | atributos, vantagens, cibernéticas |
+| [AlcastHQ — Tech Sniper (2.51)](https://alcasthq.com/cp2077-tech-sniper-build/) | lida | atributos, vantagens, cibernéticas |
+| [AlcastHQ — Cyber Ninja (2.51)](https://alcasthq.com/cp2077-cyber-ninja-build/) | lida | atributos, vantagens, cibernéticas |
+| [AlcastHQ — Mantis Blades (2.51)](https://alcasthq.com/cp2077-mantis-blades-build/) | lida | atributos, vantagens, cibernéticas |
+| [AlcastHQ — Throwing Knife (2.51)](https://alcasthq.com/cp2077-throwing-knife-build/) | lida | atributos, vantagens, cibernéticas |
+| [AlcastHQ — Gorilla Arms (2.51)](https://alcasthq.com/cp2077-gorilla-arms-build/) | lida | atributos, vantagens, cibernéticas |
+| [AlcastHQ — Talia Yang (2.51)](https://alcasthq.com/cp2077-talia-yang-build/) | lida | atributos, vantagens, cibernéticas |
+| [AlcastHQ — Hammer (2.51)](https://alcasthq.com/cp2077-hammer-build/) | lida | atributos, vantagens, cibernéticas |
+| [AlcastHQ — Smart Submachine Gun (2.51)](https://alcasthq.com/cp2077-smart-submachine-gun-build/) | lida | atributos, vantagens, cibernéticas |
+| [AlcastHQ — Morgan Blackhand (2.51)](https://alcasthq.com/cp2077-morgan-blackhand-build/) | lida | atributos, vantagens, cibernéticas |
+| [AlcastHQ — Dual Wield (2.51)](https://alcasthq.com/cp2077-dual-wield-build/) | lida | atributos, vantagens, cibernéticas |
+| [AlcastHQ — Revolver (2.51)](https://alcasthq.com/cp2077-revolver-build/) | lida | atributos, vantagens, cibernéticas |
+| [AlcastHQ — John Wick (2.51)](https://alcasthq.com/cp2077-john-wick-build/) | lida | atributos, vantagens, cibernéticas |
+| [AlcastHQ — Johnny Silverhand (2.51)](https://alcasthq.com/cp2077-johnny-silverhand-build/) | lida | atributos, vantagens, cibernéticas |
+| [AlcastHQ — Weak Kingsley (2.51)](https://alcasthq.com/cp2077-weak-kingsley-build/) | lida | atributos, vantagens, cibernéticas |
+| [AlcastHQ — Assault Rifle (2.51)](https://alcasthq.com/cp2077-assault-rifle-build/) | lida | atributos, vantagens, cibernéticas |
+| [AlcastHQ — Smg (2.51)](https://alcasthq.com/cp2077-smg-build/) | lida | atributos, vantagens, cibernéticas |
+| [AlcastHQ — Double Barrel Shotgun (2.51)](https://alcasthq.com/cp2077-double-barrel-shotgun-build/) | lida | atributos, vantagens, cibernéticas |
+| [AlcastHQ — Rebecca (2.51)](https://alcasthq.com/cp2077-rebecca-build/) | lida | atributos, vantagens, cibernéticas |
+| [AlcastHQ — Terminator (2.51)](https://alcasthq.com/cp2077-terminator-build/) | lida | atributos, vantagens, cibernéticas |
+| [AlcastHQ — Adam Smasher (2.51)](https://alcasthq.com/cp2077-adam-smasher-build/) | lida | atributos, vantagens, cibernéticas |
+| [AlcastHQ — David Martinez (2.51)](https://alcasthq.com/cp2077-david-martinez-build/) | lida | atributos, vantagens, cibernéticas |
+
+## Vídeos (YouTube)
+
+Números lidos na data da pesquisa. O conteúdo em vídeo não foi assistido: usa-se o link do planejador na descrição ou só título e métricas.
+
+| Vídeo | Canal | Data | Visualizações | Likes | Uso |
+|---|---|---|---|---|---|
+| [Pure Netrunner](https://www.youtube.com/watch?v=9ylXa7MdX_4) | Envenom | 2026-07 | 2.414.470 | 20.772 | só título e métricas |
+| [Netrunner para cada ciberdeque](https://www.youtube.com/watch?v=LvMub14piQM) | Sam Bram | 2024-02 | 2.001.826 | 33.251 | build decodificada |
+| [Most Overpowered Netrunner](https://www.youtube.com/watch?v=X449rXEXObI) | Astrosive | 2025-06 | 1.905.451 | 33.992 | só título e métricas |
+| [Most Broken Build (katana)](https://www.youtube.com/watch?v=5mhb5cQWtlo) | Astrosive | 2025-01 | 1.796.526 | 30.868 | só título e métricas |
+| [Iconic Cyberware ranked](https://www.youtube.com/watch?v=9X73LofS7WQ) | Sam Bram | 2023-10 | 1.696.366 | 25.969 | só título e métricas |
+| [Cyberpsycho vs 11 MaxTac](https://www.youtube.com/watch?v=fWQpoJIYpBI) | Blur. | 2025-04 | 1.584.724 | 25.149 | build decodificada |
+| [7 Overpowered Builds 2.3](https://www.youtube.com/watch?v=4zqGZxcYSv0) | KhrazeGaming | 2025-08 | 1.260.401 | 15.050 | só título e métricas |
+| [My favourite way to play](https://www.youtube.com/watch?v=O3UoEb1BGsM) | Blur. | 2024-09 | 1.107.205 | 22.675 | só título e métricas |
+| [Ultimate Katana Build](https://www.youtube.com/watch?v=AXMiUGxWfjQ) | Envenom | 2024-09 | 1.047.584 | 21.454 | build decodificada |
+| [Gunslinger Build](https://www.youtube.com/watch?v=YVtVTc_j_9w) | AbraHamSandwich | 2023-10 | 867.219 | 14.897 | só título e métricas |
+| [Dual Wield 2.5](https://www.youtube.com/watch?v=RwigdXcEwOs) | KhrazeGaming | 2026-10 | 750.583 | 7.230 | só título e métricas |
+| [5 Most Broken Builds](https://www.youtube.com/watch?v=xdDdgLIVoSg) | NorZZa | 2026-01 | 615.294 | 7.605 | build decodificada |
+| [Snipers ranked](https://www.youtube.com/watch?v=cCxApLcXD3c) | Sam Bram | 2024-01 | 605.957 | 11.048 | só título e métricas |
+| [Ultimate Stealth Netrunner](https://www.youtube.com/watch?v=NxmnsDZmYRE) | Envenom | 2025-03 | 576.825 | 9.702 | build decodificada |
+| [10 Best Builds 2.3](https://www.youtube.com/watch?v=SVFwwN52pWU) | Big Dan Gaming | 2025-07 | 475.322 | 5.335 | só título e métricas |
+| [Overpowered Netrunner 2.31](https://www.youtube.com/watch?v=MCQSFZvvh3U) | Blur. | 2025-11 | 450.038 | 10.585 | só título e métricas |
+| [Melhores builds (pt-BR)](https://www.youtube.com/watch?v=i7aPuFd-LiQ) | Gameplay Underground | 2025-02 | 422.512 | 13.750 | só título e métricas |
+| [Dual Wielding Stealth 2.5](https://www.youtube.com/watch?v=zL62sav3ybc) | AbraHamSandwich | 2026-10 | 411.783 | 5.159 | só título e métricas |
+| [Ultimate Netrunner](https://www.youtube.com/watch?v=B_gze35o8pw) | Blur. | 2024-10 | 384.031 | 9.296 | build decodificada |
+| [John Wick Pistol & Revolver](https://www.youtube.com/watch?v=gB3E1cGxRAw) | Rhoku | 2023-09 | 360.872 | 5.567 | build decodificada |
+| [Dual Pistols 2.5](https://www.youtube.com/watch?v=-vabWdY3aZE) | NorZZa | 2026-10 | 341.223 | 3.368 | build decodificada |
+| [Capacidade cibernética 424](https://www.youtube.com/watch?v=Cuc5rPfyHC0) | T7 PDM | 2024-01 | 332.279 | 4.733 | só título e métricas |
+| [Cyber Commando AR & SMG](https://www.youtube.com/watch?v=4OHzVj6FaBk) | Dalfang | 2023-11 | 330.129 | 5.076 | build decodificada |
+| [Top 10 Weapons](https://www.youtube.com/watch?v=pa_F5o-ph9U) | NorZZa | 2025-12 | 327.265 | 4.295 | só título e métricas |
+| [David Martinez Sandevistan](https://www.youtube.com/watch?v=fQueIlGoHn0) | Blur. | 2026-07 | 266.109 | 5.182 | só título e métricas |
+| [Lucy Monowire](https://www.youtube.com/watch?v=nuuafbqTupQ) | NorZZa | 2023-09 | 240.600 | 3.721 | build decodificada |
+| [Silent Deadeye](https://www.youtube.com/watch?v=az-223HO4os) | Fextralife | 2023-09 | 226.640 | 3.060 | só título e métricas |
+| [Dicas para iniciantes (pt-BR)](https://www.youtube.com/watch?v=oiZZrIwhtbs) | JHONPRIME | 2025-10 | 222.592 | 8.784 | só título e métricas |
+| [Increase Cyberware Capacity](https://www.youtube.com/watch?v=RrRu4Z7bEmI) | CerealOverdrive | 2023-10 | 209.783 | 3.533 | só título e métricas |
+| [Johnny Silverhand Deadeye](https://www.youtube.com/watch?v=6nRzp6Bf7Xo) | NorZZa | 2023-09 | 186.117 | 2.649 | build decodificada |
+| [Ghost Netrunner Guide](https://www.youtube.com/watch?v=iCBIYXqxlCg) | Dessloch | 2026-08 | 162.575 | 2.246 | só título e métricas |
+| [Stealth builds](https://www.youtube.com/watch?v=qIt8OdDhy6w) | Envenom | 2025-11 | 148.882 | 1.755 | build decodificada |
+| [Best Shotgun Build](https://www.youtube.com/watch?v=L1zVjDkwlSo) | MinMaxer's Paradise | 2024-09 | 118.095 | 1.833 | só título e métricas |
+| [Sniper/Runner](https://www.youtube.com/watch?v=DEV5PQqPrxI) | buildmakerbaby | 2023-12 | 111.985 | 1.952 | só título e métricas |
+| [Monowire e Netrunner](https://www.youtube.com/watch?v=DTcQSsAecUo) | Swift Media | 2023-09 | 106.282 | 1.415 | build decodificada |
+| [Thundering Berserker](https://www.youtube.com/watch?v=lGUy-OqoVRE) | Dalfang | 2024-01 | 93.599 | 1.859 | build decodificada |
+| [Smart Commando](https://www.youtube.com/watch?v=ld3zWL8oznA) | Dalfang | 2024-06 | 86.398 | 1.592 | build decodificada |
+| [Throwing Knife](https://www.youtube.com/watch?v=Em112ZxClHQ) | Swift Media | 2023-09 | 70.821 | 773 | build decodificada |
+| [Atributos e habilidades (pt-BR)](https://www.youtube.com/watch?v=HwcmkQ90-6Q) | Arikelzinea | 2024-08 | 63.912 | 2.693 | só título e métricas |
+| [Cibernética (pt-BR)](https://www.youtube.com/watch?v=5Nk3mw7uwc8) | Arikelzinea | 2025-01 | 59.729 | 2.464 | só título e métricas |
+| [MaxTac Assault Operator](https://www.youtube.com/watch?v=Yz9VctuM1RE) | Dalfang | 2024-09 | 57.456 | 1.016 | build decodificada |
+| [Monowire Assassin](https://www.youtube.com/watch?v=Ef8tC-eQkbY) | Dalfang | 2025-05 | 52.682 | 1.239 | build decodificada |
+| [Build furtiva (pt-BR)](https://www.youtube.com/watch?v=sCGOTIfyOUg) | MrBonze GamePlay | 2024-07 | 52.373 | 1.577 | só título e métricas |
+| [SMG / Rifle](https://www.youtube.com/watch?v=SiHdIS99IFE) | Swift Media | 2023-09 | 49.945 | 399 | build decodificada |
+| [Stealth Netrunner 2.5](https://www.youtube.com/watch?v=pdHRWea2YJ8) | Dopamine Hunter | 2026-11 | 42.271 | 419 | só título e métricas |
+| [Explosive Sniper](https://www.youtube.com/watch?v=Bxlhnq0tNIs) | Dalfang | 2024-05 | 23.330 | 529 | build decodificada |
+| [Hack N' Snipe](https://www.youtube.com/watch?v=C-wkR2yuN2w) | Sheyde Gaming | 2023-10 | 20.761 | 284 | build decodificada |
+| [Tech Sniper](https://www.youtube.com/watch?v=1vzR0bQXQok) | Sheyde Gaming | 2023-10 | 14.744 | 150 | build decodificada |
+| [Overclock Netrunner 2.5](https://www.youtube.com/watch?v=c_WRDevpwCI) | Cope and Son | 2026-11 | 11.534 | 172 | só título e métricas |
+| [Netrunner / Smart](https://www.youtube.com/watch?v=FO54jFELBaU) | Proc Level Crit | 2025-11 | 1.651 | 15 | build decodificada |

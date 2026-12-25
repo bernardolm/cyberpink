@@ -1,0 +1,204 @@
+# Base de conhecimento — builds de Cyberpunk 2077
+
+> Jogo na versão {{VERSAO}} com Phantom Liberty. Pesquisa de {{DATA}}. {{N_VANTAGENS}} vantagens, {{N_BUILDS}} builds de fontes diferentes ({{N_LINKS}} decodificadas de links do planejador oficial, todas sem violar a árvore), {{N_URLS}} URLs em `bibliografia.md`.
+> Arquivo gerado. Não edite aqui: altere `fontes/` e rode `python3 conhecimento/gerar.py`. O processo está em `metodo.md`.
+
+## 1. Instruções para o agente
+
+**Entrada.** Leia `data/perfil.json`:
+
+| Campo | Significado |
+|---|---|
+| `perfil.nivel`, `perfil.credibilidade` | 1 a 60, 1 a 50 |
+| `perfil.atributos` | valor atual dos 5 atributos (3 a 20) |
+| `perfil.pontosAtributo`, `pontosVantagem`, `pontosRelic` | pontos disponíveis para gastar |
+| `perfil.capacidade` | capacidade cibernética máxima; `null` = desconhecida |
+| `perfil.reset` | `available`, `used` ou `unknown` |
+| `estilo` | uma das chaves da seção 5 |
+| `concluidos` | passos que o jogador já marcou como feitos |
+
+**Procedimento**
+
+1. Confira se falta dado obrigatório: nível, cinco atributos, pontos e estilo. Se faltar, peça só o que falta.
+2. Trate os atributos atuais como piso. Com `reset` igual a `used` ou `unknown`, nunca proponha reduzir um atributo. Vantagens podem ser redistribuídas.
+3. Distribua os pontos de atributo pelos marcos do estilo, na ordem listada, pulando os já atingidos.
+4. Com os atributos resultantes, ordene as vantagens pela fórmula da seção 4 até acabar os pontos. Confira cada pré-requisito na seção 6.
+5. Gaste os pontos Relic na ordem do estilo. Marcos do Relic custam 3 de uma vez.
+6. Monte a cibernética pela lista de prioridade até a capacidade informada. Sem capacidade informada, estime pela seção 2 e avise que é estimativa.
+7. Indique armas checando disponibilidade: perdível, escolha de missão, final específico ou Phantom Liberty.
+8. Entregue: atributos, vantagens em ordem com rank, Relic, cibernética com soma de custo, armas com rota, hacks em fila, ciclo de combate e o que depende de confirmação no jogo.
+
+**Regras**
+
+- Só cite vantagens, itens e custos que estejam neste arquivo. Se não estiver, diga que não está na base.
+- Use o nome em pt-BR das vantagens (oficial, do planejador da CD PROJEKT RED). Armas, cibernéticas e hacks estão em inglês porque o nome em pt-BR não foi confirmado; não traduza por conta própria.
+- Cada nó só abre quando o anterior está no **último rank**. Nunca liste um filho antes disso.
+- Explique o motivo de cada escolha em uma linha e informe a adoção entre as fontes quando ela for menor que 70%.
+- Quando as fontes divergirem, mostre as opções e o que cada uma troca. Não apresente gosto como fato.
+- Verifique orçamento: a soma dos ranks não pode passar dos pontos informados.
+
+## 2. Orçamentos e limites
+
+Confiança: **A** = duas ou mais fontes independentes ou dado oficial; **B** = uma fonte; **C** = inferência desta pesquisa.
+
+| Regra | Fórmula | Conf. |
+|---|---|---|
+| Atributos | cada um de 3 a 20; faixas de vantagem em 4, 9, 15 e 20 | A |
+| Pontos de atributo | `(nível − 1) + 7`: 56 no nível 50, 66 no nível 60 | A |
+| Pontos de vantagem | `(nível − 1) + 2 por habilidade (níveis 15 e 35) + fragmentos` | A |
+| Máximo de vantagens | 83 no nível 60 com 14 fragmentos; o planejador oficial conta 80; guias citam 13 fragmentos | divergente |
+| Pontos Relic | 15: três marcos de 3 e seis de 1 | A |
+| Capacidade cibernética | `24 + 3 × (nível − 1) + Engenheiro (5 no 10, +10 no 30) + 4 × atributos em 9+ (Punk revitalizado) + fragmentos (0 a 74)` | A |
+| Capacidade no nível 60 | 201 de nível; 232 com Engenheiro e 4 atributos em 9; 306 com todos os fragmentos; teto 450 | A |
+| Edgerunner | até +50 acima do limite, −0,5% de vida por ponto excedido | A |
+| Chrome Compressor | +40 a +70 de capacidade, ocupa o sistema operacional | A |
+| Tudo cibernético 2/2 | −20% no custo de Esqueleto e Tegumentar | A |
+| Tier por nível | T1 1–9, T2 10–19, T3 20–29, T4 30–39, T5 40+ | B |
+
+Três atributos em 20 custam 51 pontos; no nível 60 sobram 15 para os outros dois. Atributo parado entre faixas (10 a 14, 16 a 19) só rende o bônus passivo.
+
+**Bônus por ponto de atributo (A):** Corpo +2 vida; Reflexos +0,5% chance crítica; Habilidade Técnica +2 armadura; Inteligência +1 RAM a cada 4; Moral +1,25% dano crítico.
+
+**Habilidades (sobem com uso):** Atirador (Moral) +10% e +15% de dano na cabeça nos níveis 10 e 30; Trilha-rede +1 RAM nos níveis 10 e 30 e +40% de duração de Turbinagem no 50; Engenheiro +15 e +25 de armadura nos níveis 5 e 25 e capacidade nos 10 e 30; Shinobi e Solo reforçam mobilidade e corpo a corpo. Todas dão 1 ponto de vantagem nos níveis 15 e 35.
+
+## 3. Fórmulas de combate
+
+**Dano médio com crítico (C, sobre valores B):** `dano × (1 + chance crítica × dano crítico)`. Base: 5% de chance e +50% de dano. Exemplo: 40% de chance e +150% → ×1,60. Chance acima de 100% é desperdício; com crítico garantido (Nervos de tungstênio, pontos fracos, Camuflagem com Her Majesty), invista em dano crítico.
+
+**Cabeça (B):** multiplicador padrão de +100%; Foco e Mira certeira somam bônus; Militech Apogee acrescenta 15% a 20%.
+
+**Dano de hack (A):** hack de Controle ou Discreto antes de um de Combate ativa Exploração integrada (+60%) e anti-CAI (−1 RAM). Sobrecarga de sistema soma +7% por efeito único. Por isso a fila padrão é **Controle → Combate → o mais caro por último** (Domínio sequencial corta 50% do custo do último).
+
+**Turbinagem (A):** 14 s, recarga de 30 s, cada RAM faltante custa 10 de vida.
+
+**Armadura (C, ajustada à tabela da Gamestegy e coerente em todos os pontos):** `vida efetiva = 1 + armadura × 0,004 × m(nível)`, com m = 1,00 (níveis 1–9), 0,69 (12–17), 0,35 (20–25), 0,24 (28+).
+
+| Armadura no nível 60 | 0 | 400 | 800 | 1000 | 1200 | 1500 |
+|---|---|---|---|---|---|---|
+| Vida efetiva | ×1,00 | ×1,38 | ×1,77 | ×1,96 | ×2,15 | ×2,44 |
+| Redução | 0% | 28% | 43% | 49% | 53% | 59% |
+
+Não há ganho acima de 1500 (A). Uma fonte cita teto de 50% nesse ponto; a tabela e relatos de jogadores apontam 59%. Armadura não protege contra dano contínuo, hacks e explosões (B).
+
+**Mitigação (A):** `redução média = chance × força`. Chance de 0% a 100%; força de 50% a 90%. Funciona contra armas, dano contínuo e hacks; não contra granadas e explosões (B).
+
+**Dano recebido (C):** `(1 ÷ vida efetiva) × (1 − chance × força)`.
+
+**Metas de sobrevivência em Muito Difícil:** 800+ de armadura (Gamestegy) a 1000+ (guia da Steam) no nível 60, NeoFiber e Spring Joints, Vício em endorfina e Comigo ninguém pode. Melhor armadura por ponto de capacidade: Fortified Ankles 17,2; Cellular Adapter 16,2; Bionic Joints 11,9; Subdermal Armor 11,0 (B).
+
+## 4. Fórmula de prioridade de vantagens
+
+Definição própria desta base, para transformar consenso em ordem de compra. Não é regra do jogo.
+
+```
+adoção(v, estilo)  = parcela das builds completas do estilo que usam v no último rank
+                     (várias builds da mesma fonte valem 1 voto)
+identidade(v)      = max(0, adoção no estilo − adoção média em todos os estilos)
+nota(v)            = adoção + 0,1 × citações parciais (máx. 3) + 0,6 × identidade + 0,4 se fundação
+nota × 0,5         se a vantagem é de uma classe de arma que o estilo não usa
+estilo híbrido     soma parte da adoção do outro estilo (fantasma = +35% de precisão)
+fundação           = Analgésico, Avanço, Tudo cibernético, Punk revitalizado
+
+repita até acabar os pontos:
+  para cada vantagem com atributo suficiente, monte o pacote = ela + pré-requisitos que faltam
+  compre o pacote de maior nota média por ponto que caiba no orçamento
+```
+
+Visualizações e likes **não** entram na nota: favorecem vídeos antigos. Servem para escolher o que pesquisar.
+
+## 5. Estilos
+
+{{INDICE}}
+
+### Vantagens adotadas em quase todos os estilos
+
+{{UNIVERSAIS}}.
+
+{{ESTILOS}}
+
+## 6. Árvores de vantagens
+
+Nomes em pt-BR extraídos do planejador oficial. "Requer" exige o último rank do nó anterior.
+
+{{ARVORES}}
+
+## 7. Cibernética
+
+Custo de capacidade, igual em todos os tiers. * = icônica. Terceiro espaço de Esqueleto: Licença cromática 3/3. Segundo espaço de Mãos: Ambidestria.
+
+{{CIBERNETICA}}
+
+**Ciberdeques no tier máximo:** Tetratronic Rippler 20 de RAM e 8 espaços; NetWatch Netdriver 13 e 8; Militech Canto 10 e 4 (libera Blackwall Gateway); Arasaka Shadow, Biotech Σ, Militech Paraline e Raven Microcyber 9 e 8. A RAM do Rippler diverge entre fontes: 13 no T5 e 20 no T5++, já com o bônus próprio.
+
+## 8. Hacks rápidos
+
+RAM por tier. T5+ = variante icônica.
+
+| Hack | Categoria | RAM | Efeito que importa |
+|---|---|---|---|
+| Overheat | Combate | T1 3, T2 4, T3 6, T4 7, T5 9 | fogo; derrete armadura a partir do T4 |
+| Short Circuit | Combate | T1 3, T2 4, T3 5, T4 7, T5 10 | elétrico; forte contra máquinas; escala com Cyberware Malfunction |
+| Contagion | Combate | T2 5, T3 6, T4 9, T5 12 | veneno que se espalha; explode com fogo; inútil em máquinas |
+| Synapse Burnout | Combate | T3 10, T4 14, T5 16 | +10% por RAM gasta; dobra em Turbinagem |
+| Reboot Optics | Controle | T1–2 2, T3 5, T4–5 7 | cega; +15% a +30% de dano na cabeça a partir do T3 |
+| Cyberware Malfunction | Controle | T2 3, T3–5 4 | desliga cibernética; aumenta todo dano por carga |
+| Cripple Movement | Controle | T2 3, T3 4, T4–5 6 | imobiliza |
+| Weapon Glitch | Controle | T2 3, T3 4, T4–5 6 | trava ou destrói a arma |
+| Ping | Discreto | T1–2 4, T3–4 5, T5 7, T5+ 4 | revela rede; T5 permite hackear dispositivos através de paredes |
+| Bait | Discreto | T1 2, T2–3 3, T4–5 4 | atrai o alvo |
+| Request Backup | Discreto | T2–3 3, T4 4, T5 6, T5+ 3 | chama aliados do alvo |
+| Memory Wipe | Discreto | T3 8, T4 10, T5 32 | **fique no T4**: torna a fila irrastreável; o T5 triplica o custo |
+| Sonic Shock | Discreto | T2 3, T3 4, T4 5, T5 6, T5+ 2 | T5: desmaia alvo sob Memory Wipe e Reboot Optics |
+| Cyberpsychosis | Supremo | 22 | alvo ataca aliados; custo cai com Cyberware Malfunction |
+| Suicide | Supremo | 24 | custo cai após finalizador corpo a corpo |
+| System Collapse | Supremo | 28 | silencioso e sem rastreio |
+| Detonate Grenade | Supremo | 24 | explode a granada do alvo |
+| Blackwall Gateway | Supremo | 12 | só com Militech Canto |
+
+## 9. Armas icônicas
+
+{{ARMAS}}
+
+Overwatch e Her Majesty já vêm silenciadas: ativam Instinto assassino. Herold Lowe, em Dogtown, vende várias icônicas perdidas (Phantom Liberty).
+
+## 10. Veículos
+
+Velocidade medida em reta na versão 2.3, sem medir curva. Dirigibilidade é relato de jogadores e varia; opiniões anteriores à 2.0 sobre Javelina e Coyote não valem mais sem teste.
+
+{{CARROS}}
+
+Para quem prioriza controle: teste primeiro Herrera Outlaw, Rayfield Guinevere e Mizutani Shion MZ2.
+
+## 11. Boas práticas
+
+**Começo e progressão**
+- Leve um atributo a 9 e depois a 15 antes de espalhar pontos; o segundo destino mais citado é Habilidade Técnica 9 (Tudo cibernético e Punk revitalizado).
+- Vantagens são redistribuíveis fora de combate; atributos, só uma vez. Teste com vantagens, decida com atributos.
+- Suba as cinco habilidades ao nível 35: são 10 pontos de vantagem.
+- Invada todo ponto de acesso: rende componentes e hacks.
+- Compre Memory Wipe entre os níveis 30 e 39, enquanto os vendedores oferecem o T4.
+
+**Cibernética**
+- Melhore a cada troca de tier (10, 20, 30, 40): a armadura perde efeito com o nível.
+- Preencha espaços vazios com itens baratos (Subdermal Armor, Titanium Bones, Reflex Tuner, Synaptic Accelerator) para ativar Ciborgue e Constituição do cromo.
+- Edgerunner antes do nível 60 cobra vida; compense com Epimorphic Skeleton.
+
+**Combate**
+- Mira certeira só vale acima de 85% de vigor: recupere com Morte à distância e Saque rápido, e atire menos vezes.
+- Builds de escopeta funcionam ao contrário: ganham com vigor baixo.
+- Nervos de tungstênio não vale para pistola; Correr e atirar só vale para pistola.
+- Treta em dobro só aceita pistolas e revólveres Power e reduz o dano de cada arma em 37,5%.
+
+## 12. Divergências e lacunas
+
+| Tema | O que as fontes dizem | Uso nesta base |
+|---|---|---|
+| Fragmentos de vantagem | 13 ou 14 | aceitar o número que o jogador informar |
+| Atirador de precisão no ranking | Alcast A, Gamestegy B, G2A 8º de 10 | não ranquear; explicar limites |
+| Fuzil de assalto | Alcast A, Gamestegy C | mostrar as duas leituras |
+| Teto da armadura | 50% ou 59% | 59%, com ressalva |
+| Escopeta, precisão e Tech | só 2 fontes completas cada | confiança baixa; buscar mais fontes primeiro |
+
+Não confirmados: nomes em pt-BR de armas, cibernéticas e hacks; custo por tier de melhorias; dirigibilidade medida; conteúdo falado dos vídeos; Reddit (bloqueado para leitura automática); Instagram e TikTok (não pesquisados).
+
+**Correções sobre o DRAFT.md:** Raio (Bolt) tem 3 ranks e só depois abre Em carga, Relógio interno, Estado de choque e Tempestade de raios; a sequência antiga comprava 1. Especulação, anti-CAI e Sobrecarga de sistema exigem Exploração integrada 2/2, como o jogador observou. Contra-hack, Reciclagem de dados e Ciclo de resposta exigem Hack sequencial 2/2.

@@ -27,8 +27,8 @@ Depois de mudar código ou catálogo, rode `make up` de novo.
 
 ## Dados
 
-- `data/cyberpink.db`: SQLite com os personagens. Fica fora do git e fora da imagem Docker.
-- `data/images/`: imagens dos itens, baixadas da Cyberpunk Wiki na primeira vez que aparecem. Também fora do git. Pode apagar; serão baixadas de novo.
+- `data/cyberpink.db`: SQLite com os personagens. Fica no git e fora da imagem Docker.
+- `cyberpink/assets/images/`: imagens dos itens (376), da Cyberpunk Wiki, versionadas no repositório e incluídas na imagem Docker. O app só lê essas cópias locais: não baixa nada, e imagem que faltar responde 404.
 
 ## Travas
 
@@ -42,7 +42,7 @@ Hexagonal: as dependências apontam sempre para o domínio.
 |---|---|---|
 | `cyberpink/domain` | regras do jogo, personagem, travas e planejador | nada |
 | `cyberpink/application` | casos de uso e portas | domínio |
-| `cyberpink/adapters` | SQLite, catálogo em JSON, imagens da wiki, NiceGUI | aplicação e domínio |
+| `cyberpink/adapters` | SQLite, catálogo em JSON, imagens locais, NiceGUI | aplicação e domínio |
 | `cyberpink/composition.py` | liga tudo | todas |
 
 ## Base de conhecimento
@@ -80,7 +80,7 @@ Tudo em `docs/design-system/`; lista de formatos em `docs/design-system/README.m
 ├── cyberpink/
 │   ├── domain/            # catálogo, personagem, planejador
 │   ├── application/       # casos de uso, portas, exportação
-│   ├── adapters/          # sqlite, json_catalog, wiki, nicegui
+│   ├── adapters/          # sqlite, json_catalog, images, nicegui
 │   ├── data/catalog.json  # gerado pela base de conhecimento
 │   ├── composition.py
 │   └── __main__.py
@@ -95,4 +95,4 @@ Tudo em `docs/design-system/`; lista de formatos em `docs/design-system/README.m
 
 ## Aviso
 
-Trabalho de fã, não oficial, sem fins comerciais e sem aprovação ou endosso da CD PROJEKT RED. As imagens exibidas são do jogo Cyberpunk 2077, vêm da [Cyberpunk Wiki](https://cyberpunk.fandom.com) e não são distribuídas neste repositório.
+Trabalho de fã, não oficial, sem fins comerciais e sem aprovação ou endosso da CD PROJEKT RED. As imagens exibidas são do jogo Cyberpunk 2077, vêm da [Cyberpunk Wiki](https://cyberpunk.fandom.com), pertencem à CD PROJEKT RED e ficam em `cyberpink/assets/images/` só para uso do app.

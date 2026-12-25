@@ -1,0 +1,390 @@
+{
+  "$description": "Cyberpink, formato Design Tokens Community Group 2025.10",
+  "cor": {
+    "$type": "color",
+    "noite": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.0706,
+          0.0392,
+          0.0863
+        ],
+        "hex": "#120a16"
+      },
+      "$description": "Fundo da página."
+    },
+    "painel": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.1137,
+          0.0706,
+          0.1412
+        ],
+        "hex": "#1d1224"
+      },
+      "$description": "Superfície de painel e carta."
+    },
+    "painel-alto": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.1647,
+          0.102,
+          0.2
+        ],
+        "hex": "#2a1a33"
+      },
+      "$description": "Controles, estilo não selecionado e trilhos."
+    },
+    "tinta": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.9804,
+          0.9451,
+          0.9725
+        ],
+        "hex": "#faf1f8"
+      },
+      "$description": "Texto principal sobre noite, painel e painel-alto."
+    },
+    "tinta-suave": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.7882,
+          0.698,
+          0.8039
+        ],
+        "hex": "#c9b2cd"
+      },
+      "$description": "Texto de apoio sobre noite e painel."
+    },
+    "tinta-inversa": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.0863,
+          0.0392,
+          0.0784
+        ],
+        "hex": "#160a14"
+      },
+      "$description": "Texto sobre rosa e acido."
+    },
+    "linha": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.2902,
+          0.1843,
+          0.3412
+        ],
+        "hex": "#4a2f57"
+      },
+      "$description": "Divisórias; decorativa, não use para texto."
+    },
+    "rosa": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1.0,
+          0.302,
+          0.5922
+        ],
+        "hex": "#ff4d97"
+      },
+      "$description": "Marca: topo, aba ativa, capacidade usada."
+    },
+    "acido": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.949,
+          0.9176,
+          0.2353
+        ],
+        "hex": "#f2ea3c"
+      },
+      "$description": "Ação principal, estilo escolhido, projeção e foco."
+    },
+    "ciano": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.2627,
+          0.8784,
+          0.8941
+        ],
+        "hex": "#43e0e4"
+      },
+      "$description": "Links e medidas."
+    },
+    "ok": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.498,
+          0.8902,
+          0.6039
+        ],
+        "hex": "#7fe39a"
+      },
+      "$description": "Perfil salvo."
+    },
+    "alerta": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1.0,
+          0.5412,
+          0.3608
+        ],
+        "hex": "#ff8a5c"
+      },
+      "$description": "Erro ao salvar."
+    },
+    "corpo": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1.0,
+          0.4784,
+          0.3608
+        ],
+        "hex": "#ff7a5c"
+      },
+      "$description": "Atributo Corpo."
+    },
+    "reflexos": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.949,
+          0.9176,
+          0.2353
+        ],
+        "hex": "#f2ea3c"
+      },
+      "$description": "Atributo Reflexos."
+    },
+    "inteligencia": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.2627,
+          0.8784,
+          0.8941
+        ],
+        "hex": "#43e0e4"
+      },
+      "$description": "Atributo Inteligência."
+    },
+    "tecnica": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.5608,
+          0.8902,
+          0.4196
+        ],
+        "hex": "#8fe36b"
+      },
+      "$description": "Atributo Habilidade Técnica."
+    },
+    "moral": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.7765,
+          0.6078,
+          1.0
+        ],
+        "hex": "#c69bff"
+      },
+      "$description": "Atributo Moral."
+    },
+    "relic": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1.0,
+          0.302,
+          0.5922
+        ],
+        "hex": "#ff4d97"
+      },
+      "$description": "Árvore Relic."
+    }
+  },
+  "familia": {
+    "$type": "fontFamily",
+    "titulo": {
+      "$value": [
+        "Saira Condensed",
+        "Arial Narrow",
+        "system-ui",
+        "sans-serif"
+      ]
+    },
+    "texto": {
+      "$value": [
+        "Saira",
+        "system-ui",
+        "sans-serif"
+      ]
+    }
+  },
+  "tipo": {
+    "$type": "typography",
+    "mega": {
+      "$value": {
+        "fontFamily": "{familia.titulo}",
+        "fontSize": {
+          "value": 68,
+          "unit": "px"
+        },
+        "fontWeight": 800,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        },
+        "lineHeight": 1.05
+      }
+    },
+    "secao": {
+      "$value": {
+        "fontFamily": "{familia.titulo}",
+        "fontSize": {
+          "value": 30,
+          "unit": "px"
+        },
+        "fontWeight": 800,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        },
+        "lineHeight": 1.05
+      }
+    },
+    "bloco": {
+      "$value": {
+        "fontFamily": "{familia.titulo}",
+        "fontSize": {
+          "value": 21,
+          "unit": "px"
+        },
+        "fontWeight": 700,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        },
+        "lineHeight": 1.05
+      }
+    },
+    "corpo-texto": {
+      "$value": {
+        "fontFamily": "{familia.texto}",
+        "fontSize": {
+          "value": 16,
+          "unit": "px"
+        },
+        "fontWeight": 400,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        },
+        "lineHeight": 1.5
+      }
+    },
+    "nota": {
+      "$value": {
+        "fontFamily": "{familia.texto}",
+        "fontSize": {
+          "value": 14,
+          "unit": "px"
+        },
+        "fontWeight": 400,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        },
+        "lineHeight": 1.5
+      }
+    }
+  },
+  "espaco": {
+    "$type": "dimension",
+    "e1": {
+      "$value": {
+        "value": 4,
+        "unit": "px"
+      },
+      "$description": "Rótulo e campo."
+    },
+    "e2": {
+      "$value": {
+        "value": 8,
+        "unit": "px"
+      },
+      "$description": "Entre cartas pequenas."
+    },
+    "e3": {
+      "$value": {
+        "value": 12,
+        "unit": "px"
+      },
+      "$description": "Entre campos."
+    },
+    "e4": {
+      "$value": {
+        "value": 16,
+        "unit": "px"
+      },
+      "$description": "Interno de carta."
+    },
+    "e5": {
+      "$value": {
+        "value": 24,
+        "unit": "px"
+      },
+      "$description": "Interno de painel e colunas."
+    },
+    "e6": {
+      "$value": {
+        "value": 40,
+        "unit": "px"
+      },
+      "$description": "Entre seções."
+    }
+  },
+  "raio": {
+    "$type": "dimension",
+    "raio-zero": {
+      "$value": {
+        "value": 0,
+        "unit": "px"
+      },
+      "$description": "Todas as peças; a forma vem do canto cortado."
+    }
+  },
+  "corte": {
+    "$type": "dimension",
+    "corte": {
+      "$value": {
+        "value": 14,
+        "unit": "px"
+      },
+      "$description": "Canto cortado de painel, carta e estilo."
+    },
+    "corte-p": {
+      "$value": {
+        "value": 8,
+        "unit": "px"
+      },
+      "$description": "Canto cortado de botão e selo."
+    }
+  }
+}

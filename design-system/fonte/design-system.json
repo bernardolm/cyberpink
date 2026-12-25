@@ -1,0 +1,25 @@
+{
+ "v": 3,
+ "layout": "files",
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-25T15:40:00Z"
+ },
+ "title": "Cyberpink",
+ "namespace": "Cyberpink",
+ "libraries": [],
+ "sections": {},
+ "groups": [],
+ "assetGroups": {},
+ "blobs": {},
+ "docs": {
+  "readme": "project/README.md",
+  "sections": []
+ },
+ "lastChange": {
+  "by": "Bernardo Loureiro",
+  "at": "2026-12-25T18:30:00Z",
+  "via": "Claude",
+  "note": "Prévias com fundo próprio e vocabulário oficial"
+ }
+}

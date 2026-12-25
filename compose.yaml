@@ -1,29 +1,7 @@
 services:
   app:
-    image: cyberpink
-    build:
-      context: .
-      target: app
-    user: "${HOST_USER:-1000:1000}"
-    init: true
-    restart: unless-stopped
+    build: .
     ports:
-      - "127.0.0.1:${PORT:-2077}:2077" # only this machine can reach it
+      - "2077:2077"
     volumes:
       - ./data:/app/data
-    healthcheck:
-      test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://localhost:2077', timeout=3)"]
-      interval: 30s
-      timeout: 5s
-      start_period: 20s
-      start_interval: 1s
-
-  tools:
-    image: cyberpink-tools
-    build:
-      context: .
-      target: tools
-    user: "${HOST_USER:-1000:1000}"
-    profiles: [tools]
-    volumes:
-      - .:/app

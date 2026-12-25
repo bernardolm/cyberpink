@@ -30,7 +30,6 @@ def test_everything_edited_comes_back_from_the_database(service):
     editor.mark_perk("Ninjutsu", True)
     editor.mark_implant("Kerenzikov", True)
     editor.mark_weapon("Overwatch", True)
-    editor.mark_pending("attributes", True)
     editor.set_reset(Reset.USED)
     assert service.open(editor.character.id).character == editor.character
 
@@ -39,13 +38,12 @@ def test_game_names_are_stored_in_both_languages(service, tmp_path):
     editor = make_editor(service)
     editor.mark_perk("Ninjutsu", True)
     editor.mark_implant("Kerenzikov", True)
-    editor.mark_pending("ranks", True)
     with sqlite3.connect(tmp_path / "test.db") as db:
         attributes = dict(db.execute("SELECT name_en_us, name_pt_br FROM attribute"))
         items = {(kind, en): pt for kind, en, pt in db.execute("SELECT kind, name_en_us, name_pt_br FROM item")}
     assert attributes["Cool"] == "Moral" and attributes["Technical Ability"] == "Habilidade Técnica"
     assert items[("perk", "Ninjutsu")] == service._catalog.perks["Ninjutsu"].title
-    assert items[("implant", "Kerenzikov")] and items[("pending", "ranks")] is None
+    assert items[("implant", "Kerenzikov")]
 
 
 def test_refused_change_is_not_saved(service):

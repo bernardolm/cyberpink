@@ -85,9 +85,6 @@ class CharacterEditor:
     def mark_weapon(self, name: str, has: bool) -> None:
         self._change(lambda: self._sheet.mark_weapon(name, has))
 
-    def mark_pending(self, key: str, resolved: bool) -> None:
-        self._change(lambda: (self.character.pending.add if resolved else self.character.pending.discard)(key))
-
     def choose_style(self, key: str) -> None:
         self._change(lambda: setattr(self.character, "style", key))
 

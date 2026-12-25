@@ -65,7 +65,6 @@ class Character:
     perks: set[str] = field(default_factory=set)
     implants: set[str] = field(default_factory=set)
     weapons: set[str] = field(default_factory=set)
-    pending: set[str] = field(default_factory=set)
     spends: dict[str, AttributeSpend] = field(default_factory=dict)
     recorded_level: int = 1
     recorded_street_cred: int = 1

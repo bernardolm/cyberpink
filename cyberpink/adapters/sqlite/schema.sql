@@ -24,11 +24,10 @@ CREATE TABLE IF NOT EXISTS attribute (
     PRIMARY KEY (character_id, name_en_us)
 );
 
--- name_pt_br is NULL only for 'pending' rows: their name is an internal checklist code, not game content.
 CREATE TABLE IF NOT EXISTS item (
     character_id INTEGER NOT NULL REFERENCES character (id) ON DELETE CASCADE,
-    kind         TEXT    NOT NULL CHECK (kind IN ('perk', 'implant', 'weapon', 'pending')),
+    kind         TEXT    NOT NULL CHECK (kind IN ('perk', 'implant', 'weapon')),
     name_en_us   TEXT    NOT NULL,
-    name_pt_br   TEXT,
+    name_pt_br   TEXT    NOT NULL,
     PRIMARY KEY (character_id, kind, name_en_us)
 );

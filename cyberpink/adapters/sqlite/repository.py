@@ -13,7 +13,7 @@ from ...domain.errors import CharacterNotFound
 SCHEMA = Path(__file__).with_name("schema.sql")
 COLUMNS = ("name", "level", "street_cred", "attribute_points", "perk_points", "relic_points", "capacity", "reset", "style",
            "recorded_level", "recorded_street_cred")
-KIND_FIELDS = {"perk": "perks", "implant": "implants", "weapon": "weapons", "pending": "pending"}
+KIND_FIELDS = {"perk": "perks", "implant": "implants", "weapon": "weapons"}
 
 
 class SqliteRepository(CharacterRepository):
@@ -93,9 +93,7 @@ class SqliteRepository(CharacterRepository):
         db.executemany("INSERT INTO item (character_id, kind, name_en_us, name_pt_br) VALUES (?, ?, ?, ?)",
                        [(character.id, kind, name, self._title(kind, name)) for kind, field in KIND_FIELDS.items() for name in sorted(getattr(character, field))])
 
-    def _title(self, kind: str, name: str) -> str | None:
-        """The pt-BR name from the catalog. Pending codes are internal and have none."""
-        entries = getattr(self._catalog, KIND_FIELDS[kind], None)
-        if kind == "pending" or entries is None:
-            return None
+    def _title(self, kind: str, name: str) -> str:
+        """The pt-BR name from the catalog."""
+        entries = getattr(self._catalog, KIND_FIELDS[kind])
         return entries[name].title if name in entries else name

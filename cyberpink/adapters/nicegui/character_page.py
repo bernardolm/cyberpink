@@ -12,10 +12,10 @@ from ...domain.errors import DomainError
 from .components import NumberField, block, html
 from .context import Context
 from .markup import Images, esc, radar, tone
-from .views import cyberware, pending, perks, roadmap, sources, vehicles, weapons
+from .views import cyberware, perks, roadmap, sources, vehicles, weapons
 
 TABS = {"roadmap": ("Roteiro", roadmap), "cyberware": ("Cibernética", cyberware), "weapons": ("Arsenal e hacks", weapons), "perks": ("Vantagens", perks),
-        "vehicles": ("Veículos", vehicles), "sources": ("Fontes", sources), "pending": ("Pendências", pending)}
+        "vehicles": ("Veículos", vehicles), "sources": ("Fontes", sources)}
 FIELD_LABELS = {Field.LEVEL: "Nível", Field.STREET_CRED: "Credibilidade", Field.ATTRIBUTE_POINTS: "Atributo a gastar", Field.PERK_POINTS: "Vantagem (total)", Field.RELIC_POINTS: "Relic (total)"}
 RESETS = {Reset.UNKNOWN: "Não sei", Reset.AVAILABLE: "Disponível", Reset.USED: "Já usado"}
 MILESTONES = (4, 9, 15, 20)

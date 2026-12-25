@@ -1,53 +1,55 @@
-# Cyberpunk 2077 Companion
+# Cyberpink
 
-Um planejador de personagem e guia de referência para **Cyberpunk 2077**, feito para transformar uma ideia de personagem em um plano de jogo completo. O projeto vai além de distribuir atributos e vantagens: conecta estilo de jogo, armas, cibernéticas, hacks, veículos e formas de obter cada recomendação.
+Planejador de build para **Cyberpunk 2077**. O jogador informa o personagem e o estilo; o app devolve atributos, vantagens em ordem de compra, Relic, cibernética, armas, hacks e veículos.
 
-## Objetivo
+## Rodar
 
-Ajudar o jogador a planejar uma build de acordo com o personagem que deseja jogar. O usuário define suas prioridades e o companion organiza recomendações coerentes, explicando como cada escolha contribui para o estilo de jogo e onde encontrá-la.
-
-O plano pode incluir:
-
-- Atributos, vantagens, ranks e pré-requisitos.
-- Armas indicadas por função, com localização, missão ou vendedor necessário.
-- Ciberdeques, hacks rápidos e cibernéticas compatíveis com a build.
-- Melhorias e configurações que reforçam o estilo escolhido, respeitando slots e capacidade cibernética.
-- Carros recomendados por desempenho e dirigibilidade, com requisitos e rotas para obtê-los.
-- Estado de progresso, itens já adquiridos e próximas ações do jogador.
-
-## Protótipo: furtividade, longa distância e hacks
-
-A primeira build usa o personagem do jogador como protótipo. A direção desejada combina tiros furtivos, combate a longa distância e hacks cibernéticos. Rifles de precisão — com preferência por opções tecnológicas — são a base; pistolas e revólveres podem complementar a abordagem. O personagem mantém um ciberdeque para usar hacks rápidos.
-
-As recomendações devem favorecer precisão, preparação e reposicionamento. Armas, hacks e cibernéticas precisam funcionar em conjunto: por exemplo, uma opção silenciosa para eliminar alvos isolados, alcance para controlar confrontos e recursos de netrunner para interferir nos inimigos. A configuração final também deve considerar as preferências do jogador para carros rápidos, estáveis e previsíveis em curvas.
-
-O arquivo [web/index.html](web/index.html) contém a versão atual do plano do personagem. Ele registra o estado informado pelo jogador, opções candidatas e itens que ainda precisam de confirmação no jogo. O conteúdo existente é uma referência de trabalho para o protótipo, não uma validação automática de todas as recomendações.
-
-## Princípios do planejador
-
-1. **Começar pelo estilo desejado.** Recomendações derivam das prioridades e preferências declaradas pelo jogador.
-2. **Mostrar o motivo da recomendação.** Cada escolha deve explicar seu papel na build e suas sinergias relevantes.
-3. **Tornar a obtenção prática.** Sempre que possível, informar missão, vendedor, localização, requisito de progresso e se a oportunidade ainda está disponível.
-4. **Respeitar as regras do jogo.** Considerar custos, ranks, pré-requisitos, slots, tiers e capacidade cibernética antes de sugerir uma configuração fechada.
-5. **Separar confirmado de pendente.** Dados fornecidos pelo jogador e observados no jogo devem ficar distintos de opções ainda não verificadas.
-6. **Usar os nomes da localização do jogador.** Para este protótipo, priorizar os nomes exibidos em português do Brasil e não inventar traduções não confirmadas.
-
-## Estado inicial registrado
-
-O protótipo está baseado no personagem registrado no plano atual: nível 44, Credibilidade 50, Habilidade Técnica 20, Moral 15, Corpo 10, Reflexos 10 e Inteligência 10. O jogador informou que já usou o único reset de atributos disponível; portanto, o planejador deve tratar essa distribuição como fixa. Vantagens podem ser redistribuídas.
-
-Os dados de capacidade cibernética, itens efetivamente instalados, inventário de armas e disponibilidade atual de missões ainda precisam ser confirmados antes de fechar recomendações dependentes deles. A sequência de 55 vantagens registrada no plano também requer conferência das árvores e dos pré-requisitos no PS5.
-
-## Estrutura atual
-
-```text
-.
-├── DRAFT.md       # Relatório de continuidade e notas detalhadas de trabalho
-├── README.md      # Apresentação e direção do projeto
-└── web/
-    └── index.html # Plano atual do personagem, base do protótipo
+```
+python3 server.py
 ```
 
-## Próxima direção
+Abra http://localhost:2077. Não há dependências. O servidor só aceita conexões da própria máquina.
 
-Evoluir o plano existente para uma experiência de build planner orientada pelo estilo do jogador: registrar preferências, organizar recomendações por categoria, explicar sinergias e requisitos e acompanhar o que já foi obtido. O build furtivo de longa distância com hacks será o primeiro caso de uso para definir e validar essa experiência.
+## Dados do jogador
+
+Ficam em `data/perfil.json`, lidos e gravados pelo app. O mesmo arquivo é a entrada do agente de IA. Dá para editar à mão com o app fechado.
+
+## Base de conhecimento
+
+| Arquivo | Conteúdo |
+|---|---|
+| `conhecimento/base.md` | regras, fórmulas, 12 estilos, árvore completa, cibernética, hacks, armas, veículos e instruções para o agente |
+| `conhecimento/bibliografia.md` | todas as URLs consultadas, com situação e uso |
+| `conhecimento/metodo.md` | processo de busca, triagem, extração, registro e atualização |
+| `conhecimento/fontes/` | dados brutos editáveis |
+| `conhecimento/gerar.py` | valida as fontes e gera a base e o JSON do app |
+
+Para usar com um agente: no app, **Copiar pedido para o agente**, e cole em um agente com acesso a este repositório.
+
+## Como a recomendação é feita
+
+A ordem vem do consenso entre builds publicadas: cada fonte vale um voto por estilo. O motor respeita atributos atuais, ranks, pré-requisitos e pontos disponíveis. A fórmula está na seção 4 de `conhecimento/base.md`.
+
+## Princípios
+
+1. Começar pelo estilo desejado.
+2. Mostrar o motivo e a adoção de cada escolha.
+3. Informar como obter e se é perdível.
+4. Respeitar custos, ranks, pré-requisitos, espaços e capacidade.
+5. Separar confirmado de pendente.
+6. Usar os nomes em pt-BR oficiais e não inventar traduções.
+
+## Estrutura
+
+```text
+├── server.py              # servidor local e gravação do perfil
+├── data/perfil.json       # dados do jogador
+├── conhecimento/          # base, bibliografia, método, fontes e gerador
+├── web/
+│   ├── index.html
+│   ├── app.js             # interface
+│   ├── motor.js           # regras de recomendação
+│   ├── estilo/            # design system: tokens, componentes e guia
+│   └── data/conhecimento.json   # gerado
+└── DRAFT.md               # histórico de trabalho
+```

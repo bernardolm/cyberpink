@@ -7,27 +7,23 @@ Planejador de build para **Cyberpunk 2077**. O jogador informa o personagem e o 
 Requer Docker com Compose e `make`.
 
 ```
-make up
+make start
 ```
 
-Abre em http://localhost:2077, acessível só pela própria máquina. Para outra porta: `PORT=8080 make up`.
+Abre em http://localhost:2077.
 
 | Comando | O que faz |
 |---|---|
-| `make up`, `make open` | constrói e inicia; o segundo também abre o navegador |
-| `make down`, `make restart` | para; reinicia sem reconstruir |
-| `make logs`, `make ps`, `make shell` | logs, estado, terminal no contêiner |
+| `make start` | regenera o catálogo, constrói e inicia |
+| `make stop` | para; os personagens ficam em `data/` |
+| `make logs` | acompanha os logs |
 | `make test` | roda os testes |
-| `make knowledge` | regenera a base de conhecimento e o catálogo do app |
-| `make design` | regenera o design system, sem PDF e PNG |
-| `make backup` | copia o banco para `data/backup/`, mesmo com o app aberto |
-| `make clean` | remove contêineres e imagens; mantém `data/` |
 
-Depois de mudar código ou catálogo, rode `make up` de novo.
+Depois de mudar código ou catálogo, rode `make start` de novo.
 
 ## Dados
 
-- `data/cyberpink.db`: SQLite com os personagens. Fica no git e fora da imagem Docker.
+- `data/cyberpink.db`: SQLite com os personagens. Fica no git e é montado no contêiner.
 - `cyberpink/assets/images/`: imagens dos itens (376), da Cyberpunk Wiki, versionadas no repositório e incluídas na imagem Docker. O app só lê essas cópias locais: não baixa nada, e imagem que faltar responde 404.
 
 ## Travas
@@ -53,7 +49,7 @@ Hexagonal: as dependências apontam sempre para o domínio.
 | `docs/knowledge/bibliography.md` | todas as URLs consultadas, com situação e uso |
 | `docs/knowledge/method.md` | processo de busca, triagem, extração, registro e atualização |
 | `docs/knowledge/sources/` | dados brutos editáveis |
-| `docs/knowledge/generate.py` | valida as fontes e gera a base e `cyberpink/data/catalog.json` |
+| `scripts/generate_knowledge.py` | valida as fontes e gera a base e `cyberpink/data/catalog.json` |
 
 Para usar com um agente: no app, **Copiar pedido para o agente**, e cole em um agente com acesso a este repositório.
 

@@ -5,7 +5,7 @@ Interface de equipamento de rua: superfícies escuras cor de ameixa, rosa como m
 ## Princípios
 
 1. **O dado é a imagem.** Radar, pinos de atributo e barra de capacidade ocupam o lugar de ilustração.
-2. **Amarelo é ação ou escolha.** Botão principal, estilo selecionado e projeção de atributo. Nada mais.
+2. **Amarelo é ação ou escolha.** Botão principal, arquétipo ou classe de arma selecionados e projeção de atributo. Nada mais.
 3. **Cada atributo tem uma cor**, igual no radar, nos pinos, no roteiro e na árvore.
 4. **Canto cortado é a forma da marca.** Um corte por peça; nunca arredondar.
 
@@ -29,7 +29,7 @@ Interface de equipamento de rua: superfícies escuras cor de ameixa, rosa como m
 | `.header`, `.saved` | cabeçalho e estado do arquivo |
 | `.panel`, `.card` | superfície grande e pequena |
 | `.attribute`, `.pins`, `.radar` | edição e leitura dos atributos; pino alto = faixa 4, 9, 15, 20 |
-| `.style` | escolha de estilo |
+| `.archetype`, `.chip` | escolha de arquétipo e de até 2 classes de arma |
 | `.tabs` | navegação do plano |
 | `.item`, `.ranks` | passo do roteiro; uma barra inclinada por ponto gasto |
 | `.bar`, `.cost` | capacidade cibernética |

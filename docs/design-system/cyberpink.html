@@ -181,16 +181,27 @@ button { cursor: pointer }
 .pins i.has { background: var(--tone) }
 .pins i.gain { background: repeating-linear-gradient(90deg, var(--tone) 0 2px, transparent 2px 4px) }
 
-/* styles */
-.styles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s2) }
-.style { display: block; position: relative; cursor: pointer; background: var(--panel-high); padding: 14px 14px 12px; min-height: 134px; clip-path: polygon(0 0, calc(100% - var(--cut)) 0, 100% var(--cut), 100% 100%, 0 100%) }
-.style input { position: absolute; opacity: 0 }
-.style strong { display: block; font: 700 20px/1.1 var(--title); margin-bottom: 4px }
-.style span { font-size: var(--t-note); color: var(--ink-soft); line-height: 1.35; display: block }
-.style:hover { background: #38223f }
-.style:has(:checked) { background: var(--acid); color: var(--ink-inverse) }
-.style:has(:checked) span { color: #3d3a10 }
-.style:has(:focus-visible) { outline: 3px solid var(--cyan); outline-offset: -3px }
+/* archetypes and weapon classes */
+.archetypes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s2) }
+.archetype { display: block; position: relative; cursor: pointer; background: var(--panel-high); padding: 14px 14px 12px; min-height: 134px; clip-path: polygon(0 0, calc(100% - var(--cut)) 0, 100% var(--cut), 100% 100%, 0 100%) }
+.archetype input { position: absolute; opacity: 0 }
+.archetype strong { display: block; font: 700 20px/1.1 var(--title); margin-bottom: 4px }
+.archetype span { font-size: var(--t-note); color: var(--ink-soft); line-height: 1.35; display: block }
+.archetype:hover { background: #38223f }
+.archetype:has(:checked) { background: var(--acid); color: var(--ink-inverse) }
+.archetype:has(:checked) span { color: #3d3a10 }
+.archetype:has(:focus-visible) { outline: 3px solid var(--cyan); outline-offset: -3px }
+.archetype em { display: block; font-style: normal; font-size: var(--t-note); color: var(--cyan); margin-top: 6px }
+.archetype:has(:checked) em { color: #3d3a10 }
+.chips { display: flex; flex-wrap: wrap; gap: var(--s2) }
+.chip { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px; cursor: pointer; background: var(--panel-high); clip-path: polygon(0 0, 100% 0, 100% calc(100% - var(--cut-s)), calc(100% - var(--cut-s)) 100%, 0 100%) }
+.chip input { width: 20px; height: 20px; accent-color: var(--acid); margin: 0 }
+.chip em { font-style: normal; font-size: var(--t-note); color: var(--cyan) }
+.chip:hover { background: #38223f }
+.chip:has(:checked) { background: var(--acid); color: var(--ink-inverse) }
+.chip:has(:checked) input { accent-color: var(--ink-inverse) }
+.chip:has(:checked) em { color: #3d3a10 }
+.chip:has(:focus-visible) { outline: 3px solid var(--cyan); outline-offset: -3px }
 .summary { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s3) }
 .summary dt { font-size: var(--t-note); color: var(--ink-soft) }
 .summary dd { font: 700 21px/1.15 var(--title) }
@@ -259,7 +270,7 @@ details > div { padding: 0 var(--s4) var(--s4) }
 .with-photo { display: flex; gap: 12px; align-items: center }
 .photo { display: block; width: calc(100% + 2 * var(--s4)); max-width: none; height: 132px; margin: calc(-1 * var(--s4)) calc(-1 * var(--s4)) var(--s3); padding: 12px; object-fit: contain; background: var(--panel-high) }
 .photo.wide { height: auto; aspect-ratio: 2 / 1; padding: 0; object-fit: cover }
-.style-photo { display: block; width: 100%; height: 52px; object-fit: contain; object-position: left center; margin-bottom: 8px }
+.archetype-photo { display: block; width: 100%; height: 52px; object-fit: contain; object-position: left center; margin-bottom: 8px }
 .row { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 8px }
 .row .icon { width: 60px; height: 60px }
 .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: var(--s3) }
@@ -274,7 +285,7 @@ details > div { padding: 0 var(--s4) var(--s4) }
 
 @media (max-width: 1080px) { .desk, .columns { grid-template-columns: minmax(0, 1fr) } }
 @media (max-width: 700px) {
-  .styles { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+  .archetypes { grid-template-columns: repeat(2, minmax(0, 1fr)) }
   .summary, .fields { grid-template-columns: repeat(2, minmax(0, 1fr)) }
   .panel { padding: var(--s4) }
   .item.with-icon { grid-template-columns: 24px 26px 38px minmax(0, 1fr) auto; gap: 8px }
@@ -286,13 +297,13 @@ details > div { padding: 0 var(--s4) var(--s4) }
 </template></div></div><div class="text"><h1>Cyberpink</h1>
 <p>Interface de equipamento de rua: superfícies escuras cor de ameixa, rosa como marca, amarelo ácido para agir. Identidade própria, inspirada no gênero, sem logotipo, arte ou elementos visuais do jogo.</p>
 <h2>Princípios</h2>
-<ol><li><strong>O dado é a imagem.</strong> Radar, pinos de atributo e barra de capacidade ocupam o lugar de ilustração.</li><li><strong>Amarelo é ação ou escolha.</strong> Botão principal, estilo selecionado e projeção de atributo. Nada mais.</li><li><strong>Cada atributo tem uma cor</strong>, igual no radar, nos pinos, no roteiro e na árvore.</li><li><strong>Canto cortado é a forma da marca.</strong> Um corte por peça; nunca arredondar.</li></ol>
+<ol><li><strong>O dado é a imagem.</strong> Radar, pinos de atributo e barra de capacidade ocupam o lugar de ilustração.</li><li><strong>Amarelo é ação ou escolha.</strong> Botão principal, arquétipo ou classe de arma selecionados e projeção de atributo. Nada mais.</li><li><strong>Cada atributo tem uma cor</strong>, igual no radar, nos pinos, no roteiro e na árvore.</li><li><strong>Canto cortado é a forma da marca.</strong> Um corte por peça; nunca arredondar.</li></ol>
 <h2>Tokens</h2>
 <div class="frame"><table><thead><tr><th>Grupo</th><th>Tokens</th><th>Uso</th></tr></thead><tbody><tr><td>Fundo</td><td><code>--night</code>, <code>--panel</code>, <code>--panel-high</code>, <code>--line</code></td><td>página, painel, controle, divisória</td></tr><tr><td>Texto</td><td><code>--ink</code>, <code>--ink-soft</code>, <code>--ink-inverse</code></td><td>principal, apoio, sobre rosa ou amarelo</td></tr><tr><td>Marca</td><td><code>--pink</code>, <code>--acid</code>, <code>--cyan</code></td><td>topo e aba ativa; ação e escolha; link e medida</td></tr><tr><td>Estado</td><td><code>--ok</code>, <code>--warning</code></td><td>salvo; erro</td></tr><tr><td>Atributos</td><td><code>--body</code>, <code>--reflexes</code>, <code>--intelligence</code>, <code>--technique</code>, <code>--moral</code>, <code>--relic</code></td><td>sempre junto do nome do atributo</td></tr><tr><td>Tipo</td><td><code>--title</code> (Saira Condensed), <code>--text</code> (Saira)</td><td>títulos e números; corpo</td></tr><tr><td>Espaço</td><td><code>--s1</code> 4 a <code>--s6</code> 40 px</td><td>múltiplos fixos</td></tr><tr><td>Forma</td><td><code>--cut</code> 14 px, <code>--cut-s</code> 8 px</td><td>painel e carta; botão e selo</td></tr></tbody></table></div>
 <h2>Componentes</h2>
-<div class="frame"><table><thead><tr><th>Classe</th><th>Papel</th></tr></thead><tbody><tr><td><code>.header</code>, <code>.saved</code></td><td>cabeçalho e estado do arquivo</td></tr><tr><td><code>.panel</code>, <code>.card</code></td><td>superfície grande e pequena</td></tr><tr><td><code>.attribute</code>, <code>.pins</code>, <code>.radar</code></td><td>edição e leitura dos atributos; pino alto = faixa 4, 9, 15, 20</td></tr><tr><td><code>.style</code></td><td>escolha de estilo</td></tr><tr><td><code>.tabs</code></td><td>navegação do plano</td></tr><tr><td><code>.item</code>, <code>.ranks</code></td><td>passo do roteiro; uma barra inclinada por ponto gasto</td></tr><tr><td><code>.bar</code>, <code>.cost</code></td><td>capacidade cibernética</td></tr><tr><td><code>.button</code>, <code>.button.quiet</code></td><td>uma ação principal por vista</td></tr><tr><td><code>.notice</code></td><td>ressalva; começa com a conclusão em negrito</td></tr></tbody></table></div>
+<div class="frame"><table><thead><tr><th>Classe</th><th>Papel</th></tr></thead><tbody><tr><td><code>.header</code>, <code>.saved</code></td><td>cabeçalho e estado do arquivo</td></tr><tr><td><code>.panel</code>, <code>.card</code></td><td>superfície grande e pequena</td></tr><tr><td><code>.attribute</code>, <code>.pins</code>, <code>.radar</code></td><td>edição e leitura dos atributos; pino alto = faixa 4, 9, 15, 20</td></tr><tr><td><code>.archetype</code>, <code>.chip</code></td><td>escolha de arquétipo e de até 2 classes de arma</td></tr><tr><td><code>.tabs</code></td><td>navegação do plano</td></tr><tr><td><code>.item</code>, <code>.ranks</code></td><td>passo do roteiro; uma barra inclinada por ponto gasto</td></tr><tr><td><code>.bar</code>, <code>.cost</code></td><td>capacidade cibernética</td></tr><tr><td><code>.button</code>, <code>.button.quiet</code></td><td>uma ação principal por vista</td></tr><tr><td><code>.notice</code></td><td>ressalva; começa com a conclusão em negrito</td></tr></tbody></table></div>
 <h2>Regras</h2>
-<ul><li>Contraste mínimo de 4,5:1. Alvos de 44 px. Foco sempre visível em amarelo.</li><li>Texto em caixa normal, frases curtas, sem gíria.</li><li>Vantagens em pt-BR com o inglês ao lado, em <code>.note</code>. Item sem tradução confirmada fica em inglês.</li><li>Sem animação decorativa.</li></ul></div></section><section class="card" id="colors"><header><h1>Cores</h1><div><span class="action edit"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2 8h12"/></svg>Adicionar</span></div></header><h2 class="group">Paleta<span class="edit tiny"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 4.5h11M6 4.5v-2h4v2M4 4.5l.6 9h6.8l.6-9M6.8 7v4M9.2 7v4"/></svg><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2 8h12"/></svg></span></h2><table class="list "><thead><tr><th>Nome</th><td>Noite</td><td></td></tr></thead><tbody><tr><th>night</th><td><button class="field color" data-v="#120a16"><i style="background:#120a16"></i>#120A16</button></td><td><details class="note"><summary aria-label="Uso de night" title="Fundo da página."><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h9a1 1 0 0 1 1 1V9L9 13.5H3.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zM13.5 9H10a1 1 0 0 0-1 1v3.5"/></svg></summary><p>Fundo da página.</p></details></td></tr><tr><th>line</th><td><button class="field color" data-v="#4a2f57"><i style="background:#4a2f57"></i>#4A2F57</button></td><td><details class="note"><summary aria-label="Uso de line" title="Divisórias; decorativa, não use para texto."><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h9a1 1 0 0 1 1 1V9L9 13.5H3.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zM13.5 9H10a1 1 0 0 0-1 1v3.5"/></svg></summary><p>Divisórias; decorativa, não use para texto.</p></details></td></tr><tr><th>pink</th><td><button class="field color" data-v="#ff4d97"><i style="background:#ff4d97"></i>#FF4D97</button></td><td><details class="note"><summary aria-label="Uso de pink" title="Marca: topo, aba ativa, capacidade usada."><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h9a1 1 0 0 1 1 1V9L9 13.5H3.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zM13.5 9H10a1 1 0 0 0-1 1v3.5"/></svg></summary><p>Marca: topo, aba ativa, capacidade usada.</p></details></td></tr><tr><th>acid</th><td><button class="field color" data-v="#f2ea3c"><i style="background:#f2ea3c"></i>#F2EA3C</button></td><td><details class="note"><summary aria-label="Uso de acid" title="Ação principal, estilo escolhido, projeção e foco."><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h9a1 1 0 0 1 1 1V9L9 13.5H3.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zM13.5 9H10a1 1 0 0 0-1 1v3.5"/></svg></summary><p>Ação principal, estilo escolhido, projeção e foco.</p></details></td></tr><tr><th>cyan</th><td><button class="field color" data-v="#43e0e4"><i style="background:#43e0e4"></i>#43E0E4</button></td><td><details class="note"><summary aria-label="Uso de cyan" title="Links e medidas."><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h9a1 1 0 0 1 1 1V9L9 13.5H3.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zM13.5 9H10a1 1 0 0 0-1 1v3.5"/></svg></summary><p>Links e medidas.</p></details></td></tr><tr><th>ok</th><td><button class="field color" data-v="#7fe39a"><i style="background:#7fe39a"></i>#7FE39A</button></td><td><details class="note"><summary aria-label="Uso de ok" title="Perfil salvo."><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h9a1 1 0 0 1 1 1V9L9 13.5H3.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zM13.5 9H10a1 1 0 0 0-1 1v3.5"/></svg></summary><p>Perfil salvo.</p></details></td></tr><tr><th>warning</th><td><button class="field color" data-v="#ff8a5c"><i style="background:#ff8a5c"></i>#FF8A5C</button></td><td><details class="note"><summary aria-label="Uso de warning" title="Erro ao salvar."><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h9a1 1 0 0 1 1 1V9L9 13.5H3.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zM13.5 9H10a1 1 0 0 0-1 1v3.5"/></svg></summary><p>Erro ao salvar.</p></details></td></tr><tr><th>body</th><td><button class="field color" data-v="#ff7a5c"><i style="background:#ff7a5c"></i>#FF7A5C</button></td><td><details class="note"><summary aria-label="Uso de body" title="Atributo Corpo."><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h9a1 1 0 0 1 1 1V9L9 13.5H3.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zM13.5 9H10a1 1 0 0 0-1 1v3.5"/></svg></summary><p>Atributo Corpo.</p></details></td></tr><tr><th>reflexes</th><td><button class="field color" data-v="#f2ea3c"><i style="background:#f2ea3c"></i>#F2EA3C</button></td><td><details class="note"><summary aria-label="Uso de reflexes" title="Atributo Reflexos."><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h9a1 1 0 0 1 1 1V9L9 13.5H3.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zM13.5 9H10a1 1 0 0 0-1 1v3.5"/></svg></summary><p>Atributo Reflexos.</p></details></td></tr><tr><th>intelligence</th><td><button class="field color" data-v="#43e0e4"><i style="background:#43e0e4"></i>#43E0E4</button></td><td><details class="note"><summary aria-label="Uso de intelligence" title="Atributo Inteligência."><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h9a1 1 0 0 1 1 1V9L9 13.5H3.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zM13.5 9H10a1 1 0 0 0-1 1v3.5"/></svg></summary><p>Atributo Inteligência.</p></details></td></tr><tr><th>technique</th><td><button class="field color" data-v="#8fe36b"><i style="background:#8fe36b"></i>#8FE36B</button></td><td><details class="note"><summary aria-label="Uso de technique" title="Atributo Habilidade Técnica."><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h9a1 1 0 0 1 1 1V9L9 13.5H3.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zM13.5 9H10a1 1 0 0 0-1 1v3.5"/></svg></summary><p>Atributo Habilidade Técnica.</p></details></td></tr><tr><th>moral</th><td><button class="field color" data-v="#c69bff"><i style="background:#c69bff"></i>#C69BFF</button></td><td><details class="note"><summary aria-label="Uso de moral" title="Atributo Moral."><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h9a1 1 0 0 1 1 1V9L9 13.5H3.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zM13.5 9H10a1 1 0 0 0-1 1v3.5"/></svg></summary><p>Atributo Moral.</p></details></td></tr><tr><th>relic</th><td><button class="field color" data-v="#ff4d97"><i style="background:#ff4d97"></i>#FF4D97</button></td><td><details class="note"><summary aria-label="Uso de relic" title="Árvore Relic."><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h9a1 1 0 0 1 1 1V9L9 13.5H3.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zM13.5 9H10a1 1 0 0 0-1 1v3.5"/></svg></summary><p>Árvore Relic.</p></details></td></tr></tbody></table><h2 class="group">panel<span class="edit tiny"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 4.5h11M6 4.5v-2h4v2M4 4.5l.6 9h6.8l.6-9M6.8 7v4M9.2 7v4"/></svg><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2 8h12"/></svg></span></h2><table class="list "><thead><tr><th>Nome</th><td>Noite</td><td></td></tr></thead><tbody><tr><th>panel</th><td><button class="field color" data-v="#1d1224"><i style="background:#1d1224"></i>#1D1224</button></td><td><details class="note"><summary aria-label="Uso de panel" title="Superfície de painel e carta."><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h9a1 1 0 0 1 1 1V9L9 13.5H3.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zM13.5 9H10a1 1 0 0 0-1 1v3.5"/></svg></summary><p>Superfície de painel e carta.</p></details></td></tr><tr><th>panel-high</th><td><button class="field color" data-v="#2a1a33"><i style="background:#2a1a33"></i>#2A1A33</button></td><td><details class="note"><summary aria-label="Uso de panel-high" title="Controles, estilo não selecionado e trilhos."><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h9a1 1 0 0 1 1 1V9L9 13.5H3.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zM13.5 9H10a1 1 0 0 0-1 1v3.5"/></svg></summary><p>Controles, estilo não selecionado e trilhos.</p></details></td></tr></tbody></table><h2 class="group">ink<span class="edit tiny"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 4.5h11M6 4.5v-2h4v2M4 4.5l.6 9h6.8l.6-9M6.8 7v4M9.2 7v4"/></svg><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2 8h12"/></svg></span></h2><table class="list "><thead><tr><th>Nome</th><td>Noite</td><td></td></tr></thead><tbody><tr><th>ink</th><td><button class="field color" data-v="#faf1f8"><i style="background:#faf1f8"></i>#FAF1F8</button></td><td><details class="note"><summary aria-label="Uso de ink" title="Texto principal sobre `night`, `panel` e `panel-high`."><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h9a1 1 0 0 1 1 1V9L9 13.5H3.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zM13.5 9H10a1 1 0 0 0-1 1v3.5"/></svg></summary><p>Texto principal sobre <code>night</code>, <code>panel</code> e <code>panel-high</code>.</p></details></td></tr><tr><th>ink-soft</th><td><button class="field color" data-v="#c9b2cd"><i style="background:#c9b2cd"></i>#C9B2CD</button></td><td><details class="note"><summary aria-label="Uso de ink-soft" title="Texto de apoio sobre `night` e `panel`."><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h9a1 1 0 0 1 1 1V9L9 13.5H3.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zM13.5 9H10a1 1 0 0 0-1 1v3.5"/></svg></summary><p>Texto de apoio sobre <code>night</code> e <code>panel</code>.</p></details></td></tr><tr><th>ink-inverse</th><td><button class="field color" data-v="#160a14"><i style="background:#160a14"></i>#160A14</button></td><td><details class="note"><summary aria-label="Uso de ink-inverse" title="Texto sobre `pink` e `acid`."><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h9a1 1 0 0 1 1 1V9L9 13.5H3.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zM13.5 9H10a1 1 0 0 0-1 1v3.5"/></svg></summary><p>Texto sobre <code>pink</code> e <code>acid</code>.</p></details></td></tr></tbody></table></section><section class="card" id="typography"><header><h1>Tipografia</h1><div><span class="action edit"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2 8h12"/></svg>Adicionar</span><span class="action edit"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 11V2.5M5 5.2l3-2.7 3 2.7M2 13.5h12"/></svg>Enviar fonte</span></div></header><h2 class="group">Títulos<span class="edit tiny"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 4.5h11M6 4.5v-2h4v2M4 4.5l.6 9h6.8l.6-9M6.8 7v4M9.2 7v4"/></svg><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2 8h12"/></svg></span></h2><table class="list types"><thead><tr><th>Nome</th><td>Prévia</td><td></td></tr></thead><tbody><tr><th>mega</th><td colspan="2"><p class="sample" style="font:800 68px/1.05 &#x27;Saira Condensed&#x27;, &#x27;Arial Narrow&#x27;, system-ui, sans-serif">The quick brown fox jumps over the lazy dog</p><span class="badge">Saira Condensed · 68</span></td></tr><tr><th>section</th><td colspan="2"><p class="sample" style="font:800 30px/1.05 &#x27;Saira Condensed&#x27;, &#x27;Arial Narrow&#x27;, system-ui, sans-serif">The quick brown fox jumps over the lazy dog</p><span class="badge">Saira Condensed · 30</span></td></tr><tr><th>block</th><td colspan="2"><p class="sample" style="font:700 21px/1.05 &#x27;Saira Condensed&#x27;, &#x27;Arial Narrow&#x27;, system-ui, sans-serif">The quick brown fox jumps over the lazy dog</p><span class="badge">Saira Condensed · 21</span></td></tr></tbody></table><h2 class="group">Texto<span class="edit tiny"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 4.5h11M6 4.5v-2h4v2M4 4.5l.6 9h6.8l.6-9M6.8 7v4M9.2 7v4"/></svg><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2 8h12"/></svg></span></h2><table class="list types"><thead><tr><th>Nome</th><td>Prévia</td><td></td></tr></thead><tbody><tr><th>body-text</th><td colspan="2"><p class="sample" style="font:400 16px/1.5 &#x27;Saira&#x27;, system-ui, sans-serif">The quick brown fox jumps over the lazy dog</p><span class="badge">Saira · 16</span></td></tr><tr><th>note</th><td colspan="2"><p class="sample" style="font:400 14px/1.5 &#x27;Saira&#x27;, system-ui, sans-serif">The quick brown fox jumps over the lazy dog</p><span class="badge">Saira · 14</span></td></tr></tbody></table><h2 class="group">Arquivos de fonte<span class="edit upload"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 11V2.5M5 5.2l3-2.7 3 2.7M2 13.5h12"/></svg>Enviar fonte</span></h2><p class="empty">Nenhum arquivo de fonte ainda</p></section><section class="card" id="spacing"><header><h1>Espaçamento</h1><div><span class="action edit"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2 8h12"/></svg>Adicionar</span></div></header><table class="list wide"><thead><tr><th>Nome</th><td>Valor</td><td></td></tr></thead><tbody><tr><th>s1</th><td><button class="field px" data-v="4px">4<small>px</small></button></td><td><details class="note"><summary aria-label="Uso de s1" title="Rótulo e campo."><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h9a1 1 0 0 1 1 1V9L9 13.5H3.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zM13.5 9H10a1 1 0 0 0-1 1v3.5"/></svg></summary><p>Rótulo e campo.</p></details></td></tr><tr><th>s2</th><td><button class="field px" data-v="8px">8<small>px</small></button></td><td><details class="note"><summary aria-label="Uso de s2" title="Entre cartas pequenas."><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h9a1 1 0 0 1 1 1V9L9 13.5H3.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zM13.5 9H10a1 1 0 0 0-1 1v3.5"/></svg></summary><p>Entre cartas pequenas.</p></details></td></tr><tr><th>s3</th><td><button class="field px" data-v="12px">12<small>px</small></button></td><td><details class="note"><summary aria-label="Uso de s3" title="Entre campos."><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h9a1 1 0 0 1 1 1V9L9 13.5H3.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zM13.5 9H10a1 1 0 0 0-1 1v3.5"/></svg></summary><p>Entre campos.</p></details></td></tr><tr><th>s4</th><td><button class="field px" data-v="16px">16<small>px</small></button></td><td><details class="note"><summary aria-label="Uso de s4" title="Interno de carta."><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h9a1 1 0 0 1 1 1V9L9 13.5H3.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zM13.5 9H10a1 1 0 0 0-1 1v3.5"/></svg></summary><p>Interno de carta.</p></details></td></tr><tr><th>s5</th><td><button class="field px" data-v="24px">24<small>px</small></button></td><td><details class="note"><summary aria-label="Uso de s5" title="Interno de painel e colunas."><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h9a1 1 0 0 1 1 1V9L9 13.5H3.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zM13.5 9H10a1 1 0 0 0-1 1v3.5"/></svg></summary><p>Interno de painel e colunas.</p></details></td></tr><tr><th>s6</th><td><button class="field px" data-v="40px">40<small>px</small></button></td><td><details class="note"><summary aria-label="Uso de s6" title="Entre seções."><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h9a1 1 0 0 1 1 1V9L9 13.5H3.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zM13.5 9H10a1 1 0 0 0-1 1v3.5"/></svg></summary><p>Entre seções.</p></details></td></tr></tbody></table></section><section class="card" id="radius"><header><h1>Raio de canto</h1><div><span class="action edit"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2 8h12"/></svg>Adicionar</span></div></header><table class="list wide"><thead><tr><th>Nome</th><td>Valor</td><td></td></tr></thead><tbody><tr><th>radius-zero</th><td><button class="field px" data-v="0px">0<small>px</small></button></td><td><details class="note"><summary aria-label="Uso de radius-zero" title="Todas as peças; a forma vem do canto cortado."><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h9a1 1 0 0 1 1 1V9L9 13.5H3.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zM13.5 9H10a1 1 0 0 0-1 1v3.5"/></svg></summary><p>Todas as peças; a forma vem do canto cortado.</p></details></td></tr></tbody></table></section><section class="card" id="shadows"><header><h1>Sombras</h1><div><span class="action edit"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2 8h12"/></svg>Adicionar</span></div></header><p class="empty">Nenhuma sombra ainda.</p></section><section class="card" id="cut"><header><h1>Corte</h1><div><span class="action edit"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2 8h12"/></svg>Adicionar</span></div></header><table class="list wide"><thead><tr><th>Nome</th><td>Valor</td><td></td></tr></thead><tbody><tr><th>cut</th><td><button class="field free" data-v="14px">14px</button></td><td><details class="note"><summary aria-label="Uso de cut" title="Canto cortado de painel, carta e estilo."><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h9a1 1 0 0 1 1 1V9L9 13.5H3.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zM13.5 9H10a1 1 0 0 0-1 1v3.5"/></svg></summary><p>Canto cortado de painel, carta e estilo.</p></details></td></tr><tr><th>cut-s</th><td><button class="field free" data-v="8px">8px</button></td><td><details class="note"><summary aria-label="Uso de cut-s" title="Canto cortado de botão e selo."><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h9a1 1 0 0 1 1 1V9L9 13.5H3.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zM13.5 9H10a1 1 0 0 0-1 1v3.5"/></svg></summary><p>Canto cortado de botão e selo.</p></details></td></tr></tbody></table></section><section class="card" id="components"><header><h1>Componentes</h1><div><span class="action edit faint">Noite</span></div></header><table class="list comps"><thead><tr><th>Nome</th><td>Prévia</td><td></td></tr></thead><tbody><tr><th>Tabs</th><td><div class="view" data-c="Tabs"><template shadowrootmode="open"><style>:host{--night:#120a16;--panel:#1d1224;--panel-high:#2a1a33;--ink:#faf1f8;--ink-soft:#c9b2cd;--ink-inverse:#160a14;--line:#4a2f57;--pink:#ff4d97;--acid:#f2ea3c;--cyan:#43e0e4;--ok:#7fe39a;--warning:#ff8a5c;--body:#ff7a5c;--reflexes:#f2ea3c;--intelligence:#43e0e4;--technique:#8fe36b;--moral:#c69bff;--relic:#ff4d97;}
+<ul><li>Contraste mínimo de 4,5:1. Alvos de 44 px. Foco sempre visível em amarelo.</li><li>Texto em caixa normal, frases curtas, sem gíria.</li><li>Vantagens em pt-BR com o inglês ao lado, em <code>.note</code>. Item sem tradução confirmada fica em inglês.</li><li>Sem animação decorativa.</li></ul></div></section><section class="card" id="colors"><header><h1>Cores</h1><div><span class="action edit"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2 8h12"/></svg>Adicionar</span></div></header><h2 class="group">Paleta<span class="edit tiny"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 4.5h11M6 4.5v-2h4v2M4 4.5l.6 9h6.8l.6-9M6.8 7v4M9.2 7v4"/></svg><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2 8h12"/></svg></span></h2><table class="list "><thead><tr><th>Nome</th><td>Noite</td><td></td></tr></thead><tbody><tr><th>night</th><td><button class="field color" data-v="#120a16"><i style="background:#120a16"></i>#120A16</button></td><td><details class="note"><summary aria-label="Uso de night" title="Fundo da página."><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h9a1 1 0 0 1 1 1V9L9 13.5H3.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zM13.5 9H10a1 1 0 0 0-1 1v3.5"/></svg></summary><p>Fundo da página.</p></details></td></tr><tr><th>line</th><td><button class="field color" data-v="#4a2f57"><i style="background:#4a2f57"></i>#4A2F57</button></td><td><details class="note"><summary aria-label="Uso de line" title="Divisórias; decorativa, não use para texto."><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h9a1 1 0 0 1 1 1V9L9 13.5H3.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zM13.5 9H10a1 1 0 0 0-1 1v3.5"/></svg></summary><p>Divisórias; decorativa, não use para texto.</p></details></td></tr><tr><th>pink</th><td><button class="field color" data-v="#ff4d97"><i style="background:#ff4d97"></i>#FF4D97</button></td><td><details class="note"><summary aria-label="Uso de pink" title="Marca: topo, aba ativa, capacidade usada."><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h9a1 1 0 0 1 1 1V9L9 13.5H3.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zM13.5 9H10a1 1 0 0 0-1 1v3.5"/></svg></summary><p>Marca: topo, aba ativa, capacidade usada.</p></details></td></tr><tr><th>acid</th><td><button class="field color" data-v="#f2ea3c"><i style="background:#f2ea3c"></i>#F2EA3C</button></td><td><details class="note"><summary aria-label="Uso de acid" title="Ação principal, arquétipo escolhido, projeção e foco."><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h9a1 1 0 0 1 1 1V9L9 13.5H3.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zM13.5 9H10a1 1 0 0 0-1 1v3.5"/></svg></summary><p>Ação principal, arquétipo escolhido, projeção e foco.</p></details></td></tr><tr><th>cyan</th><td><button class="field color" data-v="#43e0e4"><i style="background:#43e0e4"></i>#43E0E4</button></td><td><details class="note"><summary aria-label="Uso de cyan" title="Links e medidas."><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h9a1 1 0 0 1 1 1V9L9 13.5H3.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zM13.5 9H10a1 1 0 0 0-1 1v3.5"/></svg></summary><p>Links e medidas.</p></details></td></tr><tr><th>ok</th><td><button class="field color" data-v="#7fe39a"><i style="background:#7fe39a"></i>#7FE39A</button></td><td><details class="note"><summary aria-label="Uso de ok" title="Perfil salvo."><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h9a1 1 0 0 1 1 1V9L9 13.5H3.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zM13.5 9H10a1 1 0 0 0-1 1v3.5"/></svg></summary><p>Perfil salvo.</p></details></td></tr><tr><th>warning</th><td><button class="field color" data-v="#ff8a5c"><i style="background:#ff8a5c"></i>#FF8A5C</button></td><td><details class="note"><summary aria-label="Uso de warning" title="Erro ao salvar."><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h9a1 1 0 0 1 1 1V9L9 13.5H3.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zM13.5 9H10a1 1 0 0 0-1 1v3.5"/></svg></summary><p>Erro ao salvar.</p></details></td></tr><tr><th>body</th><td><button class="field color" data-v="#ff7a5c"><i style="background:#ff7a5c"></i>#FF7A5C</button></td><td><details class="note"><summary aria-label="Uso de body" title="Atributo Corpo."><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h9a1 1 0 0 1 1 1V9L9 13.5H3.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zM13.5 9H10a1 1 0 0 0-1 1v3.5"/></svg></summary><p>Atributo Corpo.</p></details></td></tr><tr><th>reflexes</th><td><button class="field color" data-v="#f2ea3c"><i style="background:#f2ea3c"></i>#F2EA3C</button></td><td><details class="note"><summary aria-label="Uso de reflexes" title="Atributo Reflexos."><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h9a1 1 0 0 1 1 1V9L9 13.5H3.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zM13.5 9H10a1 1 0 0 0-1 1v3.5"/></svg></summary><p>Atributo Reflexos.</p></details></td></tr><tr><th>intelligence</th><td><button class="field color" data-v="#43e0e4"><i style="background:#43e0e4"></i>#43E0E4</button></td><td><details class="note"><summary aria-label="Uso de intelligence" title="Atributo Inteligência."><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h9a1 1 0 0 1 1 1V9L9 13.5H3.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zM13.5 9H10a1 1 0 0 0-1 1v3.5"/></svg></summary><p>Atributo Inteligência.</p></details></td></tr><tr><th>technique</th><td><button class="field color" data-v="#8fe36b"><i style="background:#8fe36b"></i>#8FE36B</button></td><td><details class="note"><summary aria-label="Uso de technique" title="Atributo Habilidade Técnica."><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h9a1 1 0 0 1 1 1V9L9 13.5H3.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zM13.5 9H10a1 1 0 0 0-1 1v3.5"/></svg></summary><p>Atributo Habilidade Técnica.</p></details></td></tr><tr><th>moral</th><td><button class="field color" data-v="#c69bff"><i style="background:#c69bff"></i>#C69BFF</button></td><td><details class="note"><summary aria-label="Uso de moral" title="Atributo Moral."><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h9a1 1 0 0 1 1 1V9L9 13.5H3.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zM13.5 9H10a1 1 0 0 0-1 1v3.5"/></svg></summary><p>Atributo Moral.</p></details></td></tr><tr><th>relic</th><td><button class="field color" data-v="#ff4d97"><i style="background:#ff4d97"></i>#FF4D97</button></td><td><details class="note"><summary aria-label="Uso de relic" title="Árvore Relic."><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h9a1 1 0 0 1 1 1V9L9 13.5H3.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zM13.5 9H10a1 1 0 0 0-1 1v3.5"/></svg></summary><p>Árvore Relic.</p></details></td></tr></tbody></table><h2 class="group">panel<span class="edit tiny"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 4.5h11M6 4.5v-2h4v2M4 4.5l.6 9h6.8l.6-9M6.8 7v4M9.2 7v4"/></svg><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2 8h12"/></svg></span></h2><table class="list "><thead><tr><th>Nome</th><td>Noite</td><td></td></tr></thead><tbody><tr><th>panel</th><td><button class="field color" data-v="#1d1224"><i style="background:#1d1224"></i>#1D1224</button></td><td><details class="note"><summary aria-label="Uso de panel" title="Superfície de painel e carta."><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h9a1 1 0 0 1 1 1V9L9 13.5H3.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zM13.5 9H10a1 1 0 0 0-1 1v3.5"/></svg></summary><p>Superfície de painel e carta.</p></details></td></tr><tr><th>panel-high</th><td><button class="field color" data-v="#2a1a33"><i style="background:#2a1a33"></i>#2A1A33</button></td><td><details class="note"><summary aria-label="Uso de panel-high" title="Controles, arquétipo não selecionado e trilhos."><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h9a1 1 0 0 1 1 1V9L9 13.5H3.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zM13.5 9H10a1 1 0 0 0-1 1v3.5"/></svg></summary><p>Controles, arquétipo não selecionado e trilhos.</p></details></td></tr></tbody></table><h2 class="group">ink<span class="edit tiny"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 4.5h11M6 4.5v-2h4v2M4 4.5l.6 9h6.8l.6-9M6.8 7v4M9.2 7v4"/></svg><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2 8h12"/></svg></span></h2><table class="list "><thead><tr><th>Nome</th><td>Noite</td><td></td></tr></thead><tbody><tr><th>ink</th><td><button class="field color" data-v="#faf1f8"><i style="background:#faf1f8"></i>#FAF1F8</button></td><td><details class="note"><summary aria-label="Uso de ink" title="Texto principal sobre `night`, `panel` e `panel-high`."><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h9a1 1 0 0 1 1 1V9L9 13.5H3.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zM13.5 9H10a1 1 0 0 0-1 1v3.5"/></svg></summary><p>Texto principal sobre <code>night</code>, <code>panel</code> e <code>panel-high</code>.</p></details></td></tr><tr><th>ink-soft</th><td><button class="field color" data-v="#c9b2cd"><i style="background:#c9b2cd"></i>#C9B2CD</button></td><td><details class="note"><summary aria-label="Uso de ink-soft" title="Texto de apoio sobre `night` e `panel`."><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h9a1 1 0 0 1 1 1V9L9 13.5H3.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zM13.5 9H10a1 1 0 0 0-1 1v3.5"/></svg></summary><p>Texto de apoio sobre <code>night</code> e <code>panel</code>.</p></details></td></tr><tr><th>ink-inverse</th><td><button class="field color" data-v="#160a14"><i style="background:#160a14"></i>#160A14</button></td><td><details class="note"><summary aria-label="Uso de ink-inverse" title="Texto sobre `pink` e `acid`."><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h9a1 1 0 0 1 1 1V9L9 13.5H3.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zM13.5 9H10a1 1 0 0 0-1 1v3.5"/></svg></summary><p>Texto sobre <code>pink</code> e <code>acid</code>.</p></details></td></tr></tbody></table></section><section class="card" id="typography"><header><h1>Tipografia</h1><div><span class="action edit"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2 8h12"/></svg>Adicionar</span><span class="action edit"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 11V2.5M5 5.2l3-2.7 3 2.7M2 13.5h12"/></svg>Enviar fonte</span></div></header><h2 class="group">Títulos<span class="edit tiny"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 4.5h11M6 4.5v-2h4v2M4 4.5l.6 9h6.8l.6-9M6.8 7v4M9.2 7v4"/></svg><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2 8h12"/></svg></span></h2><table class="list types"><thead><tr><th>Nome</th><td>Prévia</td><td></td></tr></thead><tbody><tr><th>mega</th><td colspan="2"><p class="sample" style="font:800 68px/1.05 &#x27;Saira Condensed&#x27;, &#x27;Arial Narrow&#x27;, system-ui, sans-serif">The quick brown fox jumps over the lazy dog</p><span class="badge">Saira Condensed · 68</span></td></tr><tr><th>section</th><td colspan="2"><p class="sample" style="font:800 30px/1.05 &#x27;Saira Condensed&#x27;, &#x27;Arial Narrow&#x27;, system-ui, sans-serif">The quick brown fox jumps over the lazy dog</p><span class="badge">Saira Condensed · 30</span></td></tr><tr><th>block</th><td colspan="2"><p class="sample" style="font:700 21px/1.05 &#x27;Saira Condensed&#x27;, &#x27;Arial Narrow&#x27;, system-ui, sans-serif">The quick brown fox jumps over the lazy dog</p><span class="badge">Saira Condensed · 21</span></td></tr></tbody></table><h2 class="group">Texto<span class="edit tiny"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 4.5h11M6 4.5v-2h4v2M4 4.5l.6 9h6.8l.6-9M6.8 7v4M9.2 7v4"/></svg><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2 8h12"/></svg></span></h2><table class="list types"><thead><tr><th>Nome</th><td>Prévia</td><td></td></tr></thead><tbody><tr><th>body-text</th><td colspan="2"><p class="sample" style="font:400 16px/1.5 &#x27;Saira&#x27;, system-ui, sans-serif">The quick brown fox jumps over the lazy dog</p><span class="badge">Saira · 16</span></td></tr><tr><th>note</th><td colspan="2"><p class="sample" style="font:400 14px/1.5 &#x27;Saira&#x27;, system-ui, sans-serif">The quick brown fox jumps over the lazy dog</p><span class="badge">Saira · 14</span></td></tr></tbody></table><h2 class="group">Arquivos de fonte<span class="edit upload"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 11V2.5M5 5.2l3-2.7 3 2.7M2 13.5h12"/></svg>Enviar fonte</span></h2><p class="empty">Nenhum arquivo de fonte ainda</p></section><section class="card" id="spacing"><header><h1>Espaçamento</h1><div><span class="action edit"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2 8h12"/></svg>Adicionar</span></div></header><table class="list wide"><thead><tr><th>Nome</th><td>Valor</td><td></td></tr></thead><tbody><tr><th>s1</th><td><button class="field px" data-v="4px">4<small>px</small></button></td><td><details class="note"><summary aria-label="Uso de s1" title="Rótulo e campo."><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h9a1 1 0 0 1 1 1V9L9 13.5H3.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zM13.5 9H10a1 1 0 0 0-1 1v3.5"/></svg></summary><p>Rótulo e campo.</p></details></td></tr><tr><th>s2</th><td><button class="field px" data-v="8px">8<small>px</small></button></td><td><details class="note"><summary aria-label="Uso de s2" title="Entre cartas pequenas."><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h9a1 1 0 0 1 1 1V9L9 13.5H3.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zM13.5 9H10a1 1 0 0 0-1 1v3.5"/></svg></summary><p>Entre cartas pequenas.</p></details></td></tr><tr><th>s3</th><td><button class="field px" data-v="12px">12<small>px</small></button></td><td><details class="note"><summary aria-label="Uso de s3" title="Entre campos."><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h9a1 1 0 0 1 1 1V9L9 13.5H3.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zM13.5 9H10a1 1 0 0 0-1 1v3.5"/></svg></summary><p>Entre campos.</p></details></td></tr><tr><th>s4</th><td><button class="field px" data-v="16px">16<small>px</small></button></td><td><details class="note"><summary aria-label="Uso de s4" title="Interno de carta."><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h9a1 1 0 0 1 1 1V9L9 13.5H3.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zM13.5 9H10a1 1 0 0 0-1 1v3.5"/></svg></summary><p>Interno de carta.</p></details></td></tr><tr><th>s5</th><td><button class="field px" data-v="24px">24<small>px</small></button></td><td><details class="note"><summary aria-label="Uso de s5" title="Interno de painel e colunas."><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h9a1 1 0 0 1 1 1V9L9 13.5H3.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zM13.5 9H10a1 1 0 0 0-1 1v3.5"/></svg></summary><p>Interno de painel e colunas.</p></details></td></tr><tr><th>s6</th><td><button class="field px" data-v="40px">40<small>px</small></button></td><td><details class="note"><summary aria-label="Uso de s6" title="Entre seções."><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h9a1 1 0 0 1 1 1V9L9 13.5H3.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zM13.5 9H10a1 1 0 0 0-1 1v3.5"/></svg></summary><p>Entre seções.</p></details></td></tr></tbody></table></section><section class="card" id="radius"><header><h1>Raio de canto</h1><div><span class="action edit"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2 8h12"/></svg>Adicionar</span></div></header><table class="list wide"><thead><tr><th>Nome</th><td>Valor</td><td></td></tr></thead><tbody><tr><th>radius-zero</th><td><button class="field px" data-v="0px">0<small>px</small></button></td><td><details class="note"><summary aria-label="Uso de radius-zero" title="Todas as peças; a forma vem do canto cortado."><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h9a1 1 0 0 1 1 1V9L9 13.5H3.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zM13.5 9H10a1 1 0 0 0-1 1v3.5"/></svg></summary><p>Todas as peças; a forma vem do canto cortado.</p></details></td></tr></tbody></table></section><section class="card" id="shadows"><header><h1>Sombras</h1><div><span class="action edit"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2 8h12"/></svg>Adicionar</span></div></header><p class="empty">Nenhuma sombra ainda.</p></section><section class="card" id="cut"><header><h1>Corte</h1><div><span class="action edit"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2 8h12"/></svg>Adicionar</span></div></header><table class="list wide"><thead><tr><th>Nome</th><td>Valor</td><td></td></tr></thead><tbody><tr><th>cut</th><td><button class="field free" data-v="14px">14px</button></td><td><details class="note"><summary aria-label="Uso de cut" title="Canto cortado de painel, carta e arquétipo."><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h9a1 1 0 0 1 1 1V9L9 13.5H3.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zM13.5 9H10a1 1 0 0 0-1 1v3.5"/></svg></summary><p>Canto cortado de painel, carta e arquétipo.</p></details></td></tr><tr><th>cut-s</th><td><button class="field free" data-v="8px">8px</button></td><td><details class="note"><summary aria-label="Uso de cut-s" title="Canto cortado de botão e selo."><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h9a1 1 0 0 1 1 1V9L9 13.5H3.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zM13.5 9H10a1 1 0 0 0-1 1v3.5"/></svg></summary><p>Canto cortado de botão e selo.</p></details></td></tr></tbody></table></section><section class="card" id="components"><header><h1>Componentes</h1><div><span class="action edit faint">Noite</span></div></header><table class="list comps"><thead><tr><th>Nome</th><td>Prévia</td><td></td></tr></thead><tbody><tr><th>Tabs</th><td><div class="view" data-c="Tabs"><template shadowrootmode="open"><style>:host{--night:#120a16;--panel:#1d1224;--panel-high:#2a1a33;--ink:#faf1f8;--ink-soft:#c9b2cd;--ink-inverse:#160a14;--line:#4a2f57;--pink:#ff4d97;--acid:#f2ea3c;--cyan:#43e0e4;--ok:#7fe39a;--warning:#ff8a5c;--body:#ff7a5c;--reflexes:#f2ea3c;--intelligence:#43e0e4;--technique:#8fe36b;--moral:#c69bff;--relic:#ff4d97;}
 :host{--title:'Saira Condensed','Arial Narrow',system-ui,sans-serif;--text:'Saira',system-ui,sans-serif;--t-mega:68px;--t-section:30px;--t-block:21px;--t-body:16px;--t-note:14px;--s1:4px;--s2:8px;--s3:12px;--s4:16px;--s5:24px;--s6:40px;--cut:14px;--cut-s:8px;color-scheme:dark}
 * { box-sizing: border-box; min-width: 0 }
 :host { display: block; margin: 0; background: var(--night); color: var(--ink); font: 400 var(--t-body)/1.5 var(--text); overflow-x: clip }
@@ -349,16 +360,27 @@ button { cursor: pointer }
 .pins i.has { background: var(--tone) }
 .pins i.gain { background: repeating-linear-gradient(90deg, var(--tone) 0 2px, transparent 2px 4px) }
 
-/* styles */
-.styles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s2) }
-.style { display: block; position: relative; cursor: pointer; background: var(--panel-high); padding: 14px 14px 12px; min-height: 134px; clip-path: polygon(0 0, calc(100% - var(--cut)) 0, 100% var(--cut), 100% 100%, 0 100%) }
-.style input { position: absolute; opacity: 0 }
-.style strong { display: block; font: 700 20px/1.1 var(--title); margin-bottom: 4px }
-.style span { font-size: var(--t-note); color: var(--ink-soft); line-height: 1.35; display: block }
-.style:hover { background: #38223f }
-.style:has(:checked) { background: var(--acid); color: var(--ink-inverse) }
-.style:has(:checked) span { color: #3d3a10 }
-.style:has(:focus-visible) { outline: 3px solid var(--cyan); outline-offset: -3px }
+/* archetypes and weapon classes */
+.archetypes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s2) }
+.archetype { display: block; position: relative; cursor: pointer; background: var(--panel-high); padding: 14px 14px 12px; min-height: 134px; clip-path: polygon(0 0, calc(100% - var(--cut)) 0, 100% var(--cut), 100% 100%, 0 100%) }
+.archetype input { position: absolute; opacity: 0 }
+.archetype strong { display: block; font: 700 20px/1.1 var(--title); margin-bottom: 4px }
+.archetype span { font-size: var(--t-note); color: var(--ink-soft); line-height: 1.35; display: block }
+.archetype:hover { background: #38223f }
+.archetype:has(:checked) { background: var(--acid); color: var(--ink-inverse) }
+.archetype:has(:checked) span { color: #3d3a10 }
+.archetype:has(:focus-visible) { outline: 3px solid var(--cyan); outline-offset: -3px }
+.archetype em { display: block; font-style: normal; font-size: var(--t-note); color: var(--cyan); margin-top: 6px }
+.archetype:has(:checked) em { color: #3d3a10 }
+.chips { display: flex; flex-wrap: wrap; gap: var(--s2) }
+.chip { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px; cursor: pointer; background: var(--panel-high); clip-path: polygon(0 0, 100% 0, 100% calc(100% - var(--cut-s)), calc(100% - var(--cut-s)) 100%, 0 100%) }
+.chip input { width: 20px; height: 20px; accent-color: var(--acid); margin: 0 }
+.chip em { font-style: normal; font-size: var(--t-note); color: var(--cyan) }
+.chip:hover { background: #38223f }
+.chip:has(:checked) { background: var(--acid); color: var(--ink-inverse) }
+.chip:has(:checked) input { accent-color: var(--ink-inverse) }
+.chip:has(:checked) em { color: #3d3a10 }
+.chip:has(:focus-visible) { outline: 3px solid var(--cyan); outline-offset: -3px }
 .summary { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s3) }
 .summary dt { font-size: var(--t-note); color: var(--ink-soft) }
 .summary dd { font: 700 21px/1.15 var(--title) }
@@ -427,7 +449,7 @@ details > div { padding: 0 var(--s4) var(--s4) }
 .with-photo { display: flex; gap: 12px; align-items: center }
 .photo { display: block; width: calc(100% + 2 * var(--s4)); max-width: none; height: 132px; margin: calc(-1 * var(--s4)) calc(-1 * var(--s4)) var(--s3); padding: 12px; object-fit: contain; background: var(--panel-high) }
 .photo.wide { height: auto; aspect-ratio: 2 / 1; padding: 0; object-fit: cover }
-.style-photo { display: block; width: 100%; height: 52px; object-fit: contain; object-position: left center; margin-bottom: 8px }
+.archetype-photo { display: block; width: 100%; height: 52px; object-fit: contain; object-position: left center; margin-bottom: 8px }
 .row { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 8px }
 .row .icon { width: 60px; height: 60px }
 .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: var(--s3) }
@@ -442,7 +464,7 @@ details > div { padding: 0 var(--s4) var(--s4) }
 
 @media (max-width: 1080px) { .desk, .columns { grid-template-columns: minmax(0, 1fr) } }
 @media (max-width: 700px) {
-  .styles { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+  .archetypes { grid-template-columns: repeat(2, minmax(0, 1fr)) }
   .summary, .fields { grid-template-columns: repeat(2, minmax(0, 1fr)) }
   .panel { padding: var(--s4) }
   .item.with-icon { grid-template-columns: 24px 26px 38px minmax(0, 1fr) auto; gap: 8px }
@@ -506,16 +528,27 @@ button { cursor: pointer }
 .pins i.has { background: var(--tone) }
 .pins i.gain { background: repeating-linear-gradient(90deg, var(--tone) 0 2px, transparent 2px 4px) }
 
-/* styles */
-.styles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s2) }
-.style { display: block; position: relative; cursor: pointer; background: var(--panel-high); padding: 14px 14px 12px; min-height: 134px; clip-path: polygon(0 0, calc(100% - var(--cut)) 0, 100% var(--cut), 100% 100%, 0 100%) }
-.style input { position: absolute; opacity: 0 }
-.style strong { display: block; font: 700 20px/1.1 var(--title); margin-bottom: 4px }
-.style span { font-size: var(--t-note); color: var(--ink-soft); line-height: 1.35; display: block }
-.style:hover { background: #38223f }
-.style:has(:checked) { background: var(--acid); color: var(--ink-inverse) }
-.style:has(:checked) span { color: #3d3a10 }
-.style:has(:focus-visible) { outline: 3px solid var(--cyan); outline-offset: -3px }
+/* archetypes and weapon classes */
+.archetypes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s2) }
+.archetype { display: block; position: relative; cursor: pointer; background: var(--panel-high); padding: 14px 14px 12px; min-height: 134px; clip-path: polygon(0 0, calc(100% - var(--cut)) 0, 100% var(--cut), 100% 100%, 0 100%) }
+.archetype input { position: absolute; opacity: 0 }
+.archetype strong { display: block; font: 700 20px/1.1 var(--title); margin-bottom: 4px }
+.archetype span { font-size: var(--t-note); color: var(--ink-soft); line-height: 1.35; display: block }
+.archetype:hover { background: #38223f }
+.archetype:has(:checked) { background: var(--acid); color: var(--ink-inverse) }
+.archetype:has(:checked) span { color: #3d3a10 }
+.archetype:has(:focus-visible) { outline: 3px solid var(--cyan); outline-offset: -3px }
+.archetype em { display: block; font-style: normal; font-size: var(--t-note); color: var(--cyan); margin-top: 6px }
+.archetype:has(:checked) em { color: #3d3a10 }
+.chips { display: flex; flex-wrap: wrap; gap: var(--s2) }
+.chip { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px; cursor: pointer; background: var(--panel-high); clip-path: polygon(0 0, 100% 0, 100% calc(100% - var(--cut-s)), calc(100% - var(--cut-s)) 100%, 0 100%) }
+.chip input { width: 20px; height: 20px; accent-color: var(--acid); margin: 0 }
+.chip em { font-style: normal; font-size: var(--t-note); color: var(--cyan) }
+.chip:hover { background: #38223f }
+.chip:has(:checked) { background: var(--acid); color: var(--ink-inverse) }
+.chip:has(:checked) input { accent-color: var(--ink-inverse) }
+.chip:has(:checked) em { color: #3d3a10 }
+.chip:has(:focus-visible) { outline: 3px solid var(--cyan); outline-offset: -3px }
 .summary { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s3) }
 .summary dt { font-size: var(--t-note); color: var(--ink-soft) }
 .summary dd { font: 700 21px/1.15 var(--title) }
@@ -584,7 +617,7 @@ details > div { padding: 0 var(--s4) var(--s4) }
 .with-photo { display: flex; gap: 12px; align-items: center }
 .photo { display: block; width: calc(100% + 2 * var(--s4)); max-width: none; height: 132px; margin: calc(-1 * var(--s4)) calc(-1 * var(--s4)) var(--s3); padding: 12px; object-fit: contain; background: var(--panel-high) }
 .photo.wide { height: auto; aspect-ratio: 2 / 1; padding: 0; object-fit: cover }
-.style-photo { display: block; width: 100%; height: 52px; object-fit: contain; object-position: left center; margin-bottom: 8px }
+.archetype-photo { display: block; width: 100%; height: 52px; object-fit: contain; object-position: left center; margin-bottom: 8px }
 .row { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 8px }
 .row .icon { width: 60px; height: 60px }
 .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: var(--s3) }
@@ -599,7 +632,7 @@ details > div { padding: 0 var(--s4) var(--s4) }
 
 @media (max-width: 1080px) { .desk, .columns { grid-template-columns: minmax(0, 1fr) } }
 @media (max-width: 700px) {
-  .styles { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+  .archetypes { grid-template-columns: repeat(2, minmax(0, 1fr)) }
   .summary, .fields { grid-template-columns: repeat(2, minmax(0, 1fr)) }
   .panel { padding: var(--s4) }
   .item.with-icon { grid-template-columns: 24px 26px 38px minmax(0, 1fr) auto; gap: 8px }
@@ -663,16 +696,27 @@ button { cursor: pointer }
 .pins i.has { background: var(--tone) }
 .pins i.gain { background: repeating-linear-gradient(90deg, var(--tone) 0 2px, transparent 2px 4px) }
 
-/* styles */
-.styles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s2) }
-.style { display: block; position: relative; cursor: pointer; background: var(--panel-high); padding: 14px 14px 12px; min-height: 134px; clip-path: polygon(0 0, calc(100% - var(--cut)) 0, 100% var(--cut), 100% 100%, 0 100%) }
-.style input { position: absolute; opacity: 0 }
-.style strong { display: block; font: 700 20px/1.1 var(--title); margin-bottom: 4px }
-.style span { font-size: var(--t-note); color: var(--ink-soft); line-height: 1.35; display: block }
-.style:hover { background: #38223f }
-.style:has(:checked) { background: var(--acid); color: var(--ink-inverse) }
-.style:has(:checked) span { color: #3d3a10 }
-.style:has(:focus-visible) { outline: 3px solid var(--cyan); outline-offset: -3px }
+/* archetypes and weapon classes */
+.archetypes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s2) }
+.archetype { display: block; position: relative; cursor: pointer; background: var(--panel-high); padding: 14px 14px 12px; min-height: 134px; clip-path: polygon(0 0, calc(100% - var(--cut)) 0, 100% var(--cut), 100% 100%, 0 100%) }
+.archetype input { position: absolute; opacity: 0 }
+.archetype strong { display: block; font: 700 20px/1.1 var(--title); margin-bottom: 4px }
+.archetype span { font-size: var(--t-note); color: var(--ink-soft); line-height: 1.35; display: block }
+.archetype:hover { background: #38223f }
+.archetype:has(:checked) { background: var(--acid); color: var(--ink-inverse) }
+.archetype:has(:checked) span { color: #3d3a10 }
+.archetype:has(:focus-visible) { outline: 3px solid var(--cyan); outline-offset: -3px }
+.archetype em { display: block; font-style: normal; font-size: var(--t-note); color: var(--cyan); margin-top: 6px }
+.archetype:has(:checked) em { color: #3d3a10 }
+.chips { display: flex; flex-wrap: wrap; gap: var(--s2) }
+.chip { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px; cursor: pointer; background: var(--panel-high); clip-path: polygon(0 0, 100% 0, 100% calc(100% - var(--cut-s)), calc(100% - var(--cut-s)) 100%, 0 100%) }
+.chip input { width: 20px; height: 20px; accent-color: var(--acid); margin: 0 }
+.chip em { font-style: normal; font-size: var(--t-note); color: var(--cyan) }
+.chip:hover { background: #38223f }
+.chip:has(:checked) { background: var(--acid); color: var(--ink-inverse) }
+.chip:has(:checked) input { accent-color: var(--ink-inverse) }
+.chip:has(:checked) em { color: #3d3a10 }
+.chip:has(:focus-visible) { outline: 3px solid var(--cyan); outline-offset: -3px }
 .summary { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s3) }
 .summary dt { font-size: var(--t-note); color: var(--ink-soft) }
 .summary dd { font: 700 21px/1.15 var(--title) }
@@ -741,7 +785,7 @@ details > div { padding: 0 var(--s4) var(--s4) }
 .with-photo { display: flex; gap: 12px; align-items: center }
 .photo { display: block; width: calc(100% + 2 * var(--s4)); max-width: none; height: 132px; margin: calc(-1 * var(--s4)) calc(-1 * var(--s4)) var(--s3); padding: 12px; object-fit: contain; background: var(--panel-high) }
 .photo.wide { height: auto; aspect-ratio: 2 / 1; padding: 0; object-fit: cover }
-.style-photo { display: block; width: 100%; height: 52px; object-fit: contain; object-position: left center; margin-bottom: 8px }
+.archetype-photo { display: block; width: 100%; height: 52px; object-fit: contain; object-position: left center; margin-bottom: 8px }
 .row { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 8px }
 .row .icon { width: 60px; height: 60px }
 .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: var(--s3) }
@@ -756,7 +800,7 @@ details > div { padding: 0 var(--s4) var(--s4) }
 
 @media (max-width: 1080px) { .desk, .columns { grid-template-columns: minmax(0, 1fr) } }
 @media (max-width: 700px) {
-  .styles { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+  .archetypes { grid-template-columns: repeat(2, minmax(0, 1fr)) }
   .summary, .fields { grid-template-columns: repeat(2, minmax(0, 1fr)) }
   .panel { padding: var(--s4) }
   .item.with-icon { grid-template-columns: 24px 26px 38px minmax(0, 1fr) auto; gap: 8px }
@@ -820,16 +864,27 @@ button { cursor: pointer }
 .pins i.has { background: var(--tone) }
 .pins i.gain { background: repeating-linear-gradient(90deg, var(--tone) 0 2px, transparent 2px 4px) }
 
-/* styles */
-.styles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s2) }
-.style { display: block; position: relative; cursor: pointer; background: var(--panel-high); padding: 14px 14px 12px; min-height: 134px; clip-path: polygon(0 0, calc(100% - var(--cut)) 0, 100% var(--cut), 100% 100%, 0 100%) }
-.style input { position: absolute; opacity: 0 }
-.style strong { display: block; font: 700 20px/1.1 var(--title); margin-bottom: 4px }
-.style span { font-size: var(--t-note); color: var(--ink-soft); line-height: 1.35; display: block }
-.style:hover { background: #38223f }
-.style:has(:checked) { background: var(--acid); color: var(--ink-inverse) }
-.style:has(:checked) span { color: #3d3a10 }
-.style:has(:focus-visible) { outline: 3px solid var(--cyan); outline-offset: -3px }
+/* archetypes and weapon classes */
+.archetypes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s2) }
+.archetype { display: block; position: relative; cursor: pointer; background: var(--panel-high); padding: 14px 14px 12px; min-height: 134px; clip-path: polygon(0 0, calc(100% - var(--cut)) 0, 100% var(--cut), 100% 100%, 0 100%) }
+.archetype input { position: absolute; opacity: 0 }
+.archetype strong { display: block; font: 700 20px/1.1 var(--title); margin-bottom: 4px }
+.archetype span { font-size: var(--t-note); color: var(--ink-soft); line-height: 1.35; display: block }
+.archetype:hover { background: #38223f }
+.archetype:has(:checked) { background: var(--acid); color: var(--ink-inverse) }
+.archetype:has(:checked) span { color: #3d3a10 }
+.archetype:has(:focus-visible) { outline: 3px solid var(--cyan); outline-offset: -3px }
+.archetype em { display: block; font-style: normal; font-size: var(--t-note); color: var(--cyan); margin-top: 6px }
+.archetype:has(:checked) em { color: #3d3a10 }
+.chips { display: flex; flex-wrap: wrap; gap: var(--s2) }
+.chip { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px; cursor: pointer; background: var(--panel-high); clip-path: polygon(0 0, 100% 0, 100% calc(100% - var(--cut-s)), calc(100% - var(--cut-s)) 100%, 0 100%) }
+.chip input { width: 20px; height: 20px; accent-color: var(--acid); margin: 0 }
+.chip em { font-style: normal; font-size: var(--t-note); color: var(--cyan) }
+.chip:hover { background: #38223f }
+.chip:has(:checked) { background: var(--acid); color: var(--ink-inverse) }
+.chip:has(:checked) input { accent-color: var(--ink-inverse) }
+.chip:has(:checked) em { color: #3d3a10 }
+.chip:has(:focus-visible) { outline: 3px solid var(--cyan); outline-offset: -3px }
 .summary { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s3) }
 .summary dt { font-size: var(--t-note); color: var(--ink-soft) }
 .summary dd { font: 700 21px/1.15 var(--title) }
@@ -898,7 +953,7 @@ details > div { padding: 0 var(--s4) var(--s4) }
 .with-photo { display: flex; gap: 12px; align-items: center }
 .photo { display: block; width: calc(100% + 2 * var(--s4)); max-width: none; height: 132px; margin: calc(-1 * var(--s4)) calc(-1 * var(--s4)) var(--s3); padding: 12px; object-fit: contain; background: var(--panel-high) }
 .photo.wide { height: auto; aspect-ratio: 2 / 1; padding: 0; object-fit: cover }
-.style-photo { display: block; width: 100%; height: 52px; object-fit: contain; object-position: left center; margin-bottom: 8px }
+.archetype-photo { display: block; width: 100%; height: 52px; object-fit: contain; object-position: left center; margin-bottom: 8px }
 .row { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 8px }
 .row .icon { width: 60px; height: 60px }
 .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: var(--s3) }
@@ -913,14 +968,14 @@ details > div { padding: 0 var(--s4) var(--s4) }
 
 @media (max-width: 1080px) { .desk, .columns { grid-template-columns: minmax(0, 1fr) } }
 @media (max-width: 700px) {
-  .styles { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+  .archetypes { grid-template-columns: repeat(2, minmax(0, 1fr)) }
   .summary, .fields { grid-template-columns: repeat(2, minmax(0, 1fr)) }
   .panel { padding: var(--s4) }
   .item.with-icon { grid-template-columns: 24px 26px 38px minmax(0, 1fr) auto; gap: 8px }
   .header { clip-path: polygon(0 0, 100% 0, 100% calc(100% - 18px), 70% calc(100% - 18px), calc(70% - 18px) 100%, 0 100%); padding-bottom: 36px }
 }
 </style><div class="showcase" style="background:var(--night);padding:20px"><div class="bar"><i style="width:93%"></i><span>170 de 182</span></div><div class="cards" style="margin-top:16px"><article class="card"><div style="display:flex;justify-content:space-between"><h3>Camuflagem óptica <span class="note">Optical Camo</span></h3><span class="cost">16</span></div><p class="meta">Pele</p><p>-90% de visibilidade por alguns segundos</p></article><article class="card out"><div style="display:flex;justify-content:space-between"><h3>Bomba de sangue <span class="note">Blood Pump</span></h3><span class="cost">15</span></div><p class="meta">Circulatório · não cabe na capacidade</p><p>Cura instantânea</p></article></div></div>
-</template></div></td><td><details class="note"><summary aria-label="Uso de Capacity" title="Barra de capacidade e cartas de cibernética. Carta `.out` indica o motivo de não caber."><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h9a1 1 0 0 1 1 1V9L9 13.5H3.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zM13.5 9H10a1 1 0 0 0-1 1v3.5"/></svg></summary><p>Barra de capacidade e cartas de cibernética. Carta <code>.out</code> indica o motivo de não caber.</p></details></td></tr><tr><th>Style</th><td><div class="view" data-c="Style"><template shadowrootmode="open"><style>:host{--night:#120a16;--panel:#1d1224;--panel-high:#2a1a33;--ink:#faf1f8;--ink-soft:#c9b2cd;--ink-inverse:#160a14;--line:#4a2f57;--pink:#ff4d97;--acid:#f2ea3c;--cyan:#43e0e4;--ok:#7fe39a;--warning:#ff8a5c;--body:#ff7a5c;--reflexes:#f2ea3c;--intelligence:#43e0e4;--technique:#8fe36b;--moral:#c69bff;--relic:#ff4d97;}
+</template></div></td><td><details class="note"><summary aria-label="Uso de Capacity" title="Barra de capacidade e cartas de cibernética. Carta `.out` indica o motivo de não caber."><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h9a1 1 0 0 1 1 1V9L9 13.5H3.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zM13.5 9H10a1 1 0 0 0-1 1v3.5"/></svg></summary><p>Barra de capacidade e cartas de cibernética. Carta <code>.out</code> indica o motivo de não caber.</p></details></td></tr><tr><th>Archetype</th><td><div class="view" data-c="Archetype"><template shadowrootmode="open"><style>:host{--night:#120a16;--panel:#1d1224;--panel-high:#2a1a33;--ink:#faf1f8;--ink-soft:#c9b2cd;--ink-inverse:#160a14;--line:#4a2f57;--pink:#ff4d97;--acid:#f2ea3c;--cyan:#43e0e4;--ok:#7fe39a;--warning:#ff8a5c;--body:#ff7a5c;--reflexes:#f2ea3c;--intelligence:#43e0e4;--technique:#8fe36b;--moral:#c69bff;--relic:#ff4d97;}
 :host{--title:'Saira Condensed','Arial Narrow',system-ui,sans-serif;--text:'Saira',system-ui,sans-serif;--t-mega:68px;--t-section:30px;--t-block:21px;--t-body:16px;--t-note:14px;--s1:4px;--s2:8px;--s3:12px;--s4:16px;--s5:24px;--s6:40px;--cut:14px;--cut-s:8px;color-scheme:dark}
 * { box-sizing: border-box; min-width: 0 }
 :host { display: block; margin: 0; background: var(--night); color: var(--ink); font: 400 var(--t-body)/1.5 var(--text); overflow-x: clip }
@@ -977,16 +1032,27 @@ button { cursor: pointer }
 .pins i.has { background: var(--tone) }
 .pins i.gain { background: repeating-linear-gradient(90deg, var(--tone) 0 2px, transparent 2px 4px) }
 
-/* styles */
-.styles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s2) }
-.style { display: block; position: relative; cursor: pointer; background: var(--panel-high); padding: 14px 14px 12px; min-height: 134px; clip-path: polygon(0 0, calc(100% - var(--cut)) 0, 100% var(--cut), 100% 100%, 0 100%) }
-.style input { position: absolute; opacity: 0 }
-.style strong { display: block; font: 700 20px/1.1 var(--title); margin-bottom: 4px }
-.style span { font-size: var(--t-note); color: var(--ink-soft); line-height: 1.35; display: block }
-.style:hover { background: #38223f }
-.style:has(:checked) { background: var(--acid); color: var(--ink-inverse) }
-.style:has(:checked) span { color: #3d3a10 }
-.style:has(:focus-visible) { outline: 3px solid var(--cyan); outline-offset: -3px }
+/* archetypes and weapon classes */
+.archetypes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s2) }
+.archetype { display: block; position: relative; cursor: pointer; background: var(--panel-high); padding: 14px 14px 12px; min-height: 134px; clip-path: polygon(0 0, calc(100% - var(--cut)) 0, 100% var(--cut), 100% 100%, 0 100%) }
+.archetype input { position: absolute; opacity: 0 }
+.archetype strong { display: block; font: 700 20px/1.1 var(--title); margin-bottom: 4px }
+.archetype span { font-size: var(--t-note); color: var(--ink-soft); line-height: 1.35; display: block }
+.archetype:hover { background: #38223f }
+.archetype:has(:checked) { background: var(--acid); color: var(--ink-inverse) }
+.archetype:has(:checked) span { color: #3d3a10 }
+.archetype:has(:focus-visible) { outline: 3px solid var(--cyan); outline-offset: -3px }
+.archetype em { display: block; font-style: normal; font-size: var(--t-note); color: var(--cyan); margin-top: 6px }
+.archetype:has(:checked) em { color: #3d3a10 }
+.chips { display: flex; flex-wrap: wrap; gap: var(--s2) }
+.chip { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px; cursor: pointer; background: var(--panel-high); clip-path: polygon(0 0, 100% 0, 100% calc(100% - var(--cut-s)), calc(100% - var(--cut-s)) 100%, 0 100%) }
+.chip input { width: 20px; height: 20px; accent-color: var(--acid); margin: 0 }
+.chip em { font-style: normal; font-size: var(--t-note); color: var(--cyan) }
+.chip:hover { background: #38223f }
+.chip:has(:checked) { background: var(--acid); color: var(--ink-inverse) }
+.chip:has(:checked) input { accent-color: var(--ink-inverse) }
+.chip:has(:checked) em { color: #3d3a10 }
+.chip:has(:focus-visible) { outline: 3px solid var(--cyan); outline-offset: -3px }
 .summary { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s3) }
 .summary dt { font-size: var(--t-note); color: var(--ink-soft) }
 .summary dd { font: 700 21px/1.15 var(--title) }
@@ -1055,7 +1121,7 @@ details > div { padding: 0 var(--s4) var(--s4) }
 .with-photo { display: flex; gap: 12px; align-items: center }
 .photo { display: block; width: calc(100% + 2 * var(--s4)); max-width: none; height: 132px; margin: calc(-1 * var(--s4)) calc(-1 * var(--s4)) var(--s3); padding: 12px; object-fit: contain; background: var(--panel-high) }
 .photo.wide { height: auto; aspect-ratio: 2 / 1; padding: 0; object-fit: cover }
-.style-photo { display: block; width: 100%; height: 52px; object-fit: contain; object-position: left center; margin-bottom: 8px }
+.archetype-photo { display: block; width: 100%; height: 52px; object-fit: contain; object-position: left center; margin-bottom: 8px }
 .row { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 8px }
 .row .icon { width: 60px; height: 60px }
 .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: var(--s3) }
@@ -1070,14 +1136,14 @@ details > div { padding: 0 var(--s4) var(--s4) }
 
 @media (max-width: 1080px) { .desk, .columns { grid-template-columns: minmax(0, 1fr) } }
 @media (max-width: 700px) {
-  .styles { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+  .archetypes { grid-template-columns: repeat(2, minmax(0, 1fr)) }
   .summary, .fields { grid-template-columns: repeat(2, minmax(0, 1fr)) }
   .panel { padding: var(--s4) }
   .item.with-icon { grid-template-columns: 24px 26px 38px minmax(0, 1fr) auto; gap: 8px }
   .header { clip-path: polygon(0 0, 100% 0, 100% calc(100% - 18px), 70% calc(100% - 18px), calc(70% - 18px) 100%, 0 100%); padding-bottom: 36px }
 }
-</style><div class="showcase" style="background:var(--night);padding:20px"><div class="styles"><label class="style"><input type="radio" name="e" checked><strong>Atirador fantasma</strong><span>Furtividade, longa distância e hacks</span></label><label class="style"><input type="radio" name="e" ><strong>Trilha-rede</strong><span>Controle e dano por hacks rápidos</span></label><label class="style"><input type="radio" name="e" ><strong>Pistoleiro</strong><span>Pistolas e revólveres, tiros na cabeça</span></label></div></div>
-</template></div></td><td><details class="note"><summary aria-label="Uso de Style" title="Escolha exclusiva de estilo. O selecionado fica amarelo; o texto passa a `ink-inverse`."><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h9a1 1 0 0 1 1 1V9L9 13.5H3.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zM13.5 9H10a1 1 0 0 0-1 1v3.5"/></svg></summary><p>Escolha exclusiva de estilo. O selecionado fica amarelo; o texto passa a <code>ink-inverse</code>.</p></details></td></tr><tr><th>Step</th><td><div class="view" data-c="Step"><template shadowrootmode="open"><style>:host{--night:#120a16;--panel:#1d1224;--panel-high:#2a1a33;--ink:#faf1f8;--ink-soft:#c9b2cd;--ink-inverse:#160a14;--line:#4a2f57;--pink:#ff4d97;--acid:#f2ea3c;--cyan:#43e0e4;--ok:#7fe39a;--warning:#ff8a5c;--body:#ff7a5c;--reflexes:#f2ea3c;--intelligence:#43e0e4;--technique:#8fe36b;--moral:#c69bff;--relic:#ff4d97;}
+</style><div class="showcase" style="background:var(--night);padding:20px"><div class="archetypes"><label class="archetype"><input type="radio" name="e" checked><strong>Netrunner / Hacker</strong><span>Controle e dano por hacks rápidos</span><em>Ciberdeque</em></label><label class="archetype"><input type="radio" name="e" ><strong>Solo / Tanque</strong><span>Resistência, dano de perto e Frenesi</span><em>Compressor de cromo</em></label><label class="archetype"><input type="radio" name="e" ><strong>Pistoleiro / Duas armas</strong><span>Pistolas e revólveres, tiros na cabeça</span><em>Sandevistan</em></label></div><div class="chips" style="margin-top:12px"><label class="chip"><input type="checkbox" checked>Armas inteligentes <em>sugerida</em></label><label class="chip"><input type="checkbox">Pistolas e revólveres <em>sugerida</em></label><label class="chip"><input type="checkbox">Lâminas</label></div></div>
+</template></div></td><td><details class="note"><summary aria-label="Uso de Archetype" title="Escolha exclusiva de arquétipo, seguida de até 2 classes de arma em `.chip`. O selecionado fica amarelo; o texto passa a `ink-inverse`. `em` marca o sistema operacional no cartão e a classe sugerida no chip."><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h9a1 1 0 0 1 1 1V9L9 13.5H3.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zM13.5 9H10a1 1 0 0 0-1 1v3.5"/></svg></summary><p>Escolha exclusiva de arquétipo, seguida de até 2 classes de arma em <code>.chip</code>. O selecionado fica amarelo; o texto passa a <code>ink-inverse</code>. <code>em</code> marca o sistema operacional no cartão e a classe sugerida no chip.</p></details></td></tr><tr><th>Step</th><td><div class="view" data-c="Step"><template shadowrootmode="open"><style>:host{--night:#120a16;--panel:#1d1224;--panel-high:#2a1a33;--ink:#faf1f8;--ink-soft:#c9b2cd;--ink-inverse:#160a14;--line:#4a2f57;--pink:#ff4d97;--acid:#f2ea3c;--cyan:#43e0e4;--ok:#7fe39a;--warning:#ff8a5c;--body:#ff7a5c;--reflexes:#f2ea3c;--intelligence:#43e0e4;--technique:#8fe36b;--moral:#c69bff;--relic:#ff4d97;}
 :host{--title:'Saira Condensed','Arial Narrow',system-ui,sans-serif;--text:'Saira',system-ui,sans-serif;--t-mega:68px;--t-section:30px;--t-block:21px;--t-body:16px;--t-note:14px;--s1:4px;--s2:8px;--s3:12px;--s4:16px;--s5:24px;--s6:40px;--cut:14px;--cut-s:8px;color-scheme:dark}
 * { box-sizing: border-box; min-width: 0 }
 :host { display: block; margin: 0; background: var(--night); color: var(--ink); font: 400 var(--t-body)/1.5 var(--text); overflow-x: clip }
@@ -1134,16 +1200,27 @@ button { cursor: pointer }
 .pins i.has { background: var(--tone) }
 .pins i.gain { background: repeating-linear-gradient(90deg, var(--tone) 0 2px, transparent 2px 4px) }
 
-/* styles */
-.styles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s2) }
-.style { display: block; position: relative; cursor: pointer; background: var(--panel-high); padding: 14px 14px 12px; min-height: 134px; clip-path: polygon(0 0, calc(100% - var(--cut)) 0, 100% var(--cut), 100% 100%, 0 100%) }
-.style input { position: absolute; opacity: 0 }
-.style strong { display: block; font: 700 20px/1.1 var(--title); margin-bottom: 4px }
-.style span { font-size: var(--t-note); color: var(--ink-soft); line-height: 1.35; display: block }
-.style:hover { background: #38223f }
-.style:has(:checked) { background: var(--acid); color: var(--ink-inverse) }
-.style:has(:checked) span { color: #3d3a10 }
-.style:has(:focus-visible) { outline: 3px solid var(--cyan); outline-offset: -3px }
+/* archetypes and weapon classes */
+.archetypes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s2) }
+.archetype { display: block; position: relative; cursor: pointer; background: var(--panel-high); padding: 14px 14px 12px; min-height: 134px; clip-path: polygon(0 0, calc(100% - var(--cut)) 0, 100% var(--cut), 100% 100%, 0 100%) }
+.archetype input { position: absolute; opacity: 0 }
+.archetype strong { display: block; font: 700 20px/1.1 var(--title); margin-bottom: 4px }
+.archetype span { font-size: var(--t-note); color: var(--ink-soft); line-height: 1.35; display: block }
+.archetype:hover { background: #38223f }
+.archetype:has(:checked) { background: var(--acid); color: var(--ink-inverse) }
+.archetype:has(:checked) span { color: #3d3a10 }
+.archetype:has(:focus-visible) { outline: 3px solid var(--cyan); outline-offset: -3px }
+.archetype em { display: block; font-style: normal; font-size: var(--t-note); color: var(--cyan); margin-top: 6px }
+.archetype:has(:checked) em { color: #3d3a10 }
+.chips { display: flex; flex-wrap: wrap; gap: var(--s2) }
+.chip { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px; cursor: pointer; background: var(--panel-high); clip-path: polygon(0 0, 100% 0, 100% calc(100% - var(--cut-s)), calc(100% - var(--cut-s)) 100%, 0 100%) }
+.chip input { width: 20px; height: 20px; accent-color: var(--acid); margin: 0 }
+.chip em { font-style: normal; font-size: var(--t-note); color: var(--cyan) }
+.chip:hover { background: #38223f }
+.chip:has(:checked) { background: var(--acid); color: var(--ink-inverse) }
+.chip:has(:checked) input { accent-color: var(--ink-inverse) }
+.chip:has(:checked) em { color: #3d3a10 }
+.chip:has(:focus-visible) { outline: 3px solid var(--cyan); outline-offset: -3px }
 .summary { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s3) }
 .summary dt { font-size: var(--t-note); color: var(--ink-soft) }
 .summary dd { font: 700 21px/1.15 var(--title) }
@@ -1212,7 +1289,7 @@ details > div { padding: 0 var(--s4) var(--s4) }
 .with-photo { display: flex; gap: 12px; align-items: center }
 .photo { display: block; width: calc(100% + 2 * var(--s4)); max-width: none; height: 132px; margin: calc(-1 * var(--s4)) calc(-1 * var(--s4)) var(--s3); padding: 12px; object-fit: contain; background: var(--panel-high) }
 .photo.wide { height: auto; aspect-ratio: 2 / 1; padding: 0; object-fit: cover }
-.style-photo { display: block; width: 100%; height: 52px; object-fit: contain; object-position: left center; margin-bottom: 8px }
+.archetype-photo { display: block; width: 100%; height: 52px; object-fit: contain; object-position: left center; margin-bottom: 8px }
 .row { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 8px }
 .row .icon { width: 60px; height: 60px }
 .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: var(--s3) }
@@ -1227,7 +1304,7 @@ details > div { padding: 0 var(--s4) var(--s4) }
 
 @media (max-width: 1080px) { .desk, .columns { grid-template-columns: minmax(0, 1fr) } }
 @media (max-width: 700px) {
-  .styles { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+  .archetypes { grid-template-columns: repeat(2, minmax(0, 1fr)) }
   .summary, .fields { grid-template-columns: repeat(2, minmax(0, 1fr)) }
   .panel { padding: var(--s4) }
   .item.with-icon { grid-template-columns: 24px 26px 38px minmax(0, 1fr) auto; gap: 8px }
@@ -1235,14 +1312,14 @@ details > div { padding: 0 var(--s4) var(--s4) }
 }
 </style><div class="showcase" style="background:var(--night);padding:20px"><section class="panel"><ol class="steps"><li><label class="item" style="--tone:var(--intelligence)"><input type="checkbox" checked><span class="num">3</span><span><b>Hack sequencial <span class="note">Hack Queue</span></b><small>Inteligência 9 · fila de 2 hacks</small></span><span class="ranks"><i></i><i></i></span></label></li><li><label class="item" style="--tone:var(--technique)"><input type="checkbox" ><span class="num">5</span><span><b>Tudo cibernético <span class="note">All Things Cyber</span></b><small>Habilidade Técnica 9 · -20% em Esqueleto e Pele</small></span><span class="ranks"><i></i><i></i></span></label></li><li><label class="item" style="--tone:var(--moral)"><input type="checkbox" ><span class="num">8</span><span><b>Mira certeira <span class="note">Deadeye</span></b><small>Moral 15 · +25% cabeça acima de 85% de vigor</small></span><span class="ranks"><i></i><i></i><i></i></span></label></li></ol></section></div>
 </template></div></td><td><details class="note"><summary aria-label="Uso de Step" title="Passo do roteiro. O número é o total de pontos gastos até ali; cada barra inclinada é um ponto."><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h9a1 1 0 0 1 1 1V9L9 13.5H3.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zM13.5 9H10a1 1 0 0 0-1 1v3.5"/></svg></summary><p>Passo do roteiro. O número é o total de pontos gastos até ali; cada barra inclinada é um ponto.</p></details></td></tr></tbody></table></section><section class="card" id="resources"><header><h1>Recursos</h1><div><span class="action edit"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2 8h12"/></svg>Novo conjunto</span></div></header><p class="empty">Nenhum arquivo ainda.</p></section><p class="empty" id="none" hidden>Nada encontrado.</p></div>
-<section class="card" id="files" hidden><header><h1>Arquivos</h1></header><details class="file"><summary><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1.8 12.5v-9h4.5l1.5 1.8h6.400v7.2z"/></svg><span>README.md</span><small>2.1 KB</small></summary><pre># Cyberpink
+<section class="card" id="files" hidden><header><h1>Arquivos</h1></header><details class="file"><summary><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1.8 12.5v-9h4.5l1.5 1.8h6.400v7.2z"/></svg><span>README.md</span><small>2.2 KB</small></summary><pre># Cyberpink
 
 Interface de equipamento de rua: superfícies escuras cor de ameixa, rosa como marca, amarelo ácido para agir. Identidade própria, inspirada no gênero, sem logotipo, arte ou elementos visuais do jogo.
 
 ## Princípios
 
 1. **O dado é a imagem.** Radar, pinos de atributo e barra de capacidade ocupam o lugar de ilustração.
-2. **Amarelo é ação ou escolha.** Botão principal, estilo selecionado e projeção de atributo. Nada mais.
+2. **Amarelo é ação ou escolha.** Botão principal, arquétipo ou classe de arma selecionados e projeção de atributo. Nada mais.
 3. **Cada atributo tem uma cor**, igual no radar, nos pinos, no roteiro e na árvore.
 4. **Canto cortado é a forma da marca.** Um corte por peça; nunca arredondar.
 
@@ -1266,7 +1343,7 @@ Interface de equipamento de rua: superfícies escuras cor de ameixa, rosa como m
 | `.header`, `.saved` | cabeçalho e estado do arquivo |
 | `.panel`, `.card` | superfície grande e pequena |
 | `.attribute`, `.pins`, `.radar` | edição e leitura dos atributos; pino alto = faixa 4, 9, 15, 20 |
-| `.style` | escolha de estilo |
+| `.archetype`, `.chip` | escolha de arquétipo e de até 2 classes de arma |
 | `.tabs` | navegação do plano |
 | `.item`, `.ranks` | passo do roteiro; uma barra inclinada por ponto gasto |
 | `.bar`, `.cost` | capacidade cibernética |
@@ -1279,6 +1356,10 @@ Interface de equipamento de rua: superfícies escuras cor de ameixa, rosa como m
 - Texto em caixa normal, frases curtas, sem gíria.
 - Vantagens em pt-BR com o inglês ao lado, em `.note`. Item sem tradução confirmada fica em inglês.
 - Sem animação decorativa.
+</pre></details><details class="file"><summary><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1.8 12.5v-9h4.5l1.5 1.8h6.400v7.2z"/></svg><span>components/Archetype/README.md</span><small>0.2 KB</small></summary><pre>Escolha exclusiva de arquétipo, seguida de até 2 classes de arma em `.chip`. O selecionado fica amarelo; o texto passa a `ink-inverse`. `em` marca o sistema operacional no cartão e a classe sugerida no chip.
+</pre></details><details class="file"><summary><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1.8 12.5v-9h4.5l1.5 1.8h6.400v7.2z"/></svg><span>components/Archetype/preview.html</span><small>1.1 KB</small></summary><pre>&lt;!-- @dsCard group=&quot;Perfil&quot; height=384 --&gt;
+&lt;link rel=&quot;stylesheet&quot; href=&quot;https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;700;800&amp;family=Saira:wght@400;500;600&amp;display=swap&quot;&gt;
+&lt;div class=&quot;showcase&quot; style=&quot;background:var(--night);padding:20px&quot;&gt;&lt;div class=&quot;archetypes&quot;&gt;&lt;label class=&quot;archetype&quot;&gt;&lt;input type=&quot;radio&quot; name=&quot;e&quot; checked&gt;&lt;strong&gt;Netrunner / Hacker&lt;/strong&gt;&lt;span&gt;Controle e dano por hacks rápidos&lt;/span&gt;&lt;em&gt;Ciberdeque&lt;/em&gt;&lt;/label&gt;&lt;label class=&quot;archetype&quot;&gt;&lt;input type=&quot;radio&quot; name=&quot;e&quot; &gt;&lt;strong&gt;Solo / Tanque&lt;/strong&gt;&lt;span&gt;Resistência, dano de perto e Frenesi&lt;/span&gt;&lt;em&gt;Compressor de cromo&lt;/em&gt;&lt;/label&gt;&lt;label class=&quot;archetype&quot;&gt;&lt;input type=&quot;radio&quot; name=&quot;e&quot; &gt;&lt;strong&gt;Pistoleiro / Duas armas&lt;/strong&gt;&lt;span&gt;Pistolas e revólveres, tiros na cabeça&lt;/span&gt;&lt;em&gt;Sandevistan&lt;/em&gt;&lt;/label&gt;&lt;/div&gt;&lt;div class=&quot;chips&quot; style=&quot;margin-top:12px&quot;&gt;&lt;label class=&quot;chip&quot;&gt;&lt;input type=&quot;checkbox&quot; checked&gt;Armas inteligentes &lt;em&gt;sugerida&lt;/em&gt;&lt;/label&gt;&lt;label class=&quot;chip&quot;&gt;&lt;input type=&quot;checkbox&quot;&gt;Pistolas e revólveres &lt;em&gt;sugerida&lt;/em&gt;&lt;/label&gt;&lt;label class=&quot;chip&quot;&gt;&lt;input type=&quot;checkbox&quot;&gt;Lâminas&lt;/label&gt;&lt;/div&gt;&lt;/div&gt;
 </pre></details><details class="file"><summary><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1.8 12.5v-9h4.5l1.5 1.8h6.400v7.2z"/></svg><span>components/Attribute/README.md</span><small>0.1 KB</small></summary><pre>Editor de atributo com 20 pinos. Pinos altos marcam as faixas 4, 9, 15 e 20; listrados mostram a projeção do plano.
 </pre></details><details class="file"><summary><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1.8 12.5v-9h4.5l1.5 1.8h6.400v7.2z"/></svg><span>components/Attribute/preview.html</span><small>2.4 KB</small></summary><pre>&lt;!-- @dsCard group=&quot;Perfil&quot; height=258 --&gt;
 &lt;link rel=&quot;stylesheet&quot; href=&quot;https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;700;800&amp;family=Saira:wght@400;500;600&amp;display=swap&quot;&gt;
@@ -1300,15 +1381,11 @@ Interface de equipamento de rua: superfícies escuras cor de ameixa, rosa como m
 </pre></details><details class="file"><summary><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1.8 12.5v-9h4.5l1.5 1.8h6.400v7.2z"/></svg><span>components/Step/preview.html</span><small>1.2 KB</small></summary><pre>&lt;!-- @dsCard group=&quot;Plano&quot; height=273 --&gt;
 &lt;link rel=&quot;stylesheet&quot; href=&quot;https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;700;800&amp;family=Saira:wght@400;500;600&amp;display=swap&quot;&gt;
 &lt;div class=&quot;showcase&quot; style=&quot;background:var(--night);padding:20px&quot;&gt;&lt;section class=&quot;panel&quot;&gt;&lt;ol class=&quot;steps&quot;&gt;&lt;li&gt;&lt;label class=&quot;item&quot; style=&quot;--tone:var(--intelligence)&quot;&gt;&lt;input type=&quot;checkbox&quot; checked&gt;&lt;span class=&quot;num&quot;&gt;3&lt;/span&gt;&lt;span&gt;&lt;b&gt;Hack sequencial &lt;span class=&quot;note&quot;&gt;Hack Queue&lt;/span&gt;&lt;/b&gt;&lt;small&gt;Inteligência 9 · fila de 2 hacks&lt;/small&gt;&lt;/span&gt;&lt;span class=&quot;ranks&quot;&gt;&lt;i&gt;&lt;/i&gt;&lt;i&gt;&lt;/i&gt;&lt;/span&gt;&lt;/label&gt;&lt;/li&gt;&lt;li&gt;&lt;label class=&quot;item&quot; style=&quot;--tone:var(--technique)&quot;&gt;&lt;input type=&quot;checkbox&quot; &gt;&lt;span class=&quot;num&quot;&gt;5&lt;/span&gt;&lt;span&gt;&lt;b&gt;Tudo cibernético &lt;span class=&quot;note&quot;&gt;All Things Cyber&lt;/span&gt;&lt;/b&gt;&lt;small&gt;Habilidade Técnica 9 · -20% em Esqueleto e Pele&lt;/small&gt;&lt;/span&gt;&lt;span class=&quot;ranks&quot;&gt;&lt;i&gt;&lt;/i&gt;&lt;i&gt;&lt;/i&gt;&lt;/span&gt;&lt;/label&gt;&lt;/li&gt;&lt;li&gt;&lt;label class=&quot;item&quot; style=&quot;--tone:var(--moral)&quot;&gt;&lt;input type=&quot;checkbox&quot; &gt;&lt;span class=&quot;num&quot;&gt;8&lt;/span&gt;&lt;span&gt;&lt;b&gt;Mira certeira &lt;span class=&quot;note&quot;&gt;Deadeye&lt;/span&gt;&lt;/b&gt;&lt;small&gt;Moral 15 · +25% cabeça acima de 85% de vigor&lt;/small&gt;&lt;/span&gt;&lt;span class=&quot;ranks&quot;&gt;&lt;i&gt;&lt;/i&gt;&lt;i&gt;&lt;/i&gt;&lt;i&gt;&lt;/i&gt;&lt;/span&gt;&lt;/label&gt;&lt;/li&gt;&lt;/ol&gt;&lt;/section&gt;&lt;/div&gt;
-</pre></details><details class="file"><summary><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1.8 12.5v-9h4.5l1.5 1.8h6.400v7.2z"/></svg><span>components/Style/README.md</span><small>0.1 KB</small></summary><pre>Escolha exclusiva de estilo. O selecionado fica amarelo; o texto passa a `ink-inverse`.
-</pre></details><details class="file"><summary><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1.8 12.5v-9h4.5l1.5 1.8h6.400v7.2z"/></svg><span>components/Style/preview.html</span><small>0.7 KB</small></summary><pre>&lt;!-- @dsCard group=&quot;Perfil&quot; height=324 --&gt;
-&lt;link rel=&quot;stylesheet&quot; href=&quot;https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;700;800&amp;family=Saira:wght@400;500;600&amp;display=swap&quot;&gt;
-&lt;div class=&quot;showcase&quot; style=&quot;background:var(--night);padding:20px&quot;&gt;&lt;div class=&quot;styles&quot;&gt;&lt;label class=&quot;style&quot;&gt;&lt;input type=&quot;radio&quot; name=&quot;e&quot; checked&gt;&lt;strong&gt;Atirador fantasma&lt;/strong&gt;&lt;span&gt;Furtividade, longa distância e hacks&lt;/span&gt;&lt;/label&gt;&lt;label class=&quot;style&quot;&gt;&lt;input type=&quot;radio&quot; name=&quot;e&quot; &gt;&lt;strong&gt;Trilha-rede&lt;/strong&gt;&lt;span&gt;Controle e dano por hacks rápidos&lt;/span&gt;&lt;/label&gt;&lt;label class=&quot;style&quot;&gt;&lt;input type=&quot;radio&quot; name=&quot;e&quot; &gt;&lt;strong&gt;Pistoleiro&lt;/strong&gt;&lt;span&gt;Pistolas e revólveres, tiros na cabeça&lt;/span&gt;&lt;/label&gt;&lt;/div&gt;&lt;/div&gt;
 </pre></details><details class="file"><summary><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1.8 12.5v-9h4.5l1.5 1.8h6.400v7.2z"/></svg><span>components/Tabs/README.md</span><small>0.1 KB</small></summary><pre>Navegação entre as vistas do plano. A ativa usa `pink` com `ink-inverse`.
 </pre></details><details class="file"><summary><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1.8 12.5v-9h4.5l1.5 1.8h6.400v7.2z"/></svg><span>components/Tabs/preview.html</span><small>0.4 KB</small></summary><pre>&lt;!-- @dsCard group=&quot;Navegação&quot; height=110 --&gt;
 &lt;link rel=&quot;stylesheet&quot; href=&quot;https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;700;800&amp;family=Saira:wght@400;500;600&amp;display=swap&quot;&gt;
 &lt;div class=&quot;showcase&quot; style=&quot;background:var(--night);padding:20px&quot;&gt;&lt;nav class=&quot;tabs&quot; style=&quot;margin:0&quot;&gt;&lt;button aria-selected=&quot;true&quot;&gt;Roteiro&lt;/button&gt;&lt;button&gt;Cibernética&lt;/button&gt;&lt;button&gt;Arsenal e hacks&lt;/button&gt;&lt;/nav&gt;&lt;/div&gt;
-</pre></details><details class="file"><summary><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1.8 12.5v-9h4.5l1.5 1.8h6.400v7.2z"/></svg><span>components/bundle.css</span><small>11.2 KB</small></summary><pre>:root{--title:&#x27;Saira Condensed&#x27;,&#x27;Arial Narrow&#x27;,system-ui,sans-serif;--text:&#x27;Saira&#x27;,system-ui,sans-serif;--t-mega:68px;--t-section:30px;--t-block:21px;--t-body:16px;--t-note:14px;--s1:4px;--s2:8px;--s3:12px;--s4:16px;--s5:24px;--s6:40px;--cut:14px;--cut-s:8px;color-scheme:dark}
+</pre></details><details class="file"><summary><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1.8 12.5v-9h4.5l1.5 1.8h6.400v7.2z"/></svg><span>components/bundle.css</span><small>12.1 KB</small></summary><pre>:root{--title:&#x27;Saira Condensed&#x27;,&#x27;Arial Narrow&#x27;,system-ui,sans-serif;--text:&#x27;Saira&#x27;,system-ui,sans-serif;--t-mega:68px;--t-section:30px;--t-block:21px;--t-body:16px;--t-note:14px;--s1:4px;--s2:8px;--s3:12px;--s4:16px;--s5:24px;--s6:40px;--cut:14px;--cut-s:8px;color-scheme:dark}
 * { box-sizing: border-box; min-width: 0 }
 html { scroll-behavior: smooth }
 body { margin: 0; background: var(--night); color: var(--ink); font: 400 var(--t-body)/1.5 var(--text); overflow-x: clip }
@@ -1365,16 +1442,27 @@ button { cursor: pointer }
 .pins i.has { background: var(--tone) }
 .pins i.gain { background: repeating-linear-gradient(90deg, var(--tone) 0 2px, transparent 2px 4px) }
 
-/* styles */
-.styles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s2) }
-.style { display: block; position: relative; cursor: pointer; background: var(--panel-high); padding: 14px 14px 12px; min-height: 134px; clip-path: polygon(0 0, calc(100% - var(--cut)) 0, 100% var(--cut), 100% 100%, 0 100%) }
-.style input { position: absolute; opacity: 0 }
-.style strong { display: block; font: 700 20px/1.1 var(--title); margin-bottom: 4px }
-.style span { font-size: var(--t-note); color: var(--ink-soft); line-height: 1.35; display: block }
-.style:hover { background: #38223f }
-.style:has(:checked) { background: var(--acid); color: var(--ink-inverse) }
-.style:has(:checked) span { color: #3d3a10 }
-.style:has(:focus-visible) { outline: 3px solid var(--cyan); outline-offset: -3px }
+/* archetypes and weapon classes */
+.archetypes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s2) }
+.archetype { display: block; position: relative; cursor: pointer; background: var(--panel-high); padding: 14px 14px 12px; min-height: 134px; clip-path: polygon(0 0, calc(100% - var(--cut)) 0, 100% var(--cut), 100% 100%, 0 100%) }
+.archetype input { position: absolute; opacity: 0 }
+.archetype strong { display: block; font: 700 20px/1.1 var(--title); margin-bottom: 4px }
+.archetype span { font-size: var(--t-note); color: var(--ink-soft); line-height: 1.35; display: block }
+.archetype:hover { background: #38223f }
+.archetype:has(:checked) { background: var(--acid); color: var(--ink-inverse) }
+.archetype:has(:checked) span { color: #3d3a10 }
+.archetype:has(:focus-visible) { outline: 3px solid var(--cyan); outline-offset: -3px }
+.archetype em { display: block; font-style: normal; font-size: var(--t-note); color: var(--cyan); margin-top: 6px }
+.archetype:has(:checked) em { color: #3d3a10 }
+.chips { display: flex; flex-wrap: wrap; gap: var(--s2) }
+.chip { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px; cursor: pointer; background: var(--panel-high); clip-path: polygon(0 0, 100% 0, 100% calc(100% - var(--cut-s)), calc(100% - var(--cut-s)) 100%, 0 100%) }
+.chip input { width: 20px; height: 20px; accent-color: var(--acid); margin: 0 }
+.chip em { font-style: normal; font-size: var(--t-note); color: var(--cyan) }
+.chip:hover { background: #38223f }
+.chip:has(:checked) { background: var(--acid); color: var(--ink-inverse) }
+.chip:has(:checked) input { accent-color: var(--ink-inverse) }
+.chip:has(:checked) em { color: #3d3a10 }
+.chip:has(:focus-visible) { outline: 3px solid var(--cyan); outline-offset: -3px }
 .summary { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s3) }
 .summary dt { font-size: var(--t-note); color: var(--ink-soft) }
 .summary dd { font: 700 21px/1.15 var(--title) }
@@ -1443,7 +1531,7 @@ details &gt; div { padding: 0 var(--s4) var(--s4) }
 .with-photo { display: flex; gap: 12px; align-items: center }
 .photo { display: block; width: calc(100% + 2 * var(--s4)); max-width: none; height: 132px; margin: calc(-1 * var(--s4)) calc(-1 * var(--s4)) var(--s3); padding: 12px; object-fit: contain; background: var(--panel-high) }
 .photo.wide { height: auto; aspect-ratio: 2 / 1; padding: 0; object-fit: cover }
-.style-photo { display: block; width: 100%; height: 52px; object-fit: contain; object-position: left center; margin-bottom: 8px }
+.archetype-photo { display: block; width: 100%; height: 52px; object-fit: contain; object-position: left center; margin-bottom: 8px }
 .row { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 8px }
 .row .icon { width: 60px; height: 60px }
 .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: var(--s3) }
@@ -1458,7 +1546,7 @@ details &gt; div { padding: 0 var(--s4) var(--s4) }
 
 @media (max-width: 1080px) { .desk, .columns { grid-template-columns: minmax(0, 1fr) } }
 @media (max-width: 700px) {
-  .styles { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+  .archetypes { grid-template-columns: repeat(2, minmax(0, 1fr)) }
   .summary, .fields { grid-template-columns: repeat(2, minmax(0, 1fr)) }
   .panel { padding: var(--s4) }
   .item.with-icon { grid-template-columns: 24px 26px 38px minmax(0, 1fr) auto; gap: 8px }
@@ -1519,7 +1607,7 @@ details &gt; div { padding: 0 var(--s4) var(--s4) }
     &quot;value&quot;: {
      &quot;night&quot;: &quot;#2a1a33&quot;
     },
-    &quot;usage&quot;: &quot;Controles, estilo não selecionado e trilhos.&quot;
+    &quot;usage&quot;: &quot;Controles, arquétipo não selecionado e trilhos.&quot;
    },
    {
     &quot;name&quot;: &quot;ink&quot;,
@@ -1561,7 +1649,7 @@ details &gt; div { padding: 0 var(--s4) var(--s4) }
     &quot;value&quot;: {
      &quot;night&quot;: &quot;#f2ea3c&quot;
     },
-    &quot;usage&quot;: &quot;Ação principal, estilo escolhido, projeção e foco.&quot;
+    &quot;usage&quot;: &quot;Ação principal, arquétipo escolhido, projeção e foco.&quot;
    },
    {
     &quot;name&quot;: &quot;cyan&quot;,
@@ -1727,7 +1815,7 @@ details &gt; div { padding: 0 var(--s4) var(--s4) }
    {
     &quot;name&quot;: &quot;cut&quot;,
     &quot;value&quot;: &quot;14px&quot;,
-    &quot;usage&quot;: &quot;Canto cortado de painel, carta e estilo.&quot;
+    &quot;usage&quot;: &quot;Canto cortado de painel, carta e arquétipo.&quot;
    },
    {
     &quot;name&quot;: &quot;cut-s&quot;,

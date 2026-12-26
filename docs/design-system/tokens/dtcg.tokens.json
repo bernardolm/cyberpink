@@ -36,7 +36,7 @@
         ],
         "hex": "#2a1a33"
       },
-      "$description": "Controles, estilo não selecionado e trilhos."
+      "$description": "Controles, arquétipo não selecionado e trilhos."
     },
     "ink": {
       "$value": {
@@ -108,7 +108,7 @@
         ],
         "hex": "#f2ea3c"
       },
-      "$description": "Ação principal, estilo escolhido, projeção e foco."
+      "$description": "Ação principal, arquétipo escolhido, projeção e foco."
     },
     "cyan": {
       "$value": {
@@ -377,7 +377,7 @@
         "value": 14,
         "unit": "px"
       },
-      "$description": "Canto cortado de painel, carta e estilo."
+      "$description": "Canto cortado de painel, carta e arquétipo."
     },
     "cut-s": {
       "$value": {

@@ -5,7 +5,7 @@ Interface de equipamento de rua: superfícies escuras cor de ameixa, rosa como m
 ## Princípios
 
 1. **O dado é a imagem.** Radar, pinos de atributo e barra de capacidade ocupam o lugar de ilustração.
-2. **Amarelo é ação ou escolha.** Botão principal, estilo selecionado e projeção de atributo. Nada mais.
+2. **Amarelo é ação ou escolha.** Botão principal, arquétipo ou classe de arma selecionados e projeção de atributo. Nada mais.
 3. **Cada atributo tem uma cor**, igual no radar, nos pinos, no roteiro e na árvore.
 4. **Canto cortado é a forma da marca.** Um corte por peça; nunca arredondar.
 
@@ -29,7 +29,7 @@ Interface de equipamento de rua: superfícies escuras cor de ameixa, rosa como m
 | `.header`, `.saved` | cabeçalho e estado do arquivo |
 | `.panel`, `.card` | superfície grande e pequena |
 | `.attribute`, `.pins`, `.radar` | edição e leitura dos atributos; pino alto = faixa 4, 9, 15, 20 |
-| `.style` | escolha de estilo |
+| `.archetype`, `.chip` | escolha de arquétipo e de até 2 classes de arma |
 | `.tabs` | navegação do plano |
 | `.item`, `.ranks` | passo do roteiro; uma barra inclinada por ponto gasto |
 | `.bar`, `.cost` | capacidade cibernética |
@@ -51,13 +51,13 @@ Interface de equipamento de rua: superfícies escuras cor de ameixa, rosa como m
 |---|---|---|
 | `--night` | `#120a16` | Fundo da página. |
 | `--panel` | `#1d1224` | Superfície de painel e carta. |
-| `--panel-high` | `#2a1a33` | Controles, estilo não selecionado e trilhos. |
+| `--panel-high` | `#2a1a33` | Controles, arquétipo não selecionado e trilhos. |
 | `--ink` | `#faf1f8` | Texto principal sobre `night`, `panel` e `panel-high`. |
 | `--ink-soft` | `#c9b2cd` | Texto de apoio sobre `night` e `panel`. |
 | `--ink-inverse` | `#160a14` | Texto sobre `pink` e `acid`. |
 | `--line` | `#4a2f57` | Divisórias; decorativa, não use para texto. |
 | `--pink` | `#ff4d97` | Marca: topo, aba ativa, capacidade usada. |
-| `--acid` | `#f2ea3c` | Ação principal, estilo escolhido, projeção e foco. |
+| `--acid` | `#f2ea3c` | Ação principal, arquétipo escolhido, projeção e foco. |
 | `--cyan` | `#43e0e4` | Links e medidas. |
 | `--ok` | `#7fe39a` | Perfil salvo. |
 | `--warning` | `#ff8a5c` | Erro ao salvar. |
@@ -99,7 +99,7 @@ Interface de equipamento de rua: superfícies escuras cor de ameixa, rosa como m
 
 | Nome | Valor | Uso |
 |---|---|---|
-| `--cut` | 14px | Canto cortado de painel, carta e estilo. |
+| `--cut` | 14px | Canto cortado de painel, carta e arquétipo. |
 | `--cut-s` | 8px | Canto cortado de botão e selo. |
 
 ## Prévias dos componentes
@@ -128,11 +128,11 @@ Barra de capacidade e cartas de cibernética. Carta `.out` indica o motivo de n�
 
 ![Capacity](images/capacity.png)
 
-### Style
+### Archetype
 
-Escolha exclusiva de estilo. O selecionado fica amarelo; o texto passa a `ink-inverse`.
+Escolha exclusiva de arquétipo, seguida de até 2 classes de arma em `.chip`. O selecionado fica amarelo; o texto passa a `ink-inverse`. `em` marca o sistema operacional no cartão e a classe sugerida no chip.
 
-![Style](images/style.png)
+![Archetype](images/archetype.png)
 
 ### Step
 

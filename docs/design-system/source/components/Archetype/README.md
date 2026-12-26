@@ -1,0 +1,1 @@
+Escolha exclusiva de arquétipo, seguida de até 2 classes de arma em `.chip`. O selecionado fica amarelo; o texto passa a `ink-inverse`. `em` marca o sistema operacional no cartão e a classe sugerida no chip.

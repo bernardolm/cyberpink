@@ -55,16 +55,27 @@ button { cursor: pointer }
 .pins i.has { background: var(--tone) }
 .pins i.gain { background: repeating-linear-gradient(90deg, var(--tone) 0 2px, transparent 2px 4px) }
 
-/* styles */
-.styles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s2) }
-.style { display: block; position: relative; cursor: pointer; background: var(--panel-high); padding: 14px 14px 12px; min-height: 134px; clip-path: polygon(0 0, calc(100% - var(--cut)) 0, 100% var(--cut), 100% 100%, 0 100%) }
-.style input { position: absolute; opacity: 0 }
-.style strong { display: block; font: 700 20px/1.1 var(--title); margin-bottom: 4px }
-.style span { font-size: var(--t-note); color: var(--ink-soft); line-height: 1.35; display: block }
-.style:hover { background: #38223f }
-.style:has(:checked) { background: var(--acid); color: var(--ink-inverse) }
-.style:has(:checked) span { color: #3d3a10 }
-.style:has(:focus-visible) { outline: 3px solid var(--cyan); outline-offset: -3px }
+/* archetypes and weapon classes */
+.archetypes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s2) }
+.archetype { display: block; position: relative; cursor: pointer; background: var(--panel-high); padding: 14px 14px 12px; min-height: 134px; clip-path: polygon(0 0, calc(100% - var(--cut)) 0, 100% var(--cut), 100% 100%, 0 100%) }
+.archetype input { position: absolute; opacity: 0 }
+.archetype strong { display: block; font: 700 20px/1.1 var(--title); margin-bottom: 4px }
+.archetype span { font-size: var(--t-note); color: var(--ink-soft); line-height: 1.35; display: block }
+.archetype:hover { background: #38223f }
+.archetype:has(:checked) { background: var(--acid); color: var(--ink-inverse) }
+.archetype:has(:checked) span { color: #3d3a10 }
+.archetype:has(:focus-visible) { outline: 3px solid var(--cyan); outline-offset: -3px }
+.archetype em { display: block; font-style: normal; font-size: var(--t-note); color: var(--cyan); margin-top: 6px }
+.archetype:has(:checked) em { color: #3d3a10 }
+.chips { display: flex; flex-wrap: wrap; gap: var(--s2) }
+.chip { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px; cursor: pointer; background: var(--panel-high); clip-path: polygon(0 0, 100% 0, 100% calc(100% - var(--cut-s)), calc(100% - var(--cut-s)) 100%, 0 100%) }
+.chip input { width: 20px; height: 20px; accent-color: var(--acid); margin: 0 }
+.chip em { font-style: normal; font-size: var(--t-note); color: var(--cyan) }
+.chip:hover { background: #38223f }
+.chip:has(:checked) { background: var(--acid); color: var(--ink-inverse) }
+.chip:has(:checked) input { accent-color: var(--ink-inverse) }
+.chip:has(:checked) em { color: #3d3a10 }
+.chip:has(:focus-visible) { outline: 3px solid var(--cyan); outline-offset: -3px }
 .summary { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s3) }
 .summary dt { font-size: var(--t-note); color: var(--ink-soft) }
 .summary dd { font: 700 21px/1.15 var(--title) }
@@ -133,7 +144,7 @@ details > div { padding: 0 var(--s4) var(--s4) }
 .with-photo { display: flex; gap: 12px; align-items: center }
 .photo { display: block; width: calc(100% + 2 * var(--s4)); max-width: none; height: 132px; margin: calc(-1 * var(--s4)) calc(-1 * var(--s4)) var(--s3); padding: 12px; object-fit: contain; background: var(--panel-high) }
 .photo.wide { height: auto; aspect-ratio: 2 / 1; padding: 0; object-fit: cover }
-.style-photo { display: block; width: 100%; height: 52px; object-fit: contain; object-position: left center; margin-bottom: 8px }
+.archetype-photo { display: block; width: 100%; height: 52px; object-fit: contain; object-position: left center; margin-bottom: 8px }
 .row { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 8px }
 .row .icon { width: 60px; height: 60px }
 .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: var(--s3) }
@@ -148,7 +159,7 @@ details > div { padding: 0 var(--s4) var(--s4) }
 
 @media (max-width: 1080px) { .desk, .columns { grid-template-columns: minmax(0, 1fr) } }
 @media (max-width: 700px) {
-  .styles { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+  .archetypes { grid-template-columns: repeat(2, minmax(0, 1fr)) }
   .summary, .fields { grid-template-columns: repeat(2, minmax(0, 1fr)) }
   .panel { padding: var(--s4) }
   .item.with-icon { grid-template-columns: 24px 26px 38px minmax(0, 1fr) auto; gap: 8px }

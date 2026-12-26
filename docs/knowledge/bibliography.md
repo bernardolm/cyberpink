@@ -12,6 +12,7 @@ Situação: **lida** = página aberta e dados extraídos; **trecho** = só o tre
 | [CD PROJEKT RED — Hack-&-Slash Netrunner](https://www.cyberpunk.net/en/news/50026/hack-slash-netrunner-build-breakdown/) | lida | build, ordem de vantagens, combos |
 | [CD PROJEKT RED — Diretrizes de conteúdo de fãs](https://cdprojektred.com/fan-content/) | lida | uso não comercial das imagens; aviso no rodapé do app |
 | [CD PROJEKT RED — Notas da Atualização 2.1 (pt-BR)](https://www.cyberpunk.net/pt-br/news/49654/notas-da-atualizacao-2-1) | lida | nomes oficiais de cibernéticas em pt-BR |
+| [CD PROJEKT RED — Build planner (en)](https://www.cyberpunk.net/en/build-planner) | lida | página carrega o planejador por JavaScript; formato dos links (a, b, r, i, t, c, e) conferido nos links das builds |
 
 ## Dados
 
@@ -49,6 +50,7 @@ Situação: **lida** = página aberta e dados extraídos; **trecho** = só o tre
 | [GeekyInc — Best Builds 2026](https://www.geekyinc.com/cyberpunk-2077-best-builds-update-2-5-2026/) | trecho | ranking |
 | [GamerBlurb — 6 setups 2.5](https://gamerblurb.com/guides/cyberpunk-2077-25-best-builds-6-setups-for-every-playstyle) | trecho | atributos no nível 50 |
 | [That Love Podcast — 10 builds 2.5](https://www.thatlovepodcast.com/post/10-best-cyberpunk-2077-builds-for-update-2-5-ranked/) | trecho | ranking |
+| [Fextralife Wiki — Builds (editada em 15 set. 2026)](https://cyberpunk2077.wiki.fextralife.com/Builds) | rejeitada | índice de builds; as builds da wiki usam vantagens anteriores à 2.0 (ex.: Subliminal Message, Biosynergy), fora de perks.txt; só os 2 guias de Phantom Liberty foram aproveitados |
 
 ## Guia
 
@@ -89,6 +91,38 @@ Situação: **lida** = página aberta e dados extraídos; **trecho** = só o tre
 | [SoloJugadores — Escopetas e metralhadoras](https://www.solojugadores.com/pt/cyberpunk-2077-escopetas-metralhadoras/) | lida | nomes do jogo em pt-BR |
 | [SoloJugadores — Lâminas e arremesso](https://www.solojugadores.com/pt/cyberpunk-2077-laminas-armas-de-arremesso/) | lida | nomes do jogo em pt-BR |
 | [SoloJugadores — Katanas](https://www.solojugadores.com/pt/cyberpunk-2077-katanas-guia/) | lida | nomes do jogo em pt-BR |
+| [Gamestegy — Best Berserk Build - Savage Berserk (2.5 Patch) (S-Tier, atualizada em 3 December 2026)](https://gamestegy.com/post/cyberpunk-2077/1038/berserk-build) | lida | atributos, vantagens, Relic, cibernética, armas e combos de hacks |
+| [Gamestegy — Best Rebecca Build (B-Tier, atualizada em 26 November 2025)](https://gamestegy.com/post/cyberpunk-2077/1042/rebecca-build) | lida | atributos, vantagens, Relic, cibernética, armas e combos de hacks |
+| [Gamestegy — Best Adam Smasher Build (B-Tier, atualizada em 28 April 2024)](https://gamestegy.com/post/cyberpunk-2077/1045/adam-smasher-build) | lida | atributos, vantagens, Relic, cibernética, armas e combos de hacks |
+| [Gamestegy — Corpo Assassin Build - The Hitman (A-Tier, atualizada em 15 October 2026)](https://gamestegy.com/post/cyberpunk-2077/1047/assassin-build) | lida | atributos, vantagens, Relic, cibernética, armas e combos de hacks |
+| [Gamestegy — Best Blades Build - Bladedancer (A-Tier, atualizada em 14 April 2024)](https://gamestegy.com/post/cyberpunk-2077/1049/blades-build) | lida | atributos, vantagens, Relic, cibernética, armas e combos de hacks |
+| [Gamestegy — Johnny Silverhand Build (B-Tier, atualizada em 18 March 2026)](https://gamestegy.com/post/cyberpunk-2077/1053/johnny-silverhand-build) | lida | atributos, vantagens, Relic, cibernética, armas e combos de hacks |
+| [Gamestegy — Katana Pistol Build - Guerilla (A-Tier, atualizada em 2 September 2026)](https://gamestegy.com/post/cyberpunk-2077/1065/katana-pistol-build) | lida | atributos, vantagens, Relic, cibernética, armas e combos de hacks |
+| [Gamestegy — Stealth Netrunner Build - The NET Ghost - 2.5 Update (S-Tier, atualizada em 17 November 2026)](https://gamestegy.com/post/cyberpunk-2077/1831/stealth-netrunner-build) | lida | atributos, vantagens, Relic, cibernética, armas e combos de hacks |
+| [Gamestegy — D Netrunner Build - Edgerunners 2 (A-Tier, atualizada em 23 October 2026)](https://gamestegy.com/post/cyberpunk-2077/1854/d-netrunner-build-edgerunner) | lida | atributos, vantagens, Relic, cibernética, armas e combos de hacks |
+| [Gamestegy — Dual Wield Netrunner Build - Dual Pistols (2.5) (B-Tier, atualizada em 9 November 2026)](https://gamestegy.com/post/cyberpunk-2077/1856/dual-pistol-netrunner-build) | lida | atributos, vantagens, Relic, cibernética, armas e combos de hacks |
+| [Gamestegy — Katana Netrunner Build - The NetWatch Ronin (Patch 2.51) (A-Tier, atualizada em 8 December 2026)](https://gamestegy.com/post/cyberpunk-2077/1858/katana-netrunner-build) | lida | atributos, vantagens, Relic, cibernética, armas e combos de hacks |
+| [Gamestegy — Ultimate Blackwall Netrunner Build - Canto Mk6 Cyberdeck (2.5) (S-Tier, atualizada em 29 November 2026)](https://gamestegy.com/post/cyberpunk-2077/1868/blackwall-netrunner-build) | lida | atributos, vantagens, Relic, cibernética, armas e combos de hacks |
+| [Gamestegy — Best Mantis Blades Build - The Wolverine - 2.5 Patch (A-Tier, atualizada em 3 November 2026)](https://gamestegy.com/post/cyberpunk-2077/386/the-wolverine-mantis-blades-build) | lida | atributos, vantagens, Relic, cibernética, armas e combos de hacks |
+| [Gamestegy — Gorilla Arms Build - The Ultimate King Kong - 2.5 Update (A-Tier, atualizada em 5 November 2026)](https://gamestegy.com/post/cyberpunk-2077/389/king-kong-gorilla-arms-melee-build) | lida | atributos, vantagens, Relic, cibernética, armas e combos de hacks |
+| [Gamestegy — Best Ninja Build - Shinobi Cyberninja (2.5 Patch) (A-Tier, atualizada em 16 December 2026)](https://gamestegy.com/post/cyberpunk-2077/674/ninja-builds) | lida | atributos, vantagens, Relic, cibernética, armas e combos de hacks |
+| [Gamestegy — Best Monowire Build - Patch 2.51 (A-Tier, atualizada em 9 December 2026)](https://gamestegy.com/post/cyberpunk-2077/676/monowire-build) | lida | atributos, vantagens, Relic, cibernética, armas e combos de hacks |
+| [Gamestegy — Best Sniper Build - The Ultimate Hitman - Patch 2.51 (B-Tier, atualizada em 11 December 2026)](https://gamestegy.com/post/cyberpunk-2077/688/best-sniper-build) | lida | atributos, vantagens, Relic, cibernética, armas e combos de hacks |
+| [Gamestegy — Netgunner - Smart Weapons Build - Fastest MaxTac Clear (2.5) (S-Tier, atualizada em 10 November 2026)](https://gamestegy.com/post/cyberpunk-2077/689/smart-weapon-builds) | lida | atributos, vantagens, Relic, cibernética, armas e combos de hacks |
+| [Gamestegy — Best Shotgun Build - 2.5 Patch (B-Tier, atualizada em 18 October 2026)](https://gamestegy.com/post/cyberpunk-2077/690/shotgun-build) | lida | atributos, vantagens, Relic, cibernética, armas e combos de hacks |
+| [Gamestegy — Best Assault Rifle build - Commando (C-Tier, atualizada em 2 June 2024)](https://gamestegy.com/post/cyberpunk-2077/693/assault-rifle-build) | lida | atributos, vantagens, Relic, cibernética, armas e combos de hacks |
+| [Gamestegy — Tech Weapons Build - The Nomad Engineer (A-Tier, atualizada em 21 April 2026)](https://gamestegy.com/post/cyberpunk-2077/694/engineer-builds) | lida | atributos, vantagens, Relic, cibernética, armas e combos de hacks |
+| [Gamestegy — Best Dual Wield Build - Gunslinger Pistol (2.5) (A-Tier, atualizada em 9 November 2026)](https://gamestegy.com/post/cyberpunk-2077/695/best-pistol-and-revolver-build) | lida | atributos, vantagens, Relic, cibernética, armas e combos de hacks |
+| [Gamestegy — Best Netrunner Build - 10K+ Combo Damage - 2.51 Patch (S-Tier, atualizada em 11 December 2026)](https://gamestegy.com/post/cyberpunk-2077/698/netrunner-build) | lida | atributos, vantagens, Relic, cibernética, armas e combos de hacks |
+| [Gamestegy — Best Sandevistan Build - 150%+ Crit DMG, Cyberpsycho (Patch 2.5) (S-Tier, atualizada em 3 December 2026)](https://gamestegy.com/post/cyberpunk-2077/742/sandevistan-build) | lida | atributos, vantagens, Relic, cibernética, armas e combos de hacks |
+| [Gamestegy — Best Throwing Knife Build (B-Tier, atualizada em 14 March 2024)](https://gamestegy.com/post/cyberpunk-2077/744/throwing-knife-build) | lida | atributos, vantagens, Relic, cibernética, armas e combos de hacks |
+| [Gamestegy — David Martinez Build - Ultimate Edgerunner - 2.5 Patch (B-Tier, atualizada em 22 October 2026)](https://gamestegy.com/post/cyberpunk-2077/912/david-martinez-build) | lida | atributos, vantagens, Relic, cibernética, armas e combos de hacks |
+| [Gamestegy — Best Samurai Katana Build (S-Tier, atualizada em 21 November 2026)](https://gamestegy.com/post/cyberpunk-2077/915/samurai-katana-build) | lida | atributos, vantagens, Relic, cibernética, armas e combos de hacks |
+| [Gamestegy — Best Stealth Build - Shadow Spectre - (2.51 Patch) (A-Tier, atualizada em 17 December 2026)](https://gamestegy.com/post/cyberpunk-2077/921/stealth-build) | lida | atributos, vantagens, Relic, cibernética, armas e combos de hacks |
+| [Gamestegy — Best Solo Build - The Ultimate Merc (A-Tier, atualizada em 23 June 2025)](https://gamestegy.com/post/cyberpunk-2077/929/solo-build) | lida | atributos, vantagens, Relic, cibernética, armas e combos de hacks |
+| [Gamestegy — Lucy Netrunner Build - Edgerunners (2.5 Patch) (B-Tier, atualizada em 8 December 2026)](https://gamestegy.com/post/cyberpunk-2077/940/lucy-build) | lida | atributos, vantagens, Relic, cibernética, armas e combos de hacks |
+| [Fextralife — Phantom Liberty Build: Silent Deadeye (25 set. 2023)](https://fextralife.com/cyberpunk-2077-phantom-liberty-build-silent-deadeye/) | lida | build parcial de atirador furtivo: atributos, vantagens, Relic e armas |
+| [Fextralife — Phantom Liberty Build: Rocket Doombringer (26 set. 2023)](https://fextralife.com/cyberpunk-2077-phantom-liberty-build-rocket-doombringer/) | lida | build parcial de tanque com lança-projéteis, escopetas e metralhadoras |
 
 ## Comunidade
 
@@ -208,6 +242,7 @@ Números lidos na data da pesquisa. O conteúdo em vídeo não foi assistido: us
 | [Capacidade cibernética 424](https://www.youtube.com/watch?v=Cuc5rPfyHC0) | T7 PDM | 2024-01 | 332.279 | 4.733 | só título e métricas |
 | [Cyber Commando AR & SMG](https://www.youtube.com/watch?v=4OHzVj6FaBk) | Dalfang | 2023-11 | 330.129 | 5.076 | build decodificada |
 | [Top 10 Weapons](https://www.youtube.com/watch?v=pa_F5o-ph9U) | NorZZa | 2025-12 | 327.265 | 4.295 | só título e métricas |
+| [TOP 5 MOST OP BUILDS IN CYBERPUNK 2077! Cyberpunk 2077 Best Builds (NEW META)](https://www.youtube.com/watch?v=Dtebhxe2w5Q) | KaidGames2 | 2026-02 | 285.985 | 2.557 | só título, capítulos e métricas; sem link do planejador |
 | [David Martinez Sandevistan](https://www.youtube.com/watch?v=fQueIlGoHn0) | Blur. | 2026-07 | 266.109 | 5.182 | só título e métricas |
 | [Lucy Monowire](https://www.youtube.com/watch?v=nuuafbqTupQ) | NorZZa | 2023-09 | 240.600 | 3.721 | build decodificada |
 | [Silent Deadeye](https://www.youtube.com/watch?v=az-223HO4os) | Fextralife | 2023-09 | 226.640 | 3.060 | só título e métricas |

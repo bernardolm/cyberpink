@@ -444,6 +444,636 @@
 			"classes": [
 				"blunt"
 			]
+		},
+		"Apparition": {
+			"pt": "Aparição",
+			"kind": "Pistola tecnológica",
+			"obtain": "“Homem primata” (War Pigs): Frank Nostra a solta; só com o passado Corporativo",
+			"availability": "só passado Corporativo; Herold vende",
+			"classes": [
+				"handguns",
+				"tech"
+			]
+		},
+		"Chaos": {
+			"pt": "Caos",
+			"kind": "Pistola tecnológica",
+			"obtain": "“Una chamba pro Dex” (The Pickup): Royce a solta se for neutralizado",
+			"availability": "perdível; Herold vende",
+			"classes": [
+				"handguns",
+				"tech"
+			]
+		},
+		"Death and Taxes": {
+			"pt": "Morte e juros",
+			"kind": "Pistola de potência",
+			"obtain": "“Mulher de fases” (Ex-Factor): escritório de Maiko, no Clouds",
+			"availability": "perdível; Herold vende",
+			"classes": [
+				"handguns"
+			]
+		},
+		"Lexington x-MOD2": {
+			"pt": "Lexington x-MOD2",
+			"kind": "Pistola de potência",
+			"obtain": "“Tiro ao álvaro” (Shoot To Thrill): prêmio de primeiro lugar no concurso de tiro de Robert Wilson",
+			"availability": "perdível",
+			"classes": [
+				"handguns"
+			]
+		},
+		"Lizzie": {
+			"pt": "Lizzie",
+			"kind": "Pistola tecnológica",
+			"obtain": "“Boneca cibernética” (Automatic Love): sala privada do Lizzie’s Bar",
+			"availability": "perdível; Herold vende",
+			"classes": [
+				"handguns",
+				"tech"
+			]
+		},
+		"Plan B": {
+			"pt": "Plano B",
+			"kind": "Pistola de potência",
+			"obtain": "Corpo de Dexter DeShawn no Lixão municipal, depois do ato 1",
+			"availability": "não perdível; Herold vende",
+			"classes": [
+				"handguns"
+			]
+		},
+		"Seraph": {
+			"pt": "Serafim",
+			"kind": "Pistola de potência",
+			"obtain": "“Deus abençoe esta bagunça” (God Bless This Mess): chega ao estoque depois dos serviços de Sebastian “Padre” Ibarra",
+			"availability": "não perdível",
+			"classes": [
+				"handguns"
+			]
+		},
+		"Skippy": {
+			"pt": "Capanga",
+			"kind": "Pistola inteligente",
+			"obtain": "Ao lado de um corpo num beco de Vista del Rey, em Heywood, depois de “Da lama ao caos” (Playing for Time); missão “Capanga” (Machine Gun)",
+			"availability": "não perdível",
+			"classes": [
+				"handguns",
+				"smart"
+			]
+		},
+		"Crash": {
+			"pt": "Pane",
+			"kind": "Revólver de potência",
+			"obtain": "“Um certo alguém” (Following the River): River entrega",
+			"availability": "não perdível",
+			"classes": [
+				"handguns"
+			]
+		},
+		"Doom Doom": {
+			"pt": "Doom Doom",
+			"kind": "Revólver de potência",
+			"obtain": "“Second Conflict” (Second Conflict): Dum Dum a solta",
+			"availability": "perdível; Herold vende",
+			"classes": [
+				"handguns"
+			]
+		},
+		"Coronation": {
+			"pt": "Coroação",
+			"kind": "Revólver tecnológico",
+			"obtain": "“Repressão” (Clampdown): recompensa da missão de Wakako",
+			"availability": "depende de completar a missão",
+			"classes": [
+				"handguns",
+				"tech"
+			]
+		},
+		"Divided We Stand": {
+			"pt": "Separados, fracassaremos",
+			"kind": "Fuzil de assalto inteligente",
+			"obtain": "“Um lugar do caralho” (Stadium Love): superar a pontuação de Walker ou enfrentar a 6th Street",
+			"availability": "não perdível",
+			"classes": [
+				"ar_smg",
+				"smart"
+			]
+		},
+		"Hypercritical": {
+			"pt": "Supercrítico",
+			"kind": "Fuzil de precisão de potência",
+			"obtain": "Serviço “Armadilha na gaiola de concreto” (Concrete Cage Trap): Mike Pequeno entrega",
+			"availability": "durante o serviço",
+			"classes": [
+				"precision"
+			]
+		},
+		"Moron Labe": {
+			"pt": "Moron Labe",
+			"kind": "Fuzil de assalto de potência",
+			"obtain": "Especificação de criação: Anton Kolev, Atividade suspeita de crime organizado em West Wind Estate",
+			"availability": "não perdível",
+			"classes": [
+				"ar_smg"
+			]
+		},
+		"Mox": {
+			"pt": "Mox",
+			"kind": "Escopeta de potência",
+			"obtain": "“Pyramid Song” (Pyramid Song): Judy deixa a arma no apartamento dela",
+			"availability": "não perdível",
+			"classes": [
+				"shotgun_lmg"
+			]
+		},
+		"Black Unicorn": {
+			"pt": "Unicórnio Preto",
+			"kind": "Katana",
+			"obtain": "Esconderijo, como recompensa da GOG",
+			"availability": "recompensa da GOG",
+			"classes": [
+				"blades"
+			]
+		},
+		"Butcher's Cleaver": {
+			"pt": "Faca de açougueiro",
+			"kind": "Faca",
+			"obtain": "“Welcome to terreiro” (M'ap Tann Pèlen): açougue de Rolland",
+			"availability": "perdível; Herold vende",
+			"classes": [
+				"blades"
+			]
+		},
+		"Cocktail Stick": {
+			"pt": "Palito de coquetel",
+			"kind": "Katana",
+			"obtain": "“Boneca cibernética” (Automatic Love): camarim do Clouds",
+			"availability": "perdível; Herold vende",
+			"classes": [
+				"blades"
+			]
+		},
+		"Caretaker's Spade": {
+			"pt": "Pá de zelador",
+			"kind": "Martelo",
+			"obtain": "“Batendo na porta do céu” (Knockin' on Heaven's Door): selva da Torre Arasaka",
+			"availability": "perdível; volta após o final",
+			"classes": [
+				"blunt"
+			]
+		},
+		"Cottonmouth": {
+			"pt": "Boca-de-algodão",
+			"kind": "Contundente de uma mão",
+			"obtain": "“Garota de aluguel” (The Space in Between): clínica do Dedos",
+			"availability": "perdível",
+			"classes": [
+				"blunt"
+			]
+		},
+		"Jinchu-maru": {
+			"pt": "Jinchu-maru",
+			"kind": "Katana",
+			"obtain": "“Eu quero é botar meu bloco na rua” (Play It Safe): espólio de Sandayu Oda",
+			"availability": "perdível; Herold vende",
+			"classes": [
+				"blades"
+			]
+		},
+		"Stinger": {
+			"pt": "Aguilhão",
+			"kind": "Faca de arremesso",
+			"obtain": "“Vida passageira” (I'll Fly Away): Mitch entrega",
+			"availability": "não perdível",
+			"classes": [
+				"throwing"
+			]
+		},
+		"Tinker Bell": {
+			"pt": "Sininho",
+			"kind": "Contundente de uma mão",
+			"obtain": "“The Hunt” (The Hunt): sala de controle da Fazenda Edgewood",
+			"availability": "perdível; Herold vende",
+			"classes": [
+				"blunt"
+			]
+		},
+		"Tsumetogi": {
+			"pt": "Tsumetogi",
+			"kind": "Katana",
+			"obtain": "“Teto de vidro” (Pisces): cobertura de Hiromi Sato, no Megaprédio H8",
+			"availability": "perdível; Herold vende",
+			"classes": [
+				"blades"
+			]
+		},
+		"Sir John Phallustiff": {
+			"pt": "Sir John Phallustiff",
+			"kind": "Contundente de uma mão",
+			"obtain": "“Vênus de peles” (Venus in Furs): Meredith Stout deixa na cama",
+			"availability": "perdível; Herold vende",
+			"classes": [
+				"blunt"
+			]
+		},
+		"BFC 9000": {
+			"pt": "GBA 9000",
+			"kind": "Contundente de uma mão",
+			"obtain": "VA caído em Rancho Coronado, perto do Mirante da represa",
+			"availability": "perdível; Herold vende",
+			"classes": [
+				"blunt"
+			]
+		},
+		"Pariah": {
+			"pt": "Pária",
+			"kind": "Pistola tecnológica",
+			"obtain": "“Não olhe pra trás” (The Killing Moon): Reed a solta se você o enfrentar",
+			"availability": "Phantom Liberty; escolha",
+			"classes": [
+				"handguns",
+				"tech"
+			]
+		},
+		"Scorch": {
+			"pt": "Cremadora",
+			"kind": "Pistola tecnológica",
+			"obtain": "Esconderijo, como recompensa da GOG (GWENT e Phantom Liberty)",
+			"availability": "Phantom Liberty; recompensa da GOG",
+			"classes": [
+				"handguns",
+				"tech"
+			]
+		},
+		"Catahoula": {
+			"pt": "Catahoula",
+			"kind": "Pistola tecnológica",
+			"obtain": "Cargas aéreas repetíveis de Dogtown, em nível alto (quinta da série, depois da Chinook)",
+			"availability": "Phantom Liberty; não perdível",
+			"classes": [
+				"handguns",
+				"tech"
+			]
+		},
+		"Ambition": {
+			"pt": "Ambição",
+			"kind": "Pistola tecnológica",
+			"obtain": "“Recomeçar” (Go Your Own Way): presente de Hasan Demir, se você o salvou",
+			"availability": "Phantom Liberty; escolha",
+			"classes": [
+				"handguns",
+				"tech"
+			]
+		},
+		"Cheetah": {
+			"pt": "Guepardo",
+			"kind": "Pistola de potência",
+			"obtain": "“A vida é desafio” (No Easy Way Out): Angelica Whelan a solta se for neutralizada",
+			"availability": "Phantom Liberty; escolha",
+			"classes": [
+				"handguns"
+			]
+		},
+		"Crimestopper": {
+			"pt": "Anti-crime",
+			"kind": "Pistola inteligente",
+			"obtain": "Serviço “O coração mais pesado” (Heaviest of Hearts): maleta da sala VIP 06 do Heavy Hearts",
+			"availability": "Phantom Liberty; Herold vende",
+			"classes": [
+				"handguns",
+				"smart"
+			]
+		},
+		"Ogou": {
+			"pt": "Ogou",
+			"kind": "Pistola inteligente",
+			"obtain": "Serviço “Tratamento dos sintomas” (Treating Symptoms): robô de elite do final",
+			"availability": "Phantom Liberty; não perdível",
+			"classes": [
+				"handguns",
+				"smart"
+			]
+		},
+		"Riskit": {
+			"pt": "Riskit",
+			"kind": "Pistola de potência",
+			"obtain": "“Erva venenosa” (Shot by Both Sides): Bree Whitney a solta se neutralizada; se sobreviver, deixa a arma por perto",
+			"availability": "Phantom Liberty; conforme o desfecho",
+			"classes": [
+				"handguns"
+			]
+		},
+		"Rook": {
+			"pt": "Rook",
+			"kind": "Pistola de potência",
+			"obtain": "Esconderijo do Slider, sob a Agulha, código 941229 (“Presente de um Beija-Flor” — Voodoo Treasure)",
+			"availability": "Phantom Liberty; não perdível",
+			"classes": [
+				"handguns"
+			]
+		},
+		"Kappa x-MOD2": {
+			"pt": "Kappa x-MOD2",
+			"kind": "Pistola inteligente",
+			"obtain": "Restaurante abandonado ao sul de Tranquil Terrace, depois de “O espião e o “jeitinho”” (Spy in the Jungle); a passagem exige Corpo",
+			"availability": "Phantom Liberty; não perdível",
+			"classes": [
+				"handguns",
+				"smart"
+			]
+		},
+		"Bald Eagle": {
+			"pt": "Águia de aço",
+			"kind": "Revólver de potência",
+			"obtain": "“Vai dar merda” (Firestarter): corpo de Kurt Hansen, com qualquer lado",
+			"availability": "Phantom Liberty; Herold vende",
+			"classes": [
+				"handguns"
+			]
+		},
+		"Gris-Gris": {
+			"pt": "Gris-Gris",
+			"kind": "Revólver tecnológico",
+			"obtain": "Esconderijo do Slider, sala fechada; a chave sai do serviço “Tratamento dos sintomas” (Treating Symptoms)",
+			"availability": "Phantom Liberty; não perdível",
+			"classes": [
+				"handguns",
+				"tech"
+			]
+		},
+		"Rosco": {
+			"pt": "Rosco",
+			"kind": "Revólver de potência",
+			"obtain": "Serviço “Aguardando Dodger” (Waiting for Dodger): Dodger o solta",
+			"availability": "Phantom Liberty; não perdível",
+			"classes": [
+				"handguns"
+			]
+		},
+		"Laika": {
+			"pt": "Laika",
+			"kind": "Revólver tecnológico",
+			"obtain": "Carga aérea única na piscina do motel Los Osos, em Dogtown",
+			"availability": "Phantom Liberty; Herold vende",
+			"classes": [
+				"handguns",
+				"tech"
+			]
+		},
+		"Taigan": {
+			"pt": "Taigan",
+			"kind": "Revólver de potência",
+			"obtain": "Carga aérea única na torre mais ao norte do restaurante Capitán Caliente, em Dogtown",
+			"availability": "Phantom Liberty; Herold vende",
+			"classes": [
+				"handguns"
+			]
+		},
+		"Nokota Osprey": {
+			"pt": "NDI Osprey",
+			"kind": "Fuzil de alta precisão de potência",
+			"obtain": "“Apostas & Certezas” (Birds with Broken Wings): arsenal do refúgio de Alex",
+			"availability": "Phantom Liberty; Herold vende",
+			"classes": [
+				"precision"
+			]
+		},
+		"Hawk": {
+			"pt": "Falcão",
+			"kind": "Fuzil de assalto de potência",
+			"obtain": "“Estado violência” (Lucretia My Reflection): Rosalind Myers a deixa",
+			"availability": "Phantom Liberty; não perdível",
+			"classes": [
+				"ar_smg"
+			]
+		},
+		"Yasha": {
+			"pt": "Yasha",
+			"kind": "Fuzil de alta precisão inteligente",
+			"obtain": "Herold Lowe vende, no estádio da EBM Petrochem, depois de “Boas-vindas ao Paraíso” (Welcome to Paradise)",
+			"availability": "Phantom Liberty; Herold vende",
+			"classes": [
+				"precision",
+				"smart"
+			]
+		},
+		"Foxhound": {
+			"pt": "Foxhound",
+			"kind": "Fuzil de alta precisão tecnológico",
+			"obtain": "Cargas aéreas repetíveis de Dogtown, em nível alto (última da série de seis)",
+			"availability": "Phantom Liberty; não perdível",
+			"classes": [
+				"precision",
+				"tech"
+			]
+		},
+		"Chinook": {
+			"pt": "Chinook",
+			"kind": "Fuzil de assalto de potência",
+			"obtain": "Cargas aéreas repetíveis de Dogtown, em nível alto (quarta da série, depois da AmStaff)",
+			"availability": "Phantom Liberty; não perdível",
+			"classes": [
+				"ar_smg"
+			]
+		},
+		"Pit Bull": {
+			"pt": "Pit Bull",
+			"kind": "Fuzil de assalto de potência",
+			"obtain": "Cargas aéreas repetíveis de Dogtown, em nível alto (segunda da série, depois da Chesapeake)",
+			"availability": "Phantom Liberty; não perdível",
+			"classes": [
+				"ar_smg"
+			]
+		},
+		"Achilles x-MOD2": {
+			"pt": "Achilles x-MOD2",
+			"kind": "Fuzil de precisão tecnológico",
+			"obtain": "Quarto secreto ao lado de um quebra-mar em ruínas, em frente ao Black Sapphire",
+			"availability": "Phantom Liberty; não perdível",
+			"classes": [
+				"precision",
+				"tech"
+			]
+		},
+		"Kyubi x-MOD2": {
+			"pt": "Kyubi x-MOD2",
+			"kind": "Fuzil de assalto de potência",
+			"obtain": "No fundo de um fosso com água, em frente ao terminal de dados do Golden Pacific",
+			"availability": "Phantom Liberty; não perdível",
+			"classes": [
+				"ar_smg"
+			]
+		},
+		"Umbra x-MOD2": {
+			"pt": "Umbra x-MOD2",
+			"kind": "Fuzil de assalto de potência",
+			"obtain": "Hotel Wild Blue, em Terra Cognita, 24 horas depois da primeira carga aérea de “Estado violência” (Lucretia My Reflection)",
+			"availability": "Phantom Liberty; não perdível",
+			"classes": [
+				"ar_smg"
+			]
+		},
+		"Amstaff": {
+			"pt": "AmStaff",
+			"kind": "Escopeta de potência",
+			"obtain": "Cargas aéreas repetíveis de Dogtown, em nível alto (terceira da série, depois da Pit Bull)",
+			"availability": "Phantom Liberty; não perdível",
+			"classes": [
+				"shotgun_lmg"
+			]
+		},
+		"Alabai": {
+			"pt": "Alabai",
+			"kind": "Escopeta de potência",
+			"obtain": "Carga aérea única em frente ao Brave Atlas, depois da primeira carga",
+			"availability": "Phantom Liberty; Herold vende",
+			"classes": [
+				"shotgun_lmg"
+			]
+		},
+		"Pozhar x-MOD2": {
+			"pt": "Pozhar x-MOD2",
+			"kind": "Escopeta de potência",
+			"obtain": "Quarto secreto de um prédio em ruínas ao lado da rua Elizabeth Kress; a porta só abre de 1:00 às 5:00",
+			"availability": "Phantom Liberty; não perdível",
+			"classes": [
+				"shotgun_lmg"
+			]
+		},
+		"Wild Dog": {
+			"pt": "Cão Selvagem",
+			"kind": "Metralhadora leve de potência",
+			"obtain": "“Vai dar merda” (Firestarter): corpo de Kurt Hansen, com qualquer lado",
+			"availability": "Phantom Liberty; Herold vende",
+			"classes": [
+				"shotgun_lmg"
+			]
+		},
+		"Guillotine x-MOD2": {
+			"pt": "Guilhotina x-MOD2",
+			"kind": "Submetralhadora de potência",
+			"obtain": "Casa de contêiner de Longshore Stacks; exige 10 de Corpo ou de Habilidade técnica, ou quebre a janela",
+			"availability": "Phantom Liberty; não perdível",
+			"classes": [
+				"ar_smg"
+			]
+		},
+		"MA70 HB x-MOD2": {
+			"pt": "MA70 HB x-MOD2",
+			"kind": "Metralhadora leve de potência",
+			"obtain": "Valgus acidentado ao lado do Centro de Spa e Bem-estar Luxor High; exige 10 de Corpo",
+			"availability": "Phantom Liberty; não perdível",
+			"classes": [
+				"shotgun_lmg"
+			]
+		},
+		"Erebus": {
+			"pt": "Erebus",
+			"kind": "Submetralhadora de potência",
+			"obtain": "Especificação em “Phantom self” (Somewhat Damaged), setor 2 do Cynosure; fabricada após “Que país é esse?” (This Corrosion)",
+			"availability": "Phantom Liberty; caminho de Reed",
+			"classes": [
+				"ar_smg"
+			]
+		},
+		"Fang": {
+			"pt": "Dente de sabre",
+			"kind": "Faca de arremesso",
+			"obtain": "“Vai dar merda” (Firestarter): Kurt Hansen a solta, se você ajudar Reed",
+			"availability": "Phantom Liberty; escolha",
+			"classes": [
+				"throwing"
+			]
+		},
+		"Crowbar": {
+			"pt": "Pé de cabra",
+			"kind": "Contundente de uma mão",
+			"obtain": "“Phantom self” (Somewhat Damaged): caixa atrás de uma porta com teste de Corpo",
+			"availability": "Phantom Liberty; caminho de Reed",
+			"classes": [
+				"blunt"
+			]
+		},
+		"Agaou": {
+			"pt": "Agaou",
+			"kind": "Machado de arremesso",
+			"obtain": "Atividade criminosa intensificada dos Garotos Vodus: Ayo Zarin a solta",
+			"availability": "Phantom Liberty; durante a atividade",
+			"classes": [
+				"throwing"
+			]
+		},
+		"Volkodav": {
+			"pt": "Volkodav",
+			"kind": "Facão",
+			"obtain": "Serviço “Aguardando Dodger” (Waiting for Dodger): delegacia abandonada de Pacifica",
+			"availability": "Phantom Liberty; Herold vende",
+			"classes": [
+				"blades"
+			]
+		},
+		"Baby Boomer": {
+			"pt": "Espanca-neném",
+			"kind": "Taco",
+			"obtain": "“Maluco beleza” (Dazed and Confused): Lina a deixa no balcão",
+			"availability": "Phantom Liberty; escolha",
+			"classes": [
+				"blunt"
+			]
+		},
+		"Gwynbleidd": {
+			"pt": "Gwynbleidd",
+			"kind": "Espada",
+			"obtain": "Esconderijo, como recompensa da GOG (The Witcher 3 e Phantom Liberty)",
+			"availability": "Phantom Liberty; recompensa da GOG",
+			"classes": [
+				"blades"
+			]
+		},
+		"Baseball Bat x-MOD2": {
+			"pt": "Taco de baseball xMOD2",
+			"kind": "Taco",
+			"obtain": "Num quebra-mar perto do Black Sapphire",
+			"availability": "Phantom Liberty; não perdível",
+			"classes": [
+				"blunt"
+			]
+		},
+		"Claw x-MOD2": {
+			"pt": "Claw x-MOD2",
+			"kind": "Machado de arremesso",
+			"obtain": "No alto do clube Heavy Hearts",
+			"availability": "Phantom Liberty; não perdível",
+			"classes": [
+				"throwing"
+			]
+		},
+		"Cut-o-Matic x-MOD2": {
+			"pt": "Laminomática x-MOD2",
+			"kind": "Espada serrilhada",
+			"obtain": "Cravada na cabeça de um corpo entre o Explorador da CEE e Digimortal, em Terra Cognita",
+			"availability": "Phantom Liberty; não perdível",
+			"classes": [
+				"blades"
+			]
+		},
+		"Boar Carver": {
+			"pt": "Boar Carver",
+			"kind": "Faca de arremesso",
+			"obtain": "Mensagens de Ariadne, no apartamento de V (2.5)",
+			"availability": "não perdível",
+			"classes": [
+				"throwing"
+			]
+		},
+		"Sihil": {
+			"pt": "Sihil",
+			"kind": "Espada",
+			"obtain": "Mensagens de Ariadne, no apartamento de V (2.5)",
+			"availability": "não perdível",
+			"classes": [
+				"blades"
+			]
 		}
 	},
 	"cyberware": {

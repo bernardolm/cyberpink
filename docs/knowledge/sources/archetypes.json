@@ -1335,5 +1335,422 @@
 		"blend": {
 			"gunslinger": 1.0
 		}
+	},
+	"adam_smasher": {
+		"name": "Adam Smasher",
+		"group": "theme",
+		"summary": "Metralhadoras leves, escopetas e lança-projéteis no braço, no estilo do borg da Arasaka",
+		"os": "Sandevistan",
+		"difficulty": "Baixa",
+		"weapon_classes": [
+			"shotgun_lmg"
+		],
+		"milestones": [
+			[
+				"Body",
+				9
+			],
+			[
+				"Technical Ability",
+				9
+			],
+			[
+				"Reflexes",
+				9
+			],
+			[
+				"Body",
+				15
+			],
+			[
+				"Technical Ability",
+				15
+			],
+			[
+				"Body",
+				20
+			],
+			[
+				"Reflexes",
+				15
+			],
+			[
+				"Technical Ability",
+				20
+			],
+			[
+				"Reflexes",
+				20
+			],
+			[
+				"Cool",
+				15
+			]
+		],
+		"cyberware": [
+			"Militech Falcon",
+			"Projectile Launch System",
+			"Kerenzikov",
+			"Kerenzikov Boost System",
+			"Defenzikov",
+			"Shock-n-Awe",
+			"Spring Joints",
+			"Epimorphic Skeleton",
+			"NeoFiber",
+			"Shock Absorber",
+			"Immovable Force",
+			"Biomonitor",
+			"Blood Pump",
+			"Axolotl",
+			"Painducer",
+			"Kiroshi Cockatrice Optics",
+			"Reinforced Tendons",
+			"Chitin",
+			"Black Mamba",
+			"Revulsor",
+			"Heal-On-Kill"
+		],
+		"weapons": [
+			"Ba Xing Chong",
+			"Guts"
+		],
+		"hacks": [],
+		"cycle": "Mirar e avançar ativa o Kerenzikov (Defenzikov protege) → fogo contínuo nos pontos fracos com a metralhadora leve → lança-projéteis e granadas acumulam Piromania → Sandevistan quando o grupo aperta → Obliterar e curar com Biomonitor e Bomba de sangue.",
+		"weakness": "Gasta muita munição pesada, não tem furtividade e o lança-projéteis rende pouco sem as vantagens Relic (precisa de Phantom Liberty).",
+		"variation": "As metralhadoras leves que as fontes indicam (MA70 HB, Defender, Wild Dog) e o mod Firecracker ainda não estão no catálogo. A Gamestegy usa Militech \"Falcon\" Sandevistan com Kerenzikov; a AlcastHQ troca pela Militech \"Apogeu\" Sandevistan, lança-projéteis tóxico e Mamba-negra. A Ba Xing Chong só sai do esconderijo de Adam Smasher no pós-jogo.",
+		"relic": [
+			"Vulnerability Analytics",
+			"Machine Learning",
+			"Jailbreak",
+			"Launch Capacity Override"
+		],
+		"blend": {
+			"tank": 0.7,
+			"run_and_gun": 0.3
+		},
+		"sources": [
+			"https://gamestegy.com/post/cyberpunk-2077/1045/adam-smasher-build",
+			"https://alcasthq.com/cp2077-adam-smasher-build/"
+		]
+	},
+	"weak_kingsley": {
+		"name": "Weak Kingsley (King)",
+		"group": "theme",
+		"summary": "Revólver tecnológico, tiros carregados e Braços de gorila, no estilo de Edgerunners 2",
+		"os": "Compressor de cromo ou Frenesi",
+		"difficulty": "Média",
+		"weapon_classes": [
+			"handguns",
+			"tech",
+			"blunt"
+		],
+		"milestones": [
+			[
+				"Cool",
+				9
+			],
+			[
+				"Technical Ability",
+				9
+			],
+			[
+				"Body",
+				9
+			],
+			[
+				"Cool",
+				15
+			],
+			[
+				"Technical Ability",
+				15
+			],
+			[
+				"Body",
+				15
+			],
+			[
+				"Reflexes",
+				9
+			],
+			[
+				"Cool",
+				20
+			],
+			[
+				"Technical Ability",
+				20
+			],
+			[
+				"Reflexes",
+				15
+			],
+			[
+				"Body",
+				20
+			]
+		],
+		"cyberware": [
+			"Chrome Compressor",
+			"Zetatech Berserk",
+			"Gorilla Arms",
+			"Axolotl",
+			"Kerenzikov Boost System",
+			"Epimorphic Skeleton",
+			"Spring Joints",
+			"Rara Avis",
+			"Deep-field Visual Interface",
+			"Kerenzikov",
+			"NeoFiber",
+			"Defenzikov",
+			"Cellular Adapter",
+			"Pain Editor",
+			"Kiroshi Stalker Optics",
+			"Immovable Force",
+			"Shock Absorber",
+			"Heal-On-Kill",
+			"Electromag Recycler",
+			"Biomonitor",
+			"Jenkins' Tendons"
+		],
+		"weapons": [
+			"Comrade's Hammer",
+			"Dying Night"
+		],
+		"hacks": [],
+		"cycle": "Mirar e avançar ativa o Kerenzikov → carregar o revólver e soltar o Raio pela cobertura → Foco e Mira certeira garantem crítico na cabeça → de perto, Braços de gorila e Tremor caindo sobre o grupo → curar com Biomonitor.",
+		"weakness": "O tempo do Raio exige prática, não tem hacks nem furtividade e o corpo a corpo fica preso ao Frenesi na versão da AlcastHQ.",
+		"variation": "A Coronation, revólver do King na missão Clampdown, e os revólveres DR-12 Quasar e RT-46 Burya ainda não estão no catálogo. A Gamestegy usa Compressor de cromo; a AlcastHQ usa Frenesi Zetatech com Braços de gorila elétricos e Óptica Kiroshi \"Espreitador\". No começo, a Noite Macabra segura até a Coronation.",
+		"relic": [
+			"Jailbreak",
+			"Limiter Removal",
+			"Vulnerability Analytics",
+			"Machine Learning"
+		],
+		"blend": {
+			"gunslinger": 0.5,
+			"tech": 0.3,
+			"tank": 0.2
+		},
+		"sources": [
+			"https://gamestegy.com/post/cyberpunk-2077/1855/weak-king-build-edgerunners-2",
+			"https://alcasthq.com/cp2077-weak-kingsley-build/"
+		]
+	},
+	"d": {
+		"name": "D",
+		"group": "theme",
+		"summary": "Militech Canto, Portal da barreira negra e Turbinagem, no estilo do netrunner de Edgerunners 2",
+		"os": "Ciberdeque",
+		"difficulty": "Alta",
+		"weapon_classes": [
+			"smart",
+			"handguns"
+		],
+		"milestones": [
+			[
+				"Intelligence",
+				9
+			],
+			[
+				"Body",
+				9
+			],
+			[
+				"Technical Ability",
+				9
+			],
+			[
+				"Intelligence",
+				15
+			],
+			[
+				"Body",
+				15
+			],
+			[
+				"Intelligence",
+				20
+			],
+			[
+				"Technical Ability",
+				15
+			],
+			[
+				"Reflexes",
+				9
+			],
+			[
+				"Technical Ability",
+				20
+			],
+			[
+				"Cool",
+				9
+			]
+		],
+		"cyberware": [
+			"Militech Canto",
+			"Raven Microcyber",
+			"Ex-Disk",
+			"Memory Boost",
+			"Axolotl",
+			"Smart Link",
+			"Epimorphic Skeleton",
+			"Feen-X",
+			"Spring Joints",
+			"NeoFiber",
+			"Reflex Tuner",
+			"Synaptic Accelerator",
+			"Painducer",
+			"Countershell",
+			"Shock-n-Awe",
+			"Kiroshi Sentry Optics",
+			"Heal-On-Kill",
+			"Biomonitor",
+			"Blood Pump",
+			"Reinforced Tendons",
+			"Monowire"
+		],
+		"weapons": [
+			"Yinglong",
+			"Prototype: Shingen Mark V",
+			"Pride",
+			"Dying Night",
+			"La Chingona Dorada"
+		],
+		"hacks": [
+			[
+				"Turbinagem sem fim",
+				"Cyberware Malfunction → Cyberware Malfunction → Synapse Burnout → Sonic Shock",
+				"ativa Exploração integrada e mantém a Turbinagem"
+			],
+			[
+				"Sequência da Kiwi",
+				"Cyberware Malfunction → Short Circuit → Sonic Shock → Synapse Burnout",
+				"dano máximo em chefes, com 30+ de RAM"
+			],
+			[
+				"Grupo",
+				"Contagion → Short Circuit → Synapse Burnout → Blackwall Gateway",
+				"espalha pelo grupo a partir da Turbinagem"
+			]
+		],
+		"cycle": "Turbinagem abre a luta (Bomba relógio atordoa) → hacks pagos com vida se espalham pelo grupo → Portal da barreira negra frita as cibernéticas → Yinglong trava na hora e limpa o resto → Daemon sangrento, Biomonitor e Cura ao matar devolvem a vida.",
+		"weakness": "A Turbinagem drena a vida rápido, não tem ferramentas de furtividade e o Militech Canto só vem no fim de Phantom Liberty.",
+		"variation": "Até o Militech Canto, o Raven Microcyber já espalha os hacks na hora. A Gamestegy fecha a distância com pistolas de potência; a AlcastHQ usa a Yinglong e a Protótipo: Shingen Mark V. Lizzie, Lexington x-MOD2, Seraph e Dian ainda não estão no catálogo.",
+		"relic": [
+			"Vulnerability Analytics",
+			"Machine Learning"
+		],
+		"blend": {
+			"netrunner": 0.7,
+			"smart_netrunner": 0.3
+		},
+		"sources": [
+			"https://gamestegy.com/post/cyberpunk-2077/1854/d-netrunner-build-edgerunner",
+			"https://alcasthq.com/cp2077-d-netrunner-build/"
+		]
+	},
+	"morgan_blackhand": {
+		"name": "Morgan Blackhand",
+		"group": "theme",
+		"summary": "Submetralhadoras inteligentes, lança-projéteis no braço e Sandevistan, no estilo do solo lendário",
+		"os": "Sandevistan",
+		"difficulty": "Baixa",
+		"weapon_classes": [
+			"smart",
+			"ar_smg"
+		],
+		"milestones": [
+			[
+				"Reflexes",
+				9
+			],
+			[
+				"Technical Ability",
+				9
+			],
+			[
+				"Intelligence",
+				9
+			],
+			[
+				"Reflexes",
+				15
+			],
+			[
+				"Technical Ability",
+				15
+			],
+			[
+				"Body",
+				15
+			],
+			[
+				"Intelligence",
+				15
+			],
+			[
+				"Reflexes",
+				20
+			],
+			[
+				"Technical Ability",
+				20
+			],
+			[
+				"Cool",
+				9
+			]
+		],
+		"cyberware": [
+			"Militech Falcon",
+			"Projectile Launch System",
+			"Smart Link",
+			"Shock Absorber",
+			"Chitin",
+			"Subdermal Armor",
+			"Cellular Adapter",
+			"Self-ICE",
+			"Mechatronic Core",
+			"Kerenzikov Boost System",
+			"Axolotl",
+			"Kiroshi The Oracle Optics",
+			"Epimorphic Skeleton",
+			"Bionic Joints",
+			"Para Bellum",
+			"Rara Avis",
+			"NeoFiber",
+			"Reflex Tuner",
+			"Adrenaline Converter",
+			"Biomonitor",
+			"Blood Pump",
+			"Heal-On-Kill",
+			"Reinforced Tendons"
+		],
+		"weapons": [
+			"Prototype: Shingen Mark V",
+			"Chesapeake",
+			"Pizdets",
+			"Ba Xing Chong"
+		],
+		"hacks": [],
+		"cycle": "Escanear com a Óptica Kiroshi \"Oráculo\" → Sandevistan no meio do grupo (Bomba relógio atordoa) → rajadas inteligentes da Protótipo: Shingen Mark V → trocar para a Chesapeake em vez de recarregar (Submetraca) → lança-projéteis em grupos e mechs → curar com Biomonitor.",
+		"weakness": "Sem hacks; Edgerunner custa vida máxima e a Ba Xing Chong só sai no pós-jogo.",
+		"variation": "Sem Phantom Liberty, a Yinglong substitui a Chesapeake, o Proxiescudo ocupa o lugar da Chitin e o lança-projéteis dispara um foguete por vez. Até a Militech \"Falcon\" Sandevistan (nível 30), use a Sandevistan Dynalar.",
+		"relic": [
+			"Jailbreak",
+			"Launch Capacity Override",
+			"Vulnerability Analytics",
+			"Machine Learning"
+		],
+		"blend": {
+			"smart_netrunner": 0.5,
+			"run_and_gun": 0.5
+		},
+		"sources": [
+			"https://alcasthq.com/cp2077-morgan-blackhand-build/"
+		]
 	}
 }

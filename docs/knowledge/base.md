@@ -1,6 +1,6 @@
 # Base de conhecimento — builds de Cyberpunk 2077
 
-> Jogo na versão 2.51 com Phantom Liberty. Pesquisa de 2026-12-25. 193 vantagens, 93 builds de fontes diferentes (31 decodificadas de links do planejador oficial, todas sem violar a árvore), 221 URLs em `bibliography.md`.
+> Jogo na versão 2.51 com Phantom Liberty. Pesquisa de 2026-12-25. 193 vantagens, 93 builds de fontes diferentes (31 decodificadas de links do planejador oficial, todas sem violar a árvore), 230 URLs em `bibliography.md`.
 > Arquivo gerado. Não edite aqui: altere `sources/` e rode `python3 scripts/generate_knowledge.py`. O processo está em `method.md`.
 
 ## 1. Instruções para o agente

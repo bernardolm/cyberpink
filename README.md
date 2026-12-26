@@ -1,6 +1,6 @@
 # Cyberpink
 
-Planejador de build para **Cyberpunk 2077**. O jogador informa o personagem e o estilo; o app devolve atributos, vantagens em ordem de compra, Relic, cibernética, armas, hacks e veículos.
+Planejador de build para **Cyberpunk 2077**. O jogador informa o personagem, o arquétipo e 1 ou 2 classes de arma; o app devolve atributos, vantagens em ordem de compra, Relic, cibernética, armas, hacks e veículos.
 
 ## Rodar
 
@@ -45,7 +45,7 @@ Hexagonal: as dependências apontam sempre para o domínio.
 
 | Arquivo | Conteúdo |
 |---|---|
-| `docs/knowledge/base.md` | regras, fórmulas, 12 estilos, árvore completa, cibernética, hacks, armas, veículos e instruções para o agente |
+| `docs/knowledge/base.md` | regras, fórmulas, 13 arquétipos, 9 classes de arma, árvore completa, cibernética, hacks, armas, veículos e instruções para o agente |
 | `docs/knowledge/bibliography.md` | todas as URLs consultadas, com situação e uso |
 | `docs/knowledge/method.md` | processo de busca, triagem, extração, registro e atualização |
 | `docs/knowledge/sources/` | dados brutos editáveis |
@@ -55,7 +55,7 @@ Para usar com um agente: no app, **Copiar pedido para o agente**, e cole em um a
 
 ## Como a recomendação é feita
 
-A ordem vem do consenso entre builds publicadas: cada fonte vale um voto por estilo. O motor respeita atributos atuais, ranks, pré-requisitos e pontos disponíveis. A fórmula está na seção 4 de `docs/knowledge/base.md`.
+A ordem vem do consenso entre builds publicadas: cada fonte vale um voto por arquétipo e por classe de arma; a build soma a nota do arquétipo com a das classes escolhidas. O motor respeita atributos atuais, ranks, pré-requisitos e pontos disponíveis. A fórmula está na seção 4 de `docs/knowledge/base.md`.
 
 ## Design system
 
@@ -63,7 +63,7 @@ Tudo em `docs/design-system/`; lista de formatos em `docs/design-system/README.m
 
 ## Princípios
 
-1. Começar pelo estilo desejado.
+1. Começar pelo arquétipo e pelas classes de arma desejados.
 2. Mostrar o motivo e a adoção de cada escolha.
 3. Informar como obter e se é perdível.
 4. Respeitar custos, ranks, pré-requisitos, espaços e capacidade.

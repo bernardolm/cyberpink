@@ -1,6 +1,6 @@
 # Base de conhecimento — builds de Cyberpunk 2077
 
-> Jogo na versão 2.51 com Phantom Liberty. Pesquisa de 2026-12-25. 193 vantagens, 93 builds de fontes diferentes (31 decodificadas de links do planejador oficial, todas sem violar a árvore), 217 URLs em `bibliography.md`.
+> Jogo na versão 2.51 com Phantom Liberty. Pesquisa de 2026-12-25. 193 vantagens, 93 builds de fontes diferentes (31 decodificadas de links do planejador oficial, todas sem violar a árvore), 221 URLs em `bibliography.md`.
 > Arquivo gerado. Não edite aqui: altere `sources/` e rode `python3 scripts/generate_knowledge.py`. O processo está em `method.md`.
 
 ## 1. Instruções para o agente
@@ -1131,7 +1131,7 @@ Tiros na cabeça com Focus e Deadeye; o ramo Double Trouble (2.5) libera duas pi
 **Marcos da classe:** Moral 9 → Moral 15 → Moral 20.
 **Núcleo (adoção nas builds da classe):** Matar ou morrer (High Noon) 93%; Mano a mano (Head to Head) 93%; Mira certeira (Deadeye) 93%; Foco (Focus) 93%; Respiração profunda (Deep Breath) 87%; Morte à distância (California Reaper) 87%; Disparo longo (Long Shot) 87%; Recarregue e repita (Rinse and Reload) 80%; Saque rápido (Quick Draw) 73%; Molezinha (No Sweat) 93%; Nervos de tungstênio (Nerves of Tungsten-Steel) 67%; Correr e atirar (Run 'N' Gun) 53%; Treta em dobro (Double Trouble) 33%; Duas mãos direitas (Two Right Hands) 33%; Tequila tripla (Triple Tequila) 33%; Pitada de amor (Splash of Love) 33%; Desce dois, desce mais (Keep 'Em Comin') 33%.
 **Cibernética de sinergia:** Kerenzikov, Coprocessador balístico (Ballistic Coprocessor), Sistema lança-projéteis (Projectile Launch System), Suporte do córtex visual (Visual Cortex Support)†, Moldura cinética (Kinetic Frame), Absorção de choque (Shock Absorber), Força imutável (Immovable Force)*, Camuflagem óptica (Optical Camo).
-**Armas icônicas da classe:** Sua Majestade (Her Majesty); Malorian Arms 3516; La Chingona Dorada; Orgulho (Pride); Kongou; Noite Macabra (Dying Night); Genjiroh; Arcanjo (Archangel); Anistia (Amnesty); Fiel (Ol' Reliable); Martelo de Camarada (Comrade's Hammer); Mancenilha (Mancinella).
+**Armas icônicas da classe:** Sua Majestade (Her Majesty); Malorian Arms 3516; La Chingona Dorada; Orgulho (Pride); Kongou; Noite Macabra (Dying Night); Genjiroh; Arcanjo (Archangel); Anistia (Amnesty); Fiel (Ol' Reliable); Martelo de Camarada (Comrade's Hammer); Mancenilha (Mancinella); Aparição (Apparition); Caos (Chaos); Morte e juros (Death and Taxes); Lexington x-MOD2; Lizzie; Plano B (Plan B); Serafim (Seraph); Capanga (Skippy); Pane (Crash); Doom Doom; Coroação (Coronation); Pária (Pariah); Cremadora (Scorch); Catahoula; Ambição (Ambition); Guepardo (Cheetah); Anti-crime (Crimestopper); Ogou; Riskit; Rook; Kappa x-MOD2; Águia de aço (Bald Eagle); Gris-Gris; Rosco; Laika; Taigan.
 
 ### Fuzis de precisão — `precision`
 
@@ -1140,7 +1140,7 @@ Abrem o combate de longe; Long Shot tira a perda de dano por distância e Nerves
 **Marcos da classe:** Moral 9 → Moral 15 → Moral 20.
 **Núcleo (adoção nas builds da classe):** Mira certeira (Deadeye) 95%; Foco (Focus) 95%; Disparo longo (Long Shot) 90%; Morte à distância (California Reaper) 85%; Mano a mano (Head to Head) 95%; Molezinha (No Sweat) 90%; Saque rápido (Quick Draw) 80%; Nervos de tungstênio (Nerves of Tungsten-Steel) 80%; Respiração profunda (Deep Breath) 80%; Matar ou morrer (High Noon) 90%; Recarregue e repita (Rinse and Reload) 80%.
 **Cibernética de sinergia:** Óptica Kiroshi "Oráculo" (Kiroshi The Oracle Optics), Coprocessador balístico (Ballistic Coprocessor), Kerenzikov, Óptica Kiroshi "Clarividente" (Kiroshi Clairvoyant Optics), Proteção de alcance (RangeGuard), Camuflagem óptica (Optical Camo), Interface visual de profundidade de campo (Deep-field Visual Interface)*, Patas de lince (Lynx Paws).
-**Armas icônicas da classe:** Sentinela (Overwatch); Rasetsu; Descoberta (Breakthrough); Zero-Cinco (O'Five); Borzaya; Faisqueira (Sparky); Viuveiro (Widow Maker).
+**Armas icônicas da classe:** Sentinela (Overwatch); Rasetsu; Descoberta (Breakthrough); Zero-Cinco (O'Five); Borzaya; Faisqueira (Sparky); Viuveiro (Widow Maker); Supercrítico (Hypercritical); NDI Osprey (Nokota Osprey); Yasha; Foxhound; Achilles x-MOD2.
 
 ### Fuzis de assalto e submetralhadoras — `ar_smg`
 
@@ -1149,7 +1149,7 @@ Fogo automático em movimento; ramo de Reflexos com Dash, recarga e penetração
 **Marcos da classe:** Reflexos 9 → Reflexos 15 → Reflexos 20.
 **Núcleo (adoção nas builds da classe):** Atirador de elite (Sharpshooter) 86%; A prática leva à perfeição (Practice Makes Perfect) 79%; Atirar para relaxar (Shoot to Chill) 71%; Pronto, descansado, recarregado (Ready, Rested, Reloaded) 86%; Visão concentrada (Tunnel Vision) 79%; Sal na ferida (Salt in the Wound) 64%; Pistoleiro (Gundancer) 64%; Gosto por variedade (Spice of Life) 64%; Submetraca (Submachine Fun) 57%; Tiro ao vento (Spray and Pray) 50%; Mente sobre matéria (Mind Over Matter) 50%; Kerenzikov aéreo (Air Kerenzikov) 43%.
 **Cibernética de sinergia:** Kerenzikov, Absorção de choque (Shock Absorber), Coprocessador balístico (Ballistic Coprocessor), Óptica Kiroshi "Cocatriz" (Kiroshi Cockatrice Optics)*, Estimulante universal (Universal Booster).
-**Armas icônicas da classe:** Fenrir; Protótipo: Shingen Mark V (Prototype: Shingen Mark V); Yinglong; Pizdets; Chesapeake; Resolvedora de Problemas (Problem Solver); Serra Circular (Buzzsaw); Raiju; Hércules 3AX (Hercules 3AX); Psalm 11:6; Carmen; Prejudice.
+**Armas icônicas da classe:** Fenrir; Protótipo: Shingen Mark V (Prototype: Shingen Mark V); Yinglong; Pizdets; Chesapeake; Resolvedora de Problemas (Problem Solver); Serra Circular (Buzzsaw); Raiju; Hércules 3AX (Hercules 3AX); Psalm 11:6; Carmen; Prejudice; Separados, fracassaremos (Divided We Stand); Moron Labe; Falcão (Hawk); Chinook; Pit Bull; Kyubi x-MOD2; Umbra x-MOD2; Guilhotina x-MOD2 (Guillotine x-MOD2); Erebus.
 
 ### Escopetas e metralhadoras — `shotgun_lmg`
 
@@ -1158,7 +1158,7 @@ Dano de perto e obliteração pelo ramo de Corpo; escopetas e metralhadoras leve
 **Marcos da classe:** Corpo 9 → Corpo 15 → Corpo 20.
 **Núcleo (adoção nas builds da classe):** Obliteração espontânea (Spontaneous Obliteration) 100%; Descarga de sangue (Rush of Blood) 100%; Carnificina cara a cara (Close-quarters Carnage) 100%; Morre! Morre! Morre! (Die! Die! Die!) 100%; Sinistro (Dread) 100%; Como uma pena (Like a Feather) 86%; Balé de balas (Bullet Ballet) 86%; Não para, não para, não (Don't Stop Me Now) 86%; Sede de sangue (Bloodlust) 71%; Lacerar e rasgar (Rip and Tear) 57%; Rompe-crânio (Skullcracker) 57%; Massacre (Onslaught) 29%.
 **Cibernética de sinergia:** Absorção de choque (Shock Absorber), Parabelo (Para Bellum), Microgerador (Microgenerator), Força imutável (Immovable Force)*, Conversor de adrenalina (Adrenaline Converter)†, Converte-dor (Painducer), Sistema lança-projéteis (Projectile Launch System), Segundo Fôlego (Second Heart).
-**Armas icônicas da classe:** Ba Xing Chong; Tripa (Guts); Soberania (Sovereign); Ordem (Order); Bloody Maria; Dezertora (Dezerter); O Carrasco (The Headsman).
+**Armas icônicas da classe:** Ba Xing Chong; Tripa (Guts); Soberania (Sovereign); Ordem (Order); Bloody Maria; Dezertora (Dezerter); O Carrasco (The Headsman); Mox; AmStaff (Amstaff); Alabai; Pozhar x-MOD2; Cão Selvagem (Wild Dog); MA70 HB x-MOD2.
 
 ### Lâminas — `blades`
 
@@ -1167,7 +1167,7 @@ Katanas, facas, machetes e lâminas louva-a-deus; desvio de balas, Dash e finali
 **Marcos da classe:** Reflexos 9 → Reflexos 15 → Reflexos 20.
 **Núcleo (adoção nas builds da classe):** Chumbo e aço (Lead and Steel) 100%; Reflexão de balas (Bullet Deflect) 91%; Finalizador: espadachim (Finisher: Bladerunner) 91%; Flash e trovão (Flash and Thunderclap) 91%; Visão dobrada (Seeing Double) 91%; Clarão de aço (Flash of Steel) 91%; Oportunista (Opportunist) 91%; Essa vai longe (Going the Distance) 91%; Sanguinário (Slaughterhouse) 82%; Balas lentas (Bullet Time) 9%.
 **Cibernética de sinergia:** Trançado de cabo (Handle Wrap), Apunhalador (Stabber)†, Microrrotores (Microrotors)†, Medula densa (Dense Marrow), Interface visual de profundidade de campo (Deep-field Visual Interface)*, Lâminas louva-a-deus (Mantis Blades), Inversão periférica (Peripheral Inverse)*, Bomba de sangue (Blood Pump).
-**Armas icônicas da classe:** Byakko; Errata; Satori; Bisturi (Scalpel); Nehan.
+**Armas icônicas da classe:** Byakko; Errata; Satori; Bisturi (Scalpel); Nehan; Unicórnio Preto (Black Unicorn); Faca de açougueiro (Butcher's Cleaver); Palito de coquetel (Cocktail Stick); Jinchu-maru; Tsumetogi; Volkodav; Gwynbleidd; Laminomática x-MOD2 (Cut-o-Matic x-MOD2); Sihil.
 
 ### Contundentes e Braços de gorila — `blunt`
 
@@ -1176,7 +1176,7 @@ Martelos, tacos e Braços de gorila; controle de grupo com Quake e corpos arreme
 **Marcos da classe:** Corpo 9 → Corpo 15 → Corpo 20.
 **Núcleo (adoção nas builds da classe):** Demolição (Wrecking Ball) 100%; Tremor (Quake) 100%; Epicentro (Epicenter) 100%; Finalizador: arremesso brutal (Finisher: Savage Sling) 100%; Descoberta (Breakthrough) 100%; Mata-moscas (Fly Swatter) 100%; Absorção cinética (Kinetic Absorption) 100%; Bate-volta (Clapback) 100%; Efeito cascata (Ripple Effect) 100%; Pós-choque (Aftershock) 100%.
 **Cibernética de sinergia:** Braços de gorila (Gorilla Arms), Medula densa (Dense Marrow), Microrrotores (Microrotors)†, Frenesi BioDyne (BioDyne Berserk), Frenesi Militech (Militech Berserk)*, Estabilizador isométrico (Isometric Stabilizer)*.
-**Armas icônicas da classe:** Martelo da Sasquatch (Sasquatch's Hammer); Taco de baseball banhado a ouro (Gold-Plated Baseball Bat); Lei de Murphy (Murphy's Law).
+**Armas icônicas da classe:** Martelo da Sasquatch (Sasquatch's Hammer); Taco de baseball banhado a ouro (Gold-Plated Baseball Bat); Lei de Murphy (Murphy's Law); Pá de zelador (Caretaker's Spade); Boca-de-algodão (Cottonmouth); Sininho (Tinker Bell); Sir John Phallustiff; GBA 9000 (BFC 9000); Pé de cabra (Crowbar); Espanca-neném (Baby Boomer); Taco de baseball xMOD2 (Baseball Bat x-MOD2).
 
 ### Armas de arremesso — `throwing`
 
@@ -1185,7 +1185,7 @@ Facas e machados de arremesso com veneno (Scorpion Sting) e retorno às mãos (J
 **Marcos da classe:** Moral 9 → Moral 15 → Moral 20.
 **Núcleo (adoção nas builds da classe):** Finalizador: misericórdia (Finisher: Act of Mercy) 100%; Picada de escorpião (Scorpion Sting) 100%; Malabarista (Juggler) 100%; Salto de predador (Pounce) 100%; Mão leve (Sleight of Hand) 100%; Parasita (Parasite) 78%; Corrosão (Corrosion) 56%; Neurotoxina (Neurotoxin) 56%; Absorção de toxina acelerada (Accelerated Toxin Absorption) 56%; Passar adiante (Pay It Forward) 56%; Estilo acima de substância (Style Over Substance) 44%.
 **Cibernética de sinergia:** Trançado de cabo (Handle Wrap), Apunhalador (Stabber)†, Patas de lince (Lynx Paws), Camuflagem óptica (Optical Camo), Mamba-negra (Black Mamba)†.
-**Armas icônicas da classe:** Caça-cabeças (Headhunter); Presa-azul (Blue Fang).
+**Armas icônicas da classe:** Caça-cabeças (Headhunter); Presa-azul (Blue Fang); Aguilhão (Stinger); Dente de sabre (Fang); Agaou; Claw x-MOD2; Boar Carver.
 
 ### Armas inteligentes — `smart`
 
@@ -1194,7 +1194,7 @@ Projéteis teleguiados que exigem o SmartLink; Recirculation devolve RAM a cada 
 **Marcos da classe:** Inteligência 9 → Inteligência 15 → Inteligência 20.
 **Núcleo (adoção nas builds da classe):** Especialista em aquisição (Acquisition Specialist) 100%; Sub-rotinas de precisão (Precision Subroutines) 100%; Transferência de mira (Target Lock Transfer) 100%; Recirculação (Recirculation) 91%; Sinergia inteligente (Smart Synergy) 91%; Velocidade terminal (Terminal Velocity) 76%; Prisma de alvos (Targeting Prism) 61%; Sem escapatória (No Escape) 55%.
 **Cibernética de sinergia:** SmartLink (Smart Link), Óptica Kiroshi "Clarividente" (Kiroshi Clairvoyant Optics), Militech Paraline, Óptica Kiroshi "Cocatriz" (Kiroshi Cockatrice Optics)*.
-**Armas icônicas da classe:** Genjiroh; Protótipo: Shingen Mark V (Prototype: Shingen Mark V); Yinglong; Pizdets; Chesapeake; Hércules 3AX (Hercules 3AX); Ba Xing Chong.
+**Armas icônicas da classe:** Genjiroh; Protótipo: Shingen Mark V (Prototype: Shingen Mark V); Yinglong; Pizdets; Chesapeake; Hércules 3AX (Hercules 3AX); Ba Xing Chong; Capanga (Skippy); Separados, fracassaremos (Divided We Stand); Anti-crime (Crimestopper); Ogou; Kappa x-MOD2; Yasha.
 
 ### Armas tecnológicas — `tech`
 
@@ -1203,7 +1203,7 @@ Tiro carregado que atravessa cobertura; o Bolt dá dano extra quando solto na ja
 **Marcos da classe:** Habilidade Técnica 15 → Habilidade Técnica 20.
 **Núcleo (adoção nas builds da classe):** Raio (Bolt) 100%; Reação em cadeia (Chain Lightning) 100%; Relógio interno (Internal Clock) 100%; Tempestade de raios (Lightning Storm) 100%; Estado de choque (Shock Value) 83%; Em carga (In Charge) 83%.
 **Cibernética de sinergia:** Circuito de retorno (Feedback Circuit)†, Microgerador (Microgenerator), Absorção de choque (Shock Absorber), Sistema lança-projéteis (Projectile Launch System), Compressor de cromo (Chrome Compressor)*, Conversor de adrenalina (Adrenaline Converter)†.
-**Armas icônicas da classe:** Rasetsu; Descoberta (Breakthrough); Viuveiro (Widow Maker); Martelo de Camarada (Comrade's Hammer); Raiju; Ordem (Order).
+**Armas icônicas da classe:** Rasetsu; Descoberta (Breakthrough); Viuveiro (Widow Maker); Martelo de Camarada (Comrade's Hammer); Raiju; Ordem (Order); Aparição (Apparition); Caos (Chaos); Lizzie; Coroação (Coronation); Pária (Pariah); Cremadora (Scorch); Catahoula; Ambição (Ambition); Gris-Gris; Laika; Foxhound; Achilles x-MOD2.
 
 
 ## 6. Árvores de vantagens
@@ -1530,6 +1530,74 @@ RAM por tier. T5+ = variante icônica. † = tradução livre.
 | Martelo da Sasquatch (Sasquatch's Hammer) | Martelo | Sasquatch em “Chópis cêntis” (I Walk the Line) | não perdível |
 | Taco de baseball banhado a ouro (Gold-Plated Baseball Bat) | Taco | Piscina do Denny em “Second Conflict” | perdível |
 | Lei de Murphy (Murphy's Law) | Contundente de uma mão | Rota da Songbird: Albert Murphy em “Vai dar merda” (Firestarter) | Phantom Liberty; escolha |
+| Aparição (Apparition) | Pistola tecnológica | “Homem primata” (War Pigs): Frank Nostra a solta; só com o passado Corporativo | só passado Corporativo; Herold vende |
+| Caos (Chaos) | Pistola tecnológica | “Una chamba pro Dex” (The Pickup): Royce a solta se for neutralizado | perdível; Herold vende |
+| Morte e juros (Death and Taxes) | Pistola de potência | “Mulher de fases” (Ex-Factor): escritório de Maiko, no Clouds | perdível; Herold vende |
+| Lexington x-MOD2 | Pistola de potência | “Tiro ao álvaro” (Shoot To Thrill): prêmio de primeiro lugar no concurso de tiro de Robert Wilson | perdível |
+| Lizzie | Pistola tecnológica | “Boneca cibernética” (Automatic Love): sala privada do Lizzie’s Bar | perdível; Herold vende |
+| Plano B (Plan B) | Pistola de potência | Corpo de Dexter DeShawn no Lixão municipal, depois do ato 1 | não perdível; Herold vende |
+| Serafim (Seraph) | Pistola de potência | “Deus abençoe esta bagunça” (God Bless This Mess): chega ao estoque depois dos serviços de Sebastian “Padre” Ibarra | não perdível |
+| Capanga (Skippy) | Pistola inteligente | Ao lado de um corpo num beco de Vista del Rey, em Heywood, depois de “Da lama ao caos” (Playing for Time); missão “Capanga” (Machine Gun) | não perdível |
+| Pane (Crash) | Revólver de potência | “Um certo alguém” (Following the River): River entrega | não perdível |
+| Doom Doom | Revólver de potência | “Second Conflict” (Second Conflict): Dum Dum a solta | perdível; Herold vende |
+| Coroação (Coronation) | Revólver tecnológico | “Repressão” (Clampdown): recompensa da missão de Wakako | depende de completar a missão |
+| Separados, fracassaremos (Divided We Stand) | Fuzil de assalto inteligente | “Um lugar do caralho” (Stadium Love): superar a pontuação de Walker ou enfrentar a 6th Street | não perdível |
+| Supercrítico (Hypercritical) | Fuzil de precisão de potência | Serviço “Armadilha na gaiola de concreto” (Concrete Cage Trap): Mike Pequeno entrega | durante o serviço |
+| Moron Labe | Fuzil de assalto de potência | Especificação de criação: Anton Kolev, Atividade suspeita de crime organizado em West Wind Estate | não perdível |
+| Mox | Escopeta de potência | “Pyramid Song” (Pyramid Song): Judy deixa a arma no apartamento dela | não perdível |
+| Unicórnio Preto (Black Unicorn) | Katana | Esconderijo, como recompensa da GOG | recompensa da GOG |
+| Faca de açougueiro (Butcher's Cleaver) | Faca | “Welcome to terreiro” (M'ap Tann Pèlen): açougue de Rolland | perdível; Herold vende |
+| Palito de coquetel (Cocktail Stick) | Katana | “Boneca cibernética” (Automatic Love): camarim do Clouds | perdível; Herold vende |
+| Pá de zelador (Caretaker's Spade) | Martelo | “Batendo na porta do céu” (Knockin' on Heaven's Door): selva da Torre Arasaka | perdível; volta após o final |
+| Boca-de-algodão (Cottonmouth) | Contundente de uma mão | “Garota de aluguel” (The Space in Between): clínica do Dedos | perdível |
+| Jinchu-maru | Katana | “Eu quero é botar meu bloco na rua” (Play It Safe): espólio de Sandayu Oda | perdível; Herold vende |
+| Aguilhão (Stinger) | Faca de arremesso | “Vida passageira” (I'll Fly Away): Mitch entrega | não perdível |
+| Sininho (Tinker Bell) | Contundente de uma mão | “The Hunt” (The Hunt): sala de controle da Fazenda Edgewood | perdível; Herold vende |
+| Tsumetogi | Katana | “Teto de vidro” (Pisces): cobertura de Hiromi Sato, no Megaprédio H8 | perdível; Herold vende |
+| Sir John Phallustiff | Contundente de uma mão | “Vênus de peles” (Venus in Furs): Meredith Stout deixa na cama | perdível; Herold vende |
+| GBA 9000 (BFC 9000) | Contundente de uma mão | VA caído em Rancho Coronado, perto do Mirante da represa | perdível; Herold vende |
+| Pária (Pariah) | Pistola tecnológica | “Não olhe pra trás” (The Killing Moon): Reed a solta se você o enfrentar | Phantom Liberty; escolha |
+| Cremadora (Scorch) | Pistola tecnológica | Esconderijo, como recompensa da GOG (GWENT e Phantom Liberty) | Phantom Liberty; recompensa da GOG |
+| Catahoula | Pistola tecnológica | Cargas aéreas repetíveis de Dogtown, em nível alto (quinta da série, depois da Chinook) | Phantom Liberty; não perdível |
+| Ambição (Ambition) | Pistola tecnológica | “Recomeçar” (Go Your Own Way): presente de Hasan Demir, se você o salvou | Phantom Liberty; escolha |
+| Guepardo (Cheetah) | Pistola de potência | “A vida é desafio” (No Easy Way Out): Angelica Whelan a solta se for neutralizada | Phantom Liberty; escolha |
+| Anti-crime (Crimestopper) | Pistola inteligente | Serviço “O coração mais pesado” (Heaviest of Hearts): maleta da sala VIP 06 do Heavy Hearts | Phantom Liberty; Herold vende |
+| Ogou | Pistola inteligente | Serviço “Tratamento dos sintomas” (Treating Symptoms): robô de elite do final | Phantom Liberty; não perdível |
+| Riskit | Pistola de potência | “Erva venenosa” (Shot by Both Sides): Bree Whitney a solta se neutralizada; se sobreviver, deixa a arma por perto | Phantom Liberty; conforme o desfecho |
+| Rook | Pistola de potência | Esconderijo do Slider, sob a Agulha, código 941229 (“Presente de um Beija-Flor” — Voodoo Treasure) | Phantom Liberty; não perdível |
+| Kappa x-MOD2 | Pistola inteligente | Restaurante abandonado ao sul de Tranquil Terrace, depois de “O espião e o “jeitinho”” (Spy in the Jungle); a passagem exige Corpo | Phantom Liberty; não perdível |
+| Águia de aço (Bald Eagle) | Revólver de potência | “Vai dar merda” (Firestarter): corpo de Kurt Hansen, com qualquer lado | Phantom Liberty; Herold vende |
+| Gris-Gris | Revólver tecnológico | Esconderijo do Slider, sala fechada; a chave sai do serviço “Tratamento dos sintomas” (Treating Symptoms) | Phantom Liberty; não perdível |
+| Rosco | Revólver de potência | Serviço “Aguardando Dodger” (Waiting for Dodger): Dodger o solta | Phantom Liberty; não perdível |
+| Laika | Revólver tecnológico | Carga aérea única na piscina do motel Los Osos, em Dogtown | Phantom Liberty; Herold vende |
+| Taigan | Revólver de potência | Carga aérea única na torre mais ao norte do restaurante Capitán Caliente, em Dogtown | Phantom Liberty; Herold vende |
+| NDI Osprey (Nokota Osprey) | Fuzil de alta precisão de potência | “Apostas & Certezas” (Birds with Broken Wings): arsenal do refúgio de Alex | Phantom Liberty; Herold vende |
+| Falcão (Hawk) | Fuzil de assalto de potência | “Estado violência” (Lucretia My Reflection): Rosalind Myers a deixa | Phantom Liberty; não perdível |
+| Yasha | Fuzil de alta precisão inteligente | Herold Lowe vende, no estádio da EBM Petrochem, depois de “Boas-vindas ao Paraíso” (Welcome to Paradise) | Phantom Liberty; Herold vende |
+| Foxhound | Fuzil de alta precisão tecnológico | Cargas aéreas repetíveis de Dogtown, em nível alto (última da série de seis) | Phantom Liberty; não perdível |
+| Chinook | Fuzil de assalto de potência | Cargas aéreas repetíveis de Dogtown, em nível alto (quarta da série, depois da AmStaff) | Phantom Liberty; não perdível |
+| Pit Bull | Fuzil de assalto de potência | Cargas aéreas repetíveis de Dogtown, em nível alto (segunda da série, depois da Chesapeake) | Phantom Liberty; não perdível |
+| Achilles x-MOD2 | Fuzil de precisão tecnológico | Quarto secreto ao lado de um quebra-mar em ruínas, em frente ao Black Sapphire | Phantom Liberty; não perdível |
+| Kyubi x-MOD2 | Fuzil de assalto de potência | No fundo de um fosso com água, em frente ao terminal de dados do Golden Pacific | Phantom Liberty; não perdível |
+| Umbra x-MOD2 | Fuzil de assalto de potência | Hotel Wild Blue, em Terra Cognita, 24 horas depois da primeira carga aérea de “Estado violência” (Lucretia My Reflection) | Phantom Liberty; não perdível |
+| AmStaff (Amstaff) | Escopeta de potência | Cargas aéreas repetíveis de Dogtown, em nível alto (terceira da série, depois da Pit Bull) | Phantom Liberty; não perdível |
+| Alabai | Escopeta de potência | Carga aérea única em frente ao Brave Atlas, depois da primeira carga | Phantom Liberty; Herold vende |
+| Pozhar x-MOD2 | Escopeta de potência | Quarto secreto de um prédio em ruínas ao lado da rua Elizabeth Kress; a porta só abre de 1:00 às 5:00 | Phantom Liberty; não perdível |
+| Cão Selvagem (Wild Dog) | Metralhadora leve de potência | “Vai dar merda” (Firestarter): corpo de Kurt Hansen, com qualquer lado | Phantom Liberty; Herold vende |
+| Guilhotina x-MOD2 (Guillotine x-MOD2) | Submetralhadora de potência | Casa de contêiner de Longshore Stacks; exige 10 de Corpo ou de Habilidade técnica, ou quebre a janela | Phantom Liberty; não perdível |
+| MA70 HB x-MOD2 | Metralhadora leve de potência | Valgus acidentado ao lado do Centro de Spa e Bem-estar Luxor High; exige 10 de Corpo | Phantom Liberty; não perdível |
+| Erebus | Submetralhadora de potência | Especificação em “Phantom self” (Somewhat Damaged), setor 2 do Cynosure; fabricada após “Que país é esse?” (This Corrosion) | Phantom Liberty; caminho de Reed |
+| Dente de sabre (Fang) | Faca de arremesso | “Vai dar merda” (Firestarter): Kurt Hansen a solta, se você ajudar Reed | Phantom Liberty; escolha |
+| Pé de cabra (Crowbar) | Contundente de uma mão | “Phantom self” (Somewhat Damaged): caixa atrás de uma porta com teste de Corpo | Phantom Liberty; caminho de Reed |
+| Agaou | Machado de arremesso | Atividade criminosa intensificada dos Garotos Vodus: Ayo Zarin a solta | Phantom Liberty; durante a atividade |
+| Volkodav | Facão | Serviço “Aguardando Dodger” (Waiting for Dodger): delegacia abandonada de Pacifica | Phantom Liberty; Herold vende |
+| Espanca-neném (Baby Boomer) | Taco | “Maluco beleza” (Dazed and Confused): Lina a deixa no balcão | Phantom Liberty; escolha |
+| Gwynbleidd | Espada | Esconderijo, como recompensa da GOG (The Witcher 3 e Phantom Liberty) | Phantom Liberty; recompensa da GOG |
+| Taco de baseball xMOD2 (Baseball Bat x-MOD2) | Taco | Num quebra-mar perto do Black Sapphire | Phantom Liberty; não perdível |
+| Claw x-MOD2 | Machado de arremesso | No alto do clube Heavy Hearts | Phantom Liberty; não perdível |
+| Laminomática x-MOD2 (Cut-o-Matic x-MOD2) | Espada serrilhada | Cravada na cabeça de um corpo entre o Explorador da CEE e Digimortal, em Terra Cognita | Phantom Liberty; não perdível |
+| Boar Carver | Faca de arremesso | Mensagens de Ariadne, no apartamento de V (2.5) | não perdível |
+| Sihil | Espada | Mensagens de Ariadne, no apartamento de V (2.5) | não perdível |
 
 Sentinela (Overwatch) e Sua Majestade (Her Majesty) já vêm silenciadas: ativam Instinto assassino. Herold Lowe, em Dogtown, vende várias icônicas perdidas (Phantom Liberty).
 

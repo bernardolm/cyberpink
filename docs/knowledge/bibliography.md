@@ -135,6 +135,9 @@ Situação: **lida** = página aberta e dados extraídos; **trecho** = só o tre
 | [SoloJugadores — Cyberpunk 2077: prólogo e ato 1 (15 nov. 2026)](https://www.solojugadores.com/pt/cyberpunk-2077-prologo-e-ato-1/) | lida | nomes pt-BR de Cidade dos sonhos e Una chamba pro Dex |
 | [Weak Kingsley Build - Edgerunners 2 (Gamestegy)](https://gamestegy.com/post/cyberpunk-2077/1855/weak-king-build-edgerunners-2) | lida | Build temática Weak Kingsley: Compressor de cromo, Braços de gorila, revólveres tecnológicos, cibernéticas e Relic |
 | [Cyberpunk 2077: as melhores builds (SoloJugadores)](https://www.solojugadores.com/pt/cyberpunk-2077-melhores-builds/) | lida | Consultada; só tem builds genéricas, nenhuma de personagem |
+| [Cyberpunk 2077: armas inteligentes e tecnológicas, o que exigem e quais escolher (SoloJugadores)](https://www.solojugadores.com/pt/cyberpunk-2077-armas-inteligentes-e-tecnologicas/) | lida | Tecnologia (inteligente/tecnológica) de cada icônica |
+| [Cyberpunk 2077: Capanga, como conseguir e tudo sobre a pistola inteligente (SoloJugadores)](https://www.solojugadores.com/pt/cyberpunk-2077-skippy-como-conseguir/) | lida | Como obter a Capanga (Skippy) |
+| [Cyberpunk 2077: Erebus em Phantom Liberty, onde conseguir a submetralhadora com IA e o que ela faz (SoloJugadores)](https://www.solojugadores.com/pt/phantom-liberty-erebus-submetralhadora/) | lida | Como obter o Erebus |
 
 ## Comunidade
 
@@ -224,6 +227,7 @@ Situação: **lida** = página aberta e dados extraídos; **trecho** = só o tre
 |---|---|---|
 | [Cyberpunk Wiki pt-BR — Armas](https://cyberpunk.fandom.com/pt-br/wiki/Armas_em_Cyberpunk_2077) | trecho | nome do Coprocessador balístico |
 | [Cyberpunk Wiki (Fandom) — Cyberpunk 2077 Vehicles (API MediaWiki)](https://cyberpunk.fandom.com/wiki/Cyberpunk_2077_Vehicles) | lida | lista de veículos possuíveis e missão de origem de cada um em inglês |
+| [Category:Cyberpunk 2077 Iconic weapons - Cyberpunk Wiki (Fandom)](https://cyberpunk.fandom.com/wiki/Category:Cyberpunk_2077_Iconic_weapons) | lida | Lista das 116 icônicas; nomes em inglês, tipo, aquisição e imagem do infobox de cada página (lida pela API MediaWiki) |
 
 ## Vídeos (YouTube)
 

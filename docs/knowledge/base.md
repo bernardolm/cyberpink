@@ -1,6 +1,6 @@
 # Base de conhecimento — builds de Cyberpunk 2077
 
-> Jogo na versão 2.51 com Phantom Liberty. Pesquisa de 2026-12-25. 193 vantagens, 93 builds de fontes diferentes (31 decodificadas de links do planejador oficial, todas sem violar a árvore), 204 URLs em `bibliography.md`.
+> Jogo na versão 2.51 com Phantom Liberty. Pesquisa de 2026-12-25. 193 vantagens, 93 builds de fontes diferentes (31 decodificadas de links do planejador oficial, todas sem violar a árvore), 217 URLs em `bibliography.md`.
 > Arquivo gerado. Não edite aqui: altere `sources/` e rode `python3 scripts/generate_knowledge.py`. O processo está em `method.md`.
 
 ## 1. Instruções para o agente
@@ -133,6 +133,10 @@ O jogador escolhe um **arquétipo** (como joga) e **uma ou duas classes de arma*
 - `lucy`: Lucy — trilha-rede furtiva com Monofio, inspirada em Edgerunners (temático)
 - `rebecca`: Rebecca — corre e atira com escopeta e armas automáticas, inspirada em Edgerunners (temático)
 - `johnny`: Johnny Silverhand — malorian Arms 3516 e armas de potência, com um lado militar (temático)
+- `adam_smasher`: Adam Smasher — metralhadoras leves, escopetas e lança-projéteis no braço, no estilo do borg da Arasaka (temático)
+- `weak_kingsley`: Weak Kingsley (King) — revólver tecnológico, tiros carregados e Braços de gorila, no estilo de Edgerunners 2 (temático)
+- `d`: D — militech Canto, Portal da barreira negra e Turbinagem, no estilo do netrunner de Edgerunners 2 (temático)
+- `morgan_blackhand`: Morgan Blackhand — submetralhadoras inteligentes, lança-projéteis no braço e Sandevistan, no estilo do solo lendário (temático)
 
 **Classes de arma**
 
@@ -912,6 +916,209 @@ Evidência: 1 fontes com build completa e 0 parciais. Confiança baixa. Mistura:
 **Ponto fraco:** As do pistoleiro: munição limitada e inimigos com muita vida quando se erra a cabeça.
 **Variações:** Revólver Archangel no lugar da Malorian; escopeta ou SMG para o lado militar.
 
+### Adam Smasher — `adam_smasher`
+
+Metralhadoras leves, escopetas e lança-projéteis no braço, no estilo do borg da Arasaka. Sistema operacional: Sandevistan. Dificuldade: baixa.
+Evidência: 0 fontes com build completa e 0 parciais. Confiança baixa. Mistura: 70% de `tank`; 30% de `run_and_gun`.
+
+**Classes de arma sugeridas, da melhor para a pior:** Escopetas e metralhadoras (`shotgun_lmg`).
+**Atributos no nível 60 com escopetas e metralhadoras:** Corpo 20, Reflexos 20, Inteligência 3, Habilidade Técnica 20, Moral 15; 3 pontos livres.
+**Mediana das fontes:** sem fonte com atributos.
+**Marcos do arquétipo, em ordem:** Corpo 9 → Habilidade Técnica 9 → Reflexos 9 → Corpo 15 → Habilidade Técnica 15 → Corpo 20 → Reflexos 15 → Habilidade Técnica 20 → Reflexos 20 → Moral 15.
+
+**Núcleo (nota do arquétipo; adoção nas builds completas):** Avanço (Dash) 0%; Punk revitalizado (Renaissance Punk) 0%; Analgésico (Painkiller) 0%; Tudo cibernético (All Things Cyber) 0%; Força irrefreável (Unstoppable Force) 0%; Acrobacia aérea (Aerial Acrobat) 0%; Mente calma (Calm Mind) 0%; Escudo de calor (Heat Shield) 0%; Aerodinâmica (Aerodynamic) 0%.
+
+**Ordem de referência com 80 pontos, com escopetas e metralhadoras:** Morre! Morre! Morre! 2/2 → Obliteração espontânea 3/3 → Descarga de sangue 1/1 → Carnificina cara a cara 1/1 → Sinistro 1/1 → Como uma pena 1/1 → Balé de balas 1/1 → Não para, não para, não 1/1 → Lacerar e rasgar 1/1 → Rompe-crânio 1/1 → Tudo cibernético 2/2 → Punk revitalizado 1/1 → Analgésico 1/1 → Escorregadio 1/1 → Avanço 2/2 → Descarga de adrenalina 3/3 → Jamanta 1/1 → Sede de sangue 1/1 → Força irrefreável 1/1 → Mente calma 1/1 → Avanço aéreo 3/3 → Acrobacia aérea 1/1 → Aerodinâmica 1/1 → Duro na queda 1/1 → Vício em velocidade 1/1 → Atualização de driver 1/1 → Parkour! 1/1 → Sacrifício e ganho 1/1 → Constituição do cromo 1/1 → Sede de guerra 1/1 → Aberração da vida 2/2 → Piromania 3/3 → Escudo de calor 1/1 → Primeiros socorros 1/1 → Transfusão 1/1 → Licença cromática 3/3 → Garantia estendida 1/1 → Edgerunner 1/1 → Massacre 1/1 → Ciborgue 1/1 → Vício em endorfina 1/1 → Exército de uma pessoa só 1/1 → Tempo emprestado 1/1 → Bomba relógio 1/1 → Comigo ninguém pode 1/1 → Fogo ainda mais amigo 1/1 → Sequência bruta 1/1 → Vento a favor 1/1 → Ambidestria 1/1 → Médico de campo 1/1 → Pulso firme 1/1 → Avanço doido 1/1 → Super deslizada 1/1 → Cidade para queimar 1/1 → Sobras de demolição 1/1 → Memória muscular 1/1 → Multitarefa 1/1 → Perícia em chips 1/1 → Deltajock 1/1 → Vai com tudo 1/1 → Eu sou diferente 1/1 → Dia de sorte 1/1 → Lança-morte 1/1.
+
+**Fontes divergem sobre:** nada relevante.
+
+**Relic, em ordem:** Análise de vulnerabilidade (Vulnerability Analytics) [3] → Aprendizado de IA (Machine Learning) [1] → Liberação (Jailbreak) [3] → Adição de lançamentos (Launch Capacity Override) [1].
+
+**Cibernética por prioridade** (custo já com -20% em Esqueleto e Pele; * icônica):
+
+| Item | Espaço | Custo | Acumulado | Função |
+|---|---|---|---|---|
+| Militech "Falcon" Sandevistan (Militech Falcon)* | Sistema operacional | 39 | 39 | Sandevistan alternativo ao Apogee |
+| Sistema lança-projéteis (Projectile Launch System) | Braços | 8 | 47 | — |
+| Kerenzikov | Sistema nervoso | 12 | 59 | tempo lento ao mirar no avanço |
+| Sistema de reforço Kerenzikov (Kerenzikov Boost System) | Córtex frontal | 3 | 62 | melhora o Kerenzikov por custo mínimo |
+| Defenzikov | Pele | 16 | 78 | defesa após Kerenzikov |
+| Shock-n-Awe | Pele | 20 | 98 | — |
+| Juntas com molas (Spring Joints)† | Esqueleto | 13 | 111 | força de mitigação |
+| Esqueleto epimórfico (Epimorphic Skeleton) | Esqueleto | 32 | 143 | vida percentual |
+| NeoFibra (NeoFiber) | Sistema nervoso | 14 | 157 | chance e força de mitigação |
+| Absorção de choque (Shock Absorber) | Mãos | 12 | 169 | reduz recuo |
+| Força imutável (Immovable Force)* | Mãos | 35 | 204 | — |
+| Biomonitor | Circulatório | 14 | 218 | cura automática com vida baixa |
+| Bomba de sangue (Blood Pump) | Circulatório | 15 | 233 | cura instantânea; ativa Descarga de adrenalina |
+| Axolotle (Axolotl)* | Córtex frontal | 48 | 281 | abates reduzem recargas |
+| Converte-dor (Painducer) | Pele | 24 | 305 | — |
+| Óptica Kiroshi "Cocatriz" (Kiroshi Cockatrice Optics)* | Rosto | 30 | 335 | chance crítica alta |
+| Tendões reforçados (Reinforced Tendons) | Pernas | 8 | 343 | pulo duplo |
+| Quitina (Chitin)* | Pele | 40 | 383 | — |
+| Mamba-negra (Black Mamba)† | Circulatório | 16 | 399 | — |
+| Revulsor* | Sistema nervoso | 35 | 434 | — |
+| Cura ao matar (Heal-On-Kill) | Circulatório | 10 | 444 | cura por abate |
+
+**Armas:** Ba Xing Chong: escopeta inteligente; Tripa (Guts): escopeta de potência.
+
+**Ciclo de combate:** Mirar e avançar ativa o Kerenzikov (Defenzikov protege) → fogo contínuo nos pontos fracos com a metralhadora leve → lança-projéteis e granadas acumulam Piromania → Sandevistan quando o grupo aperta → Obliterar e curar com Biomonitor e Bomba de sangue.
+**Ponto fraco:** Gasta muita munição pesada, não tem furtividade e o lança-projéteis rende pouco sem as vantagens Relic (precisa de Phantom Liberty).
+**Variações:** As metralhadoras leves que as fontes indicam (MA70 HB, Defender, Wild Dog) e o mod Firecracker ainda não estão no catálogo. A Gamestegy usa Militech "Falcon" Sandevistan com Kerenzikov; a AlcastHQ troca pela Militech "Apogeu" Sandevistan, lança-projéteis tóxico e Mamba-negra. A Ba Xing Chong só sai do esconderijo de Adam Smasher no pós-jogo.
+
+### Weak Kingsley (King) — `weak_kingsley`
+
+Revólver tecnológico, tiros carregados e Braços de gorila, no estilo de Edgerunners 2. Sistema operacional: Compressor de cromo ou Frenesi. Dificuldade: média.
+Evidência: 0 fontes com build completa e 0 parciais. Confiança baixa. Mistura: 50% de `gunslinger`; 30% de `tech`; 20% de `tank`.
+
+**Classes de arma sugeridas, da melhor para a pior:** Pistolas e revólveres (`handguns`), Armas tecnológicas (`tech`), Contundentes e Braços de gorila (`blunt`).
+**Atributos no nível 60 com pistolas e revólveres:** Corpo 20, Reflexos 15, Inteligência 3, Habilidade Técnica 20, Moral 20; 3 pontos livres.
+**Mediana das fontes:** sem fonte com atributos.
+**Marcos do arquétipo, em ordem:** Moral 9 → Habilidade Técnica 9 → Corpo 9 → Moral 15 → Habilidade Técnica 15 → Corpo 15 → Reflexos 9 → Moral 20 → Habilidade Técnica 20 → Reflexos 15 → Corpo 20.
+
+**Núcleo (nota do arquétipo; adoção nas builds completas):** Avanço (Dash) 0%; Punk revitalizado (Renaissance Punk) 0%; Analgésico (Painkiller) 0%; Tudo cibernético (All Things Cyber) 0%; Ciborgue (Cyborg) 0%; Edgerunner 0%.
+
+**Ordem de referência com 80 pontos, com pistolas e revólveres:** Foco 2/2 → Mira certeira 3/3 → Matar ou morrer 1/1 → Mano a mano 1/1 → Morte à distância 1/1 → Disparo longo 1/1 → Respiração profunda 1/1 → Recarregue e repita 1/1 → Molezinha 1/1 → Saque rápido 1/1 → Nervos de tungstênio 1/1 → Correr e atirar 1/1 → Treta em dobro 2/2 → Tudo cibernético 2/2 → Punk revitalizado 1/1 → Analgésico 1/1 → Duas mãos direitas 1/1 → Tequila tripla 1/1 → Pitada de amor 1/1 → Desce dois, desce mais 1/1 → Escorregadio 1/1 → Avanço 2/2 → Rojão! 1/1 → Licença cromática 3/3 → Ciborgue 1/1 → Edgerunner 1/1 → Garantia estendida 1/1 → Comigo ninguém pode 1/1 → Vício em endorfina 1/1 → Constituição do cromo 1/1 → Atualização de driver 1/1 → Perícia em chips 1/1 → Memória muscular 1/1 → Avanço aéreo 3/3 → Multitarefa 1/1 → Ambidestria 1/1 → Descarga de adrenalina 3/3 → Mente calma 1/1 → Eu sou diferente 1/1 → Aerodinâmica 1/1 → Jamanta 1/1 → Duro na queda 1/1 → Sede de guerra 1/1 → Aberração da vida 2/2 → Parkour! 1/1 → Tempo emprestado 1/1 → Vício em velocidade 1/1 → Força irrefreável 1/1 → Exército de uma pessoa só 1/1 → Acrobacia aérea 1/1 → Piromania 3/3 → Fogo ainda mais amigo 1/1 → Lança-morte 1/1 → Sequência bruta 1/1 → Pulso firme 1/1 → Bomba relógio 1/1 → Primeiros socorros 1/1 → Super deslizada 1/1 → Transfusão 1/1 → Dia de sorte 1/1 → Escudo de calor 1/1 → Médico de campo 1/1 → Cidade para queimar 1/1 → Avanço doido 1/1 → Sacrifício e ganho 1/1.
+
+**Fontes divergem sobre:** nada relevante.
+
+**Relic, em ordem:** Liberação (Jailbreak) [3] → Remoção de limitador (Limiter Removal) [1] → Análise de vulnerabilidade (Vulnerability Analytics) [3] → Aprendizado de IA (Machine Learning) [1].
+
+**Cibernética por prioridade** (custo já com -20% em Esqueleto e Pele; * icônica):
+
+| Item | Espaço | Custo | Acumulado | Função |
+|---|---|---|---|---|
+| Compressor de cromo (Chrome Compressor)* | Sistema operacional | 0 | 0 | +40 a +70 de capacidade; ocupa o sistema operacional |
+| Frenesi Zetatech (Zetatech Berserk) | Sistema operacional | 16 | 16 | — |
+| Braços de gorila (Gorilla Arms) | Braços | 8 | 24 | — |
+| Axolotle (Axolotl)* | Córtex frontal | 48 | 72 | abates reduzem recargas |
+| Sistema de reforço Kerenzikov (Kerenzikov Boost System) | Córtex frontal | 3 | 75 | melhora o Kerenzikov por custo mínimo |
+| Esqueleto epimórfico (Epimorphic Skeleton) | Esqueleto | 32 | 107 | vida percentual |
+| Juntas com molas (Spring Joints)† | Esqueleto | 13 | 120 | força de mitigação |
+| Avis rara (Rara Avis)* | Esqueleto | 36 | 156 | — |
+| Interface visual de profundidade de campo (Deep-field Visual Interface)* | Sistema nervoso | 40 | 196 | — |
+| Kerenzikov | Sistema nervoso | 12 | 208 | tempo lento ao mirar no avanço |
+| NeoFibra (NeoFiber) | Sistema nervoso | 14 | 222 | chance e força de mitigação |
+| Defenzikov | Pele | 16 | 238 | defesa após Kerenzikov |
+| Adaptador celular (Cellular Adapter) | Pele | 8 | 246 | armadura e bônus tecnológico; exige Eu sou diferente |
+| Editor de dor (Pain Editor)† | Pele | 28 | 274 | — |
+| Óptica Kiroshi "Espreitador" (Kiroshi Stalker Optics) | Rosto | 2 | 276 | — |
+| Força imutável (Immovable Force)* | Mãos | 35 | 311 | — |
+| Absorção de choque (Shock Absorber) | Mãos | 12 | 323 | reduz recuo |
+| Cura ao matar (Heal-On-Kill) | Circulatório | 10 | 333 | cura por abate |
+| Reciclador eletromagnético (Electromag Recycler)* | Circulatório | 40 | 373 | — |
+| Biomonitor | Circulatório | 14 | 387 | cura automática com vida baixa |
+| Tendões de Jenkins (Jenkins' Tendons) | Pernas | 6 | 393 | — |
+
+**Armas:** Martelo de Camarada (Comrade's Hammer): revólver tecnológico; Noite Macabra (Dying Night): pistola de potência.
+
+**Ciclo de combate:** Mirar e avançar ativa o Kerenzikov → carregar o revólver e soltar o Raio pela cobertura → Foco e Mira certeira garantem crítico na cabeça → de perto, Braços de gorila e Tremor caindo sobre o grupo → curar com Biomonitor.
+**Ponto fraco:** O tempo do Raio exige prática, não tem hacks nem furtividade e o corpo a corpo fica preso ao Frenesi na versão da AlcastHQ.
+**Variações:** A Coronation, revólver do King na missão Clampdown, e os revólveres DR-12 Quasar e RT-46 Burya ainda não estão no catálogo. A Gamestegy usa Compressor de cromo; a AlcastHQ usa Frenesi Zetatech com Braços de gorila elétricos e Óptica Kiroshi "Espreitador". No começo, a Noite Macabra segura até a Coronation.
+
+### D — `d`
+
+Militech Canto, Portal da barreira negra e Turbinagem, no estilo do netrunner de Edgerunners 2. Sistema operacional: Ciberdeque. Dificuldade: alta.
+Evidência: 0 fontes com build completa e 0 parciais. Confiança baixa. Mistura: 70% de `netrunner`; 30% de `smart_netrunner`.
+
+**Classes de arma sugeridas, da melhor para a pior:** Armas inteligentes (`smart`), Pistolas e revólveres (`handguns`).
+**Atributos no nível 60 com armas inteligentes:** Corpo 15, Reflexos 9, Inteligência 20, Habilidade Técnica 20, Moral 9; 8 pontos livres.
+**Mediana das fontes:** sem fonte com atributos.
+**Marcos do arquétipo, em ordem:** Inteligência 9 → Corpo 9 → Habilidade Técnica 9 → Inteligência 15 → Corpo 15 → Inteligência 20 → Habilidade Técnica 15 → Reflexos 9 → Habilidade Técnica 20 → Moral 9.
+
+**Núcleo (nota do arquétipo; adoção nas builds completas):** Sublimação (Sublimation) 0%; Otimização (Optimization) 0%; Exploração integrada (Embedded Exploit) 0%; Turbinagem (Overclock) 0%; Avanço (Dash) 0%; Analgésico (Painkiller) 0%; Tudo cibernético (All Things Cyber) 0%; Hack sequencial (Hack Queue) 0%; Pico de energia (Power Surge) 0%; Punk revitalizado (Renaissance Punk) 0%; De olho em tudo (Eye in the Sky) 0%; Domínio sequencial (Queue Mastery) 0%; Prioridade sequencial (Queue Prioritization) 0%; Aceleração sequencial (Queue Acceleration) 0%; Especulação (Speculation) 0%; Ciclo de resposta (Feedback Loop) 0%; Hack_raiz sequencial (Queue Hack_Root) 0%; Transbordamento (Spillover) 0%.
+
+**Ordem de referência com 80 pontos, com armas inteligentes:** Especialista em aquisição 2/2 → Sub-rotinas de precisão 1/1 → Transferência de mira 3/3 → Velocidade terminal 1/1 → Prisma de alvos 1/1 → Sem escapatória 1/1 → Otimização 1/1 → Exploração integrada 2/2 → Especulação 1/1 → Recirculação 1/1 → Turbinagem 3/3 → Sinergia inteligente 1/1 → Sublimação 1/1 → Analgésico 1/1 → Tudo cibernético 2/2 → De olho em tudo 1/1 → Hack sequencial 2/2 → Pico de energia 1/1 → Punk revitalizado 1/1 → Escorregadio 1/1 → Avanço 2/2 → Aceleração sequencial 3/3 → Domínio sequencial 1/1 → Prioridade sequencial 1/1 → Ciclo de resposta 1/1 → Hack_raiz sequencial 1/1 → Transbordamento 1/1 → anti-CAI 1/1 → Corrida contra a mente 1/1 → Sobrecarga de sistema 1/1 → Propagação de proximidade 1/1 → Atualização de driver 1/1 → Licença cromática 3/3 → Vício em endorfina 1/1 → Comigo ninguém pode 1/1 → Garantia estendida 1/1 → Sede de guerra 1/1 → Aberração da vida 2/2 → Constituição do cromo 1/1 → Subordinação 1/1 → Reciclagem de dados 1/1 → Descarga de adrenalina 3/3 → Mente calma 1/1 → Jamanta 1/1 → Perícia em chips 1/1 → Ciborgue 1/1 → Finalizador: eletrizante 1/1 → Contra-hack 1/1 → Edgerunner 1/1 → Transfusão 1/1 → Tempo emprestado 1/1 → Hack automobilístico 1/1 → Daemon sangrento 1/1 → Exército de uma pessoa só 1/1 → Multitarefa 1/1 → Sifão 1/1 → Primeiros socorros 1/1 → Duro na queda 1/1 → Vício em velocidade 1/1 → Piromania 3/3 → Parkour! 1/1 → Bomba relógio 1/1.
+
+**Fontes divergem sobre:** nada relevante.
+
+**Relic, em ordem:** Análise de vulnerabilidade (Vulnerability Analytics) [3] → Aprendizado de IA (Machine Learning) [1].
+
+**Cibernética por prioridade** (custo já com -20% em Esqueleto e Pele; * icônica):
+
+| Item | Espaço | Custo | Acumulado | Função |
+|---|---|---|---|---|
+| Militech Canto* | Sistema operacional | 33 | 33 | — |
+| Raven Microcyber | Sistema operacional | 20 | 53 | — |
+| Ex-disco (Ex-Disk) | Córtex frontal | 10 | 63 | +6 RAM e carregamento mais rápido |
+| Estimulante de memória (Memory Boost) | Córtex frontal | 18 | 81 | RAM ao abater |
+| Axolotle (Axolotl)* | Córtex frontal | 48 | 129 | abates reduzem recargas |
+| SmartLink (Smart Link) | Mãos | 4 | 133 | obrigatório para armas inteligentes |
+| Esqueleto epimórfico (Epimorphic Skeleton) | Esqueleto | 32 | 165 | vida percentual |
+| F-nix (Feen-X) | Esqueleto | 13 | 178 | recuperação de RAM de emergência |
+| Juntas com molas (Spring Joints)† | Esqueleto | 13 | 191 | força de mitigação |
+| NeoFibra (NeoFiber) | Sistema nervoso | 14 | 205 | chance e força de mitigação |
+| Ajustador de reflexo (Reflex Tuner) | Sistema nervoso | 5 | 210 | tempo lento com vida baixa |
+| Acelerador sináptico (Synaptic Accelerator)† | Sistema nervoso | 5 | 215 | tempo lento ao ser detectado |
+| Converte-dor (Painducer) | Pele | 24 | 239 | — |
+| Contracouraça (Countershell)† | Pele | 10 | 249 | +50% chance de mitigação após golpe forte |
+| Shock-n-Awe | Pele | 20 | 269 | — |
+| Óptica Kiroshi "Sentinela" (Kiroshi Sentry Optics) | Rosto | 2 | 271 | opção barata |
+| Cura ao matar (Heal-On-Kill) | Circulatório | 10 | 281 | cura por abate |
+| Biomonitor | Circulatório | 14 | 295 | cura automática com vida baixa |
+| Bomba de sangue (Blood Pump) | Circulatório | 15 | 310 | cura instantânea; ativa Descarga de adrenalina |
+| Tendões reforçados (Reinforced Tendons) | Pernas | 8 | 318 | pulo duplo |
+| Monofio (Monowire) | Braços | 8 | 326 | — |
+
+**Armas:** Yinglong: submetralhadora inteligente com PEM; Protótipo: Shingen Mark V (Prototype: Shingen Mark V): submetralhadora inteligente; Orgulho (Pride): pistola de potência; Noite Macabra (Dying Night): pistola de potência; La Chingona Dorada: par de pistolas de potência.
+**Hacks:** Turbinagem sem fim: Erro de cibernética → Erro de cibernética → Esgotamento de sinapse → Choque sônico (ativa Exploração integrada e mantém a Turbinagem). Sequência da Kiwi: Erro de cibernética → Curto-circuito → Choque sônico → Esgotamento de sinapse (dano máximo em chefes, com 30+ de RAM). Grupo: Contágio → Curto-circuito → Esgotamento de sinapse → Portal da barreira negra (espalha pelo grupo a partir da Turbinagem).
+
+**Ciclo de combate:** Turbinagem abre a luta (Bomba relógio atordoa) → hacks pagos com vida se espalham pelo grupo → Portal da barreira negra frita as cibernéticas → Yinglong trava na hora e limpa o resto → Daemon sangrento, Biomonitor e Cura ao matar devolvem a vida.
+**Ponto fraco:** A Turbinagem drena a vida rápido, não tem ferramentas de furtividade e o Militech Canto só vem no fim de Phantom Liberty.
+**Variações:** Até o Militech Canto, o Raven Microcyber já espalha os hacks na hora. A Gamestegy fecha a distância com pistolas de potência; a AlcastHQ usa a Yinglong e a Protótipo: Shingen Mark V. Lizzie, Lexington x-MOD2, Seraph e Dian ainda não estão no catálogo.
+
+### Morgan Blackhand — `morgan_blackhand`
+
+Submetralhadoras inteligentes, lança-projéteis no braço e Sandevistan, no estilo do solo lendário. Sistema operacional: Sandevistan. Dificuldade: baixa.
+Evidência: 0 fontes com build completa e 0 parciais. Confiança baixa. Mistura: 50% de `smart_netrunner`; 50% de `run_and_gun`.
+
+**Classes de arma sugeridas, da melhor para a pior:** Armas inteligentes (`smart`), Fuzis de assalto e submetralhadoras (`ar_smg`).
+**Atributos no nível 60 com armas inteligentes:** Corpo 15, Reflexos 20, Inteligência 17, Habilidade Técnica 20, Moral 9.
+**Mediana das fontes:** sem fonte com atributos.
+**Marcos do arquétipo, em ordem:** Reflexos 9 → Habilidade Técnica 9 → Inteligência 9 → Reflexos 15 → Habilidade Técnica 15 → Corpo 15 → Inteligência 15 → Reflexos 20 → Habilidade Técnica 20 → Moral 9.
+
+**Núcleo (nota do arquétipo; adoção nas builds completas):** Avanço (Dash) 0%; Punk revitalizado (Renaissance Punk) 0%; Analgésico (Painkiller) 0%; Tudo cibernético (All Things Cyber) 0%; Pronto, descansado, recarregado (Ready, Rested, Reloaded) 0%; Atirador de elite (Sharpshooter) 0%; Pistoleiro (Gundancer) 0%; Acrobacia aérea (Aerial Acrobat) 0%; Visão concentrada (Tunnel Vision) 0%; A prática leva à perfeição (Practice Makes Perfect) 0%; Transfusão (Transfusion) 0%.
+
+**Ordem de referência com 80 pontos, com armas inteligentes:** Especialista em aquisição 2/2 → Sub-rotinas de precisão 1/1 → Transferência de mira 3/3 → Velocidade terminal 1/1 → Sem escapatória 1/1 → Prisma de alvos 1/1 → Tudo cibernético 2/2 → Punk revitalizado 1/1 → Analgésico 1/1 → Escorregadio 1/1 → Avanço 2/2 → Avanço aéreo 3/3 → Acrobacia aérea 1/1 → Sede de guerra 1/1 → Transfusão 1/1 → Aberração da vida 2/2 → Atualização de driver 1/1 → Aerodinâmica 1/1 → Piromania 3/3 → Duro na queda 1/1 → Licença cromática 3/3 → Multitarefa 1/1 → Edgerunner 1/1 → Primeiros socorros 1/1 → Vento a favor 1/1 → Otimização 1/1 → Exploração integrada 2/2 → Especulação 1/1 → Recirculação 1/1 → Exército de uma pessoa só 1/1 → Vício em endorfina 1/1 → Descarga de adrenalina 3/3 → Mente calma 1/1 → Pulso firme 1/1 → Garantia estendida 1/1 → Jamanta 1/1 → Constituição do cromo 1/1 → Ciborgue 1/1 → Escudo de calor 1/1 → Comigo ninguém pode 1/1 → Memória muscular 1/1 → Vício em velocidade 1/1 → Pronto, descansado, recarregado 2/2 → Atirador de elite 3/3 → Tempo emprestado 1/1 → Médico de campo 1/1 → Pistoleiro 1/1 → Turbinagem 3/3 → Pico de energia 1/1 → Sublimação 1/1 → Força irrefreável 1/1 → Visão concentrada 1/1 → A prática leva à perfeição 1/1 → Sequência bruta 1/1 → Super deslizada 1/1 → Parkour! 1/1 → Ambidestria 1/1 → Gosto por variedade 1/1 → Sal na ferida 1/1 → Atirar para relaxar 1/1.
+
+**Fontes divergem sobre:** nada relevante.
+
+**Relic, em ordem:** Liberação (Jailbreak) [3] → Adição de lançamentos (Launch Capacity Override) [1] → Análise de vulnerabilidade (Vulnerability Analytics) [3] → Aprendizado de IA (Machine Learning) [1].
+
+**Cibernética por prioridade** (custo já com -20% em Esqueleto e Pele; * icônica):
+
+| Item | Espaço | Custo | Acumulado | Função |
+|---|---|---|---|---|
+| Militech "Falcon" Sandevistan (Militech Falcon)* | Sistema operacional | 39 | 39 | Sandevistan alternativo ao Apogee |
+| Sistema lança-projéteis (Projectile Launch System) | Braços | 8 | 47 | — |
+| SmartLink (Smart Link) | Mãos | 4 | 51 | obrigatório para armas inteligentes |
+| Absorção de choque (Shock Absorber) | Mãos | 12 | 63 | reduz recuo |
+| Quitina (Chitin)* | Pele | 40 | 103 | — |
+| Armadura subdérmica (Subdermal Armor) | Pele | 4 | 107 | armadura barata |
+| Adaptador celular (Cellular Adapter) | Pele | 8 | 115 | armadura e bônus tecnológico; exige Eu sou diferente |
+| AutoCAI (Self-ICE) | Córtex frontal | 5 | 120 | bloqueia hack inimigo |
+| Núcleo mecatrônico (Mechatronic Core) | Córtex frontal | 5 | 125 | dano contra máquinas |
+| Sistema de reforço Kerenzikov (Kerenzikov Boost System) | Córtex frontal | 3 | 128 | melhora o Kerenzikov por custo mínimo |
+| Axolotle (Axolotl)* | Córtex frontal | 48 | 176 | abates reduzem recargas |
+| Óptica Kiroshi "Oráculo" (Kiroshi The Oracle Optics) | Rosto | 10 | 186 | mostra inimigos atrás de cobertura |
+| Esqueleto epimórfico (Epimorphic Skeleton) | Esqueleto | 32 | 218 | vida percentual |
+| Juntas biônicas (Bionic Joints) | Esqueleto | 6 | 224 | armadura; preenche espaço barato |
+| Parabelo (Para Bellum) | Esqueleto | 20 | 244 | — |
+| Avis rara (Rara Avis)* | Esqueleto | 36 | 280 | — |
+| NeoFibra (NeoFiber) | Sistema nervoso | 14 | 294 | chance e força de mitigação |
+| Ajustador de reflexo (Reflex Tuner) | Sistema nervoso | 5 | 299 | tempo lento com vida baixa |
+| Conversor de adrenalina (Adrenaline Converter)† | Sistema nervoso | 6 | 305 | — |
+| Biomonitor | Circulatório | 14 | 319 | cura automática com vida baixa |
+| Bomba de sangue (Blood Pump) | Circulatório | 15 | 334 | cura instantânea; ativa Descarga de adrenalina |
+| Cura ao matar (Heal-On-Kill) | Circulatório | 10 | 344 | cura por abate |
+| Tendões reforçados (Reinforced Tendons) | Pernas | 8 | 352 | pulo duplo |
+
+**Armas:** Protótipo: Shingen Mark V (Prototype: Shingen Mark V): submetralhadora inteligente; Chesapeake: submetralhadora inteligente; Pizdets: submetralhadora inteligente; Ba Xing Chong: escopeta inteligente.
+
+**Ciclo de combate:** Escanear com a Óptica Kiroshi "Oráculo" → Sandevistan no meio do grupo (Bomba relógio atordoa) → rajadas inteligentes da Protótipo: Shingen Mark V → trocar para a Chesapeake em vez de recarregar (Submetraca) → lança-projéteis em grupos e mechs → curar com Biomonitor.
+**Ponto fraco:** Sem hacks; Edgerunner custa vida máxima e a Ba Xing Chong só sai no pós-jogo.
+**Variações:** Sem Phantom Liberty, a Yinglong substitui a Chesapeake, o Proxiescudo ocupa o lugar da Chitin e o lança-projéteis dispara um foguete por vez. Até a Militech "Falcon" Sandevistan (nível 30), use a Sandevistan Dynalar.
+
 
 ### Classes de arma
 
@@ -1333,7 +1540,7 @@ Velocidade medida em reta na versão 2.3, sem medir curva. Dirigibilidade é rel
 | Veículo | Final (mph) | Dirigibilidade relatada | Obtenção |
 |---|---|---|---|
 | Yaiba ARV-Q340 "Semimaru" | 210 | rápido e de reação direta; bom para derrapar | Atualização 2.3; missão “Máquina” (Motorbreath), depois de “The Hunt” e “Velozes e furiosos” (The Beast in Me) |
-| Rayfield Caliburn (e Murkmobile, Mordred) | 210 | maior final e aceleração; freios criticados por parte dos jogadores | Murkmobile grátis em “Homem das trevas volta de uma vez por todas” (Murk Man Returns Again Once More Forever), depois de “Encruzilhada” (Ghost Town) e com 40 de credibilidade; Mordred na missão “Nome aos bois” (Freedom) |
+| Rayfield Caliburn | 210 | maior final e aceleração; freios criticados por parte dos jogadores | Compra na Autofixer por €$135.000, com 50 de credibilidade; versões grátis em Rayfield Caliburn "Murkmobile" e "Mordred" |
 | Rayfield Aerondight "Guinevere" | 191 | direção e freios elogiados; costuma ser vista como mais controlável que o Caliburn | Compra |
 | Quadra Type-66 "Javelina" | 196 | preferida antiga; parte dos jogadores relata piora no asfalto após a 2.0 | Compra; forte em terra |
 | Mizutani Shion "Coyote" | 187 | mesma ressalva da Javelina após a 2.0 | Compra; forte em terra |
@@ -1342,6 +1549,40 @@ Velocidade medida em reta na versão 2.3, sem medir curva. Dirigibilidade é rel
 | Quadra Turbo-R V-Tech | 173 | sem relato nas fontes consultadas | Missão “Sexo em quatro rodas” (Sex on Wheels), liberada depois do serviço “Trabalho da vida” (Life's Work) |
 | Quadra Type-66 640 TS | 158 | sem relato nas fontes consultadas | Compra |
 | Porsche 911 Turbo (930) | 155 | comportamento previsível, final menor | Grátis em “Chippin' In” |
+| Mizutani Shion "Bonewrecker" | — | nômade de tração integral, 464 cv, com CrystalDome; velocidade máxima não informada nas fontes consultadas (0 = desconhecida) | Grátis em “Amigo estou aqui” (With a Little Help from My Friends), só se você avisar o Saul sobre o plano da Panam |
+| Thorton Galena GA40xt "Rattler" | — | nômade de tração integral, 294 cv; velocidade máxima não informada nas fontes consultadas (0 = desconhecida) | Grátis em “Banditismo por uma questão de classe” (These Boots Are Made for Walkin'), só com o passado nômade |
+| Delamain no. 21 | — | Villefort Cortes com IA a bordo, 333 cv; velocidade máxima não informada nas fontes consultadas (0 = desconhecida) | Grátis em “Vou de táxi: reanimação” (Don't Lose Your Mind), com qualquer um dos três desfechos |
+| Quadra Type-66 "Hoon" | — | tração integral, 845 cv, CrystalDome e duas metralhadoras; a traseira derrapa com facilidade; velocidade máxima não informada nas fontes consultadas (0 = desconhecida) | Grátis em “Eu amo o meu carro” (I'm in Love with My Car), num galpão no nordeste da Zona Norte, depois de “Da lama ao caos” (Playing for Time) |
+| Thorton Colby CX410 "Gran Butte" | 102 | picape de 235 cv; velocidade máxima da wiki | Grátis em “Vestida para matar” (Dressed to Kill), no set de filmagem do deserto perto de Rocky Ridge |
+| Rayfield Caliburn "Murkmobile" | 209 | mesmas especificações do Caliburn (1.660 cv); não aceita CrystalCoat | Grátis em “Homem das trevas volta de uma vez por todas” (Murk Man Returns Again Once More Forever), depois de “Encruzilhada” (Ghost Town) e com 40 de credibilidade |
+| Villefort Alvarado "Vato" | — | limusine de 407 cv; velocidade máxima não informada nas fontes consultadas (0 = desconhecida) | Recompensa opcional de “Pé na porta, soco na cara” (Beat on the Brat: The Glen), ao vencer o César no Glen |
+| Thorton Mackinaw "Demiurge" | — | caminhão monstro de 1.022 cv; velocidade máxima não informada nas fontes consultadas (0 = desconhecida) | Segredo da Planície da Biotechnica, nas Terras Baldias (atualização 2.0) |
+| Quadra Type-66 "BULITT" | — | tração traseira, 555 cv; velocidade máxima não informada nas fontes consultadas (0 = desconhecida) | Grátis em “’Celera, ’celera muito” (Gas Gas Gas), ao terminar os cinco serviços do Dino Dinovic no Centro da cidade |
+| Thorton Mackinaw "Saguaro" | — | picape nômade de tração integral, 560 cv; velocidade máxima não informada nas fontes consultadas (0 = desconhecida) | Grátis em “Todos os grãos de areia” (Every Grain of Sand), ao terminar os nove serviços da Dakota Smith nas Terras Baldias |
+| Thorton Mackinaw "Beast" | — | picape de tração integral, 560 cv, vidro à prova de balas; velocidade máxima não informada nas fontes consultadas (0 = desconhecida) | Grátis em “Velozes e furiosos” (The Beast in Me), se você seguir o Sampson para fora da corrida final |
+| Quadra Type-66 "Cthulhu" | — | tração traseira, 666 cv; velocidade máxima não informada nas fontes consultadas (0 = desconhecida) | Grátis em “Velozes e furiosos” (The Beast in Me) se a Claire não matar o Sampson; senão, Autofixer por €$67.000 |
+| Archer Quartz "Bandit" | — | tração traseira, 364 cv; velocidade máxima não informada nas fontes consultadas (0 = desconhecida) | Grátis em “Encruzilhada” (Ghost Town) se você recusar ajudar a Panam contra o Nash; senão, Autofixer por €$69.000 |
+| Rayfield Caliburn "Mordred" | — | Caliburn de 1.660 cv blindado e com armas integradas; aceita CrystalCoat; velocidade máxima não informada nas fontes consultadas (0 = desconhecida) | Atualização 2.3; grátis em “Nome aos bois” (Freedom), se você roubá-lo contra o pedido do Muamar |
+| Quadra Sport R-7 "Sterling" | — | tração traseira, 537 cv; velocidade máxima não informada nas fontes consultadas (0 = desconhecida) | Phantom Liberty; grátis em “Décadence avec élégance” (Hi Ho Silver Lining), ao terminar todos os serviços do Sr. Hands |
+| Quadra Sport R-7 "Charon" | — | tração traseira, 480 cv; velocidade máxima não informada nas fontes consultadas (0 = desconhecida) | Phantom Liberty; grátis em “Agora eu fiquei doce” (Moving Heat), de Ashlay, depois de “Vai dar merda” (Firestarter) |
+| Makigai Tanishi T400 | — | picape de 230 cv; velocidade máxima não informada nas fontes consultadas (0 = desconhecida) | Phantom Liberty; grátis na principal “Estado violência” (Lucretia My Reflection), entregue pelo Sr. Hands |
+| Porsche 911 Turbo Cabriolet (930) | 149 | conversível de 296 cv; velocidade máxima da wiki | Atualização 2.1; comprado na Autofixer por €$73.000 (credibilidade 26), o que abre “Desejo possante” (Shape of a Pony) para recuperá-lo |
+| Quadra Sport R-7 "Vigilante" | — | protótipo de tração traseira, 723 cv; velocidade máxima não informada nas fontes consultadas (0 = desconhecida) | Phantom Liberty; Autofixer por €$86.000, ou grátis para quem reservou a expansão |
+| Archer Hella EC-D i360 (V's) | 102 | sedã de tração dianteira, 225 cv; carro inicial de V; velocidade máxima da wiki | Carro inicial de V; no ato 2, “Natureza humana” (Human Nature) e “Vou de táxi” (Tune Up) o devolvem consertado |
+| Thorton Colby BARGHEST | 101 | 280 cv, blindado, com CrystalDome; velocidade máxima da wiki | Phantom Liberty; liberado na Autofixer (€$29.000) ao completar 1 contrato de veículo “O puxa carro” (Just Another Story) do Muamar Reyes |
+| Makigai Tanishi "Kuma" | — | 275 cv, 4×4 para cruzar rios; velocidade máxima não informada nas fontes consultadas (0 = desconhecida) | Phantom Liberty; liberado na Autofixer (€$35.000) ao completar 2 contratos de veículo “O puxa carro” (Just Another Story) do Muamar Reyes |
+| Villefort Deleon "Vindicator" | — | 456 cv, V410-S customizado; velocidade máxima não informada nas fontes consultadas (0 = desconhecida) | Phantom Liberty; liberado na Autofixer (€$36.000) ao completar 3 contratos de veículo “O puxa carro” (Just Another Story) do Muamar Reyes |
+| Mizutani Hozuki "Hoseki" | — | 362 cv, MH2 customizado; velocidade máxima não informada nas fontes consultadas (0 = desconhecida) | Phantom Liberty; liberado na Autofixer (€$37.000) ao completar 4 contratos de veículo “O puxa carro” (Just Another Story) do Muamar Reyes |
+| Villefort Alvarado V4FH 570 Herman | — | 407 cv, perua familiar; velocidade máxima não informada nas fontes consultadas (0 = desconhecida) | Phantom Liberty; liberado na Autofixer (€$39.000) ao completar 5 contratos de veículo “O puxa carro” (Just Another Story) do Muamar Reyes |
+| Thorton Merrimac "Warlock" | 121 | 633 cv; velocidade máxima da wiki | Phantom Liberty; liberado na Autofixer (€$43.000) ao completar 6 contratos de veículo “O puxa carro” (Just Another Story) do Muamar Reyes |
+| Thorton Colby "Vulture" | 148 | 369 cv, metralhadora e lança-mísseis; velocidade máxima da wiki | Phantom Liberty; liberado na Autofixer (€$56.000) ao completar 7 contratos de veículo “O puxa carro” (Just Another Story) do Muamar Reyes |
+| Thorton Galena "Locust" | — | 365 cv, metralhadora e lança-mísseis; velocidade máxima não informada nas fontes consultadas (0 = desconhecida) | Phantom Liberty; liberado na Autofixer (€$60.000) ao completar 8 contratos de veículo “O puxa carro” (Just Another Story) do Muamar Reyes |
+| Mizutani Shion "Samum" | — | 464 cv, metralhadora e lança-mísseis; velocidade máxima não informada nas fontes consultadas (0 = desconhecida) | Phantom Liberty; liberado na Autofixer (€$87.000) ao completar 9 contratos de veículo “O puxa carro” (Just Another Story) do Muamar Reyes |
+| Archer Quartz "Sidewinder" | — | 520 cv, metralhadora e lança-mísseis; velocidade máxima não informada nas fontes consultadas (0 = desconhecida) | Phantom Liberty; liberado na Autofixer (€$90.000) ao completar 10 contratos de veículo “O puxa carro” (Just Another Story) do Muamar Reyes |
+| Mahir Supron "Trailbruiser" | — | 349 cv, blindagem de 360 graus, metralhadora e lança-mísseis; velocidade máxima não informada nas fontes consultadas (0 = desconhecida) | Phantom Liberty; liberado na Autofixer (€$94.000) ao completar 11 contratos de veículo “O puxa carro” (Just Another Story) do Muamar Reyes |
+| Quadra Type-66 "Wingate" | 185 | 1000 cv, tração integral, CrystalDome e metralhadoras; velocidade máxima da wiki | Phantom Liberty; liberado na Autofixer (€$99.000) ao completar 12 contratos de veículo “O puxa carro” (Just Another Story) do Muamar Reyes |
+| Quadra Sport R-7 "Chiaroscuro" | — | 723 cv; velocidade máxima não informada nas fontes consultadas (0 = desconhecida) | Phantom Liberty; liberado na Autofixer (€$81.000) ao completar 13 contratos de veículo “O puxa carro” (Just Another Story) do Muamar Reyes |
+| Herrera Riptide "Terrier" | — | 789 cv, edição limitada; velocidade máxima não informada nas fontes consultadas (0 = desconhecida) | Phantom Liberty; liberado na Autofixer (€$108.000) ao completar 14 contratos de veículo “O puxa carro” (Just Another Story) do Muamar Reyes |
 
 | Moto | Potência (cv) | Preço | Obtenção |
 |---|---|---|---|
@@ -1354,6 +1595,8 @@ Velocidade medida em reta na versão 2.3, sem medir curva. Dirigibilidade é rel
 | Brennan Apollo 650-S | 99 | 36000 | Autofixer |
 | Brennan Apollo | 94 | 30000 | Autofixer; feita para terra |
 | Apollo do Scorpion | 94 | grátis | Presente da Panam ao fim da missão “Peguem o pombo!” (Life During Wartime) |
+| Jackie's Tuned ARCH | 185 | grátis | Só com V nômade: sugerir a troca do escapamento ao Jackie em “Una chamba pro Dex” (The Pickup), com 7 de Habilidade técnica; a chave vem em “Amigo é coisa pra se guardar” (Heroes) |
+| Malina-mobile | 170 | grátis | Phantom Liberty; grátis em “Maluco beleza” (Dazed and Confused), se a Lina Malina convencer o Tool de que é irmã dele |
 
 Para quem prioriza controle: teste primeiro Herrera Outlaw, Rayfield Guinevere e Mizutani Shion MZ2.
 

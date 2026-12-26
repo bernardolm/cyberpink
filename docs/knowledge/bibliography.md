@@ -123,6 +123,18 @@ Situação: **lida** = página aberta e dados extraídos; **trecho** = só o tre
 | [Gamestegy — Lucy Netrunner Build - Edgerunners (2.5 Patch) (B-Tier, atualizada em 8 December 2026)](https://gamestegy.com/post/cyberpunk-2077/940/lucy-build) | lida | atributos, vantagens, Relic, cibernética, armas e combos de hacks |
 | [Fextralife — Phantom Liberty Build: Silent Deadeye (25 set. 2023)](https://fextralife.com/cyberpunk-2077-phantom-liberty-build-silent-deadeye/) | lida | build parcial de atirador furtivo: atributos, vantagens, Relic e armas |
 | [Fextralife — Phantom Liberty Build: Rocket Doombringer (26 set. 2023)](https://fextralife.com/cyberpunk-2077-phantom-liberty-build-rocket-doombringer/) | lida | build parcial de tanque com lança-projéteis, escopetas e metralhadoras |
+| [SoloJugadores — Cyberpunk 2077: carros grátis, como conseguir e ficar com os roubados (15 nov. 2026)](https://www.solojugadores.com/pt/cyberpunk-2077-carros-gratis/) | lida | veículos grátis e de missão, nomes pt-BR das missões, requisitos e o que se perde |
+| [SoloJugadores — Cyberpunk 2077: lista de carros e motos com marca, modelo, preço e como conseguir (15 nov. 2026)](https://www.solojugadores.com/pt/cyberpunk-2077-lista-de-carros/) | lida | preços da Autofixer, ordem dos 14 contratos de veículo e recompensas de missões |
+| [SoloJugadores — Cyberpunk 2077: contratos de veículo de Phantom Liberty, como entregar carros ao El Capitan (15 nov. 2026)](https://www.solojugadores.com/pt/phantom-liberty-contratos-de-veiculos/) | lida | Eu sou 157, O puxa carro, Carga pesada, preços e ordem dos carros liberados por contrato |
+| [SoloJugadores — Cyberpunk 2077: Quadra Type-66 e Turbo-R, onde conseguir cada variante (15 nov. 2026)](https://www.solojugadores.com/pt/cyberpunk-2077-quadra-type-66-onde-fica/) | lida | Hoon, BULITT, Cthulhu, Sport R-7 (Vigilante, Sterling, Charon, Chiaroscuro) e potências |
+| [SoloJugadores — Cyberpunk 2077: Rayfield Caliburn, Aerondight e Mordred, onde encontrar (15 nov. 2026)](https://www.solojugadores.com/pt/cyberpunk-2077-rayfield-caliburn-onde-fica/) | lida | Caliburn, Murkmobile e Mordred separados: requisitos e passos |
+| [SoloJugadores — Cyberpunk 2077: Porsche 911, Arch Nazaré e Yaiba Kusanagi, como conseguir (15 nov. 2026)](https://www.solojugadores.com/pt/cyberpunk-2077-veiculos-unicos/) | lida | 911 Turbo Cabriolet (Desejo possante) e ARCH tunada do Jackie |
+| [SoloJugadores — Cyberpunk 2077: a melhor moto, qual comprar e como conseguir as de graça (15 nov. 2026)](https://www.solojugadores.com/pt/cyberpunk-2077-melhor-moto/) | lida | motos grátis (ARCH do Jackie e tunada, Itsumade, Apollo do Scorpion, Malina-móvel) e potências |
+| [SoloJugadores — Cyberpunk 2077: os melhores carros por velocidade, armadura, armas e terreno (15 nov. 2026)](https://www.solojugadores.com/pt/cyberpunk-2077-melhores-carros/) | lida | carros grátis e blindados; confirma Weiler em Carga pesada |
+| [SoloJugadores — Cyberpunk 2077: lista de missões por nome, tipo e quem as oferece (15 nov. 2026)](https://www.solojugadores.com/pt/cyberpunk-2077-lista-de-missoes/) | lida | nomes oficiais pt-BR das missões citadas nos veículos |
+| [SoloJugadores — Cyberpunk 2077: prólogo e ato 1 (15 nov. 2026)](https://www.solojugadores.com/pt/cyberpunk-2077-prologo-e-ato-1/) | lida | nomes pt-BR de Cidade dos sonhos e Una chamba pro Dex |
+| [Weak Kingsley Build - Edgerunners 2 (Gamestegy)](https://gamestegy.com/post/cyberpunk-2077/1855/weak-king-build-edgerunners-2) | lida | Build temática Weak Kingsley: Compressor de cromo, Braços de gorila, revólveres tecnológicos, cibernéticas e Relic |
+| [Cyberpunk 2077: as melhores builds (SoloJugadores)](https://www.solojugadores.com/pt/cyberpunk-2077-melhores-builds/) | lida | Consultada; só tem builds genéricas, nenhuma de personagem |
 
 ## Comunidade
 
@@ -211,6 +223,7 @@ Situação: **lida** = página aberta e dados extraídos; **trecho** = só o tre
 | Fonte | Situação | Uso |
 |---|---|---|
 | [Cyberpunk Wiki pt-BR — Armas](https://cyberpunk.fandom.com/pt-br/wiki/Armas_em_Cyberpunk_2077) | trecho | nome do Coprocessador balístico |
+| [Cyberpunk Wiki (Fandom) — Cyberpunk 2077 Vehicles (API MediaWiki)](https://cyberpunk.fandom.com/wiki/Cyberpunk_2077_Vehicles) | lida | lista de veículos possuíveis e missão de origem de cada um em inglês |
 
 ## Vídeos (YouTube)
 

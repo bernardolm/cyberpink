@@ -391,6 +391,90 @@
 			"url": "https://www.solojugadores.com/pt/cyberpunk-2077-melhores-builds/",
 			"status": "lida",
 			"usage": "Consultada; só tem builds genéricas, nenhuma de personagem"
+		},
+		{
+			"kind": "Guia",
+			"title": "Cyberpunk 2077: todas as armas icônicas, a lista completa e onde estão (SoloJugadores)",
+			"url": "https://www.solojugadores.com/pt/cyberpunk-2077-todas-as-armas-iconicas/",
+			"status": "lida",
+			"usage": "Nomes pt-BR, efeito, origem e se é perdível das icônicas do jogo base; nomes pt-BR das de Phantom Liberty"
+		},
+		{
+			"kind": "Guia",
+			"title": "Cyberpunk 2077: armas icônicas de Phantom Liberty e cargas aéreas, como conseguir cada uma (SoloJugadores)",
+			"url": "https://www.solojugadores.com/pt/phantom-liberty-armas-iconicas-como-conseguir/",
+			"status": "lida",
+			"usage": "Onde obter cada icônica de Phantom Liberty, cargas aéreas e o que Herold Lowe vende"
+		},
+		{
+			"kind": "Guia",
+			"title": "Cyberpunk 2077: melhores pistolas e revólveres e onde encontrar cada uma (SoloJugadores)",
+			"url": "https://www.solojugadores.com/pt/cyberpunk-2077-melhores-pistolas-e-revolveres/",
+			"status": "lida",
+			"usage": "Pistolas e revólveres icônicos, com nomes pt-BR das missões"
+		},
+		{
+			"kind": "Guia",
+			"title": "Cyberpunk 2077: fuzis de assalto e submetralhadoras, quais valem a pena (SoloJugadores)",
+			"url": "https://www.solojugadores.com/pt/cyberpunk-2077-fuzis-de-assalto/",
+			"status": "lida",
+			"usage": "Fuzis de assalto e submetralhadoras icônicos"
+		},
+		{
+			"kind": "Guia",
+			"title": "Cyberpunk 2077: fuzis de precisão e sniper, quais escolher em cada fase (SoloJugadores)",
+			"url": "https://www.solojugadores.com/pt/cyberpunk-2077-fuzis-de-precisao/",
+			"status": "lida",
+			"usage": "Fuzis de precisão icônicos (Supercrítico, Yasha)"
+		},
+		{
+			"kind": "Guia",
+			"title": "Cyberpunk 2077: escopetas e metralhadoras, as armas de Corpo (SoloJugadores)",
+			"url": "https://www.solojugadores.com/pt/cyberpunk-2077-escopetas-metralhadoras/",
+			"status": "lida",
+			"usage": "Escopetas e metralhadoras icônicas"
+		},
+		{
+			"kind": "Guia",
+			"title": "Cyberpunk 2077: katanas e espadas, quais são as melhores e onde encontrar (SoloJugadores)",
+			"url": "https://www.solojugadores.com/pt/cyberpunk-2077-katanas-guia/",
+			"status": "lida",
+			"usage": "Katanas e espadas icônicas"
+		},
+		{
+			"kind": "Guia",
+			"title": "Cyberpunk 2077: as melhores lâminas, armas contundentes e de arremesso (SoloJugadores)",
+			"url": "https://www.solojugadores.com/pt/cyberpunk-2077-laminas-armas-de-arremesso/",
+			"status": "lida",
+			"usage": "Lâminas, contundentes e armas de arremesso icônicas"
+		},
+		{
+			"kind": "Guia",
+			"title": "Cyberpunk 2077: armas inteligentes e tecnológicas, o que exigem e quais escolher (SoloJugadores)",
+			"url": "https://www.solojugadores.com/pt/cyberpunk-2077-armas-inteligentes-e-tecnologicas/",
+			"status": "lida",
+			"usage": "Tecnologia (inteligente/tecnológica) de cada icônica"
+		},
+		{
+			"kind": "Guia",
+			"title": "Cyberpunk 2077: Capanga, como conseguir e tudo sobre a pistola inteligente (SoloJugadores)",
+			"url": "https://www.solojugadores.com/pt/cyberpunk-2077-skippy-como-conseguir/",
+			"status": "lida",
+			"usage": "Como obter a Capanga (Skippy)"
+		},
+		{
+			"kind": "Guia",
+			"title": "Cyberpunk 2077: Erebus em Phantom Liberty, onde conseguir a submetralhadora com IA e o que ela faz (SoloJugadores)",
+			"url": "https://www.solojugadores.com/pt/phantom-liberty-erebus-submetralhadora/",
+			"status": "lida",
+			"usage": "Como obter o Erebus"
+		},
+		{
+			"kind": "Wiki",
+			"title": "Category:Cyberpunk 2077 Iconic weapons - Cyberpunk Wiki (Fandom)",
+			"url": "https://cyberpunk.fandom.com/wiki/Category:Cyberpunk_2077_Iconic_weapons",
+			"status": "lida",
+			"usage": "Lista das 116 icônicas; nomes em inglês, tipo, aquisição e imagem do infobox de cada página (lida pela API MediaWiki)"
 		}
 	],
 	"videos": [

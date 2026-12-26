@@ -25,7 +25,7 @@ async def test_list_opens_empty_and_shows_created(user: User, web_app):
 
 
 async def test_page_shows_plan_with_images_and_fan_notice(user: User, web_app):
-    v = web_app.service.create("V", "ghost")
+    v = web_app.service.create("V", "stealth", ("precision",))
     await user.open(f"/character/{v.id}")
     page = texts(user)
     assert "Roteiro de compra" in page and page.count('src="/img/') >= 12

@@ -11,7 +11,7 @@ from ...domain.character import AttributeSpend, Character, Reset
 from ...domain.errors import CharacterNotFound
 
 SCHEMA = Path(__file__).with_name("schema.sql")
-COLUMNS = ("name", "level", "street_cred", "attribute_points", "perk_points", "relic_points", "capacity", "reset", "style",
+COLUMNS = ("name", "level", "street_cred", "attribute_points", "perk_points", "relic_points", "capacity", "reset", "archetype", "weapon_class_1", "weapon_class_2",
            "recorded_level", "recorded_street_cred")
 KIND_FIELDS = {"perk": "perks", "implant": "implants", "weapon": "weapons"}
 

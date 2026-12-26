@@ -7,14 +7,15 @@ from .common import heading, no_plan
 def show(ctx: Context) -> None:
     if ctx.plan is None:
         return no_plan()
-    style = ctx.plan.style
-    heading("Arsenal e hacks", "Armas indicadas pelas fontes, com a rota para obter. Confira na campanha se a missão ainda está disponível.")
+    build = ctx.plan.build
+    heading("Arsenal e hacks", "Armas das classes escolhidas: primeiro as indicadas para o arquétipo, depois as da classe, com a rota para obter. "
+                               "Confira na campanha se a missão ainda está disponível.")
     with block("cards"):
-        for name in style.weapons:
+        for name in build.weapons:
             _weapon(ctx, name)
-    if style.queues:
+    if build.queues:
         html('<h2 style="margin:40px 0 16px">Filas de hacks</h2>')
-        html("".join(_queue(ctx, f) for f in style.queues), "cards")
+        html("".join(_queue(ctx, f) for f in build.queues), "cards")
     html('<h2 style="margin:40px 0 16px">Todos os hacks rápidos</h2>')
     html("".join(f'<figure>{ctx.images.image("hacks", h.name, "photo")}<figcaption>{dual_name(h)}</figcaption></figure>' for h in ctx.catalog.hacks.values()), "gallery")
 

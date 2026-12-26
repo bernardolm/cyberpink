@@ -39,7 +39,7 @@ class Images:
         return f'<img class="{css_class}" src="/img/{file}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">'
 
     def for_weapon(self, name: str, css_class: str) -> str:
-        """The Samurai style uses an implant as a weapon."""
+        """The Lucy archetype uses an implant (Monowire) as a weapon."""
         return self.image("weapons", name, css_class) if name in self._files["weapons"] else self.image("cyberware", "Monowire", css_class)
 
 

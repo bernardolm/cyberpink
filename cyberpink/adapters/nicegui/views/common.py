@@ -9,11 +9,11 @@ def heading(title: str, text: str) -> None:
 
 
 def no_plan() -> None:
-    html('<p class="empty">Escolha um estilo para calcular.</p>')
+    html('<p class="empty">Escolha um arquétipo e ao menos uma classe de arma para calcular.</p>')
 
 
 def perk_row(ctx: Context, perk: Perk, cumulative: int) -> None:
-    adoption = ctx.plan.style.adoption.get(perk.name)
+    adoption = ctx.plan.build.adoption.get(perk.name)
     where = f"{ctx.catalog.attribute_title(perk.tree)} {perk.attribute or ''}".strip()
     votes = f" · em {adoption}% das builds" if adoption and not perk.is_relic else ""
     with block(mark="li"), block("item with-icon", "label", tone(perk.tree)):

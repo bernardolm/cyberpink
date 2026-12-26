@@ -12,7 +12,7 @@ def show(ctx: Context) -> None:
         return no_plan()
     p, plan = ctx.editor.character, ctx.plan.cyberware
     discount = " Custos de Esqueleto e Pele já com -20% de Tudo cibernético." if plan.discounted else ""
-    heading("Cibernética", f"Prioridade do estilo até o limite de capacidade.{discount} ◆ indica icônica. “Tradução livre” marca os nomes sem confirmação no jogo.")
+    heading("Cibernética", f"Prioridade do arquétipo, depois a sinergia das classes de arma, até o limite de capacidade.{discount} ◆ indica icônica. “Tradução livre” marca os nomes sem confirmação no jogo.")
     with block("field", style="max-width:260px;margin-bottom:16px"):
         html("<label>Capacidade cibernética máxima</label>")
         NumberField(p.capacity, LIMITS[Field.CAPACITY][1], lambda v: ctx.change(lambda: ctx.editor.set_value(Field.CAPACITY, v)), "Capacidade cibernética máxima", "estimar")
@@ -46,6 +46,6 @@ def _card(ctx: Context, item: PlannedImplant) -> None:
     with block("card" if item.fits else "card out", "article"):
         html(f'{ctx.images.image("cyberware", implant.name, "photo")}<div style="display:flex;justify-content:space-between;gap:8px"><h3>{dual_name(implant)}{" ◆" if implant.iconic else ""}</h3>'
              f'<span class="cost">{item.cost}</span></div><p class="meta">{esc(implant.slot)}{f" · {item.blocker}" if item.blocker else ""}</p>'
-             f'<p>{esc(implant.function or "Alternativa do estilo; confira o efeito no medicânico.")}</p>')
+             f'<p>{esc(implant.function or "Alternativa da build; confira o efeito no medicânico.")}</p>')
         if item.fits:
             checkbox_with_text("Instalado", implant.name in editor.character.implants, lambda has: ctx.change(lambda: editor.mark_implant(implant.name, has)), f"cyberware-{implant.name}")

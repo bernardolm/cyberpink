@@ -8,7 +8,9 @@ CREATE TABLE IF NOT EXISTS character (
     relic_points         INTEGER NOT NULL,
     capacity             INTEGER,
     reset                TEXT    NOT NULL,
-    style                TEXT,
+    archetype            TEXT,
+    weapon_class_1       TEXT,
+    weapon_class_2       TEXT,
     recorded_level       INTEGER NOT NULL,
     recorded_street_cred INTEGER NOT NULL,
     updated_at           TEXT    NOT NULL DEFAULT CURRENT_TIMESTAMP

@@ -20,7 +20,7 @@ class HomePage:
 
     def build(self) -> None:
         with block("view"):
-            html('<div class="head"><div><h2>Personagens</h2><p>Cada um tem o próprio perfil, estilo e compras.</p></div></div>')
+            html('<div class="head"><div><h2>Personagens</h2><p>Cada um tem o próprio perfil, arquétipo, classes de arma e compras.</p></div></div>')
             with block("new"):
                 name = ui.input(placeholder="Nome do novo personagem").props('filled dense maxlength=60 aria-label="Nome do novo personagem"')
                 create = lambda: self._attempt(lambda: self._open(self._service.create(name.value).id))
@@ -38,11 +38,13 @@ class HomePage:
                 self._card(character)
 
     def _card(self, p: Character) -> None:
-        style = self._catalog.styles.get(p.style or "")
-        photo = self._images.for_weapon(style.weapons[0], "photo") if style else ""
+        build = self._catalog.build(p.archetype, p.weapon_classes)
+        archetype = self._catalog.archetypes.get(p.archetype or "")
+        photo = self._images.for_weapon(build.weapons[0] if build and build.weapons else archetype.weapons[0], "photo") if archetype else ""
+        title = build.name if build else archetype.name if archetype else "Sem arquétipo definido"
         with block("card character", "article"):
             with block().on("click", lambda: self._open(p.id)):
-                html(f'{photo}<h3>{esc(p.name)}</h3><p class="meta">{esc(style.name) if style else "Sem estilo definido"}</p>'
+                html(f'{photo}<h3>{esc(p.name)}</h3><p class="meta">{esc(title)}</p>'
                      f'<p class="note">Nível {p.level} · {len(p.perks)} vantagens · {len(p.implants)} implantes</p>')
             with block("buttons"):
                 button("Abrir", lambda: self._open(p.id))

@@ -6,10 +6,10 @@ from collections.abc import Callable
 from nicegui import ui
 
 from ...application.characters import CharacterEditor
-from ...domain.catalog import ATTRIBUTES, MAX_ATTRIBUTE, MIN_ATTRIBUTE, Catalog, Style
-from ...domain.character import LIMITS, Field, Reset
+from ...domain.catalog import ATTRIBUTES, MAX_ATTRIBUTE, MIN_ATTRIBUTE, Archetype, Catalog, WeaponClass
+from ...domain.character import LIMITS, MAX_WEAPON_CLASSES, Field, Reset
 from ...domain.errors import DomainError
-from .components import NumberField, block, html
+from .components import NumberField, block, button, checkbox, html
 from .context import Context
 from .markup import Images, esc, radar, tone
 from .views import cyberware, perks, roadmap, sources, vehicles, weapons
@@ -37,7 +37,8 @@ class CharacterPage:
                 self._profile()
             with block("panel", "section"):
                 html("<h2>Como você quer jogar</h2>")
-                self._styles()
+                self._archetypes()
+                self._weapon_classes()
                 self._summary()
         self._tabs()
         with block("view", "section"):
@@ -52,6 +53,14 @@ class CharacterPage:
             ui.notify(str(error), type="warning", position="top", multi_line=True, timeout=7000, close_button="Fechar")
         self._refresh_all()
 
+    def _save(self) -> None:
+        try:
+            self._editor.save()
+        except Exception as error:  # noqa: BLE001 - shows any storage failure to the player
+            ui.notify(f"Não foi possível salvar: {error}", type="negative", position="top", close_button="Fechar")
+            return
+        ui.notify("Salvo.", type="positive", position="top")
+
     def _refresh_all(self) -> None:
         p = self._editor.character
         for field, control in self._fields.items():
@@ -60,6 +69,7 @@ class CharacterPage:
             control.show(p.attributes[attribute])
         self._radar.refresh()
         self._pins.refresh()
+        self._weapon_classes.refresh()
         self._summary.refresh()
         self._view.refresh()
         ui.run_javascript('restoreView()')
@@ -67,7 +77,9 @@ class CharacterPage:
     # ---------- profile ----------
     def _profile(self) -> None:
         p = self._editor.character
-        html("<h2>Perfil</h2>")
+        with block("head"):
+            html("<h2>Perfil</h2>")
+            button("Salvar agora", self._save, "button quiet")
         self._radar()
         with block():
             for attribute in ATTRIBUTES:
@@ -114,26 +126,53 @@ class CharacterPage:
         classes = (" ".join(filter(None, ("milestone" if n in MILESTONES else "", "has" if n <= has else "gain" if n <= target else ""))) for n in range(1, MAX_ATTRIBUTE + 1))
         html("".join(f'<i class="{c}"></i>' for c in classes), "pins")
 
-    # ---------- style ----------
-    def _styles(self) -> None:
-        with block("styles").props('role=radiogroup aria-label="Estilo de personagem"'):
-            for style in self._catalog.styles.values():
-                self._style(style)
+    # ---------- build ----------
+    def _archetypes(self) -> None:
+        html("<h3>1. Arquétipo</h3>")
+        for group, title in (("main", ""), ("theme", "Temáticos")):
+            if title:
+                html(f'<p class="note">{title}</p>')
+            with block("archetypes").props(f'role=radiogroup aria-label="Arquétipo{f" {title.lower()}" if title else ""}"'):
+                for archetype in self._catalog.archetypes.values():
+                    if archetype.group == group:
+                        self._archetype(archetype)
 
-    def _style(self, style: Style) -> None:
-        with block("style", "label"):
-            option = ui.element("input").props("type=radio name=style").on("change", lambda: self._change(lambda: self._editor.choose_style(style.key)))
-            option.props["checked"] = style.key == self._editor.character.style
-            html(f'{self._images.for_weapon(style.weapons[0], "style-photo")}<strong>{esc(style.name)}</strong><span>{esc(style.summary)}</span>')
+    def _archetype(self, archetype: Archetype) -> None:
+        with block("archetype", "label"):
+            option = ui.element("input").props("type=radio name=archetype").on("change", lambda: self._change(lambda: self._editor.choose_archetype(archetype.key)))
+            option.props["checked"] = archetype.key == self._editor.character.archetype
+            html(f'{self._images.for_weapon(archetype.weapons[0], "archetype-photo")}<strong>{esc(archetype.name)}</strong>'
+                 f'<span>{esc(archetype.summary)}</span><em>{esc(archetype.system)}</em>')
+
+    @ui.refreshable_method
+    def _weapon_classes(self) -> None:
+        p = self._editor.character
+        archetype = self._catalog.archetypes.get(p.archetype or "")
+        suggested = archetype.weapon_classes if archetype else ()
+        html(f"<h3>2. Classes de arma</h3><p class=\"note\">Escolha 1 ou {MAX_WEAPON_CLASSES}; a primeira marcada é a principal.</p>")
+        with block("chips").props('role=group aria-label="Classes de arma"'):
+            for weapon_class in self._catalog.weapon_classes.values():
+                self._weapon_class(weapon_class, weapon_class.key in p.weapon_classes, weapon_class.key in suggested)
+
+    def _weapon_class(self, weapon_class: WeaponClass, checked: bool, suggested: bool) -> None:
+        with block("chip", "label").props(f'title="{esc(weapon_class.summary)}"'):
+            checkbox(checked, lambda _: self._change(lambda: self._editor.toggle_weapon_class(weapon_class.key)), f"weapon-class-{weapon_class.key}")
+            html(f'{esc(weapon_class.name)}{" <em>sugerida</em>" if suggested else ""}')
 
     @ui.refreshable_method
     def _summary(self) -> None:
         if self._editor.plan is None:
-            return html('<p class="empty">Escolha um estilo para gerar o roteiro.</p>') and None
-        e = self._editor.plan.style
+            return html('<p class="empty">Escolha um arquétipo e ao menos uma classe de arma para gerar o roteiro.</p>') and None
+        e = self._editor.plan.build.archetype
         data = {"Sistema operacional": e.system, "Dificuldade": e.difficulty, "Builds comparadas": f"{e.sources} fontes", "Confiança": e.confidence}
+        classes = ", ".join(c.name for c in self._editor.plan.build.weapon_classes)
+        attributes = " > ".join(self._catalog.attribute_title(a) for a in e.attribute_order)
+        texts = {"Com o que luta.": classes, "Prioridade de atributos.": attributes, "Ranking nas fontes.": e.tier,
+                 "Como joga.": e.cycle, "Limite.": e.weakness, "Variações.": e.variations}
+        links = " ".join(f'<a href="{esc(url)}" target="_blank" rel="noopener">[{i}]</a>' for i, url in enumerate(e.references, 1))
         html('<dl class="summary">' + "".join(f"<div><dt>{k}</dt><dd>{esc(v)}</dd></div>" for k, v in data.items()) + "</dl>"
-             + "".join(f'<p><b>{k}</b> {esc(v)}</p>' for k, v in {"Como joga.": e.cycle, "Limite.": e.weakness, "Variações.": e.variations}.items()))
+             + "".join(f'<p><b>{k}</b> {esc(v)}</p>' for k, v in texts.items() if v)
+             + (f'<p class="note"><b>Fontes da pesquisa.</b> {links}</p>' if links else ""))
 
     # ---------- tabs ----------
     @ui.refreshable_method

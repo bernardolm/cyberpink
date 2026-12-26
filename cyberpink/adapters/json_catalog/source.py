@@ -6,7 +6,7 @@ from pathlib import Path
 from typing import Any
 
 from ...application.ports import CatalogSource
-from ...domain.catalog import Car, Catalog, Hack, HackQueue, Implant, Motorcycle, Perk, Reference, Style, Weapon
+from ...domain.catalog import Archetype, Car, Catalog, Hack, HackQueue, Implant, Motorcycle, Perk, Reference, Weapon, WeaponClass
 from ...domain.catalog import Acquisition, Guide, Quest
 
 
@@ -20,14 +20,15 @@ class JsonCatalog(CatalogSource):
         return Catalog(
             game_version=d["game"], research_date=d["research"], min_score=d["minScore"],
             attributes={a["en"]: a["pt"] for a in d["attributes"]},
-            perks={v["en"]: Perk(v["en"], v["pt"], v["tree"], v["attribute"], v["ranks"], v["cost"], tuple(v["requires"]), v["effect"]) for v in d["perks"]},
+            perks={v["en"]: Perk(v["en"], v["pt"], v["tree"], v["attribute"], v["ranks"], v["cost"], tuple(v["requires"]), v["effect"], tuple(c for c in v["weapons"].split(";") if c)) for v in d["perks"]},
             implants={n: Implant(n, i["pt"], i["slot"], i["cost"], i["function"], bool(i["iconic"]), i.get("freeTranslation", False)) for n, i in e["cyberware"].items()},
-            weapons={n: Weapon(n, a["pt"], a["kind"], a["obtain"], a["availability"], self._acquisition(a)) for n, a in e["weapons"].items()},
+            weapons={n: Weapon(n, a["pt"], a["kind"], a["obtain"], a["availability"], self._acquisition(a), tuple(a["classes"])) for n, a in e["weapons"].items()},
             hacks={n: Hack(n, h["pt"], h.get("freeTranslation", False)) for n, h in e["hacks"].items()},
             cars=tuple(Car(c["en"], c["pt"], c["mph"], c["handling"], c["obtain"], self._acquisition(c)) for c in e["cars"]),
             motorcycles=tuple(Motorcycle(m["en"], m["pt"], m["hp"], m["price"], m["obtain"], self._acquisition(m)) for m in e["motorcycles"]),
-            styles={k: self._style(k, x) for k, x in d["styles"].items()},
-            slots=e["slots"], images=d["images"], references=self._references(d["bibliography"]),
+            archetypes={k: self._archetype(k, x) for k, x in d["archetypes"].items()},
+            weapon_classes={k: self._weapon_class(k, x) for k, x in d["weaponClasses"].items()},
+            slots=e["slots"], images=d["images"], references=self._references(d["bibliography"]), tips=tuple(d.get("tips", ())),
         )
 
     @staticmethod
@@ -38,9 +39,16 @@ class JsonCatalog(CatalogSource):
         return Acquisition(tuple(Quest(q["en"], q["pt"]) for q in a["quests"]), a["manual"], tuple(Guide(g["type"], g["title"], g["url"]) for g in a["guides"]))
 
     @staticmethod
-    def _style(key: str, x: dict[str, Any]) -> Style:
-        return Style(key, x["name"], x["summary"], x["os"], x["difficulty"], x["cycle"], x["weakness"], x["variation"], tuple((a, m) for a, m in x["milestones"]), x["score"],
-                     x["adoption"], tuple(x["relic"]), tuple(x["cyberware"]), tuple(x["weapons"]), tuple(HackQueue(*h) for h in x["hacks"]), x["complete"], x["partial"])
+    def _archetype(key: str, x: dict[str, Any]) -> Archetype:
+        return Archetype(key, x["name"], x["group"], x["summary"], x["os"], x["difficulty"], x["cycle"], x["weakness"], x["variation"], tuple(x["weapon_classes"]),
+                         tuple((a, m) for a, m in x["milestones"]), x["score"], x["adoption"], tuple(x["relic"]), tuple(x["cyberware"]), tuple(x["weapons"]),
+                         tuple(HackQueue(*h) for h in x["hacks"]), x["complete"], x["partial"], x.get("tier", ""), tuple(x.get("attributes", ())),
+                         tuple(x.get("sources", ())))
+
+    @staticmethod
+    def _weapon_class(key: str, x: dict[str, Any]) -> WeaponClass:
+        return WeaponClass(key, x["name"], x["summary"], tuple(x["cyberware"]), tuple(x.get("weapons", ())), tuple((a, m) for a, m in x["milestones"]), x["score"],
+                           x["adoption"], x["complete"], x["partial"], tuple(x.get("sources", ())))
 
     @staticmethod
     def _references(b: dict[str, Any]) -> tuple[Reference, ...]:

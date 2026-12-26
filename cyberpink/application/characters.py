@@ -19,8 +19,12 @@ class CharacterService:
     def list_all(self) -> list[Character]:
         return self._repository.list_all()
 
-    def create(self, name: str, style: str | None = None) -> Character:
-        character = Character(self._validate(name), style=style)
+    def create(self, name: str, archetype: str | None = None, weapon_classes: tuple[str, ...] = ()) -> Character:
+        character = Character(self._validate(name))
+        sheet = Sheet(character, self._catalog)
+        sheet.set_weapon_classes(weapon_classes)
+        if archetype:
+            sheet.choose_archetype(archetype)
         self._repository.save(character)
         return character
 
@@ -85,11 +89,21 @@ class CharacterEditor:
     def mark_weapon(self, name: str, has: bool) -> None:
         self._change(lambda: self._sheet.mark_weapon(name, has))
 
-    def choose_style(self, key: str) -> None:
-        self._change(lambda: setattr(self.character, "style", key))
+    def choose_archetype(self, key: str) -> None:
+        self._change(lambda: self._sheet.choose_archetype(key))
+
+    def toggle_weapon_class(self, key: str) -> None:
+        self._change(lambda: self._sheet.toggle_weapon_class(key))
+
+    def set_weapon_classes(self, keys: tuple[str, ...]) -> None:
+        self._change(lambda: self._sheet.set_weapon_classes(keys))
 
     def set_reset(self, reset: Reset) -> None:
         self._change(lambda: setattr(self.character, "reset", reset))
+
+    def save(self) -> None:
+        """Saves now, even without a change. Every change is already saved on its own."""
+        self._repository.save(self.character)
 
     def _change(self, action: Callable[[], object]) -> None:
         action()

@@ -5,10 +5,11 @@ from dataclasses import dataclass, field
 from enum import Enum
 
 from .catalog import ATTRIBUTES, EDGERUNNER, MAX_ATTRIBUTE, MAX_LEVEL, MAX_STREET_CRED, MIN_ATTRIBUTE, Catalog, Perk
-from .errors import BelowSpent, InvalidSpend
+from .errors import BelowSpent, InvalidChoice, InvalidSpend
 
 INITIAL_ATTRIBUTE_POINTS = 7
 EDGERUNNER_SLACK = 50
+MAX_WEAPON_CLASSES = 2
 
 
 class Reset(str, Enum):
@@ -61,7 +62,9 @@ class Character:
     relic_points: int = 0
     capacity: int | None = None
     reset: Reset = Reset.UNKNOWN
-    style: str | None = None
+    archetype: str | None = None
+    weapon_class_1: str | None = None
+    weapon_class_2: str | None = None
     perks: set[str] = field(default_factory=set)
     implants: set[str] = field(default_factory=set)
     weapons: set[str] = field(default_factory=set)
@@ -77,6 +80,10 @@ class Character:
     def attribute_cap(self) -> int:
         """Every character starts with 3 in each attribute and gains 7 points plus 1 per level."""
         return MIN_ATTRIBUTE * len(ATTRIBUTES) + INITIAL_ATTRIBUTE_POINTS + self.level - 1
+
+    @property
+    def weapon_classes(self) -> tuple[str, ...]:
+        return tuple(c for c in (self.weapon_class_1, self.weapon_class_2) if c)
 
     @property
     def has_spent(self) -> bool:
@@ -193,6 +200,28 @@ class Sheet:
 
     def mark_weapon(self, name: str, has: bool) -> None:
         self._mark(self.character.weapons, name, has)
+
+    # ---------- build ----------
+    def choose_archetype(self, key: str) -> None:
+        """Without a weapon class yet, the first one suggested by the archetype comes chosen."""
+        archetype = self._catalog.archetypes.get(key)
+        if archetype is None:
+            raise InvalidChoice("Esse arquétipo não existe.")
+        self.character.archetype = key
+        if not self.character.weapon_classes and archetype.weapon_classes:
+            self.set_weapon_classes(archetype.weapon_classes[:1])
+
+    def toggle_weapon_class(self, key: str) -> None:
+        classes = list(self.character.weapon_classes)
+        self.set_weapon_classes([c for c in classes if c != key] if key in classes else [*classes, key])
+
+    def set_weapon_classes(self, keys: tuple[str, ...] | list[str]) -> None:
+        keys = list(dict.fromkeys(keys))
+        if any(k not in self._catalog.weapon_classes for k in keys):
+            raise InvalidChoice("Essa classe de arma não existe.")
+        if len(keys) > MAX_WEAPON_CLASSES:
+            raise InvalidChoice(f"Escolha no máximo {MAX_WEAPON_CLASSES} classes de arma. Desmarque uma antes de marcar outra.")
+        self.character.weapon_class_1, self.character.weapon_class_2 = (*keys, None, None)[:MAX_WEAPON_CLASSES]
 
     # ---------- internals ----------
     def _perks(self, is_relic: bool) -> list[Perk]:

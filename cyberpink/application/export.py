@@ -10,7 +10,7 @@ from ..domain.planner import Plan
 
 def roadmap_as_text(character: Character, plan: Plan, catalog: Catalog) -> str:
     spends = 0
-    rows = [f"{character.name}: {plan.style.name}, nível {character.level}", "", "ATRIBUTOS"]
+    rows = [f"{character.name}: {plan.build.name}, nível {character.level}", "", "ATRIBUTOS"]
     rows += [f"{catalog.attribute_title(x.attribute)} {x.from_value} → {x.to_value}" if x.rises else f"{catalog.attribute_title(x.attribute)} {x.to_value} (manter)"
              for x in plan.attributes.rows]
     rows += ["", "VANTAGENS"]
@@ -26,7 +26,8 @@ def agent_request(character: Character, catalog: Catalog) -> str:
     data = {
         "name": character.name, "level": character.level, "streetCred": character.street_cred, "attributes": {catalog.attribute_title(a): v for a, v in character.attributes.items()},
         "attributePoints": character.attribute_points, "perkPoints": character.perk_points, "relicPoints": character.relic_points,
-        "capacity": character.capacity, "reset": character.reset.value, "style": character.style,
+        "capacity": character.capacity, "reset": character.reset.value,
+        "archetype": character.archetype, "weaponClasses": list(character.weapon_classes),
         "perks": sorted(character.perks), "implants": sorted(character.implants), "weapons": sorted(character.weapons),
     }
     return f"Leia docs/knowledge/base.md e siga a seção 1. Monte a melhor build para este personagem:\n\n{json.dumps(data, ensure_ascii=False, indent=2)}"

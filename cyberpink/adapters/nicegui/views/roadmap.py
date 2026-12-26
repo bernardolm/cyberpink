@@ -25,7 +25,7 @@ def show(ctx: Context) -> None:
                 _list_view(ctx, plan.relic, p.relic_points, "Informe seus pontos Relic. O primeiro marco custa 3 e exige Phantom Liberty.", "guardados")
         with block("panel", "section"):
             html(f"<h3>Vantagens: {plan.perks.points} de {p.perk_points} pontos</h3>")
-            _list_view(ctx, plan.perks, p.perk_points, "Informe os pontos de vantagem no perfil.", "sobraram: seus atributos atuais não abrem mais vantagens deste estilo")
+            _list_view(ctx, plan.perks, p.perk_points, "Informe os pontos de vantagem no perfil.", "sobraram: seus atributos atuais não abrem mais vantagens desta build")
 
 
 def _list_view(ctx: Context, roadmap: Roadmap, total: int, empty: str, leftover: str) -> None:
@@ -62,7 +62,7 @@ def _attributes(ctx: Context) -> None:
         if plan.next_target:
             html(f'<p class="notice"><b>Próximo alvo:</b> {ctx.catalog.attribute_title(plan.next_target[0])} {plan.next_target[1]} quando ganhar pontos.</p>')
         elif plan.free_points:
-            html(f'<p class="notice"><b>{plan.free_points} pontos livres.</b> Os marcos do estilo já foram atingidos.</p>')
+            html(f'<p class="notice"><b>{plan.free_points} pontos livres.</b> Os marcos da build já foram atingidos.</p>')
 
 
 def _attribute_row(ctx: Context, row: AttributeRow, position: int) -> None:

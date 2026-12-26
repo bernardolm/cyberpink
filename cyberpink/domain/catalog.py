@@ -1,4 +1,4 @@
-"""What exists in the game: perks, implants, weapons, hacks, vehicles and build styles."""
+"""What exists in the game: perks, implants, weapons, hacks, vehicles, archetypes and weapon classes."""
 from __future__ import annotations
 
 from collections.abc import Collection, Iterable, Mapping
@@ -18,6 +18,8 @@ EDGERUNNER = "Edgerunner"
 RENAISSANCE_PUNK = "Renaissance Punk"
 CELLULAR_ADAPTER = "Cellular Adapter"
 DISCOUNTED_SLOTS = ("Esqueleto", "Pele")
+# Weight of the perks of a weapon class that the build does not use.
+OTHER_WEAPON_FACTOR = 0.5
 
 
 @dataclass(frozen=True)
@@ -55,6 +57,7 @@ class Perk(Item):
     cost: int
     requires: tuple[str, ...]
     effect: str
+    weapons: tuple[str, ...] = ()  # weapon classes the perk is for; empty = every weapon
 
     @property
     def points(self) -> int:
@@ -84,6 +87,7 @@ class Weapon(Item):
     obtain: str
     availability: str
     acquisition: Acquisition = Acquisition()
+    classes: tuple[str, ...] = ()
 
 
 @dataclass(frozen=True)
@@ -119,15 +123,18 @@ class HackQueue:
 
 
 @dataclass(frozen=True)
-class Style:
+class Archetype:
+    """How the character plays, apart from the weapons. Scores do not favor or penalize weapon perks."""
     key: str
     name: str
+    group: str  # "main" or "theme"
     summary: str
     system: str
     difficulty: str
     cycle: str
     weakness: str
     variations: str
+    weapon_classes: tuple[str, ...]  # suggested, best first
     milestones: tuple[tuple[str, int], ...]
     scores: Mapping[str, float]
     adoption: Mapping[str, int]
@@ -137,6 +144,9 @@ class Style:
     queues: tuple[HackQueue, ...]
     complete_sources: int
     partial_sources: int
+    tier: str = ""  # ranking given by the sources, as written by the research
+    attribute_order: tuple[str, ...] = ()  # attribute priority, most important first
+    references: tuple[str, ...] = ()  # URLs of the research sources
 
     @property
     def sources(self) -> int:
@@ -145,6 +155,46 @@ class Style:
     @property
     def confidence(self) -> str:
         return "Alta" if self.complete_sources >= 5 else "Média" if self.complete_sources >= 3 else "Baixa"
+
+
+@dataclass(frozen=True)
+class WeaponClass:
+    """Scores of the perks of one weapon class, from the builds that use it, and the attributes they need."""
+    key: str
+    name: str
+    summary: str
+    implants: tuple[str, ...]
+    weapons: tuple[str, ...]
+    milestones: tuple[tuple[str, int], ...]
+    scores: Mapping[str, float]
+    adoption: Mapping[str, int]
+    complete_sources: int
+    partial_sources: int
+    references: tuple[str, ...] = ()
+
+
+@dataclass(frozen=True)
+class Build:
+    """An archetype played with one or two weapon classes; the plan is composed from both."""
+    archetype: Archetype
+    weapon_classes: tuple[WeaponClass, ...]
+    milestones: tuple[tuple[str, int], ...]
+    scores: Mapping[str, float]
+    adoption: Mapping[str, int]
+    implants: tuple[str, ...]
+    weapons: tuple[str, ...]
+
+    @property
+    def name(self) -> str:
+        return f"{self.archetype.name} com {' e '.join(c.name.lower() for c in self.weapon_classes)}"
+
+    @property
+    def relic(self) -> tuple[str, ...]:
+        return self.archetype.relic
+
+    @property
+    def queues(self) -> tuple[HackQueue, ...]:
+        return self.archetype.queues
 
 
 @dataclass(frozen=True)
@@ -171,10 +221,38 @@ class Catalog:
     hacks: Mapping[str, Hack]
     cars: tuple[Car, ...]
     motorcycles: tuple[Motorcycle, ...]
-    styles: Mapping[str, Style]
+    archetypes: Mapping[str, Archetype]
+    weapon_classes: Mapping[str, WeaponClass]
     slots: Mapping[str, int]
     images: Mapping[str, Mapping[str, str]] = field(default_factory=dict)
     references: tuple[Reference, ...] = ()
+    tips: tuple[str, ...] = ()
+
+    def build(self, archetype: str | None, weapon_classes: Iterable[str | None]) -> Build | None:
+        """Composes the archetype with the chosen weapon classes. Without both there is no build."""
+        base = self.archetypes.get(archetype or "")
+        chosen = tuple(self.weapon_classes[k] for k in dict.fromkeys(weapon_classes) if k in self.weapon_classes)
+        if base is None or not chosen:
+            return None
+        keys = {c.key for c in chosen}
+        covered = lambda attribute, milestone, done: any(a == attribute and m >= milestone for a, m in done)
+        milestones = list(base.milestones)
+        for c in chosen:
+            milestones += [(a, m) for a, m in c.milestones if not covered(a, m, milestones)]
+        scores = {}
+        for name, perk in self.perks.items():
+            other_weapon = bool(perk.weapons) and not keys & set(perk.weapons)
+            score = base.scores.get(name, 0) * (OTHER_WEAPON_FACTOR if other_weapon else 1) + sum(c.scores.get(name, 0) for c in chosen)
+            if score:
+                scores[name] = round(score, 3)
+        adoption = dict(base.adoption)
+        for c in chosen:
+            adoption |= {n: max(v, adoption.get(n, 0)) for n, v in c.adoption.items()}
+        implants = tuple(dict.fromkeys([*base.implants, *(i for c in chosen for i in c.implants)]))
+        fits = lambda w: w not in self.weapons or keys & set(self.weapons[w].classes)
+        weapons = [w for w in base.weapons if fits(w)]
+        weapons += [w for c in chosen for w in (*c.weapons, *(n for n, x in self.weapons.items() if c.key in x.classes))]
+        return Build(base, chosen, tuple(milestones), scores, adoption, implants, tuple(dict.fromkeys(weapons)))
 
     def attribute_title(self, name: str) -> str:
         """The pt-BR name of an attribute (or of Relic), given its en-US name."""

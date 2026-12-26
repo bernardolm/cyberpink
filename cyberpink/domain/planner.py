@@ -1,11 +1,11 @@
-"""Recommendation: turns a character and a style into a purchase order."""
+"""Recommendation: turns a character and its build (archetype and weapon classes) into a purchase order."""
 from __future__ import annotations
 
 from collections.abc import Collection, Iterable, Mapping, Sequence
 from dataclasses import dataclass
 
-from .catalog import (ALL_THINGS_CYBER, AMBIDEXTROUS, ATTRIBUTES, BUILT_DIFFERENT, CELLULAR_ADAPTER, LICENSE_TO_CHROME, RENAISSANCE_PUNK, Catalog, Implant, Perk,
-                      Style)
+from .catalog import (ALL_THINGS_CYBER, AMBIDEXTROUS, ATTRIBUTES, BUILT_DIFFERENT, CELLULAR_ADAPTER, LICENSE_TO_CHROME, RENAISSANCE_PUNK, Build, Catalog, Implant,
+                      Perk)
 from .character import AttributeSpend, Character, Sheet
 
 
@@ -82,7 +82,7 @@ class CyberwarePlan:
 
 @dataclass(frozen=True)
 class Plan:
-    style: Style
+    build: Build
     attributes: AttributePlan
     perks: Roadmap
     relic: Roadmap
@@ -94,7 +94,7 @@ class Plan:
 
 
 def distribute_attributes(milestones: Iterable[tuple[str, int]], current: Mapping[str, int], available: int) -> tuple[list[Step], int]:
-    """Raises the attributes through the style milestones, in order, until the points run out."""
+    """Raises the attributes through the build milestones, in order, until the points run out."""
     values, steps = dict(current), []
     for attribute, milestone in milestones:
         if available <= 0:
@@ -138,49 +138,51 @@ class Planner:
         self._catalog = catalog
 
     def plan(self, character: Character) -> Plan | None:
-        """Computes only from what the character already has. Without a style there is no plan."""
-        style = self._catalog.styles.get(character.style or "")
-        if style is None:
+        """Computes only from what the character already has. Without an archetype and a weapon class there is no plan."""
+        build = self._catalog.build(character.archetype, character.weapon_classes)
+        if build is None:
             return None
-        return Plan(style, self._attributes(style, character), self._perks(style, character), self._relic(style, character), self._cyberware(style, character))
+        return Plan(build, self._attributes(build, character), self._perks(build, character), self._relic(build, character), self._cyberware(build, character))
 
-    def _attributes(self, style: Style, p: Character) -> AttributePlan:
-        steps, free_points = distribute_attributes(style.milestones, p.attributes, p.attribute_points)
+    def _attributes(self, build: Build, p: Character) -> AttributePlan:
+        steps, free_points = distribute_attributes(build.milestones, p.attributes, p.attribute_points)
         rows = []
         for attribute in dict.fromkeys([*(d.attribute for d in steps), *ATTRIBUTES]):
             own = [d for d in steps if d.attribute == attribute]
             rows.append(AttributeRow(attribute, p.attributes[attribute], own[-1].to_value if own else p.attributes[attribute],
                                      tuple(d.milestone for d in own if d.to_value == d.milestone), next((d.milestone for d in own if d.to_value < d.milestone), None), p.spends.get(attribute)))
         final = {row.attribute: row.to_value for row in rows}
-        return AttributePlan(tuple(rows), free_points, next(((a, m) for a, m in style.milestones if final[a] < m), None))
+        return AttributePlan(tuple(rows), free_points, next(((a, m) for a, m in build.milestones if final[a] < m), None))
 
-    def _perks(self, style: Style, p: Character) -> Roadmap:
+    def _perks(self, build: Build, p: Character) -> Roadmap:
         owned = self._in_order(n for n in self._catalog.perks if n in p.perks and not self._catalog.perks[n].is_relic)
-        free, remainder = order_perks(self._catalog, style.scores, p.attributes, p.perk_points)
+        free, remainder = order_perks(self._catalog, build.scores, p.attributes, p.perk_points)
         if set(owned) <= set(free):
             return Roadmap(tuple(free), int(remainder))
-        constrained, remainder = order_perks(self._catalog, style.scores, p.attributes, p.perk_points, owned)
-        ideal, _ = order_perks(self._catalog, style.scores, p.attributes, float("inf"))
+        constrained, remainder = order_perks(self._catalog, build.scores, p.attributes, p.perk_points, owned)
+        ideal, _ = order_perks(self._catalog, build.scores, p.attributes, float("inf"))
         position = {v.name: i for i, v in enumerate(ideal)}
         return Roadmap(tuple(self._in_order(v.name for v in sorted(constrained, key=lambda v: position.get(v.name, len(ideal))))), int(remainder))
 
-    def _relic(self, style: Style, p: Character) -> Roadmap:
+    def _relic(self, build: Build, p: Character) -> Roadmap:
         relic = {n: v for n, v in self._catalog.perks.items() if v.is_relic}
         order = [relic[n] for n in relic if n in p.perks]
         remainder = p.relic_points - sum(v.points for v in order)
-        for name in style.relic:
+        # The archetype order first, then the Relic perks it does not list, in tree order.
+        priority = list(dict.fromkeys([*(n for n in build.relic if n in relic), *relic]))
+        for name in priority:
             owned = {v.name for v in order}
             if name not in owned and relic[name].points <= remainder and set(relic[name].requires) <= owned:
                 order.append(relic[name])
                 remainder -= relic[name].points
-        return Roadmap(tuple(sorted(order, key=lambda v: style.relic.index(v.name))), remainder)
+        return Roadmap(tuple(sorted(order, key=lambda v: priority.index(v.name))), remainder)
 
-    def _cyberware(self, style: Style, p: Character) -> CyberwarePlan:
+    def _cyberware(self, build: Build, p: Character) -> CyberwarePlan:
         slots = dict(self._catalog.slots)
         slots["Esqueleto"] += LICENSE_TO_CHROME in p.perks
         slots["Mãos"] += AMBIDEXTROUS in p.perks
         capacity = p.capacity if p.capacity is not None else max(Sheet(p, self._catalog).capacity_used, self._minimum_capacity(p))
-        priority = list(dict.fromkeys([*style.implants, *sorted(p.implants)]))
+        priority = list(dict.fromkeys([*build.implants, *sorted(p.implants)]))
         used, items = 0, {}
         for name in sorted(priority, key=lambda n: n not in p.implants):
             implant = self._catalog.implants[name]

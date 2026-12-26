@@ -1,3 +1,4 @@
+import json
 import sqlite3
 
 import pytest
@@ -89,7 +90,7 @@ def test_export_marks_what_is_already_owned(service, catalog):
     editor.mark_vehicle(catalog.cars[0].name, True)
     assert "Ninjutsu 3/3 (Moral) [já tenho]" in roadmap_as_text(editor.character, editor.plan, catalog)
     request = agent_request(editor.character, catalog)
-    assert f'"vehicles": [\n    "{catalog.cars[0].name}"\n  ]' in request
+    assert json.loads(request[request.index("{"):])["vehicles"] == [catalog.cars[0].name]
     assert '"Ninjutsu"' in request and '"archetype": "stealth"' in request and '"weaponClasses": [\n    "precision"\n  ]' in request
 
 

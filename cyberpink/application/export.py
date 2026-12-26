@@ -18,7 +18,7 @@ def roadmap_as_text(character: Character, plan: Plan, catalog: Catalog) -> str:
         spends += v.points
         rows.append(f"{spends}. {v.title} {v.ranks}/{v.ranks} ({catalog.attribute_title(v.tree)}){_already_have(v.name in character.perks)}")
     rows += ["", "RELIC", *(f"{v.title} ({v.points}){_already_have(v.name in character.perks)}" for v in plan.relic.order)]
-    rows += ["", "CIBERNÉTICA", *(f"{i.implant.title} ({i.cost}){_already_have(i.implant.name in character.implants)}" for i in plan.cyberware.inside)]
+    rows += ["", "CIBERNÉTICA", *(f"{i.implant.title} ({i.cost}){_already_have(i.implant.name in character.implants)}" for i in plan.cyberware.items)]
     return "\n".join(rows)
 
 

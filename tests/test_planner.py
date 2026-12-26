@@ -37,7 +37,7 @@ def test_plan_respects_the_game_rules(catalog, seed):
     assert plan.perks.points + plan.perks.remainder == p.perk_points
     assert plan.relic.points + plan.relic.remainder == p.relic_points
     assert min(plan.perks.remainder, plan.relic.remainder, plan.attributes.free_points) >= 0
-    assert {i.implant.name for i in plan.cyberware.inside} >= p.implants
+    assert {i.implant.name for i in plan.cyberware.items} >= p.implants
 
 
 def test_marking_what_the_plan_asked_does_not_change_the_plan(catalog):
@@ -67,7 +67,10 @@ def test_build_composes_archetype_and_weapon_classes(catalog):
     for attribute, milestone in build.milestones[len(archetype.milestones):]:
         assert (attribute, milestone) in handguns.milestones + smart.milestones
         assert not any(a == attribute and m >= milestone for a, m in archetype.milestones)
-    assert build.implants[:len(archetype.implants)] == archetype.implants and set(handguns.implants + smart.implants) <= set(build.implants)
+    weapon_parts = [i for i in handguns.implants + smart.implants if catalog.implants[i].slot in ("Braços", "Mãos")]
+    assert set(build.implants[:len(set(weapon_parts))]) == set(weapon_parts)
+    assert [i for i in build.implants if i in archetype.implants and i not in weapon_parts] == [i for i in archetype.implants if i not in weapon_parts]
+    assert set(handguns.implants + smart.implants) <= set(build.implants)
     assert len(build.implants) == len(set(build.implants))
     assert all(w not in catalog.weapons or {"handguns", "smart"} & set(catalog.weapons[w].classes) for w in build.weapons)
     assert set(handguns.weapons) <= set(build.weapons)

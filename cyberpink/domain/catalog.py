@@ -248,7 +248,10 @@ class Catalog:
         adoption = dict(base.adoption)
         for c in chosen:
             adoption |= {n: max(v, adoption.get(n, 0)) for n, v in c.adoption.items()}
-        implants = tuple(dict.fromkeys([*base.implants, *(i for c in chosen for i in c.implants)]))
+        # Arms and hands are what wields the chosen weapon class (Mantis Blades, Gorilla Arms, Smart Link), so they come first.
+        class_implants = [i for c in chosen for i in c.implants if i in self.implants]
+        weapon_parts = [i for i in class_implants if self.implants[i].slot in ("Braços", "Mãos")]
+        implants = tuple(dict.fromkeys([*weapon_parts, *base.implants, *class_implants]))
         fits = lambda w: w not in self.weapons or keys & set(self.weapons[w].classes)
         weapons = [w for w in base.weapons if fits(w)]
         weapons += [w for c in chosen for w in (*c.weapons, *(n for n, x in self.weapons.items() if c.key in x.classes))]

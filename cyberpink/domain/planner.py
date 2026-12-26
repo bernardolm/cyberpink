@@ -1,6 +1,8 @@
 """Recommendation: turns a character and its build (archetype and weapon classes) into a purchase order."""
 from __future__ import annotations
 
+from collections import Counter
+
 from collections.abc import Collection, Iterable, Mapping, Sequence
 from dataclasses import dataclass
 
@@ -52,19 +54,20 @@ class Roadmap:
         return sum(v.points for v in self.order)
 
 
+# Order the slots are shown in.
+SLOT_ORDER = ("Córtex frontal", "Braços", "Esqueleto", "Sistema nervoso", "Pele", "Sistema operacional", "Rosto", "Mãos", "Circulatório", "Pernas")
+
+
 @dataclass(frozen=True)
 class PlannedImplant:
     implant: Implant
     cost: int
-    blocker: str = ""
-
-    @property
-    def fits(self) -> bool:
-        return not self.blocker
+    note: str = ""
 
 
 @dataclass(frozen=True)
 class CyberwarePlan:
+    """The best implant for every slot of the build, grouped by slot, without cutting by capacity."""
     items: tuple[PlannedImplant, ...]
     used: int
     capacity: int
@@ -72,12 +75,14 @@ class CyberwarePlan:
     discounted: bool
 
     @property
-    def inside(self) -> list[PlannedImplant]:
-        return [i for i in self.items if i.fits]
+    def over(self) -> int:
+        return max(0, self.used - self.capacity)
 
-    @property
-    def outside(self) -> list[PlannedImplant]:
-        return [i for i in self.items if not i.fits]
+    def by_slot(self) -> list[tuple[str, list[PlannedImplant]]]:
+        groups: dict[str, list[PlannedImplant]] = {}
+        for item in self.items:
+            groups.setdefault(item.implant.slot, []).append(item)
+        return list(groups.items())
 
 
 @dataclass(frozen=True)
@@ -182,23 +187,22 @@ class Planner:
         slots["Esqueleto"] += LICENSE_TO_CHROME in p.perks
         slots["Mãos"] += AMBIDEXTROUS in p.perks
         capacity = p.capacity if p.capacity is not None else max(Sheet(p, self._catalog).capacity_used, self._minimum_capacity(p))
-        priority = list(dict.fromkeys([*build.implants, *sorted(p.implants)]))
-        used, items = 0, {}
-        for name in sorted(priority, key=lambda n: n not in p.implants):
+        # Installed first, then the build priority: the best ones fill every slot, whatever the capacity.
+        # Slots the build leaves empty get the implants most used across all archetypes.
+        popular = Counter(n for a in self._catalog.archetypes.values() for n in a.implants)
+        fallback = sorted(self._catalog.implants, key=lambda n: (-popular[n], n))
+        priority = list(dict.fromkeys([*sorted(p.implants), *build.implants, *fallback]))
+        chosen: list[PlannedImplant] = []
+        for name in priority:
             implant = self._catalog.implants[name]
-            cost, blocker = implant.cost_with(p.perks), ""
-            if name not in p.implants:
-                if name == CELLULAR_ADAPTER and BUILT_DIFFERENT not in p.perks:
-                    blocker = "exige Eu sou diferente"
-                elif slots[implant.slot] <= 0:
-                    blocker = "sem espaço livre"
-                elif used + cost > capacity:
-                    blocker = "não cabe na capacidade"
-            if not blocker:
-                slots[implant.slot] -= 1
-                used += cost
-            items[name] = PlannedImplant(implant, cost, blocker)
-        return CyberwarePlan(tuple(items[n] for n in priority), used, capacity, p.capacity is None, ALL_THINGS_CYBER in p.perks)
+            if name not in p.implants and slots.get(implant.slot, 0) <= 0:
+                continue
+            slots[implant.slot] -= 1
+            note = "exige Eu sou diferente" if name == CELLULAR_ADAPTER and BUILT_DIFFERENT not in p.perks else ""
+            chosen.append(PlannedImplant(implant, implant.cost_with(p.perks), note))
+        order = [*SLOT_ORDER, *(s for s in self._catalog.slots if s not in SLOT_ORDER)]
+        chosen.sort(key=lambda i: (order.index(i.implant.slot), priority.index(i.implant.name)))
+        return CyberwarePlan(tuple(chosen), sum(i.cost for i in chosen), capacity, p.capacity is None, ALL_THINGS_CYBER in p.perks)
 
     @staticmethod
     def _minimum_capacity(p: Character) -> int:

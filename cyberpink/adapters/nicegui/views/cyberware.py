@@ -12,7 +12,7 @@ def show(ctx: Context) -> None:
         return no_plan()
     p, plan = ctx.editor.character, ctx.plan.cyberware
     discount = " Custos de Esqueleto e Pele já com -20% de Tudo cibernético." if plan.discounted else ""
-    heading("Cibernética", f"Prioridade do arquétipo, depois a sinergia das classes de arma, até o limite de capacidade.{discount} ◆ indica icônica. “Tradução livre” marca os nomes sem confirmação no jogo.")
+    heading("Cibernética", f"O melhor de cada espaço para o arquétipo e as classes de arma, agrupado por tipo.{discount} ◆ indica icônica. “Tradução livre” marca os nomes sem confirmação no jogo.")
     with block("field", style="max-width:260px;margin-bottom:16px"):
         html("<label>Capacidade cibernética máxima</label>")
         NumberField(p.capacity, LIMITS[Field.CAPACITY][1], lambda v: ctx.change(lambda: ctx.editor.set_value(Field.CAPACITY, v)), "Capacidade cibernética máxima", "estimar")
@@ -24,8 +24,10 @@ def show(ctx: Context) -> None:
         _notice("Compre Tudo cibernético antes:", "reduz em 20% Esqueleto e Pele. Marque no roteiro para recalcular.")
     if EDGERUNNER in p.perks:
         _notice("Com Edgerunner:", "dá para passar até 50 pontos do limite, perdendo 0,5% de vida por ponto.")
-    _cards(ctx, "Instalar agora", plan.inside)
-    _cards(ctx, "Depois, quando couber", plan.outside)
+    if plan.over:
+        _notice(f"Passa {plan.over} da capacidade.", "Suba a capacidade (Habilidade Técnica, Engenheiro, fragmentos, Compressor de cromo) ou use Edgerunner.")
+    for slot, items in plan.by_slot():
+        _cards(ctx, "Sistema circulatório" if slot == "Circulatório" else slot, items)
 
 
 def _notice(highlight: str, text: str) -> None:
@@ -43,9 +45,8 @@ def _cards(ctx: Context, title: str, items: list[PlannedImplant]) -> None:
 
 def _card(ctx: Context, item: PlannedImplant) -> None:
     implant, editor = item.implant, ctx.editor
-    with block("card" if item.fits else "card out", "article"):
+    with block("card", "article"):
         html(f'{ctx.images.image("cyberware", implant.name, "photo")}<div style="display:flex;justify-content:space-between;gap:8px"><h3>{dual_name(implant)}{" ◆" if implant.iconic else ""}</h3>'
-             f'<span class="cost">{item.cost}</span></div><p class="meta">{esc(implant.slot)}{f" · {item.blocker}" if item.blocker else ""}</p>'
+             f'<span class="cost">{item.cost}</span></div><p class="meta">{esc(implant.slot)}{f" · {item.note}" if item.note else ""}</p>'
              f'<p>{esc(implant.function or "Alternativa da build; confira o efeito no medicânico.")}</p>')
-        if item.fits:
-            checkbox_with_text("Instalado", implant.name in editor.character.implants, lambda has: ctx.change(lambda: editor.mark_implant(implant.name, has)), f"cyberware-{implant.name}")
+        checkbox_with_text("Instalado", implant.name in editor.character.implants, lambda has: ctx.change(lambda: editor.mark_implant(implant.name, has)), f"cyberware-{implant.name}")

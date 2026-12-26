@@ -251,6 +251,146 @@
 			"url": "https://www.g2a.com/news/features/guide/best-cyberpunk-2077-builds-after-update-2-5/",
 			"status": "trecho",
 			"usage": "site bloqueou o acesso direto (Access Denied); lida pela cópia do Wayback Machine de 18 nov. 2026; ranking, dificuldade, sistema operacional, armas e cibernética de 10 estilos"
+		},
+		{
+			"kind": "Guia",
+			"title": "SoloJugadores — Cyberpunk 2077: carros grátis, como conseguir e ficar com os roubados (15 nov. 2026)",
+			"url": "https://www.solojugadores.com/pt/cyberpunk-2077-carros-gratis/",
+			"status": "lida",
+			"usage": "veículos grátis e de missão, nomes pt-BR das missões, requisitos e o que se perde"
+		},
+		{
+			"kind": "Guia",
+			"title": "SoloJugadores — Cyberpunk 2077: lista de carros e motos com marca, modelo, preço e como conseguir (15 nov. 2026)",
+			"url": "https://www.solojugadores.com/pt/cyberpunk-2077-lista-de-carros/",
+			"status": "lida",
+			"usage": "preços da Autofixer, ordem dos 14 contratos de veículo e recompensas de missões"
+		},
+		{
+			"kind": "Guia",
+			"title": "SoloJugadores — Cyberpunk 2077: contratos de veículo de Phantom Liberty, como entregar carros ao El Capitan (15 nov. 2026)",
+			"url": "https://www.solojugadores.com/pt/phantom-liberty-contratos-de-veiculos/",
+			"status": "lida",
+			"usage": "Eu sou 157, O puxa carro, Carga pesada, preços e ordem dos carros liberados por contrato"
+		},
+		{
+			"kind": "Guia",
+			"title": "SoloJugadores — Cyberpunk 2077: Quadra Type-66 e Turbo-R, onde conseguir cada variante (15 nov. 2026)",
+			"url": "https://www.solojugadores.com/pt/cyberpunk-2077-quadra-type-66-onde-fica/",
+			"status": "lida",
+			"usage": "Hoon, BULITT, Cthulhu, Sport R-7 (Vigilante, Sterling, Charon, Chiaroscuro) e potências"
+		},
+		{
+			"kind": "Guia",
+			"title": "SoloJugadores — Cyberpunk 2077: Rayfield Caliburn, Aerondight e Mordred, onde encontrar (15 nov. 2026)",
+			"url": "https://www.solojugadores.com/pt/cyberpunk-2077-rayfield-caliburn-onde-fica/",
+			"status": "lida",
+			"usage": "Caliburn, Murkmobile e Mordred separados: requisitos e passos"
+		},
+		{
+			"kind": "Guia",
+			"title": "SoloJugadores — Cyberpunk 2077: Porsche 911, Arch Nazaré e Yaiba Kusanagi, como conseguir (15 nov. 2026)",
+			"url": "https://www.solojugadores.com/pt/cyberpunk-2077-veiculos-unicos/",
+			"status": "lida",
+			"usage": "911 Turbo Cabriolet (Desejo possante) e ARCH tunada do Jackie"
+		},
+		{
+			"kind": "Guia",
+			"title": "SoloJugadores — Cyberpunk 2077: a melhor moto, qual comprar e como conseguir as de graça (15 nov. 2026)",
+			"url": "https://www.solojugadores.com/pt/cyberpunk-2077-melhor-moto/",
+			"status": "lida",
+			"usage": "motos grátis (ARCH do Jackie e tunada, Itsumade, Apollo do Scorpion, Malina-móvel) e potências"
+		},
+		{
+			"kind": "Guia",
+			"title": "SoloJugadores — Cyberpunk 2077: os melhores carros por velocidade, armadura, armas e terreno (15 nov. 2026)",
+			"url": "https://www.solojugadores.com/pt/cyberpunk-2077-melhores-carros/",
+			"status": "lida",
+			"usage": "carros grátis e blindados; confirma Weiler em Carga pesada"
+		},
+		{
+			"kind": "Guia",
+			"title": "SoloJugadores — Cyberpunk 2077: lista de missões por nome, tipo e quem as oferece (15 nov. 2026)",
+			"url": "https://www.solojugadores.com/pt/cyberpunk-2077-lista-de-missoes/",
+			"status": "lida",
+			"usage": "nomes oficiais pt-BR das missões citadas nos veículos"
+		},
+		{
+			"kind": "Guia",
+			"title": "SoloJugadores — Cyberpunk 2077: prólogo e ato 1 (15 nov. 2026)",
+			"url": "https://www.solojugadores.com/pt/cyberpunk-2077-prologo-e-ato-1/",
+			"status": "lida",
+			"usage": "nomes pt-BR de Cidade dos sonhos e Una chamba pro Dex"
+		},
+		{
+			"kind": "Wiki",
+			"title": "Cyberpunk Wiki (Fandom) — Cyberpunk 2077 Vehicles (API MediaWiki)",
+			"url": "https://cyberpunk.fandom.com/wiki/Cyberpunk_2077_Vehicles",
+			"status": "lida",
+			"usage": "lista de veículos possuíveis e missão de origem de cada um em inglês"
+		},
+		{
+			"kind": "Wiki",
+			"title": "Cyberpunk Wiki (Fandom) — páginas de cada veículo (API MediaWiki)",
+			"url": "https://cyberpunk.fandom.com/api.php",
+			"status": "lida",
+			"usage": "infobox: imagem, potência, velocidade máxima (quando informada) e forma de obter"
+		},
+		{
+			"kind": "Guia",
+			"title": "Weak Kingsley Build - Edgerunners 2 (Gamestegy)",
+			"url": "https://gamestegy.com/post/cyberpunk-2077/1855/weak-king-build-edgerunners-2",
+			"status": "lida",
+			"usage": "Build temática Weak Kingsley: Compressor de cromo, Braços de gorila, revólveres tecnológicos, cibernéticas e Relic"
+		},
+		{
+			"kind": "Guia",
+			"title": "Cyberpunk 2077: Adam Smasher Build | Annihilator (AlcastHQ)",
+			"url": "https://alcasthq.com/cp2077-adam-smasher-build/",
+			"status": "lida",
+			"usage": "Build temática Adam Smasher: atributos finais, variante com Apogeu, Mamba-negra, Chitin, Revulsor, Guts e Relic"
+		},
+		{
+			"kind": "Guia",
+			"title": "Cyberpunk 2077: Weak Kingsley Build | King Build (AlcastHQ)",
+			"url": "https://alcasthq.com/cp2077-weak-kingsley-build/",
+			"status": "lida",
+			"usage": "Build temática Weak Kingsley: variante com Frenesi Zetatech, Óptica Kiroshi Espreitador, Comrade's Hammer e Relic"
+		},
+		{
+			"kind": "Guia",
+			"title": "Cyberpunk 2077: D Netrunner Build Blackwall | Edgerunners II (AlcastHQ)",
+			"url": "https://alcasthq.com/cp2077-d-netrunner-build/",
+			"status": "lida",
+			"usage": "Build temática D: atributos finais, rotação com Contágio e Portal da barreira negra, Yinglong, Raven Microcyber e Relic"
+		},
+		{
+			"kind": "Guia",
+			"title": "Cyberpunk 2077: Morgan Blackhand Build | Smart Solo (AlcastHQ)",
+			"url": "https://alcasthq.com/cp2077-morgan-blackhand-build/",
+			"status": "lida",
+			"usage": "Build temática Morgan Blackhand: submetralhadoras inteligentes, lança-projéteis, Falcon, cibernéticas completas e Relic"
+		},
+		{
+			"kind": "Guia",
+			"title": "Cyberpunk 2077: Talia Yang Build | Edgerunners II (AlcastHQ)",
+			"url": "https://alcasthq.com/cp2077-talia-yang-build/",
+			"status": "lida",
+			"usage": "Build temática Talia Yang analisada; não virou arquétipo porque as armas não estão no catálogo"
+		},
+		{
+			"kind": "Guia",
+			"title": "Cyberpunk 2077 Builds Tier List (AlcastHQ)",
+			"url": "https://alcasthq.com/cp2077-builds-tier-list/",
+			"status": "lida",
+			"usage": "Índice para achar as builds de personagem do AlcastHQ"
+		},
+		{
+			"kind": "Guia",
+			"title": "Cyberpunk 2077: as melhores builds (SoloJugadores)",
+			"url": "https://www.solojugadores.com/pt/cyberpunk-2077-melhores-builds/",
+			"status": "lida",
+			"usage": "Consultada; só tem builds genéricas, nenhuma de personagem"
 		}
 	],
 	"videos": [

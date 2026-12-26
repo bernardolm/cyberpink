@@ -17,7 +17,7 @@
 | `reset` | `available`, `used` ou `unknown` |
 | `archetype` | uma das chaves de arquétipo da seção 5 |
 | `weaponClasses` | 1 ou 2 chaves de classe de arma da seção 5, a principal primeiro |
-| `perks`, `implants`, `weapons` | o que o jogador já tem; `perks` inclui o Relic |
+| `perks`, `implants`, `weapons`, `vehicles` | o que o jogador já tem; `perks` inclui o Relic |
 
 **Procedimento**
 

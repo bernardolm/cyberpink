@@ -407,8 +407,8 @@ def main():
         "WEAPONS": table(["Arma", "Tipo", "Como obter", "Disponibilidade"], [(weapon_name(n, equip), x["kind"], x["obtain"], x["availability"]) for n, x in equip["weapons"].items()]),
         "TIPS": "\n".join(f"- {t}" for t in tips) or "- Sem dicas da pesquisa nesta versão.",
         "GLOSSARY": "\n".join(f"- **{g}:** " + "; ".join(f"{en} = {pt}" for en, pt in t.items()) + "." for g, t in glossary.items()),
-        "CARS": table(["Veículo", "Final (mph)", "Dirigibilidade relatada", "Obtenção"], [(c["en"], c["mph"], c["handling"], c["obtain"]) for c in equip["cars"]]),
-        "MOTORCYCLES": table(["Moto", "Potência (cv)", "Preço", "Obtenção"], [(m["en"], m["hp"], m["price"] or "grátis", m["obtain"]) for m in equip["motorcycles"]]),
+        "CARS": table(["Veículo", "Final (mph)", "Dirigibilidade relatada", "Obtenção"], [(c["en"], c["mph"] or "—", c["handling"] or "—", c["obtain"]) for c in equip["cars"]]),
+        "MOTORCYCLES": table(["Moto", "Potência (cv)", "Preço", "Obtenção"], [(m["en"], m["hp"] or "—", m["price"] or "grátis", m["obtain"]) for m in equip["motorcycles"]]),
     }
     for k, x in replacements.items():
         base = base.replace("{{" + k + "}}", str(x))

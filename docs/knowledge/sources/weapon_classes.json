@@ -1,0 +1,56 @@
+{
+	"handguns": {
+		"name": "Pistolas e revólveres",
+		"summary": "Tiros na cabeça com Foco, troca rápida e duas armas com Treta em dobro",
+		"cyberware": ["Kerenzikov", "Ballistic Coprocessor", "Projectile Launch System"],
+		"weapons": ["Malorian Arms 3516", "La Chingona Dorada", "Her Majesty", "Pride", "Amnesty", "Ol' Reliable", "Archangel"]
+	},
+	"precision": {
+		"name": "Fuzis de precisão",
+		"summary": "Um tiro por alvo à distância, com Foco e Mira certeira",
+		"cyberware": ["Kiroshi The Oracle Optics", "Ballistic Coprocessor", "Kerenzikov"],
+		"weapons": ["Overwatch", "O'Five", "Rasetsu", "Breakthrough", "Sparky", "Borzaya"]
+	},
+	"ar_smg": {
+		"name": "Fuzis de assalto e submetralhadoras",
+		"summary": "Fogo contínuo em movimento, cargas de Atirador de elite e troca com o pente vazio",
+		"cyberware": ["Kerenzikov", "Shock Absorber", "Ballistic Coprocessor"],
+		"weapons": ["Psalm 11:6", "Carmen", "Fenrir", "Problem Solver", "Buzzsaw", "Prejudice"]
+	},
+	"shotgun_lmg": {
+		"name": "Escopetas e metralhadoras",
+		"summary": "Dano de perto, desmembramento e força com vigor baixo",
+		"cyberware": ["Shock Absorber", "Para Bellum", "Microgenerator"],
+		"weapons": ["Guts", "Sovereign", "Order", "Bloody Maria", "Dezerter", "The Headsman"]
+	},
+	"blades": {
+		"name": "Lâminas",
+		"summary": "Katanas e facas, ataque forte que salta até o alvo e finalizações",
+		"cyberware": ["Handle Wrap", "Stabber", "Microrotors"],
+		"weapons": ["Byakko", "Errata", "Satori", "Nehan", "Scalpel"]
+	},
+	"blunt": {
+		"name": "Contundentes e Braços de gorila",
+		"summary": "Bloquear, investir e derrubar com martelos, tacos e punhos",
+		"cyberware": ["Gorilla Arms", "Dense Marrow", "Microrotors"],
+		"weapons": ["Sasquatch's Hammer", "Gold-Plated Baseball Bat", "Murphy's Law"]
+	},
+	"throwing": {
+		"name": "Armas de arremesso",
+		"summary": "Facas na cabeça que voltam à mão e zeram a recarga",
+		"cyberware": ["Handle Wrap", "Stabber", "Lynx Paws"],
+		"weapons": ["Headhunter", "Blue Fang"]
+	},
+	"smart": {
+		"name": "Armas inteligentes",
+		"summary": "Mira automática que trava os alvos; exige Smart Link",
+		"cyberware": ["Smart Link", "Kiroshi Clairvoyant Optics"],
+		"weapons": ["Prototype: Shingen Mark V", "Yinglong", "Pizdets", "Chesapeake", "Hercules 3AX", "Ba Xing Chong", "Genjiroh"]
+	},
+	"tech": {
+		"name": "Armas tecnológicas",
+		"summary": "Tiros carregados que atravessam cobertura, com Raio e Tempestade de raios",
+		"cyberware": ["Feedback Circuit", "Microgenerator", "Shock Absorber"],
+		"weapons": ["Breakthrough", "Rasetsu", "Widow Maker", "Comrade's Hammer", "Order", "Raiju"]
+	}
+}

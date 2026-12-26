@@ -1,192 +1,297 @@
 [
 	{
-		"style": "ghost",
+		"archetype": "stealth",
+		"weapon_classes": [
+			"precision",
+			"throwing"
+		],
 		"source": "https://www.youtube.com/watch?v=NxmnsDZmYRE",
 		"kind": "planner",
 		"link": "https://www.cyberpunk.net/build-planner?a=ffg9f&b=1111100000000000000003111&r=0101110000200010000000000031&i=10011111211110211100000311013111&t=111020110201&c=0100011100000020000000001301113011&e=31"
 	},
 	{
-		"style": "ghost",
+		"archetype": "stealth",
+		"weapon_classes": [
+			"precision",
+			"tech"
+		],
 		"source": "https://www.youtube.com/watch?v=C-wkR2yuN2w",
 		"kind": "planner",
 		"link": "https://www.cyberpunk.net/build-planner?a=4hkkk&b=11101&r=01011&i=1011011121111021110000031101311100011&t=0001000002110110000003101131101011&c=01011000211011000003011003111000001&e=313001131"
 	},
 	{
-		"style": "netrunner",
+		"archetype": "netrunner",
+		"weapon_classes": [
+			"smart"
+		],
 		"source": "https://www.youtube.com/watch?v=LvMub14piQM",
 		"kind": "planner",
 		"link": "https://www.cyberpunk.net/build-planner?a=gfkf3&b=1101&r=0101110000201010000000000031&i=10010111201011211101201311113111311111&t=11102010021101100000031001&c=&e=003000131"
 	},
 	{
-		"style": "netrunner",
+		"archetype": "netrunner",
+		"weapon_classes": [],
 		"source": "https://www.youtube.com/watch?v=LvMub14piQM",
 		"kind": "planner",
 		"link": "https://www.cyberpunk.net/build-planner?a=gfkff&b=1101&r=0110100000201000000000000031&i=1001111121111021111000031111311100011&t=10002000021100100000031001&c=0111111100000000000000001311&e=313000131"
 	},
 	{
-		"style": "netrunner",
+		"archetype": "netrunner",
+		"weapon_classes": [],
 		"source": "https://www.youtube.com/watch?v=LvMub14piQM",
 		"kind": "planner",
 		"link": "https://www.cyberpunk.net/build-planner?a=gfkff&b=1111100000000000000003111&r=01111100002110100000000000311&i=1001010120101121110000031111311100011&t=111020100211011000000311&c=&e=313000131"
 	},
 	{
-		"style": "netrunner",
+		"archetype": "netrunner",
+		"weapon_classes": [
+			"smart"
+		],
 		"source": "https://www.youtube.com/watch?v=LvMub14piQM",
 		"kind": "planner",
 		"link": "https://www.cyberpunk.net/build-planner?a=gfkk3&b=1101100000000000000003&r=01011100002010100000000000311&i=10010001211110211101201311013111300111&t=111020000211001000000310000000001&c=&e=313000131"
 	},
 	{
-		"style": "netrunner",
+		"archetype": "netrunner",
+		"weapon_classes": [
+			"smart"
+		],
 		"source": "https://www.youtube.com/watch?v=LvMub14piQM",
 		"kind": "planner",
 		"link": "https://www.cyberpunk.net/build-planner?a=gfkff&b=1111000000000000000003&r=0101010000201010000000000031&i=10010101211111211101201311113111310111&t=10002010021101000000031001&c=&e=313000131"
 	},
 	{
-		"style": "netrunner",
+		"archetype": "netrunner",
+		"weapon_classes": [
+			"blades",
+			"precision"
+		],
 		"source": "https://www.youtube.com/watch?v=B_gze35o8pw",
 		"kind": "planner",
 		"link": "https://www.cyberpunk.net/build-planner?a=4kkhk&b=1&r=1110110000210001211000000031031110011&i=100111012010102110100003111031110001&t=0000000002&c=0100011121010120000300000301103001101&e="
 	},
 	{
-		"style": "netrunner",
+		"archetype": "netrunner",
+		"weapon_classes": [],
 		"source": "https://www.youtube.com/watch?v=fWQpoJIYpBI",
 		"kind": "planner",
 		"link": "https://www.cyberpunk.net/build-planner?a=khkk4&b=11111000000000000000031110000001&r=01001000002011000000000000311&i=1011011120101121110000031111311100011&t=111021111211011310000310010000011&c=&e="
 	},
 	{
-		"style": "netrunner",
+		"archetype": "netrunner",
+		"weapon_classes": [
+			"smart"
+		],
 		"source": "https://www.youtube.com/watch?v=xdDdgLIVoSg",
 		"kind": "planner",
 		"link": "https://www.cyberpunk.net/build-planner?a=ffkkb&b=11111&r=010101000020101000000000003&i=11111111211111211111211311113111311111&t=000100000211111000000311110000001&c=01001&e=003000131"
 	},
 	{
-		"style": "precision",
+		"archetype": "sniper",
+		"weapon_classes": [
+			"precision"
+		],
 		"source": "https://www.youtube.com/watch?v=Bxlhnq0tNIs",
 		"kind": "planner",
 		"link": "https://www.cyberpunk.net/build-planner?a=ik3kk&b=1111100000000000000003111&r=011111000021111000000000003110000001&i=&t=111021111211010311010311010000001&c=00000000211111000003111100000000001&e=003000031"
 	},
 	{
-		"style": "tech",
+		"archetype": "tech",
+		"weapon_classes": [
+			"tech",
+			"precision"
+		],
 		"source": "https://www.youtube.com/watch?v=1vzR0bQXQok",
 		"kind": "planner",
 		"link": "https://www.cyberpunk.net/build-planner?a=ik3kk&b=1010110000000000000002&r=010111000020100000000000003010000001&i=&t=1111201102110113110013111131111011&c=01111000211011000003111103111000001&e=310000031"
 	},
 	{
-		"style": "smart",
+		"archetype": "smart_netrunner",
+		"weapon_classes": [
+			"smart",
+			"ar_smg"
+		],
 		"source": "https://www.youtube.com/watch?v=ld3zWL8oznA",
 		"kind": "planner",
 		"link": "https://www.cyberpunk.net/build-planner?a=ikkk3&b=1111100000000000000003111&r=010101200120111000003111103100000111&i=10010010200000200000211000003011311011&t=111020010211010300010310010000001&c=&e="
 	},
 	{
-		"style": "smart",
+		"archetype": "smart_netrunner",
+		"weapon_classes": [
+			"smart",
+			"ar_smg"
+		],
 		"source": "https://www.youtube.com/watch?v=FO54jFELBaU",
 		"kind": "planner",
 		"link": "https://www.cyberpunk.net/build-planner?a=bfkkf&b=1011102&r=01010120002000000000300000311&i=1001011020101021010121130100301131111&t=111020000211000310001301000000001&c=01110000000000000000000003&e=313111131"
 	},
 	{
-		"style": "assassin",
+		"archetype": "stealth",
+		"weapon_classes": [
+			"throwing"
+		],
 		"source": "https://www.youtube.com/watch?v=Em112ZxClHQ",
 		"kind": "planner",
 		"link": "https://www.cyberpunk.net/build-planner?a=443kk&b=1111&r=01&i=&t=110020110211010300000310010000011&c=0100011100000021111000001301013111001&e="
 	},
 	{
-		"style": "assassin",
+		"archetype": "stealth",
+		"weapon_classes": [
+			"throwing",
+			"precision"
+		],
 		"source": "https://www.youtube.com/watch?v=qIt8OdDhy6w",
 		"kind": "planner",
 		"link": "https://www.cyberpunk.net/build-planner?a=kk3fk&b=111110000020001000000311103110011&r=111111000021111000000000003110000001&i=&t=11102011020100000000031&c=000001112110112000131111000001301111&e=00301"
 	},
 	{
-		"style": "brawler",
+		"archetype": "tank",
+		"weapon_classes": [
+			"blunt"
+		],
 		"source": "https://www.youtube.com/watch?v=lGUy-OqoVRE",
 		"kind": "planner",
 		"link": "https://www.cyberpunk.net/build-planner?a=kk3ki&b=111111000021111000000311113110011&r=011010000021110000000000003110000001&i=&t=111021110211010301110310010000011&c=&e=003010031"
 	},
 	{
-		"style": "brawler",
+		"archetype": "tank",
+		"weapon_classes": [
+			"blunt",
+			"shotgun_lmg"
+		],
 		"source": "https://www.youtube.com/watch?v=xdDdgLIVoSg",
 		"kind": "planner",
 		"link": "https://www.cyberpunk.net/build-planner?a=kk3ki&b=111111211121111311110311113111011&r=01100000002000000000000000311&i=&t=111021111211111311110311110000011&c=&e=003010031"
 	},
 	{
-		"style": "gunslinger",
+		"archetype": "gunslinger",
+		"weapon_classes": [
+			"handguns",
+			"precision"
+		],
 		"source": "https://www.youtube.com/watch?v=6nRzp6Bf7Xo",
 		"kind": "planner",
 		"link": "https://www.cyberpunk.net/build-planner?a=fk6kk&b=1111100000000000000003111&r=11111120002011000000310001311&i=&t=111120110211111311011311110000001&c=100000002111110000031111000000000011&e=003001031"
 	},
 	{
-		"style": "gunslinger",
+		"archetype": "gunslinger",
+		"weapon_classes": [
+			"handguns",
+			"precision"
+		],
 		"source": "https://www.youtube.com/watch?v=gB3E1cGxRAw",
 		"kind": "planner",
 		"link": "https://www.cyberpunk.net/build-planner?a=fk6kk&b=1111100000000000000003111&r=111111000021111000000000003110000001&i=&t=110020110211111000000310110000001&c=111111112111110000031111131110000011&e=310000031"
 	},
 	{
-		"style": "gunslinger",
+		"archetype": "gunslinger",
+		"weapon_classes": [
+			"handguns",
+			"precision"
+		],
 		"source": "https://www.youtube.com/watch?v=-vabWdY3aZE",
 		"kind": "planner",
 		"link": "https://www.cyberpunk.net/build-planner?a=ik3kk&b=1111100000000000000003111&r=011111000021111000000000003110000001&i=&t=000000000211111000000311110000001&c=00000000211111211110000031111000000000001&e=003001031"
 	},
 	{
-		"style": "gunslinger",
+		"archetype": "gunslinger",
+		"weapon_classes": [
+			"handguns",
+			"precision"
+		],
 		"source": "https://www.youtube.com/watch?v=xdDdgLIVoSg",
 		"kind": "planner",
 		"link": "https://www.cyberpunk.net/build-planner?a=ik3kk&b=1111100000000000000003111&r=011111000021111000000000003110000001&i=&t=100020000211111310001311110000011&c=011110002111110000031111131110000011&e=313001"
 	},
 	{
-		"style": "ninja",
+		"archetype": "blades",
+		"weapon_classes": [
+			"blades",
+			"throwing"
+		],
 		"source": "https://www.youtube.com/watch?v=AXMiUGxWfjQ",
 		"kind": "planner",
 		"link": "https://www.cyberpunk.net/build-planner?a=kk3ki&b=11111000000000000000031110000001&r=1111110000211111211000000031131110011&i=&t=111020110211011310010310010000001&c=0000010000000020001000000000013011&e=000000031"
 	},
 	{
-		"style": "ninja",
+		"archetype": "blades",
+		"weapon_classes": [
+			"blades",
+			"throwing"
+		],
 		"source": "https://www.youtube.com/watch?v=xdDdgLIVoSg",
 		"kind": "planner",
 		"link": "https://www.cyberpunk.net/build-planner?a=kk3ki&b=11111000000000000000031110000001&r=0110100000211101211100000031131110011&i=&t=100020000211111100000311110000001&c=0000011100000021111000000000013111&e=003100031"
 	},
 	{
-		"style": "assault",
+		"archetype": "run_and_gun",
+		"weapon_classes": [
+			"ar_smg"
+		],
 		"source": "https://www.youtube.com/watch?v=4OHzVj6FaBk",
 		"kind": "planner",
 		"link": "https://www.cyberpunk.net/build-planner?a=kk3ki&b=11111000000000000000031110000001&r=111111211120101000003111113110000111&i=&t=111021111211010301010311010000001&c=&e=003010031"
 	},
 	{
-		"style": "assault",
+		"archetype": "run_and_gun",
+		"weapon_classes": [
+			"ar_smg"
+		],
 		"source": "https://www.youtube.com/watch?v=Yz9VctuM1RE",
 		"kind": "planner",
 		"link": "https://www.cyberpunk.net/build-planner?a=kk3ki&b=11111000000000000000031110000001&r=011111211121111000003111113110000101&i=&t=111020110211010301010311010000001&c=&e=000000031"
 	},
 	{
-		"style": "assault",
+		"archetype": "run_and_gun",
+		"weapon_classes": [
+			"ar_smg"
+		],
 		"source": "https://www.youtube.com/watch?v=SiHdIS99IFE",
 		"kind": "planner",
 		"link": "https://www.cyberpunk.net/build-planner?a=fk3k3&b=1111000000000000000003111&r=010101210120001000003101013110000111&i=&t=111021111211010300010310000000011&c=&e="
 	},
 	{
-		"style": "assault",
+		"archetype": "run_and_gun",
+		"weapon_classes": [
+			"ar_smg",
+			"tech"
+		],
 		"source": "https://www.youtube.com/watch?v=xdDdgLIVoSg",
 		"kind": "planner",
 		"link": "https://www.cyberpunk.net/build-planner?a=ik3kk&b=1111100000000000000003111&r=011111211121111000003111113110000111&i=&t=1000200102111103100113111131111111&c=00000000200000000001&e=003001031"
 	},
 	{
-		"style": "monowire",
+		"archetype": "lucy",
+		"weapon_classes": [
+			"smart"
+		],
 		"source": "https://www.youtube.com/watch?v=nuuafbqTupQ",
 		"kind": "planner",
 		"link": "https://www.cyberpunk.net/build-planner?a=kfkk6&b=101000000000000000000301&r=01000000002&i=11111101211111211111201311113111301111&t=000000000211111000000311110000001&c=&e=003000131"
 	},
 	{
-		"style": "monowire",
+		"archetype": "lucy",
+		"weapon_classes": [
+			"smart",
+			"precision"
+		],
 		"source": "https://www.youtube.com/watch?v=Ef8tC-eQkbY",
 		"kind": "planner",
 		"link": "https://www.cyberpunk.net/build-planner?a=6kkkf&b=11111&r=010101000021101000000000003110000001&i=00010110000001211101211000003111311011&t=111020110211010300010311010000011&c=000000002100100000030111&e="
 	},
 	{
-		"style": "monowire",
+		"archetype": "lucy",
+		"weapon_classes": [],
 		"source": "https://www.youtube.com/watch?v=DTcQSsAecUo",
 		"kind": "planner",
 		"link": "https://www.cyberpunk.net/build-planner?a=fff9h&b=111100000000000000000311&r=0100110000200000200000000031&i=10010001211100210010000300103111&t=000000000211001&c=0111100000000000000000001301&e="
 	},
 	{
-		"style": "ghost",
+		"archetype": "stealth",
+		"weapon_classes": [
+			"precision",
+			"handguns"
+		],
 		"source": "https://alcasthq.com/cp2077-ghost-netrunner-build/",
 		"kind": "complete",
 		"attributes": {
@@ -267,7 +372,10 @@
 		]
 	},
 	{
-		"style": "netrunner",
+		"archetype": "netrunner",
+		"weapon_classes": [
+			"smart"
+		],
 		"source": "https://alcasthq.com/cp2077-contagion-build/",
 		"kind": "complete",
 		"attributes": {
@@ -347,7 +455,10 @@
 		]
 	},
 	{
-		"style": "precision",
+		"archetype": "sniper",
+		"weapon_classes": [
+			"precision"
+		],
 		"source": "https://alcasthq.com/cp2077-sniper-build/",
 		"kind": "complete",
 		"attributes": {
@@ -427,7 +538,11 @@
 		]
 	},
 	{
-		"style": "tech",
+		"archetype": "tech",
+		"weapon_classes": [
+			"tech",
+			"precision"
+		],
 		"source": "https://alcasthq.com/cp2077-tech-sniper-build/",
 		"kind": "complete",
 		"attributes": {
@@ -508,7 +623,11 @@
 		]
 	},
 	{
-		"style": "ninja",
+		"archetype": "blades",
+		"weapon_classes": [
+			"blades",
+			"throwing"
+		],
 		"source": "https://alcasthq.com/cp2077-cyber-ninja-build/",
 		"kind": "complete",
 		"attributes": {
@@ -587,7 +706,10 @@
 		]
 	},
 	{
-		"style": "assassin",
+		"archetype": "stealth",
+		"weapon_classes": [
+			"throwing"
+		],
 		"source": "https://alcasthq.com/cp2077-throwing-knife-build/",
 		"kind": "complete",
 		"attributes": {
@@ -671,7 +793,10 @@
 		]
 	},
 	{
-		"style": "brawler",
+		"archetype": "tank",
+		"weapon_classes": [
+			"blunt"
+		],
 		"source": "https://alcasthq.com/cp2077-gorilla-arms-build/",
 		"kind": "complete",
 		"attributes": {
@@ -742,7 +867,11 @@
 		]
 	},
 	{
-		"style": "shotgun",
+		"archetype": "tank",
+		"weapon_classes": [
+			"shotgun_lmg",
+			"tech"
+		],
 		"source": "https://alcasthq.com/cp2077-double-barrel-shotgun-build/",
 		"kind": "complete",
 		"attributes": {
@@ -824,7 +953,11 @@
 		]
 	},
 	{
-		"style": "shotgun",
+		"archetype": "tank",
+		"weapon_classes": [
+			"shotgun_lmg",
+			"precision"
+		],
 		"source": "https://alcasthq.com/cp2077-rebecca-build/",
 		"kind": "complete",
 		"attributes": {
@@ -899,7 +1032,11 @@
 		]
 	},
 	{
-		"style": "smart",
+		"archetype": "smart_netrunner",
+		"weapon_classes": [
+			"smart",
+			"ar_smg"
+		],
 		"source": "https://alcasthq.com/cp2077-smart-submachine-gun-build/",
 		"kind": "complete",
 		"attributes": {
@@ -979,7 +1116,11 @@
 		]
 	},
 	{
-		"style": "gunslinger",
+		"archetype": "gunslinger",
+		"weapon_classes": [
+			"handguns",
+			"precision"
+		],
 		"source": "https://alcasthq.com/cp2077-dual-wield-build/",
 		"kind": "complete",
 		"attributes": {
@@ -1062,7 +1203,11 @@
 		]
 	},
 	{
-		"style": "gunslinger",
+		"archetype": "gunslinger",
+		"weapon_classes": [
+			"handguns",
+			"precision"
+		],
 		"source": "https://alcasthq.com/cp2077-revolver-build/",
 		"kind": "complete",
 		"attributes": {
@@ -1138,7 +1283,10 @@
 		]
 	},
 	{
-		"style": "assault",
+		"archetype": "run_and_gun",
+		"weapon_classes": [
+			"ar_smg"
+		],
 		"source": "https://alcasthq.com/cp2077-assault-rifle-build/",
 		"kind": "complete",
 		"attributes": {
@@ -1222,7 +1370,8 @@
 		]
 	},
 	{
-		"style": "monowire",
+		"archetype": "lucy",
+		"weapon_classes": [],
 		"source": "https://alcasthq.com/cp2077-monowire-build/",
 		"kind": "complete",
 		"attributes": {
@@ -1303,7 +1452,8 @@
 		]
 	},
 	{
-		"style": "monowire",
+		"archetype": "lucy",
+		"weapon_classes": [],
 		"source": "https://alcasthq.com/cp2077-lucy-netrunner-build/",
 		"kind": "complete",
 		"attributes": {
@@ -1370,7 +1520,10 @@
 		]
 	},
 	{
-		"style": "ninja",
+		"archetype": "blades",
+		"weapon_classes": [
+			"blades"
+		],
 		"source": "https://www.g2a.com/news/features/guide/best-cyberpunk-2077-builds-after-update-2-5/",
 		"kind": "partial",
 		"attributes": {
@@ -1392,7 +1545,8 @@
 		]
 	},
 	{
-		"style": "netrunner",
+		"archetype": "netrunner",
+		"weapon_classes": [],
 		"source": "https://www.g2a.com/news/features/guide/best-cyberpunk-2077-builds-after-update-2-5/",
 		"kind": "partial",
 		"attributes": {
@@ -1414,7 +1568,11 @@
 		]
 	},
 	{
-		"style": "gunslinger",
+		"archetype": "gunslinger",
+		"weapon_classes": [
+			"handguns",
+			"precision"
+		],
 		"source": "https://www.g2a.com/news/features/guide/best-cyberpunk-2077-builds-after-update-2-5/",
 		"kind": "partial",
 		"attributes": {
@@ -1436,7 +1594,10 @@
 		]
 	},
 	{
-		"style": "brawler",
+		"archetype": "tank",
+		"weapon_classes": [
+			"blunt"
+		],
 		"source": "https://www.g2a.com/news/features/guide/best-cyberpunk-2077-builds-after-update-2-5/",
 		"kind": "partial",
 		"attributes": {
@@ -1458,7 +1619,10 @@
 		]
 	},
 	{
-		"style": "assassin",
+		"archetype": "stealth",
+		"weapon_classes": [
+			"throwing"
+		],
 		"source": "https://www.g2a.com/news/features/guide/best-cyberpunk-2077-builds-after-update-2-5/",
 		"kind": "partial",
 		"attributes": {
@@ -1480,7 +1644,10 @@
 		]
 	},
 	{
-		"style": "shotgun",
+		"archetype": "tank",
+		"weapon_classes": [
+			"shotgun_lmg"
+		],
 		"source": "https://www.g2a.com/news/features/guide/best-cyberpunk-2077-builds-after-update-2-5/",
 		"kind": "partial",
 		"attributes": {
@@ -1502,7 +1669,11 @@
 		]
 	},
 	{
-		"style": "smart",
+		"archetype": "smart_netrunner",
+		"weapon_classes": [
+			"smart",
+			"ar_smg"
+		],
 		"source": "https://www.g2a.com/news/features/guide/best-cyberpunk-2077-builds-after-update-2-5/",
 		"kind": "partial",
 		"attributes": {
@@ -1523,7 +1694,10 @@
 		]
 	},
 	{
-		"style": "precision",
+		"archetype": "sniper",
+		"weapon_classes": [
+			"precision"
+		],
 		"source": "https://www.g2a.com/news/features/guide/best-cyberpunk-2077-builds-after-update-2-5/",
 		"kind": "partial",
 		"attributes": {
@@ -1544,7 +1718,11 @@
 		]
 	},
 	{
-		"style": "tech",
+		"archetype": "tech",
+		"weapon_classes": [
+			"tech",
+			"precision"
+		],
 		"source": "https://www.g2a.com/news/features/guide/best-cyberpunk-2077-builds-after-update-2-5/",
 		"kind": "partial",
 		"attributes": {
@@ -1565,7 +1743,10 @@
 		]
 	},
 	{
-		"style": "assault",
+		"archetype": "run_and_gun",
+		"weapon_classes": [
+			"ar_smg"
+		],
 		"source": "https://www.g2a.com/news/features/guide/best-cyberpunk-2077-builds-after-update-2-5/",
 		"kind": "partial",
 		"attributes": {
@@ -1586,7 +1767,8 @@
 		]
 	},
 	{
-		"style": "netrunner",
+		"archetype": "netrunner",
+		"weapon_classes": [],
 		"source": "https://www.gamesradar.com/cyberpunk-2077-builds/",
 		"kind": "partial",
 		"attributes": {
@@ -1624,7 +1806,10 @@
 		]
 	},
 	{
-		"style": "brawler",
+		"archetype": "tank",
+		"weapon_classes": [
+			"blunt"
+		],
 		"source": "https://www.gamesradar.com/cyberpunk-2077-builds/",
 		"kind": "partial",
 		"attributes": {
@@ -1659,7 +1844,8 @@
 		]
 	},
 	{
-		"style": "netrunner",
+		"archetype": "netrunner",
+		"weapon_classes": [],
 		"source": "https://www.cyberpunk.net/en/news/50026/hack-slash-netrunner-build-breakdown/",
 		"kind": "partial",
 		"attributes": null,
@@ -1675,7 +1861,8 @@
 		]
 	},
 	{
-		"style": "monowire",
+		"archetype": "lucy",
+		"weapon_classes": [],
 		"source": "https://www.cyberpunk.net/en/news/50026/hack-slash-netrunner-build-breakdown/",
 		"kind": "partial",
 		"attributes": null,
@@ -1693,7 +1880,8 @@
 		]
 	},
 	{
-		"style": "netrunner",
+		"archetype": "netrunner",
+		"weapon_classes": [],
 		"source": "https://howtovideogame.com/cyberpunk-2077-best-netrunner-build/",
 		"kind": "partial",
 		"attributes": null,

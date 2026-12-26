@@ -4,289 +4,446 @@
 			"pt": "Sentinela",
 			"kind": "Fuzil de alta precisão de potência, silenciado",
 			"obtain": "Presente da Panam após “Colhendo tempestades” (Riders on the Storm)",
-			"availability": "não perdível"
+			"availability": "não perdível",
+			"classes": [
+				"precision"
+			]
 		},
 		"Rasetsu": {
 			"pt": "Rasetsu",
 			"kind": "Fuzil de alta precisão tecnológico",
 			"obtain": "“Pense e Dance” (You Know My Name), no ninho de atirador do Black Sapphire",
-			"availability": "Phantom Liberty; não perdível"
+			"availability": "Phantom Liberty; não perdível",
+			"classes": [
+				"precision",
+				"tech"
+			]
 		},
 		"Breakthrough": {
 			"pt": "Descoberta",
 			"kind": "Fuzil de alta precisão tecnológico",
 			"obtain": "Especificação de criação: Olga Longmead, atividade “Novo chefe, novas regras” (New Boss, New Rules)",
-			"availability": "não perdível"
+			"availability": "não perdível",
+			"classes": [
+				"precision",
+				"tech"
+			]
 		},
 		"O'Five": {
 			"pt": "Zero-Cinco",
 			"kind": "Fuzil de alta precisão de potência explosivo",
 			"obtain": "Fazer Buck apostá-lo em “Pé na porta, soco na cara” (Beat on the Brat: Arroyo)",
-			"availability": "não perdível"
+			"availability": "não perdível",
+			"classes": [
+				"precision"
+			]
 		},
 		"Borzaya": {
 			"pt": "Borzaya",
 			"kind": "Fuzil de alta precisão de potência incendiário",
 			"obtain": "Carga aérea perto do Brave Atlas, em Dogtown",
-			"availability": "Phantom Liberty"
+			"availability": "Phantom Liberty",
+			"classes": [
+				"precision"
+			]
 		},
 		"Sparky": {
 			"pt": "Faisqueira",
 			"kind": "Fuzil de alta precisão de potência elétrico",
 			"obtain": "Base Scavenger com nave no telhado, em Terra Cognita",
-			"availability": "Phantom Liberty"
+			"availability": "Phantom Liberty",
+			"classes": [
+				"precision"
+			]
 		},
 		"Widow Maker": {
 			"pt": "Viuveiro",
 			"kind": "Fuzil de precisão tecnológico",
 			"obtain": "Saquear Nash em “Encruzilhada” (Ghost Town)",
-			"availability": "não perdível"
+			"availability": "não perdível",
+			"classes": [
+				"precision",
+				"tech"
+			]
 		},
 		"Her Majesty": {
 			"pt": "Sua Majestade",
 			"kind": "Pistola de potência silenciada",
 			"obtain": "Alex entrega em “Agora só falta você” (Get It Together)",
-			"availability": "Phantom Liberty; durante a missão"
+			"availability": "Phantom Liberty; durante a missão",
+			"classes": [
+				"handguns"
+			]
 		},
 		"Malorian Arms 3516": {
 			"pt": "Malorian Arms 3516",
 			"kind": "Pistola de potência",
 			"obtain": "Tirar de Grayson em “Chippin' In”",
-			"availability": "não perdível"
+			"availability": "não perdível",
+			"classes": [
+				"handguns"
+			]
 		},
 		"La Chingona Dorada": {
 			"pt": "La Chingona Dorada",
 			"kind": "Par de pistolas de potência",
 			"obtain": "Ofrenda de Jackie após “Amigo é coisa pra se guardar” (Heroes); enviar Jackie para casa",
-			"availability": "depende de escolha; Herold vende"
+			"availability": "depende de escolha; Herold vende",
+			"classes": [
+				"handguns"
+			]
 		},
 		"Pride": {
 			"pt": "Orgulho",
 			"kind": "Pistola de potência",
 			"obtain": "Final da Rogue, “Batendo na porta do céu” (Knockin' on Heaven's Door)",
-			"availability": "só em final específico"
+			"availability": "só em final específico",
+			"classes": [
+				"handguns"
+			]
 		},
 		"Kongou": {
 			"pt": "Kongou",
 			"kind": "Pistola de potência",
 			"obtain": "Criado-mudo de Yorinobu em “O roubo” (The Heist)",
-			"availability": "perdível; Herold vende"
+			"availability": "perdível; Herold vende",
+			"classes": [
+				"handguns"
+			]
 		},
 		"Dying Night": {
 			"pt": "Noite Macabra",
 			"kind": "Pistola de potência",
 			"obtain": "Wilson, em “Tiro ao alvo” (The Gun)",
-			"availability": "não perdível"
+			"availability": "não perdível",
+			"classes": [
+				"handguns"
+			]
 		},
 		"Genjiroh": {
 			"pt": "Genjiroh",
 			"kind": "Pistola inteligente",
 			"obtain": "Andar 21 em “Eu quero é botar meu bloco na rua” (Play It Safe) (código 2906) ou Propriedade Arasaka",
-			"availability": "não perdível"
+			"availability": "não perdível",
+			"classes": [
+				"handguns",
+				"smart"
+			]
 		},
 		"Archangel": {
 			"pt": "Arcanjo",
 			"kind": "Revólver de potência",
 			"obtain": "Presente do Kerry após “A Like Supreme”",
-			"availability": "não perdível"
+			"availability": "não perdível",
+			"classes": [
+				"handguns"
+			]
 		},
 		"Amnesty": {
 			"pt": "Anistia",
 			"kind": "Revólver de potência",
 			"obtain": "Desafio das garrafas do Cassidy em “Antes da chuva chegar” (We Gotta Live Together)",
-			"availability": "só no final da Panam"
+			"availability": "só no final da Panam",
+			"classes": [
+				"handguns"
+			]
 		},
 		"Ol' Reliable": {
 			"pt": "Fiel",
 			"kind": "Revólver de potência com mira",
 			"obtain": "Ficar do lado de Bree e matar Dante em “Erva venenosa” (Shot by Both Sides)",
-			"availability": "Phantom Liberty; escolha"
+			"availability": "Phantom Liberty; escolha",
+			"classes": [
+				"handguns"
+			]
 		},
 		"Comrade's Hammer": {
 			"pt": "Martelo de Camarada",
 			"kind": "Revólver tecnológico",
 			"obtain": "Especificação de criação: Darius Miles, atividade na Hargreaves Street (Arroyo)",
-			"availability": "não perdível"
+			"availability": "não perdível",
+			"classes": [
+				"handguns",
+				"tech"
+			]
 		},
 		"Mancinella": {
 			"pt": "Mancenilha",
 			"kind": "Revólver de potência",
 			"obtain": "Mr. Hands entrega em “O último julgamento” (Run This Town)",
-			"availability": "Phantom Liberty"
+			"availability": "Phantom Liberty",
+			"classes": [
+				"handguns"
+			]
 		},
 		"Fenrir": {
 			"pt": "Fenrir",
 			"kind": "Submetralhadora de potência incendiária",
 			"obtain": "Esconderijo Maelstrom, missão dos monges (“Sacro profano” (Sacrum Profanum))",
-			"availability": "não perdível"
+			"availability": "não perdível",
+			"classes": [
+				"ar_smg"
+			]
 		},
 		"Prototype: Shingen Mark V": {
 			"pt": "Protótipo: Shingen Mark V",
 			"kind": "Submetralhadora inteligente",
 			"obtain": "Contêiner 667 no Parque Industrial Arasaka",
-			"availability": "não perdível"
+			"availability": "não perdível",
+			"classes": [
+				"ar_smg",
+				"smart"
+			]
 		},
 		"Yinglong": {
 			"pt": "Yinglong",
 			"kind": "Submetralhadora inteligente com PEM",
 			"obtain": "Especificação de criação: Denzel Cryer, atividade em Wellsprings",
-			"availability": "não perdível"
+			"availability": "não perdível",
+			"classes": [
+				"ar_smg",
+				"smart"
+			]
 		},
 		"Pizdets": {
 			"pt": "Pizdets",
 			"kind": "Submetralhadora inteligente",
 			"obtain": "Boris Ribakov no trabalho O espião e o “jeitinho” (Spy in the Jungle)",
-			"availability": "Phantom Liberty"
+			"availability": "Phantom Liberty",
+			"classes": [
+				"ar_smg",
+				"smart"
+			]
 		},
 		"Chesapeake": {
 			"pt": "Chesapeake",
 			"kind": "Submetralhadora inteligente",
 			"obtain": "Cargas aéreas de Dogtown a partir do nível 41",
-			"availability": "Phantom Liberty"
+			"availability": "Phantom Liberty",
+			"classes": [
+				"ar_smg",
+				"smart"
+			]
 		},
 		"Problem Solver": {
 			"pt": "Resolvedora de Problemas",
 			"kind": "Submetralhadora de potência",
 			"obtain": "Guarda Wraith no portão do acampamento, “Colhendo tempestades” (Riders on the Storm)",
-			"availability": "não perdível"
+			"availability": "não perdível",
+			"classes": [
+				"ar_smg"
+			]
 		},
 		"Buzzsaw": {
 			"pt": "Serra Circular",
 			"kind": "Submetralhadora de potência",
 			"obtain": "Especificação de criação: atividade atrás da medicânica de Northside",
-			"availability": "não perdível"
+			"availability": "não perdível",
+			"classes": [
+				"ar_smg"
+			]
 		},
 		"Raiju": {
 			"pt": "Raiju",
 			"kind": "Submetralhadora tecnológica",
 			"obtain": "Esconderijo de Ross Ulmer, atividade Kress Street",
-			"availability": "Phantom Liberty"
+			"availability": "Phantom Liberty",
+			"classes": [
+				"ar_smg",
+				"tech"
+			]
 		},
 		"Hercules 3AX": {
 			"pt": "Hércules 3AX",
 			"kind": "Fuzil de assalto inteligente",
 			"obtain": "Depósito no trabalho “Jornada da redenção” (Roads to Redemption)",
-			"availability": "Phantom Liberty"
+			"availability": "Phantom Liberty",
+			"classes": [
+				"ar_smg",
+				"smart"
+			]
 		},
 		"Psalm 11:6": {
 			"pt": "Psalm 11:6",
 			"kind": "Fuzil de assalto de potência",
 			"obtain": "Especificação de criação: Tom Ayer, atividade “Só dizer não” (Just Say No)",
-			"availability": "não perdível"
+			"availability": "não perdível",
+			"classes": [
+				"ar_smg"
+			]
 		},
 		"Carmen": {
 			"pt": "Carmen",
 			"kind": "Fuzil de assalto de potência",
 			"obtain": "Ajudar Paco em “Entrei de gaiato no navio” (Balls to the Wall)",
-			"availability": "Phantom Liberty; escolha"
+			"availability": "Phantom Liberty; escolha",
+			"classes": [
+				"ar_smg"
+			]
 		},
 		"Prejudice": {
 			"pt": "Prejudice",
 			"kind": "Fuzil de assalto de potência",
 			"obtain": "Arsenal do Afterlife em “Bota pra fudê” (For Whom the Bell Tolls)",
-			"availability": "só no final da Rogue"
+			"availability": "só no final da Rogue",
+			"classes": [
+				"ar_smg"
+			]
 		},
 		"Ba Xing Chong": {
 			"pt": "Ba Xing Chong",
 			"kind": "Escopeta inteligente",
 			"obtain": "Especificação de criação no cofre de Adam Smasher, no Ebunike",
-			"availability": "pós-jogo"
+			"availability": "pós-jogo",
+			"classes": [
+				"shotgun_lmg",
+				"smart"
+			]
 		},
 		"Guts": {
 			"pt": "Tripa",
 			"kind": "Escopeta de potência",
 			"obtain": "Arbusto no Memorial Park",
-			"availability": "não perdível"
+			"availability": "não perdível",
+			"classes": [
+				"shotgun_lmg"
+			]
 		},
 		"Sovereign": {
 			"pt": "Soberania",
 			"kind": "Escopeta de potência de cano duplo",
 			"obtain": "Especificação de criação: Shinobu Imai, atividade “Mercado de trabalho moderno” (Modern Labor Market) (Japantown)",
-			"availability": "não perdível"
+			"availability": "não perdível",
+			"classes": [
+				"shotgun_lmg"
+			]
 		},
 		"Order": {
 			"pt": "Ordem",
 			"kind": "Escopeta tecnológica de cano duplo",
 			"obtain": "Herold Lowe, no Estádio da EBM Petrochem",
-			"availability": "Phantom Liberty"
+			"availability": "Phantom Liberty",
+			"classes": [
+				"shotgun_lmg",
+				"tech"
+			]
 		},
 		"Bloody Maria": {
 			"pt": "Bloody Maria",
 			"kind": "Escopeta de potência",
 			"obtain": "Concluir todos os trabalhos de El Capitán",
-			"availability": "não perdível"
+			"availability": "não perdível",
+			"classes": [
+				"shotgun_lmg"
+			]
 		},
 		"Dezerter": {
 			"pt": "Dezertora",
 			"kind": "Escopeta de potência de cano duplo",
 			"obtain": "Poupar Rinder em “Caubói fora da lei” (The Man Who Killed Jason Foreman); garagem 1975",
-			"availability": "Phantom Liberty; escolha"
+			"availability": "Phantom Liberty; escolha",
+			"classes": [
+				"shotgun_lmg"
+			]
 		},
 		"The Headsman": {
 			"pt": "O Carrasco",
 			"kind": "Escopeta de potência",
 			"obtain": "Especificação de criação: minotauro Militech, atividade em North Oak",
-			"availability": "não perdível"
+			"availability": "não perdível",
+			"classes": [
+				"shotgun_lmg"
+			]
 		},
 		"Byakko": {
 			"pt": "Byakko",
 			"kind": "Katana",
 			"obtain": "Concluir todos os trabalhos da Wakako",
-			"availability": "não perdível"
+			"availability": "não perdível",
+			"classes": [
+				"blades"
+			]
 		},
 		"Errata": {
 			"pt": "Errata",
 			"kind": "Katana térmica",
 			"obtain": "Alto-forno em “Quem quer criar desordem?” (Disasterpiece)",
-			"availability": "não perdível"
+			"availability": "não perdível",
+			"classes": [
+				"blades"
+			]
 		},
 		"Satori": {
 			"pt": "Satori",
 			"kind": "Katana",
 			"obtain": "Veículo aéreo de Saburo, telhado do Konpeki, “O roubo” (The Heist)",
-			"availability": "perdível; Herold vende"
+			"availability": "perdível; Herold vende",
+			"classes": [
+				"blades"
+			]
 		},
 		"Scalpel": {
 			"pt": "Bisturi",
 			"kind": "Katana",
 			"obtain": "Recompensa de “Vamos virar japonês” (Big in Japan)",
-			"availability": "não perdível"
+			"availability": "não perdível",
+			"classes": [
+				"blades"
+			]
 		},
 		"Nehan": {
 			"pt": "Nehan",
 			"kind": "Faca",
 			"obtain": "Corpo de Saburo em “O roubo” (The Heist)",
-			"availability": "perdível"
+			"availability": "perdível",
+			"classes": [
+				"blades"
+			]
 		},
 		"Headhunter": {
 			"pt": "Caça-cabeças",
 			"kind": "Faca de arremesso",
 			"obtain": "Vendedor corpo a corpo de West Wind Estate",
-			"availability": "não perdível"
+			"availability": "não perdível",
+			"classes": [
+				"throwing"
+			]
 		},
 		"Blue Fang": {
 			"pt": "Presa-azul",
 			"kind": "Faca de arremesso",
 			"obtain": "Vendedor corpo a corpo de Planícies de Jackson",
-			"availability": "não perdível"
+			"availability": "não perdível",
+			"classes": [
+				"throwing"
+			]
 		},
 		"Sasquatch's Hammer": {
 			"pt": "Martelo da Sasquatch",
 			"kind": "Martelo",
 			"obtain": "Sasquatch em “Chópis cêntis” (I Walk the Line)",
-			"availability": "não perdível"
+			"availability": "não perdível",
+			"classes": [
+				"blunt"
+			]
 		},
 		"Gold-Plated Baseball Bat": {
 			"pt": "Taco de baseball banhado a ouro",
 			"kind": "Taco",
 			"obtain": "Piscina do Denny em “Second Conflict”",
-			"availability": "perdível"
+			"availability": "perdível",
+			"classes": [
+				"blunt"
+			]
 		},
 		"Murphy's Law": {
 			"pt": "Lei de Murphy",
 			"kind": "Contundente de uma mão",
 			"obtain": "Rota da Songbird: Albert Murphy em “Vai dar merda” (Firestarter)",
-			"availability": "Phantom Liberty; escolha"
+			"availability": "Phantom Liberty; escolha",
+			"classes": [
+				"blunt"
+			]
 		}
 	},
 	"cyberware": {

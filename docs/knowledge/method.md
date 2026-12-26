@@ -6,10 +6,12 @@ Este processo mantém a base no mesmo padrão a cada atualização. Vale para pe
 
 | Arquivo | Papel | Editar? |
 |---|---|---|
-| `sources/perks.txt` | árvore: `atributo\|ranks[:custo]\|EN\|pt-BR\|pré-requisitos\|classe de arma\|efeito` | sim |
-| `sources/builds.json` | uma entrada por build encontrada | sim |
-| `sources/styles.json` | marcos, cibernética, armas, hacks e textos por estilo | sim |
-| `sources/equipment.json` | armas, custos de cibernética, carros | sim |
+| `sources/perks.txt` | árvore: `atributo\|ranks[:custo]\|EN\|pt-BR\|pré-requisitos\|classes de arma (separadas por `;`)\|efeito` | sim |
+| `sources/builds.json` | uma entrada por build encontrada, com arquétipo e classes de arma | sim |
+| `sources/archetypes.json` | grupo, classes de arma sugeridas, marcos, cibernética, armas, hacks, Relic, mistura e textos por arquétipo | sim |
+| `sources/weapon_classes.json` | nome, resumo, cibernética de sinergia e armas sugeridas por classe de arma | sim |
+| `sources/research_*.json` | opcionais: `research_builds_*` (builds), `research_bibliography_*` (`sources` e `videos`) e os demais (campos de arquétipo ou classe que sobrescrevem ou estendem) | sim |
+| `sources/equipment.json` | armas (com `classes`), custos de cibernética, carros | sim |
 | `sources/glossary.json` | termos inglês → pt-BR do planejador oficial | sim |
 | `sources/images.json` | arquivo da Cyberpunk Wiki que ilustra cada item; o gerador exige um para todos | sim |
 | `sources/bibliography.json` | toda URL consultada | sim |
@@ -22,19 +24,19 @@ A ordem das linhas em `perks.txt` é a ordem do link do planejador oficial. Não
 
 - Saiu atualização do jogo: ciclo completo.
 - A cada 3 meses: passos 2 a 7, para builds novas.
-- Um estilo com confiança baixa: passos 2 a 6 só para ele.
+- Um arquétipo ou classe de arma com confiança baixa: passos 2 a 6 só para ele.
 
 ## Ciclo
 
 **1. Versão.** Confirme a versão atual nas notas oficiais. Liste o que mudou em vantagens, cibernética, hacks e armas. Compare com `GAME_VERSION` em `scripts/generate_knowledge.py`.
 
-**2. Busca.** Para cada estilo, em inglês e português, com o ano ou a versão atual:
-- `Cyberpunk 2077 best <estilo> build <versão>`
-- `Cyberpunk 2077 melhor build <estilo> <versão>`
+**2. Busca.** Para cada arquétipo e cada classe de arma, em inglês e português, com o ano ou a versão atual:
+- `Cyberpunk 2077 best <arquétipo ou classe> build <versão>`
+- `Cyberpunk 2077 melhor build <arquétipo ou classe> <versão>`
 - YouTube ordenado por visualizações e depois por data
 - temas: fórmula de armadura e mitigação, capacidade cibernética, armas icônicas, carros
 
-Alvo por estilo: 5 fontes completas de autores diferentes, no máximo 2 do mesmo autor, ao menos 2 publicadas após a última atualização do jogo.
+Alvo por arquétipo: 5 fontes completas de autores diferentes, no máximo 2 do mesmo autor, ao menos 2 publicadas após a última atualização do jogo.
 
 **3. Triagem.** Rejeite e registre como `rejeitada` a fonte que:
 - cite vantagem que não está em `perks.txt` (sinal de texto inventado ou anterior à 2.0);
@@ -49,7 +51,7 @@ Alvo por estilo: 5 fontes completas de autores diferentes, no máximo 2 do mesmo
 Exemplo:
 
 ```json
-{"style": "precision", "source": "https://...", "kind": "complete",
+{"archetype": "sniper", "weapon_classes": ["precision"], "source": "https://...", "kind": "complete",
  "attributes": {"Corpo": 15, "Reflexos": 20, "Inteligência": 3, "Habilidade Técnica": 20, "Moral": 20},
  "perks": ["Focus", "Deadeye"]}
 ```
@@ -63,18 +65,19 @@ python3 scripts/generate_knowledge.py --validate
 python3 scripts/generate_knowledge.py
 ```
 
-A validação para se houver: pré-requisito inexistente, build que viola a árvore, vantagem desconhecida, cibernética desconhecida ou fonte de build fora da bibliografia. Uma build recusada indica link antigo, árvore desatualizada ou erro de digitação: descubra qual antes de descartar.
+A validação para se houver: pré-requisito inexistente, build que viola a árvore, vantagem desconhecida, cibernética desconhecida, arquétipo ou classe de arma desconhecidos ou fonte de build fora da bibliografia. Uma build recusada indica link antigo, árvore desatualizada ou erro de digitação: descubra qual antes de descartar.
 
 **7. Análise.** Compare a base nova com a anterior (`git diff docs/knowledge/base.md`):
 - núcleo mudou mais de 20 pontos percentuais: confirme em uma fonte independente;
 - fontes discordam: registre os dois lados na seção 12 do modelo;
 - conflito de fato, decida nesta ordem: tela do jogo do usuário → planejador e notas oficiais → dados extraídos do jogo → duas fontes independentes → uma fonte.
 
-**8. Fechamento.** Atualize `GAME_VERSION` e `RESEARCH_DATE`, gere de novo, abra o app e confira um estilo de cada sistema operacional.
+**8. Fechamento.** Atualize `GAME_VERSION` e `RESEARCH_DATE`, gere de novo, abra o app e confira um arquétipo de cada sistema operacional.
 
 ## Critérios fixos
 
-- Uma fonte, um voto por estilo, ainda que publique várias builds.
+- Uma fonte, um voto por arquétipo e por classe de arma, ainda que publique várias builds.
+- `weapon_classes` da build: as classes das armas que ela usa, a principal primeiro, no máximo 2.
 - Popularidade orienta a busca, não a nota.
 - Os pesos da fórmula ficam no topo de `scripts/generate_knowledge.py`. Mudou peso, registre o motivo no commit.
 - Builds de versões antigas ficam enquanto passarem na validação e não contrariarem mudança registrada no passo 1. Se contrariarem, remova de `builds.json` e mantenha a URL na bibliografia.
@@ -82,7 +85,7 @@ A validação para se houver: pré-requisito inexistente, build que viola a árv
 
 ## Prompt para um agente executar a atualização
 
-> Atualize a base em `docs/knowledge/` seguindo `docs/knowledge/method.md` do passo 1 ao 8. Priorize os estilos com confiança baixa. Não edite arquivos gerados. Ao final, liste versão do jogo, fontes novas, fontes rejeitadas e o que mudou no núcleo de cada estilo.
+> Atualize a base em `docs/knowledge/` seguindo `docs/knowledge/method.md` do passo 1 ao 8. Priorize os arquétipos e classes de arma com confiança baixa. Não edite arquivos gerados. Ao final, liste versão do jogo, fontes novas, fontes rejeitadas e o que mudou no núcleo de cada arquétipo e classe de arma.
 
 ## Planejador oficial: formato do link
 

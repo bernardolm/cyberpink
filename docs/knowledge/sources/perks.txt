@@ -5,33 +5,33 @@
 4|1|Army of One|Exército de uma pessoa só|Painkiller||+10% regeneração por inimigo próximo
 4|1|Dorph-head|Vício em endorfina|Painkiller||ampliador de vida ou Bomba de sangue dá +100% chance de mitigação por 2 s
 4|1|Fury Road|Estrada da fúria|||colisão: +50% dano ao alvo, -50% ao seu carro
-9|2|Die! Die! Die!|Morre! Morre! Morre!||ESC|N1 +12,5% crítico com vigor baixo; N2 cadência e manejo melhoram sem vigor
-9|1|Bullet Ballet|Balé de balas|Die! Die! Die!|ESC|-25% dispersão em movimento
-9|1|Don't Stop Me Now|Não para, não para, não|Die! Die! Die!|ESC|abaixo de 33% de vigor: +15% chance e +5% força de mitigação
-9|1|Like a Feather|Como uma pena|Die! Die! Die!|ESC|sem penalidade de movimento com armas pesadas
-9|2|Wrecking Ball|Demolição||CONT|N1 -15% vigor; N2 investida bloqueando
-9|1|Fly Swatter|Mata-moscas|Wrecking Ball|CONT|-40% dano à distância ao bloquear
-9|1|Kinetic Absorption|Absorção cinética|Wrecking Ball|CONT|bloquear dá +10% vigor e +30% dano por 5 s
-9|1|Clapback|Bate-volta|Wrecking Ball|CONT|contra-ataques derrubam ou atordoam
-9|1|Breakthrough|Descoberta|Wrecking Ball|CONT|ataque forte: -40% armadura do alvo por 7 s
-15|3|Spontaneous Obliteration|Obliteração espontânea|Die! Die! Die!|ESC|N1 +12,5% crítico sem vigor; N2 +10% dano perto; N3 chance de obliterar (máx. 20%)
-15|1|Rush of Blood|Descarga de sangue|Spontaneous Obliteration|ESC|+20% recarga por 8 s após desmembrar
-15|1|Skullcracker|Rompe-crânio|Spontaneous Obliteration|ESC|coronhada até +200% sem vigor
-15|1|Dread|Sinistro|Spontaneous Obliteration|ESC|-15% armadura inimiga; desmembrar espalha
-15|1|Close-quarters Carnage|Carnificina cara a cara|Spontaneous Obliteration|ESC|+chance de obliterar de perto (máx. 10%)
-15|1|Bloodlust|Sede de sangue|Rush of Blood;Juggernaut|ESC|+50 adrenalina ao desmembrar
+9|2|Die! Die! Die!|Morre! Morre! Morre!||shotgun_lmg|N1 +12,5% crítico com vigor baixo; N2 cadência e manejo melhoram sem vigor
+9|1|Bullet Ballet|Balé de balas|Die! Die! Die!|shotgun_lmg|-25% dispersão em movimento
+9|1|Don't Stop Me Now|Não para, não para, não|Die! Die! Die!|shotgun_lmg|abaixo de 33% de vigor: +15% chance e +5% força de mitigação
+9|1|Like a Feather|Como uma pena|Die! Die! Die!|shotgun_lmg|sem penalidade de movimento com armas pesadas
+9|2|Wrecking Ball|Demolição||blunt|N1 -15% vigor; N2 investida bloqueando
+9|1|Fly Swatter|Mata-moscas|Wrecking Ball|blunt|-40% dano à distância ao bloquear
+9|1|Kinetic Absorption|Absorção cinética|Wrecking Ball|blunt|bloquear dá +10% vigor e +30% dano por 5 s
+9|1|Clapback|Bate-volta|Wrecking Ball|blunt|contra-ataques derrubam ou atordoam
+9|1|Breakthrough|Descoberta|Wrecking Ball|blunt|ataque forte: -40% armadura do alvo por 7 s
+15|3|Spontaneous Obliteration|Obliteração espontânea|Die! Die! Die!|shotgun_lmg|N1 +12,5% crítico sem vigor; N2 +10% dano perto; N3 chance de obliterar (máx. 20%)
+15|1|Rush of Blood|Descarga de sangue|Spontaneous Obliteration|shotgun_lmg|+20% recarga por 8 s após desmembrar
+15|1|Skullcracker|Rompe-crânio|Spontaneous Obliteration|shotgun_lmg|coronhada até +200% sem vigor
+15|1|Dread|Sinistro|Spontaneous Obliteration|shotgun_lmg|-15% armadura inimiga; desmembrar espalha
+15|1|Close-quarters Carnage|Carnificina cara a cara|Spontaneous Obliteration|shotgun_lmg|+chance de obliterar de perto (máx. 10%)
+15|1|Bloodlust|Sede de sangue|Rush of Blood;Juggernaut|shotgun_lmg|+50 adrenalina ao desmembrar
 15|3|Adrenaline Rush|Descarga de adrenalina|Painkiller||N1 +35 vida; N2 +20% regeneração; N3 ampliadores de vida e Bomba de sangue dão adrenalina de 30% da vida (teto 50%)
 15|1|Calm Mind|Mente calma|Adrenaline Rush||adrenalina demora +3 s para cair
 15|1|Juggernaut|Jamanta|Adrenaline Rush||com adrenalina: +20% velocidade e +10% dano
 15|1|Unstoppable Force|Força irrefreável|Adrenaline Rush||com adrenalina: imune a derrubada, cegueira e lentidão
-15|1|Ripple Effect|Efeito cascata|Calm Mind;Aftershock|CONT|+15% vida por inimigo atingido pelo Tremor
-15|3|Quake|Tremor|Wrecking Ball|CONT|N1 -15% vigor; N2 +20% velocidade; N3 golpe no chão em área
-15|1|Epicenter|Epicentro|Quake|CONT|Tremor no ar escala com a queda
-15|1|Aftershock|Pós-choque|Quake|CONT|+30 vigor por inimigo atingido
-20|1|Rip and Tear|Lacerar e rasgar|Spontaneous Obliteration|ESC|alternar escopeta e coronhada: +100% dano no próximo golpe
-20|1|Onslaught|Massacre|Spontaneous Obliteration|ESC|+20% munição por abate com metralhadora leve
+15|1|Ripple Effect|Efeito cascata|Calm Mind;Aftershock|blunt|+15% vida por inimigo atingido pelo Tremor
+15|3|Quake|Tremor|Wrecking Ball|blunt|N1 -15% vigor; N2 +20% velocidade; N3 golpe no chão em área
+15|1|Epicenter|Epicentro|Quake|blunt|Tremor no ar escala com a queda
+15|1|Aftershock|Pós-choque|Quake|blunt|+30 vigor por inimigo atingido
+20|1|Rip and Tear|Lacerar e rasgar|Spontaneous Obliteration|shotgun_lmg|alternar escopeta e coronhada: +100% dano no próximo golpe
+20|1|Onslaught|Massacre|Spontaneous Obliteration|shotgun_lmg|+20% munição por abate com metralhadora leve
 20|1|Pain to Gain|Sacrifício e ganho|Adrenaline Rush||com adrenalina: +20% recarga do ampliador de vida por abate
-20|1|Finisher: Savage Sling|Finalizador: arremesso brutal|Quake|CONT|finalizador; cura 20%
+20|1|Finisher: Savage Sling|Finalizador: arremesso brutal|Quake|blunt|finalizador; cura 20%
 #Reflexes
 4|1|Stuntjock|Deltajock|||saltar do veículo atirando; -50% dispersão dirigindo
 4|1|Slippery|Escorregadio|||mais difícil de ser atingido em movimento
@@ -39,37 +39,37 @@
 4|1|Muscle Memory|Memória muscular|Slippery||recarrega correndo, deslizando e saltando
 4|1|Parkour!|Parkour!|Slippery||salta obstáculos mais rápido
 4|1|Multitasker|Multitarefa|Slippery||atira correndo, deslizando e saltando
-9|2|Ready, Rested, Reloaded|Pronto, descansado, recarregado||ARSMG|N1 -10% vigor ao atirar; N2 +30% recarga acima de 50% de vigor
-9|1|Spice of Life|Gosto por variedade|Ready, Rested, Reloaded|ARSMG|+15% troca de arma, -30% dispersão após trocar
-9|1|Mind Over Matter|Mente sobre matéria|Ready, Rested, Reloaded|ARSMG|-25% recuo mirando
-9|1|Tunnel Vision|Visão concentrada|Ready, Rested, Reloaded|ARSMG|+20% alcance efetivo e precisão
+9|2|Ready, Rested, Reloaded|Pronto, descansado, recarregado||ar_smg|N1 -10% vigor ao atirar; N2 +30% recarga acima de 50% de vigor
+9|1|Spice of Life|Gosto por variedade|Ready, Rested, Reloaded|ar_smg|+15% troca de arma, -30% dispersão após trocar
+9|1|Mind Over Matter|Mente sobre matéria|Ready, Rested, Reloaded|ar_smg|-25% recuo mirando
+9|1|Tunnel Vision|Visão concentrada|Ready, Rested, Reloaded|ar_smg|+20% alcance efetivo e precisão
 9|2|Dash|Avanço|Slippery||N1 -20% vigor de esquiva; N2 libera o Avanço
 9|1|Mad Dash|Avanço doido|Dash||+100% alcance do avanço na direção de inimigos
 9|1|Can't Touch This|Comigo ninguém pode|Dash||+100% chance de mitigação durante o Avanço
 9|1|Mean Streak|Sequência bruta|Dash||+40% vigor por abate avançando
 9|1|Steady Grip|Pulso firme|Dash||atira durante o Avanço
-9|1|Flash and Thunderclap|Flash e trovão|Mad Dash;Seeing Double|LAM|ataque forte salta até o alvo (até +50% dano)
-9|2|Lead and Steel|Chumbo e aço|Slippery|LAM|N1 -15% vigor; N2 bloqueia balas
-9|1|Bullet Deflect|Reflexão de balas|Lead and Steel|LAM|devolve balas para a mira acima de 33% de vigor
-9|1|Seeing Double|Visão dobrada|Lead and Steel|LAM|contra-ataques mais fortes
-9|1|Bullet Time|Balas lentas|Bullet Deflect|LAM|com tempo lento, deflexão não gasta vigor e acerta crítico
-15|3|Sharpshooter|Atirador de elite|Ready, Rested, Reloaded|ARSMG|N3 acertos acumulam até 7 cargas (7% vigor cada)
-15|1|Gundancer|Pistoleiro|Sharpshooter|ARSMG|mirar não reduz velocidade
-15|1|Spray and Pray|Tiro ao vento|Sharpshooter|ARSMG|-10% vigor sem mirar
-15|1|Practice Makes Perfect|A prática leva à perfeição|Sharpshooter|ARSMG|+7% chance e dano crítico por carga
-15|1|Shoot to Chill|Atirar para relaxar|Sharpshooter|ARSMG|+4% penetração de armadura por carga
-15|1|Air Kerenzikov|Kerenzikov aéreo|Gundancer;Aerial Acrobat|ARSMG|Kerenzikov no ar suspende V
+9|1|Flash and Thunderclap|Flash e trovão|Mad Dash;Seeing Double|blades|ataque forte salta até o alvo (até +50% dano)
+9|2|Lead and Steel|Chumbo e aço|Slippery|blades|N1 -15% vigor; N2 bloqueia balas
+9|1|Bullet Deflect|Reflexão de balas|Lead and Steel|blades|devolve balas para a mira acima de 33% de vigor
+9|1|Seeing Double|Visão dobrada|Lead and Steel|blades|contra-ataques mais fortes
+9|1|Bullet Time|Balas lentas|Bullet Deflect|blades|com tempo lento, deflexão não gasta vigor e acerta crítico
+15|3|Sharpshooter|Atirador de elite|Ready, Rested, Reloaded|ar_smg|N3 acertos acumulam até 7 cargas (7% vigor cada)
+15|1|Gundancer|Pistoleiro|Sharpshooter|ar_smg|mirar não reduz velocidade
+15|1|Spray and Pray|Tiro ao vento|Sharpshooter|ar_smg|-10% vigor sem mirar
+15|1|Practice Makes Perfect|A prática leva à perfeição|Sharpshooter|ar_smg|+7% chance e dano crítico por carga
+15|1|Shoot to Chill|Atirar para relaxar|Sharpshooter|ar_smg|+4% penetração de armadura por carga
+15|1|Air Kerenzikov|Kerenzikov aéreo|Gundancer;Aerial Acrobat|ar_smg|Kerenzikov no ar suspende V
 15|3|Air Dash|Avanço aéreo|Dash||N1 -20% vigor; N2 +20% velocidade; N3 avanço no ar
 15|1|Aerial Acrobat|Acrobacia aérea|Air Dash||melhor controle no ar
 15|1|Aerodynamic|Aerodinâmica|Air Dash||+30% força de mitigação no ar
-15|3|Finisher: Bladerunner|Finalizador: espadachim|Lead and Steel|LAM|N1 -15% vigor; N2 +20% velocidade; N3 finalizador, cura 25%
-15|1|Flash of Steel|Clarão de aço|Finisher: Bladerunner|LAM|+25% velocidade por 6 s após finalizador
-15|1|Opportunist|Oportunista|Finisher: Bladerunner|LAM|alvos atordoados ou sangrando são finalizados antes
-15|1|Going the Distance|Essa vai longe|Finisher: Bladerunner|LAM|+100% alcance do finalizador
-20|1|Salt in the Wound|Sal na ferida|Sharpshooter|ARSMG|fuzil de assalto: 7 acertos seguidos causam bônus igual à soma
-20|1|Submachine Fun|Submetraca|Sharpshooter|ARSMG|trocar submetralhadora recarrega; +22% cadência
+15|3|Finisher: Bladerunner|Finalizador: espadachim|Lead and Steel|blades|N1 -15% vigor; N2 +20% velocidade; N3 finalizador, cura 25%
+15|1|Flash of Steel|Clarão de aço|Finisher: Bladerunner|blades|+25% velocidade por 6 s após finalizador
+15|1|Opportunist|Oportunista|Finisher: Bladerunner|blades|alvos atordoados ou sangrando são finalizados antes
+15|1|Going the Distance|Essa vai longe|Finisher: Bladerunner|blades|+100% alcance do finalizador
+20|1|Salt in the Wound|Sal na ferida|Sharpshooter|ar_smg|fuzil de assalto: 7 acertos seguidos causam bônus igual à soma
+20|1|Submachine Fun|Submetraca|Sharpshooter|ar_smg|trocar submetralhadora recarrega; +22% cadência
 20|1|Tailwind|Vento a favor|Air Dash||+25 vigor por avanço aéreo ou pulo duplo
-20|1|Slaughterhouse|Sanguinário|Finisher: Bladerunner|LAM|todo golpe aplica sangramento; +25 vigor ao desmembrar
+20|1|Slaughterhouse|Sanguinário|Finisher: Bladerunner|blades|todo golpe aplica sangramento; +25 vigor ao desmembrar
 #Technical Ability
 4|1|Glutton for War|Sede de guerra|||+5% recarga de ampliadores de vida e granadas por abate
 4|1|Transfusion|Transfusão|Glutton for War||+30% cura na última carga
@@ -97,14 +97,14 @@
 15|1|Ambidextrous|Ambidestria|License to Chrome||segundo espaço de Mãos
 15|1|Built Different|Eu sou diferente|License to Chrome||permite o Cellular Adapter
 15|1|Cyborg|Ciborgue|License to Chrome||-15% recarga com todos os espaços preenchidos
-15|3|Bolt|Raio||TECH|N1 +20% carga; N2 +15% dano carregado; N3 Raio: soltar pouco antes da carga total, +30% dano
-15|1|In Charge|Em carga|Bolt|TECH|arma carregada não dispara sozinha
-15|1|Internal Clock|Relógio interno|Bolt|TECH|janela maior para o Raio
-15|1|Shock Value|Estado de choque|Bolt|TECH|Raio ignora armadura
-15|1|Lightning Storm|Tempestade de raios|Bolt|TECH|+10% carga por Raio, até 3 vezes
+15|3|Bolt|Raio||tech|N1 +20% carga; N2 +15% dano carregado; N3 Raio: soltar pouco antes da carga total, +30% dano
+15|1|In Charge|Em carga|Bolt|tech|arma carregada não dispara sozinha
+15|1|Internal Clock|Relógio interno|Bolt|tech|janela maior para o Raio
+15|1|Shock Value|Estado de choque|Bolt|tech|Raio ignora armadura
+15|1|Lightning Storm|Tempestade de raios|Bolt|tech|+10% carga por Raio, até 3 vezes
 20|1|Ticking Time Bomb|Bomba relógio|Pyromania;License to Chrome||ativar sistema operacional solta PEM; -50% dano recebido carregando
 20|1|Edgerunner|Edgerunner|License to Chrome||excede a capacidade em até 50 (-0,5% vida por ponto); Fúria: +10% dano, +30% chance e +50% dano crítico
-20|1|Chain Lightning|Reação em cadeia|Bolt|TECH|Raio elétrico atinge até 3 inimigos próximos
+20|1|Chain Lightning|Reação em cadeia|Bolt|tech|Raio elétrico atinge até 3 inimigos próximos
 #Intelligence
 4|1|Eye in the Sky|De olho em tudo|||realça câmeras; hacks por câmera custam -1 RAM e duram +50%
 4|1|Warning: Explosion Hazard|Aviso: perigo de explosão|Eye in the Sky||+40% explosão de dispositivos; +80% em alvos hackeados
@@ -125,10 +125,10 @@
 9|1|ICEpick|anti-CAI|Embedded Exploit||-1 RAM em Combate contra alvo já hackeado
 9|1|System Overwhelm|Sobrecarga de sistema|Embedded Exploit||+7% dano de hack por efeito único no alvo
 9|1|Shadowrunner|Trilha-oculto|Embedded Exploit||abate corpo a corpo zera o rastreio
-9|1|Recirculation|Recirculação|Speculation;Precision Subroutines|SMART|abate com arma inteligente: +2 RAM e 50% da RAM no alvo
-9|2|Acquisition Specialist|Especialista em aquisição||SMART|N1 +10% mira; N2 trava mais rápida e recarga não perde a trava
-9|1|No Escape|Sem escapatória|Acquisition Specialist|SMART|acertar renova a trava
-9|1|Precision Subroutines|Sub-rotinas de precisão|Acquisition Specialist|SMART|+2% precisão por RAM máxima
+9|1|Recirculation|Recirculação|Speculation;Precision Subroutines|smart|abate com arma inteligente: +2 RAM e 50% da RAM no alvo
+9|2|Acquisition Specialist|Especialista em aquisição||smart|N1 +10% mira; N2 trava mais rápida e recarga não perde a trava
+9|1|No Escape|Sem escapatória|Acquisition Specialist|smart|acertar renova a trava
+9|1|Precision Subroutines|Sub-rotinas de precisão|Acquisition Specialist|smart|+2% precisão por RAM máxima
 15|3|Queue Acceleration|Aceleração sequencial|Hack Queue||N1 +1 RAM; N2 -1 RAM em dispositivos; N3 fila de 3
 15|1|Queue Hack_Root|Hack_raiz sequencial|Queue Acceleration||-1 RAM no primeiro hack de cada categoria a partir do segundo da fila
 15|1|Queue Prioritization|Prioridade sequencial|Queue Acceleration||+50% carregamento do primeiro hack
@@ -138,12 +138,12 @@
 15|1|Race Against Mind|Corrida contra a mente|Overclock||até +50% dano de hack com vida baixa
 15|1|Sublimation|Sublimação|Overclock||em Turbinagem, recuperar RAM cura
 15|1|Power Surge|Pico de energia|Overclock||ativar Turbinagem cura 5x a RAM máxima
-15|3|Target Lock Transfer|Transferência de mira|Acquisition Specialist|SMART|trava preservada ao trocar de arma ou soltar a mira
-15|1|Targeting Prism|Prisma de alvos|Target Lock Transfer|SMART|+1 alvo simultâneo
-15|1|Terminal Velocity|Velocidade terminal|Target Lock Transfer|SMART|projétil mais rápido após abate
+15|3|Target Lock Transfer|Transferência de mira|Acquisition Specialist|smart|trava preservada ao trocar de arma ou soltar a mira
+15|1|Targeting Prism|Prisma de alvos|Target Lock Transfer|smart|+1 alvo simultâneo
+15|1|Terminal Velocity|Velocidade terminal|Target Lock Transfer|smart|projétil mais rápido após abate
 20|1|Queue Mastery|Domínio sequencial|Queue Acceleration||fila de 4; último hack custa -50% RAM; +15% dano com fila travada
 20|1|Spillover|Transbordamento|Overclock||em Turbinagem: 50% de chance de espalhar o hack
-20|1|Smart Synergy|Sinergia inteligente|Overclock;Target Lock Transfer|SMART|em Turbinagem: trava instantânea e +25% em alvo hackeado
+20|1|Smart Synergy|Sinergia inteligente|Overclock;Target Lock Transfer|smart|em Turbinagem: trava instantânea e +25% em alvo hackeado
 #Cool
 4|1|Road Warrior|Guerreiro da estrada|||Sandevistan e Kerenzikov dirigindo
 4|1|Feline Footwork|Perícia felina|||agachado: +15% velocidade e +15% chance de mitigação
@@ -153,40 +153,40 @@
 4|1|Killer Instinct|Instinto assassino|||+25% dano fora de combate com facas, machados e armas silenciadas
 4|1|Gag Order|Ordem de silêncio|Killer Instinct||acertar quem detectou atrasa os demais
 4|1|Quick Getaway|Fuga rápida|Killer Instinct||+10% velocidade por abate sem ser visto
-9|2|Focus|Foco||PREC|N1 +10% dano na cabeça; N2 mirar com vigor cheio: 2,5 s sem gastar vigor
-9|1|Head to Head|Mano a mano|Focus|PREC|abate renova o Foco
-9|1|Rinse and Reload|Recarregue e repita|Focus|PREC|abate mirando acelera a próxima recarga
-9|1|Pull!|Rojão!|Focus|PREC|acertar granadas no ar
-9|1|No Sweat|Molezinha|Focus|PREC|-50% do custo final do Foco por abate
-9|1|Deep Breath|Respiração profunda|Head to Head|PREC|tempo 25% mais lento em Foco
-9|2|Double Trouble|Treta em dobro||PIST|N1 duas pistolas ou revólveres de potência, -37,5% dano cada; N2 Furacão Heywood
-9|1|Two Right Hands|Duas mãos direitas|Double Trouble|PIST|menos recuo, dispersão e vigor com duas armas
-9|1|Triple Tequila|Tequila tripla|Double Trouble|PIST|+10% chance de mitigação por abate, até 3 vezes
-9|1|Splash of Love|Pitada de amor|Double Trouble|PIST|rajada dupla +50% cadência
-9|1|Keep 'Em Comin'|Desce dois, desce mais|Double Trouble|PIST|vigor por abate com duas armas
-9|2|Scorpion Sting|Picada de escorpião||ARR|N1 -15% retorno; N2 crítico ou cabeça aplica veneno
-9|1|Corrosion|Corrosão|Scorpion Sting|ARR|veneno em robôs, drones e torretas
-9|1|Neurotoxin|Neurotoxina|Scorpion Sting|ARR|veneno também sangra e impede corrida
-9|1|Accelerated Toxin Absorption|Absorção de toxina acelerada|Scorpion Sting|ARR|consome o veneno em dano imediato
-9|1|Parasite|Parasita|Scorpion Sting|ARR|+15 vida em crítico ou cabeça
-15|3|Deadeye|Mira certeira|Focus|PREC|N1 +10% cabeça; N2 -25% vigor; N3 acima de 85% de vigor: +25% cabeça e sem dispersão
-15|1|Quick Draw|Saque rápido|Deadeye|PREC|+30% troca de arma; +30% vigor ao trocar em combate
-15|1|High Noon|Matar ou morrer|Deadeye|PREC|abate na cabeça: +35% recarga e tempo lento recarregando
-15|1|Long Shot|Disparo longo|Deadeye|PREC|dano total a qualquer distância
-15|1|California Reaper|Morte à distância|Deadeye|PREC|+30% vigor por abate na cabeça
+9|2|Focus|Foco||handguns;precision|N1 +10% dano na cabeça; N2 mirar com vigor cheio: 2,5 s sem gastar vigor
+9|1|Head to Head|Mano a mano|Focus|handguns;precision|abate renova o Foco
+9|1|Rinse and Reload|Recarregue e repita|Focus|handguns;precision|abate mirando acelera a próxima recarga
+9|1|Pull!|Rojão!|Focus|handguns;precision|acertar granadas no ar
+9|1|No Sweat|Molezinha|Focus|handguns;precision|-50% do custo final do Foco por abate
+9|1|Deep Breath|Respiração profunda|Head to Head|handguns;precision|tempo 25% mais lento em Foco
+9|2|Double Trouble|Treta em dobro||handguns|N1 duas pistolas ou revólveres de potência, -37,5% dano cada; N2 Furacão Heywood
+9|1|Two Right Hands|Duas mãos direitas|Double Trouble|handguns|menos recuo, dispersão e vigor com duas armas
+9|1|Triple Tequila|Tequila tripla|Double Trouble|handguns|+10% chance de mitigação por abate, até 3 vezes
+9|1|Splash of Love|Pitada de amor|Double Trouble|handguns|rajada dupla +50% cadência
+9|1|Keep 'Em Comin'|Desce dois, desce mais|Double Trouble|handguns|vigor por abate com duas armas
+9|2|Scorpion Sting|Picada de escorpião||throwing|N1 -15% retorno; N2 crítico ou cabeça aplica veneno
+9|1|Corrosion|Corrosão|Scorpion Sting|throwing|veneno em robôs, drones e torretas
+9|1|Neurotoxin|Neurotoxina|Scorpion Sting|throwing|veneno também sangra e impede corrida
+9|1|Accelerated Toxin Absorption|Absorção de toxina acelerada|Scorpion Sting|throwing|consome o veneno em dano imediato
+9|1|Parasite|Parasita|Scorpion Sting|throwing|+15 vida em crítico ou cabeça
+15|3|Deadeye|Mira certeira|Focus|handguns;precision|N1 +10% cabeça; N2 -25% vigor; N3 acima de 85% de vigor: +25% cabeça e sem dispersão
+15|1|Quick Draw|Saque rápido|Deadeye|handguns;precision|+30% troca de arma; +30% vigor ao trocar em combate
+15|1|High Noon|Matar ou morrer|Deadeye|handguns;precision|abate na cabeça: +35% recarga e tempo lento recarregando
+15|1|Long Shot|Disparo longo|Deadeye|handguns;precision|dano total a qualquer distância
+15|1|California Reaper|Morte à distância|Deadeye|handguns;precision|+30% vigor por abate na cabeça
 15|1|Vanishing Act|Sumiço|Creeping Death||Camuflagem óptica ativa ao deslizar ou correr agachado
 15|3|Ninjutsu|Ninjutsu|||N1 +15% velocidade agachado; N2 +15% chance de mitigação; N3 correr agachado
 15|1|Serpentine|Serpentina|Ninjutsu||+30% chance de mitigação correndo agachado
 15|1|Creeping Death|Morte rasteira|Ninjutsu||abate furtivo: +15% vida e vigor
 15|1|Shinobi Sprint|Avanço shinobi|Ninjutsu||-75% vigor correndo agachado em combate
-15|1|Pounce|Salto de predador|Finisher: Act of Mercy|ARR|finaliza de mais longe
-15|3|Juggler|Malabarista|Scorpion Sting|ARR|N2 +20% cabeça; N3 abate zera a recarga dos arremessos
-15|1|Pay It Forward|Passar adiante|Juggler|ARR|+200% no primeiro golpe após recuperar a faca
-15|1|Finisher: Act of Mercy|Finalizador: misericórdia|Juggler|ARR|finalizador; ativa Malabarista; cura 25%
-15|1|Sleight of Hand|Mão leve|Juggler|ARR|+20% dano crítico por Malabarista, até 5 vezes
-20|1|Nerves of Tungsten-Steel|Nervos de tungstênio|Deadeye|PREC|crítico garantido na cabeça; até +25% com a distância (revólver e fuzis, não pistola)
-20|1|Run 'N' Gun|Correr e atirar|Deadeye|PIST|pistola: atirar sem mirar não gasta vigor
-20|1|Style Over Substance|Estilo acima de substância|Ninjutsu;Juggler|ARR|crítico garantido em arremesso correndo agachado, deslizando ou avançando
+15|1|Pounce|Salto de predador|Finisher: Act of Mercy|throwing|finaliza de mais longe
+15|3|Juggler|Malabarista|Scorpion Sting|throwing|N2 +20% cabeça; N3 abate zera a recarga dos arremessos
+15|1|Pay It Forward|Passar adiante|Juggler|throwing|+200% no primeiro golpe após recuperar a faca
+15|1|Finisher: Act of Mercy|Finalizador: misericórdia|Juggler|throwing|finalizador; ativa Malabarista; cura 25%
+15|1|Sleight of Hand|Mão leve|Juggler|throwing|+20% dano crítico por Malabarista, até 5 vezes
+20|1|Nerves of Tungsten-Steel|Nervos de tungstênio|Deadeye|handguns;precision|crítico garantido na cabeça; até +25% com a distância (revólver e fuzis, não pistola)
+20|1|Run 'N' Gun|Correr e atirar|Deadeye|handguns|pistola: atirar sem mirar não gasta vigor
+20|1|Style Over Substance|Estilo acima de substância|Ninjutsu;Juggler|throwing|crítico garantido em arremesso correndo agachado, deslizando ou avançando
 #Relic
 0|1:3|Emergency Cloaking|Furtividade emergencial|||Camuflagem óptica em combate faz inimigos perderem V
 0|1|Sensory Protocol|Protocolo sensorial|Emergency Cloaking||ser detectado agachado desacelera o tempo; sair da vista encerra o combate

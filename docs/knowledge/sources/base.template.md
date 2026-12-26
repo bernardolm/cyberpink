@@ -15,18 +15,19 @@
 | `perkPoints`, `relicPoints` | total de pontos, contando os já gastos em `perks` |
 | `capacity` | capacidade cibernética máxima; `null` = desconhecida |
 | `reset` | `available`, `used` ou `unknown` |
-| `style` | uma das chaves da seção 5 |
+| `archetype` | uma das chaves de arquétipo da seção 5 |
+| `weaponClasses` | 1 ou 2 chaves de classe de arma da seção 5, a principal primeiro |
 | `perks`, `implants`, `weapons` | o que o jogador já tem; `perks` inclui o Relic |
 
 **Procedimento**
 
-1. Confira se falta dado obrigatório: nível, cinco atributos, pontos e estilo. Se faltar, peça só o que falta.
+1. Confira se falta dado obrigatório: nível, cinco atributos, pontos, arquétipo e ao menos uma classe de arma. Se faltar, peça só o que falta.
 2. Trate os atributos atuais como piso. Com `reset` igual a `used` ou `unknown`, nunca proponha reduzir um atributo. Vantagens podem ser redistribuídas.
-3. Distribua os pontos de atributo pelos marcos do estilo, na ordem listada, pulando os já atingidos.
+3. Componha a build: marcos do arquétipo e, depois, os marcos das classes de arma escolhidas que o arquétipo ainda não cobre. Distribua os pontos de atributo por esses marcos, na ordem, pulando os já atingidos.
 4. Calcule as vantagens só com os atributos atuais, nunca com os sugeridos no passo 3. Mantenha as de `perks`, desconte o custo delas e ordene o restante pela fórmula da seção 4 até acabar os pontos. Confira cada pré-requisito na seção 6.
-5. Gaste os pontos Relic na ordem do estilo. Marcos do Relic custam 3 de uma vez.
-6. Monte a cibernética pela lista de prioridade, com os itens instalados primeiro e só os bônus das vantagens que ele já tem, até a capacidade informada. Sem capacidade informada, estime pela seção 2 e avise que é estimativa.
-7. Indique armas checando disponibilidade: perdível, escolha de missão, final específico ou Phantom Liberty.
+5. Gaste os pontos Relic na ordem do arquétipo. Marcos do Relic custam 3 de uma vez.
+6. Monte a cibernética pela lista de prioridade do arquétipo seguida da cibernética de sinergia das classes escolhidas, com os itens instalados primeiro e só os bônus das vantagens que ele já tem, até a capacidade informada. Sem capacidade informada, estime pela seção 2 e avise que é estimativa.
+7. Indique armas das classes escolhidas (primeiro as do arquétipo, depois as da classe) checando disponibilidade: perdível, escolha de missão, final específico ou Phantom Liberty.
 8. Entregue: atributos, vantagens em ordem com rank, Relic, cibernética com soma de custo, armas com rota, hacks em fila, ciclo de combate e o que depende de confirmação no jogo.
 
 **Regras**
@@ -94,13 +95,17 @@ Não há ganho acima de 1500 (A). Uma fonte cita teto de 50% nesse ponto; a tabe
 Definição própria desta base, para transformar consenso em ordem de compra. Não é regra do jogo.
 
 ```
-adoção(v, estilo)  = parcela das builds completas do estilo que usam v no último rank
+adoção(v, grupo)   = parcela das builds completas do grupo que usam v no último rank
                      (várias builds da mesma fonte valem 1 voto)
-identidade(v)      = max(0, adoção no estilo − adoção média em todos os estilos)
-nota(v)            = adoção + 0,1 × citações parciais (máx. 3) + 0,6 × identidade + 0,4 se fundação
-nota × 0,5         se a vantagem é de uma classe de arma que o estilo não usa
-estilo híbrido     soma parte da adoção do outro estilo (fantasma = +35% de precisão)
+                     grupo = um arquétipo, ou uma classe de arma (as builds que a usam)
+identidade(v)      = max(0, adoção no grupo − adoção média em todos os arquétipos)
+nota_arquétipo(v)  = adoção + 0,1 × citações parciais (máx. 3) + 0,6 × identidade + 0,4 se fundação
+mistura            = arquétipo híbrido ou temático soma parte da adoção de outro arquétipo
+nota_classe(v)     = adoção + 0,1 × citações parciais (máx. 3) + 0,6 × identidade, só para vantagens da classe
 fundação           = Analgésico, Avanço, Tudo cibernético, Punk revitalizado
+
+nota da build(v)   = nota_arquétipo(v) × 0,5 se v é de uma classe de arma não escolhida
+                     + soma das nota_classe(v) das classes escolhidas
 
 repita até acabar os pontos:
   para cada vantagem com atributo suficiente, monte o pacote = ela + pré-requisitos que faltam
@@ -109,15 +114,29 @@ repita até acabar os pontos:
 
 Visualizações e likes **não** entram na nota: favorecem vídeos antigos. Servem para escolher o que pesquisar.
 
-## 5. Estilos
+## 5. Arquétipos e classes de arma
+
+O jogador escolhe um **arquétipo** (como joga) e **uma ou duas classes de arma** (com o que luta). A build soma os dois: atributos, vantagens, cibernética e armas vêm da combinação; Relic, hacks, ciclo de combate e ponto fraco vêm do arquétipo. Os arquétipos temáticos seguem personagens da série e usam a mistura de outros arquétipos quando não há fontes próprias.
+
+**Arquétipos**
 
 {{INDEX}}
 
-### Vantagens adotadas em quase todos os estilos
+**Classes de arma**
+
+{{CLASS_INDEX}}
+
+### Vantagens adotadas em quase todos os arquétipos
 
 {{UNIVERSAL}}.
 
-{{STYLES}}
+{{ARCHETYPES}}
+
+### Classes de arma
+
+Marcos e núcleo saem das builds que usam a classe. Uma vantagem de classe tem nota própria, somada à do arquétipo quando a classe é escolhida.
+
+{{CLASSES}}
 
 ## 6. Árvores de vantagens
 
@@ -194,6 +213,10 @@ Para quem prioriza controle: teste primeiro Herrera Outlaw, Rayfield Guinevere e
 - Nervos de tungstênio não vale para pistola; Correr e atirar só vale para pistola.
 - Treta em dobro só aceita pistolas e revólveres de potência e reduz o dano de cada arma em 37,5%.
 
+**Dicas da pesquisa** (de `sources/research_*.json`)
+
+{{TIPS}}
+
 ## 12. Divergências e lacunas
 
 | Tema | O que as fontes dizem | Uso nesta base |
@@ -202,7 +225,7 @@ Para quem prioriza controle: teste primeiro Herrera Outlaw, Rayfield Guinevere e
 | Atirador de precisão no ranking | Alcast A, Gamestegy B, G2A 8º de 10 | não ranquear; explicar limites |
 | Fuzil de assalto | Alcast A, Gamestegy C | mostrar as duas leituras |
 | Teto da armadura | 50% ou 59% | 59%, com ressalva |
-| Escopeta, precisão e Tech | só 2 fontes completas cada | confiança baixa; buscar mais fontes primeiro |
+| Tanque com escopeta, Atirador de precisão e Engenheiro | poucas fontes completas cada | confiança baixa; buscar mais fontes primeiro |
 
 Não confirmados: nomes em pt-BR das 18 cibernéticas e do hack com †; custo por tier de melhorias; dirigibilidade medida; conteúdo falado dos vídeos; Reddit (bloqueado para leitura automática); Instagram e TikTok (não pesquisados).
 

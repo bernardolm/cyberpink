@@ -1,0 +1,2581 @@
+{
+	"archetypes": {
+		"netrunner": {
+			"name": "Trilha-rede",
+			"summary": "Hacks em fila e Overclock para limpar a sala sem precisar atirar",
+			"os": [
+				"Tetratronic Rippler",
+				"Militech Canto",
+				"Militech Paraline",
+				"Raven Microcyber"
+			],
+			"attributes": [
+				"Intelligence",
+				"Technical Ability",
+				"Body",
+				"Reflexes",
+				"Cool"
+			],
+			"milestones": [
+				[
+					"Intelligence",
+					9
+				],
+				[
+					"Technical Ability",
+					9
+				],
+				[
+					"Intelligence",
+					15
+				],
+				[
+					"Intelligence",
+					20
+				],
+				[
+					"Body",
+					15
+				],
+				[
+					"Technical Ability",
+					15
+				],
+				[
+					"Technical Ability",
+					20
+				],
+				[
+					"Reflexes",
+					9
+				],
+				[
+					"Body",
+					20
+				],
+				[
+					"Reflexes",
+					15
+				],
+				[
+					"Cool",
+					6
+				]
+			],
+			"cyberware": [
+				"COX-2 Cybersomatic Optimizer",
+				"Ex-Disk",
+				"Axolotl",
+				"NeoFiber",
+				"Spring Joints",
+				"Epimorphic Skeleton",
+				"Reflex Tuner",
+				"Countershell",
+				"Kiroshi Sentry Optics",
+				"Smart Link",
+				"Biomonitor",
+				"Heal-On-Kill",
+				"Blood Pump",
+				"Reinforced Tendons",
+				"RAM Recoup",
+				"Painducer",
+				"Synaptic Accelerator",
+				"Monowire",
+				"Memory Boost",
+				"Feen-X",
+				"Cogito Lattice",
+				"ThreatEvac"
+			],
+			"perks_core": [
+				"Optimization",
+				"Embedded Exploit",
+				"ICEpick",
+				"System Overwhelm",
+				"Speculation",
+				"Hack Queue",
+				"Data Recycler",
+				"Feedback Loop",
+				"Overclock",
+				"Sublimation",
+				"Race Against Mind",
+				"Power Surge",
+				"Queue Acceleration",
+				"Queue Hack_Root",
+				"Blood Daemon",
+				"Queue Prioritization",
+				"Queue Mastery",
+				"Spillover",
+				"Painkiller",
+				"Dorph-head",
+				"Adrenaline Rush",
+				"Juggernaut",
+				"Calm Mind",
+				"Slippery",
+				"Dash",
+				"Can't Touch This",
+				"Glutton for War",
+				"Health Freak",
+				"Borrowed Time",
+				"All Things Cyber",
+				"Renaissance Punk",
+				"Chrome Constitution",
+				"License to Chrome",
+				"Extended Warranty"
+			],
+			"relic": [
+				"Vulnerability Analytics",
+				"Machine Learning",
+				"Jailbreak",
+				"Data Tunneling"
+			],
+			"hacks": [
+				[
+					"Dano máximo (fila do Kiwi)",
+					"Cyberware Malfunction → Short Circuit → Sonic Shock → Synapse Burnout",
+					"chefes e elites; o Sonic Shock ativa o Embedded Exploit no Synapse Burnout; pede 30+ de RAM total"
+				],
+				[
+					"Overclock infinito",
+					"Cyberware Malfunction → Cyberware Malfunction → Synapse Burnout → Sonic Shock",
+					"combate aberto contra grupos; Blood Daemon devolve a vida gasta no Overclock"
+				],
+				[
+					"Explosão em cadeia",
+					"Contagion → Overheat",
+					"o Contagion se espalha e o fogo detona; granada incendiária ou Errata também servem"
+				],
+				[
+					"Abate sem rastreio",
+					"Sonic Shock → Synapse Burnout",
+					"hack encoberto primeiro; matar na hora impede o rastreio"
+				],
+				[
+					"Blackwall",
+					"Sonic Shock → Blackwall Gateway",
+					"só com o ciberdeque Militech Canto"
+				]
+			],
+			"weapon_classes": [
+				"smart",
+				"ar_smg",
+				"handguns",
+				"shotgun_lmg",
+				"blades"
+			],
+			"weapons": [
+				"Yinglong",
+				"Hercules 3AX",
+				"Prototype: Shingen Mark V",
+				"Genjiroh",
+				"Pizdets",
+				"Ba Xing Chong",
+				"Fenrir"
+			],
+			"cycle": "Ping pela câmera ou de longe → Cyberware Malfunction para marcar → Synapse Burnout ou Short Circuit para matar → Overclock quando a RAM acaba, com itens de cura e Adrenaline Rush segurando a vida → arma inteligente com Recirculation para recuperar RAM.",
+			"weakness": "Começo de jogo fraco até liberar o Overclock; depende de RAM, fila e vida; alguns inimigos resistem a hacks (o MaxTac ignora Reboot Optics).",
+			"variation": "Trocar o Tetratronic Rippler pelo Militech Canto (Blackwall Gateway com escopeta inteligente) ou pelo Raven Microcyber com katana; Monofio com Siphon e Finisher: Live Wire para recuperar RAM de perto.",
+			"difficulty": "Difícil",
+			"tier": "Gamestegy: S (Netrunner, Blackwall Netrunner), A (Katana Netrunner, Monowire, D Netrunner), B (Dual Pistol Netrunner); G2A: 2º de 10 (Ultimate Netrunner)",
+			"sources": [
+				"https://gamestegy.com/post/cyberpunk-2077/698/netrunner-build",
+				"https://gamestegy.com/post/cyberpunk-2077/1868/blackwall-netrunner-build",
+				"https://gamestegy.com/post/cyberpunk-2077/1858/katana-netrunner-build",
+				"https://gamestegy.com/post/cyberpunk-2077/1856/dual-pistol-netrunner-build",
+				"https://gamestegy.com/post/cyberpunk-2077/676/monowire-build",
+				"https://gamestegy.com/post/cyberpunk-2077/1854/d-netrunner-build-edgerunner",
+				"https://gamestegy.com/post/cyberpunk-2077/1033/best-builds-tierlist",
+				"https://www.g2a.com/news/features/guide/best-cyberpunk-2077-builds-after-update-2-5/",
+				"https://www.youtube.com/watch?v=Dtebhxe2w5Q",
+				"https://www.youtube.com/watch?v=xdDdgLIVoSg"
+			]
+		},
+		"smart_netrunner": {
+			"name": "Trilha-rede com armas inteligentes",
+			"summary": "Armas inteligentes miram sozinhas; os hacks aumentam o dano de cada tiro",
+			"os": [
+				"Militech Paraline",
+				"Tetratronic Rippler"
+			],
+			"attributes": [
+				"Intelligence",
+				"Reflexes",
+				"Technical Ability",
+				"Body",
+				"Cool"
+			],
+			"milestones": [
+				[
+					"Intelligence",
+					9
+				],
+				[
+					"Reflexes",
+					9
+				],
+				[
+					"Intelligence",
+					15
+				],
+				[
+					"Intelligence",
+					20
+				],
+				[
+					"Reflexes",
+					15
+				],
+				[
+					"Technical Ability",
+					9
+				],
+				[
+					"Reflexes",
+					20
+				],
+				[
+					"Body",
+					15
+				],
+				[
+					"Technical Ability",
+					15
+				],
+				[
+					"Cool",
+					11
+				]
+			],
+			"cyberware": [
+				"Smart Link",
+				"Self-ICE",
+				"Axolotl",
+				"Ex-Disk",
+				"Kiroshi Cockatrice Optics",
+				"Spring Joints",
+				"Epimorphic Skeleton",
+				"RAM Recoup",
+				"NeoFiber",
+				"Kerenzikov",
+				"Deep-field Visual Interface",
+				"Subdermal Armor",
+				"Countershell",
+				"Biomonitor",
+				"ThreatEvac",
+				"Reinforced Tendons",
+				"RAM Upgrade",
+				"Memory Boost",
+				"Feen-X",
+				"Cogito Lattice"
+			],
+			"perks_core": [
+				"Optimization",
+				"Hack Queue",
+				"Embedded Exploit",
+				"Speculation",
+				"System Overwhelm",
+				"Acquisition Specialist",
+				"No Escape",
+				"Precision Subroutines",
+				"Recirculation",
+				"Overclock",
+				"Sublimation",
+				"Target Lock Transfer",
+				"Targeting Prism",
+				"Terminal Velocity",
+				"Queue Mastery",
+				"Smart Synergy",
+				"Spillover",
+				"Dash",
+				"Air Dash",
+				"Sharpshooter",
+				"Practice Makes Perfect",
+				"Shoot to Chill",
+				"Submachine Fun",
+				"Adrenaline Rush",
+				"License to Chrome"
+			],
+			"relic": [
+				"Vulnerability Analytics",
+				"Machine Learning"
+			],
+			"hacks": [
+				[
+					"Dano máximo com arma inteligente",
+					"Ping → Reboot Optics → Cyberware Malfunction → Overheat → Weapon Glitch",
+					"depois atirar com zoom para acertar a cabeça"
+				],
+				[
+					"Fila barata",
+					"Cyberware Malfunction → Short Circuit",
+					"funciona desde o começo do jogo"
+				]
+			],
+			"weapon_classes": [
+				"smart",
+				"ar_smg",
+				"shotgun_lmg",
+				"handguns"
+			],
+			"weapons": [
+				"Yinglong",
+				"Prototype: Shingen Mark V",
+				"Chesapeake",
+				"Hercules 3AX",
+				"Pizdets",
+				"Genjiroh",
+				"Ba Xing Chong"
+			],
+			"cycle": "Fila de hacks para enfraquecer o alvo → segurar o gatilho da SMG inteligente → Recirculation devolve RAM a cada abate → Overclock para mais uma fila.",
+			"weakness": "Demora para travar a mira e gasta muita munição.",
+			"variation": "Escopeta inteligente (Ba Xing Chong) ou fuzil inteligente no lugar da SMG; Tetratronic Rippler no lugar do Paraline para mais dano por hack.",
+			"difficulty": "Média",
+			"tier": "Gamestegy: S (Smart Weapons Build, Netgunner); G2A: 7º de 10 (Smart Weapon Netrunner)",
+			"sources": [
+				"https://gamestegy.com/post/cyberpunk-2077/689/smart-weapon-builds",
+				"https://gamestegy.com/post/cyberpunk-2077/698/netrunner-build",
+				"https://gamestegy.com/post/cyberpunk-2077/1033/best-builds-tierlist",
+				"https://www.g2a.com/news/features/guide/best-cyberpunk-2077-builds-after-update-2-5/",
+				"https://www.youtube.com/watch?v=Dtebhxe2w5Q"
+			]
+		},
+		"blades": {
+			"name": "Samurai de lâmina",
+			"summary": "Katana com Sandevistan, Dash e desvio de balas",
+			"os": [
+				"Militech Apogee",
+				"Militech Falcon",
+				"Dynalar Sandevistan"
+			],
+			"attributes": [
+				"Reflexes",
+				"Technical Ability",
+				"Body",
+				"Cool",
+				"Intelligence"
+			],
+			"milestones": [
+				[
+					"Reflexes",
+					9
+				],
+				[
+					"Technical Ability",
+					9
+				],
+				[
+					"Reflexes",
+					15
+				],
+				[
+					"Reflexes",
+					20
+				],
+				[
+					"Technical Ability",
+					15
+				],
+				[
+					"Technical Ability",
+					20
+				],
+				[
+					"Body",
+					15
+				],
+				[
+					"Body",
+					20
+				],
+				[
+					"Cool",
+					9
+				],
+				[
+					"Cool",
+					18
+				]
+			],
+			"cyberware": [
+				"Axolotl",
+				"Dense Marrow",
+				"Spring Joints",
+				"NeoFiber",
+				"Deep-field Visual Interface",
+				"Countershell",
+				"Painducer",
+				"Epimorphic Skeleton",
+				"Biomonitor",
+				"Heal-On-Kill",
+				"Blood Pump",
+				"Reinforced Tendons",
+				"Stabber",
+				"Kiroshi Doomsayer Optics",
+				"Mechatronic Core",
+				"Shock-n-Awe",
+				"Projectile Launch System",
+				"Microrotors",
+				"Adrenaline Booster",
+				"ProxiShield",
+				"Carapace"
+			],
+			"perks_core": [
+				"Slippery",
+				"Dash",
+				"Mad Dash",
+				"Can't Touch This",
+				"Lead and Steel",
+				"Bullet Deflect",
+				"Seeing Double",
+				"Flash and Thunderclap",
+				"Bullet Time",
+				"Air Dash",
+				"Aerial Acrobat",
+				"Aerodynamic",
+				"Finisher: Bladerunner",
+				"Opportunist",
+				"Flash of Steel",
+				"Going the Distance",
+				"Tailwind",
+				"Slaughterhouse",
+				"Painkiller",
+				"Dorph-head",
+				"Adrenaline Rush",
+				"Juggernaut",
+				"Glutton for War",
+				"Health Freak",
+				"Borrowed Time",
+				"All Things Cyber",
+				"Renaissance Punk",
+				"Chrome Constitution",
+				"License to Chrome",
+				"Extended Warranty",
+				"Cyborg",
+				"Edgerunner"
+			],
+			"relic": [
+				"Vulnerability Analytics",
+				"Machine Learning",
+				"Jailbreak",
+				"Spatial Mapping"
+			],
+			"hacks": [],
+			"weapon_classes": [
+				"blades",
+				"handguns",
+				"shotgun_lmg"
+			],
+			"weapons": [
+				"Byakko",
+				"Errata",
+				"Scalpel",
+				"Satori",
+				"Nehan"
+			],
+			"cycle": "Ligar o Sandevistan antes de entrar no grupo → Air Dash até o atirador mais perigoso → combo curto de katana → passar de inimigo em inimigo antes de o tempo voltar → guardar as finalizações (Bladerunner) para curar.",
+			"weakness": "Perigoso quando o Sandevistan está em recarga ou quando não dá para alcançar o inimigo.",
+			"variation": "Lâminas louva-a-deus com Jailbreak e Spatial Mapping no lugar da katana; pistola de apoio (Katana Pistol); com Berserk no lugar do Sandevistan vira tanque.",
+			"difficulty": "Média",
+			"tier": "Gamestegy: S (Samurai Katana, Sandevistan), A (Blades, Katana Pistol, Mantis Blade); G2A: 1º de 10 (Bullet-Time Ninja)",
+			"sources": [
+				"https://gamestegy.com/post/cyberpunk-2077/915/samurai-katana-build",
+				"https://gamestegy.com/post/cyberpunk-2077/742/sandevistan-build",
+				"https://gamestegy.com/post/cyberpunk-2077/1049/blades-build",
+				"https://gamestegy.com/post/cyberpunk-2077/386/the-wolverine-mantis-blades-build",
+				"https://gamestegy.com/post/cyberpunk-2077/1065/katana-pistol-build",
+				"https://gamestegy.com/post/cyberpunk-2077/1033/best-builds-tierlist",
+				"https://www.g2a.com/news/features/guide/best-cyberpunk-2077-builds-after-update-2-5/",
+				"https://www.youtube.com/watch?v=Dtebhxe2w5Q",
+				"https://www.youtube.com/watch?v=xdDdgLIVoSg"
+			]
+		},
+		"tank": {
+			"name": "Tanque",
+			"summary": "Corpo e Habilidade Técnica no máximo para aguentar fogo e esmagar de perto",
+			"os": [
+				"BioDyne Berserk",
+				"Militech Berserk",
+				"Chrome Compressor",
+				"Militech Apogee",
+				"Dynalar Sandevistan"
+			],
+			"attributes": [
+				"Body",
+				"Technical Ability",
+				"Reflexes",
+				"Cool",
+				"Intelligence"
+			],
+			"milestones": [
+				[
+					"Body",
+					9
+				],
+				[
+					"Technical Ability",
+					9
+				],
+				[
+					"Body",
+					15
+				],
+				[
+					"Body",
+					20
+				],
+				[
+					"Technical Ability",
+					15
+				],
+				[
+					"Technical Ability",
+					20
+				],
+				[
+					"Reflexes",
+					9
+				],
+				[
+					"Reflexes",
+					15
+				],
+				[
+					"Reflexes",
+					20
+				],
+				[
+					"Cool",
+					9
+				],
+				[
+					"Cool",
+					18
+				]
+			],
+			"cyberware": [
+				"Axolotl",
+				"Epimorphic Skeleton",
+				"NeoFiber",
+				"Spring Joints",
+				"Shock-n-Awe",
+				"Biomonitor",
+				"Reinforced Tendons",
+				"Kiroshi Cockatrice Optics",
+				"Reflex Tuner",
+				"Countershell",
+				"Painducer",
+				"Heal-On-Kill",
+				"Dense Marrow",
+				"Immovable Force",
+				"Gorilla Arms",
+				"Projectile Launch System",
+				"Second Heart",
+				"Para Bellum",
+				"Cellular Adapter",
+				"Chitin",
+				"Blood Pump"
+			],
+			"perks_core": [
+				"Painkiller",
+				"Comeback Kid",
+				"Dorph-head",
+				"Adrenaline Rush",
+				"Calm Mind",
+				"Juggernaut",
+				"Unstoppable Force",
+				"Pain to Gain",
+				"Wrecking Ball",
+				"Quake",
+				"Finisher: Savage Sling",
+				"Die! Die! Die!",
+				"Spontaneous Obliteration",
+				"Dread",
+				"Rip and Tear",
+				"Onslaught",
+				"Slippery",
+				"Dash",
+				"Can't Touch This",
+				"Glutton for War",
+				"First Aid",
+				"Transfusion",
+				"Health Freak",
+				"All Things Cyber",
+				"Renaissance Punk",
+				"License to Chrome",
+				"Extended Warranty",
+				"Cyborg",
+				"Pyromania",
+				"Heat Shield",
+				"Friendlier Fire",
+				"Ticking Time Bomb",
+				"Edgerunner"
+			],
+			"relic": [
+				"Jailbreak",
+				"Limiter Removal",
+				"Launch Capacity Override",
+				"Vulnerability Analytics",
+				"Machine Learning"
+			],
+			"hacks": [],
+			"weapon_classes": [
+				"blunt",
+				"shotgun_lmg",
+				"blades"
+			],
+			"weapons": [
+				"Sasquatch's Hammer",
+				"Gold-Plated Baseball Bat",
+				"Guts",
+				"Dezerter",
+				"Sovereign",
+				"The Headsman",
+				"Bloody Maria",
+				"Ba Xing Chong"
+			],
+			"cycle": "Usar item de cura para ganhar adrenalina (Adrenaline Rush) → avançar sob fogo com o Berserk → Quake e Wrecking Ball para controlar o grupo → arremessar corpos (Savage Sling) ou escopeta de perto → Pain to Gain recarrega a cura a cada abate.",
+			"weakness": "Alvos voadores, distantes ou inacessíveis atrasam o build; pouca pressão a distância.",
+			"variation": "Berserk para corpo a corpo puro (Braços de gorila, martelo); Chrome Compressor ou Sandevistan para a versão de escopeta; lança-projéteis com Jailbreak, Doomlauncher e Launch Capacity Override (Rocket Doombringer).",
+			"difficulty": "Fácil",
+			"tier": "Gamestegy: S (Berserk), A (Solo, Gorilla Arms), B (Shotgun, Adam Smasher); G2A: 4º (Savage Slugger Solo) e 6º (Shotgun Tank) de 10",
+			"sources": [
+				"https://gamestegy.com/post/cyberpunk-2077/1038/berserk-build",
+				"https://gamestegy.com/post/cyberpunk-2077/389/king-kong-gorilla-arms-melee-build",
+				"https://gamestegy.com/post/cyberpunk-2077/929/solo-build",
+				"https://gamestegy.com/post/cyberpunk-2077/690/shotgun-build",
+				"https://gamestegy.com/post/cyberpunk-2077/1045/adam-smasher-build",
+				"https://fextralife.com/cyberpunk-2077-phantom-liberty-build-rocket-doombringer/",
+				"https://gamestegy.com/post/cyberpunk-2077/1033/best-builds-tierlist",
+				"https://www.g2a.com/news/features/guide/best-cyberpunk-2077-builds-after-update-2-5/"
+			]
+		},
+		"gunslinger": {
+			"name": "Pistoleiro",
+			"summary": "Duas pistolas ou revólveres de potência, com Focus e Deadeye para tiros na cabeça",
+			"os": [
+				"Militech Apogee"
+			],
+			"attributes": [
+				"Cool",
+				"Reflexes",
+				"Technical Ability",
+				"Body",
+				"Intelligence"
+			],
+			"milestones": [
+				[
+					"Cool",
+					9
+				],
+				[
+					"Technical Ability",
+					9
+				],
+				[
+					"Cool",
+					15
+				],
+				[
+					"Cool",
+					20
+				],
+				[
+					"Reflexes",
+					9
+				],
+				[
+					"Technical Ability",
+					15
+				],
+				[
+					"Technical Ability",
+					20
+				],
+				[
+					"Reflexes",
+					15
+				],
+				[
+					"Body",
+					15
+				],
+				[
+					"Reflexes",
+					20
+				],
+				[
+					"Body",
+					18
+				]
+			],
+			"cyberware": [
+				"Axolotl",
+				"Epimorphic Skeleton",
+				"Spring Joints",
+				"Kinetic Frame",
+				"NeoFiber",
+				"Visual Cortex Support",
+				"Painducer",
+				"Immovable Force",
+				"Shock Absorber",
+				"Biomonitor",
+				"Heal-On-Kill",
+				"ThreatEvac",
+				"Reinforced Tendons",
+				"Gorilla Arms",
+				"Reflex Tuner",
+				"Countershell"
+			],
+			"perks_core": [
+				"Feline Footwork",
+				"Killer Instinct",
+				"Gag Order",
+				"Double Trouble",
+				"Two Right Hands",
+				"Triple Tequila",
+				"Splash of Love",
+				"Keep 'Em Comin'",
+				"Focus",
+				"Head to Head",
+				"Deep Breath",
+				"Rinse and Reload",
+				"No Sweat",
+				"Pull!",
+				"Deadeye",
+				"California Reaper",
+				"High Noon",
+				"Long Shot",
+				"Quick Draw",
+				"Nerves of Tungsten-Steel",
+				"Run 'N' Gun",
+				"Painkiller",
+				"Dorph-head",
+				"Adrenaline Rush",
+				"Juggernaut",
+				"Dash",
+				"Can't Touch This",
+				"License to Chrome",
+				"Extended Warranty",
+				"Edgerunner"
+			],
+			"relic": [
+				"Vulnerability Analytics",
+				"Machine Learning"
+			],
+			"hacks": [],
+			"weapon_classes": [
+				"handguns",
+				"blades",
+				"precision"
+			],
+			"weapons": [
+				"La Chingona Dorada",
+				"Pride",
+				"Archangel",
+				"Amnesty",
+				"Kongou",
+				"Dying Night",
+				"Malorian Arms 3516"
+			],
+			"cycle": "Mirar com vigor cheio para ativar Focus e Deadeye → tiros na cabeça; cada abate renova o Focus (Head to Head) e devolve vigor (California Reaper) → High Noon acelera a recarga → Sandevistan para alinhar várias cabeças.",
+			"weakness": "O ramo Double Trouble só vale para pistolas e revólveres de potência; inimigos com muita vida e pouca munição de pistola pesam quando se erra a cabeça.",
+			"variation": "Revólver único e pesado (Archangel) no lugar das duas pistolas; katana de apoio (Katana Pistol); com ciberdeque vira o Dual Pistol Netrunner.",
+			"difficulty": "Média",
+			"tier": "Gamestegy: A (Gunslinger – Dual Pistol); G2A: 3º de 10 (Dual-Wield Gunslinger)",
+			"sources": [
+				"https://gamestegy.com/post/cyberpunk-2077/695/best-pistol-and-revolver-build",
+				"https://gamestegy.com/post/cyberpunk-2077/1065/katana-pistol-build",
+				"https://gamestegy.com/post/cyberpunk-2077/1856/dual-pistol-netrunner-build",
+				"https://gamestegy.com/post/cyberpunk-2077/1033/best-builds-tierlist",
+				"https://www.g2a.com/news/features/guide/best-cyberpunk-2077-builds-after-update-2-5/",
+				"https://www.youtube.com/watch?v=Dtebhxe2w5Q"
+			]
+		},
+		"stealth": {
+			"name": "Furtivo",
+			"summary": "Abates silenciosos agachado, camuflagem óptica e saída de combate pela Relic",
+			"os": [
+				"Militech Apogee",
+				"Tetratronic Rippler"
+			],
+			"attributes": [
+				"Cool",
+				"Technical Ability",
+				"Reflexes",
+				"Intelligence",
+				"Body"
+			],
+			"milestones": [
+				[
+					"Cool",
+					9
+				],
+				[
+					"Technical Ability",
+					9
+				],
+				[
+					"Cool",
+					15
+				],
+				[
+					"Cool",
+					20
+				],
+				[
+					"Reflexes",
+					9
+				],
+				[
+					"Technical Ability",
+					15
+				],
+				[
+					"Technical Ability",
+					20
+				],
+				[
+					"Body",
+					15
+				],
+				[
+					"Reflexes",
+					15
+				],
+				[
+					"Reflexes",
+					20
+				]
+			],
+			"cyberware": [
+				"Optical Camo",
+				"Axolotl",
+				"Spring Joints",
+				"NeoFiber",
+				"Epimorphic Skeleton",
+				"Countershell",
+				"Biomonitor",
+				"Heal-On-Kill",
+				"Reflex Tuner",
+				"Subdermal Armor",
+				"Kiroshi Doomsayer Optics",
+				"Synaptic Accelerator",
+				"Kerenzikov",
+				"Kinetic Frame",
+				"Immovable Force",
+				"Lynx Paws",
+				"Reinforced Tendons",
+				"Handle Wrap",
+				"Black Mamba"
+			],
+			"perks_core": [
+				"Feline Footwork",
+				"Blind Spot",
+				"Killer Instinct",
+				"Gag Order",
+				"Quick Getaway",
+				"Ninjutsu",
+				"Serpentine",
+				"Creeping Death",
+				"Vanishing Act",
+				"Shinobi Sprint",
+				"Focus",
+				"Deadeye",
+				"Long Shot",
+				"Nerves of Tungsten-Steel",
+				"Scorpion Sting",
+				"Juggler",
+				"Finisher: Act of Mercy",
+				"Painkiller",
+				"Dorph-head",
+				"Adrenaline Rush",
+				"Juggernaut",
+				"Slippery",
+				"Dash",
+				"Can't Touch This",
+				"Glutton for War",
+				"Health Freak",
+				"Borrowed Time",
+				"All Things Cyber",
+				"Renaissance Punk",
+				"Chrome Constitution",
+				"License to Chrome",
+				"Extended Warranty"
+			],
+			"relic": [
+				"Emergency Cloaking",
+				"Sensory Protocol",
+				"Vulnerability Analytics",
+				"Machine Learning"
+			],
+			"hacks": [
+				[
+					"Abate furtivo sem rastreio",
+					"Memory Wipe → Reboot Optics → Sonic Shock",
+					"com ciberdeque; Memory Wipe T4 basta, Sonic Shock T5+"
+				],
+				[
+					"Abate furtivo com System Collapse",
+					"Reboot Optics → Memory Wipe → Sonic Shock → System Collapse",
+					"com ciberdeque; tira o alvo de vez"
+				],
+				[
+					"Isca e reforço",
+					"Bait → Request Backup",
+					"pela câmera, junta os inimigos num ponto"
+				],
+				[
+					"Reconhecimento",
+					"Ping",
+					"revela inimigos e dispositivos da rede"
+				]
+			],
+			"weapon_classes": [
+				"handguns",
+				"precision",
+				"throwing",
+				"blades",
+				"tech"
+			],
+			"weapons": [
+				"Her Majesty",
+				"Pride",
+				"Mancinella",
+				"Overwatch",
+				"Rasetsu",
+				"Breakthrough",
+				"Headhunter",
+				"Blue Fang"
+			],
+			"cycle": "Ping (com ciberdeque) → andar agachado com Ninjutsu e Serpentine → tiro silenciado na cabeça (Killer Instinct) ou faca de arremesso → se for detectado, Optical Camo com Emergency Cloaking para sair do combate e recomeçar.",
+			"weakness": "Bem menos confortável depois do alarme e em chefes obrigatórios; elites nem sempre caem com um tiro (a Pride é a exceção citada).",
+			"variation": "Ciberdeque (Tetratronic Rippler) com fila furtiva no lugar do Sandevistan (Corpo Assassin, Stealth Netrunner); facas de arremesso com katana (Ninja); fuzil tech Rasetsu para atravessar paredes.",
+			"difficulty": "Média",
+			"tier": "Gamestegy: S (Stealth Netrunner), A (Stealth, Corpo Assassin, Ninja), B (Throwing Knife); G2A: 5º de 10 (Stealth Assassin)",
+			"sources": [
+				"https://gamestegy.com/post/cyberpunk-2077/921/stealth-build",
+				"https://gamestegy.com/post/cyberpunk-2077/1831/stealth-netrunner-build",
+				"https://gamestegy.com/post/cyberpunk-2077/1047/assassin-build",
+				"https://gamestegy.com/post/cyberpunk-2077/674/ninja-builds",
+				"https://gamestegy.com/post/cyberpunk-2077/744/throwing-knife-build",
+				"https://gamestegy.com/post/cyberpunk-2077/1033/best-builds-tierlist",
+				"https://www.g2a.com/news/features/guide/best-cyberpunk-2077-builds-after-update-2-5/",
+				"https://www.youtube.com/watch?v=xdDdgLIVoSg"
+			]
+		},
+		"tech": {
+			"name": "Engenheiro",
+			"summary": "Armas tecnológicas com tiro carregado (Bolt), explosivos e muita cibernética",
+			"os": [
+				"Chrome Compressor",
+				"Militech Apogee",
+				"Dynalar Sandevistan"
+			],
+			"attributes": [
+				"Technical Ability",
+				"Cool",
+				"Body",
+				"Reflexes",
+				"Intelligence"
+			],
+			"milestones": [
+				[
+					"Technical Ability",
+					9
+				],
+				[
+					"Technical Ability",
+					15
+				],
+				[
+					"Technical Ability",
+					20
+				],
+				[
+					"Cool",
+					9
+				],
+				[
+					"Body",
+					9
+				],
+				[
+					"Cool",
+					15
+				],
+				[
+					"Body",
+					15
+				],
+				[
+					"Cool",
+					20
+				],
+				[
+					"Reflexes",
+					9
+				],
+				[
+					"Body",
+					20
+				],
+				[
+					"Reflexes",
+					15
+				]
+			],
+			"cyberware": [
+				"Axolotl",
+				"Projectile Launch System",
+				"Spring Joints",
+				"NeoFiber",
+				"Countershell",
+				"Epimorphic Skeleton",
+				"Microgenerator",
+				"Biomonitor",
+				"Heal-On-Kill",
+				"Blood Pump",
+				"Reinforced Tendons",
+				"Adrenaline Converter",
+				"Reflex Tuner",
+				"Shock-n-Awe",
+				"Kiroshi Cockatrice Optics"
+			],
+			"perks_core": [
+				"Bolt",
+				"Internal Clock",
+				"Shock Value",
+				"Lightning Storm",
+				"Chain Lightning",
+				"Glutton for War",
+				"Health Freak",
+				"Borrowed Time",
+				"All Things Cyber",
+				"Renaissance Punk",
+				"Chrome Constitution",
+				"License to Chrome",
+				"Extended Warranty",
+				"Cyborg",
+				"Built Different",
+				"Ambidextrous",
+				"Pyromania",
+				"Heat Shield",
+				"Friendlier Fire",
+				"Doomlauncher",
+				"Burn This City",
+				"Edgerunner",
+				"Ticking Time Bomb",
+				"Focus",
+				"Deadeye",
+				"Nerves of Tungsten-Steel",
+				"Adrenaline Rush",
+				"Dash"
+			],
+			"relic": [
+				"Jailbreak",
+				"Launch Capacity Override",
+				"Vulnerability Analytics",
+				"Machine Learning"
+			],
+			"hacks": [],
+			"weapon_classes": [
+				"tech",
+				"precision",
+				"shotgun_lmg"
+			],
+			"weapons": [
+				"Widow Maker",
+				"Breakthrough",
+				"Rasetsu",
+				"Order",
+				"Comrade's Hammer",
+				"Raiju"
+			],
+			"cycle": "Carregar e soltar o tiro na janela do Bolt para dano extra e atravessar cobertura → Chain Lightning espalha choque → lança-projéteis e granadas acumulam Pyromania → Ticking Time Bomb no aperto.",
+			"weakness": "O tiro carregado exige tempo e posição; soltar fora da janela desperdiça o tiro; o lança-projéteis rende pouco dano.",
+			"variation": "Sandevistan no lugar do Chrome Compressor para acertar o Bolt com calma; escopeta tech (Order) de perto; fuzil tech (Rasetsu, Breakthrough) de longe.",
+			"difficulty": "Difícil",
+			"tier": "Gamestegy: A na lista e na página do build (o texto do ranking o comenta na seção B); G2A: 9º de 10 (Tech Weapon Engineer)",
+			"sources": [
+				"https://gamestegy.com/post/cyberpunk-2077/694/engineer-builds",
+				"https://fextralife.com/cyberpunk-2077-phantom-liberty-build-silent-deadeye/",
+				"https://gamestegy.com/post/cyberpunk-2077/1033/best-builds-tierlist",
+				"https://www.g2a.com/news/features/guide/best-cyberpunk-2077-builds-after-update-2-5/",
+				"https://www.youtube.com/watch?v=xdDdgLIVoSg"
+			]
+		},
+		"sniper": {
+			"name": "Atirador de elite",
+			"summary": "Fuzis de precisão e de elite com Focus, Deadeye e Long Shot",
+			"os": [
+				"Militech Apogee",
+				"Dynalar Sandevistan",
+				"Tetratronic Rippler"
+			],
+			"attributes": [
+				"Cool",
+				"Technical Ability",
+				"Reflexes",
+				"Body",
+				"Intelligence"
+			],
+			"milestones": [
+				[
+					"Cool",
+					9
+				],
+				[
+					"Technical Ability",
+					9
+				],
+				[
+					"Cool",
+					15
+				],
+				[
+					"Cool",
+					20
+				],
+				[
+					"Technical Ability",
+					15
+				],
+				[
+					"Technical Ability",
+					20
+				],
+				[
+					"Reflexes",
+					9
+				],
+				[
+					"Body",
+					15
+				],
+				[
+					"Reflexes",
+					15
+				],
+				[
+					"Body",
+					20
+				],
+				[
+					"Reflexes",
+					18
+				]
+			],
+			"cyberware": [
+				"Axolotl",
+				"Kiroshi Clairvoyant Optics",
+				"Optical Camo",
+				"Epimorphic Skeleton",
+				"Kinetic Frame",
+				"NeoFiber",
+				"Deep-field Visual Interface",
+				"Reflex Tuner",
+				"RangeGuard",
+				"Microgenerator",
+				"Immovable Force",
+				"Heal-On-Kill",
+				"Lynx Paws",
+				"Projectile Launch System",
+				"Kerenzikov"
+			],
+			"perks_core": [
+				"Feline Footwork",
+				"Blind Spot",
+				"Unexposed",
+				"Killer Instinct",
+				"Gag Order",
+				"Focus",
+				"No Sweat",
+				"Rinse and Reload",
+				"Head to Head",
+				"Deep Breath",
+				"Deadeye",
+				"California Reaper",
+				"High Noon",
+				"Long Shot",
+				"Quick Draw",
+				"Nerves of Tungsten-Steel",
+				"Ninjutsu",
+				"Serpentine",
+				"Creeping Death",
+				"Vanishing Act",
+				"Painkiller",
+				"Adrenaline Rush",
+				"Dash",
+				"Can't Touch This",
+				"License to Chrome",
+				"Edgerunner"
+			],
+			"relic": [
+				"Emergency Cloaking",
+				"Sensory Protocol",
+				"Vulnerability Analytics",
+				"Machine Learning",
+				"Jailbreak",
+				"Launch Capacity Override"
+			],
+			"hacks": [
+				[
+					"Reconhecimento",
+					"Ping",
+					"só com ciberdeque; ajuda a seguir os inimigos pelo cenário"
+				]
+			],
+			"weapon_classes": [
+				"precision",
+				"handguns",
+				"tech"
+			],
+			"weapons": [
+				"Overwatch",
+				"Rasetsu",
+				"Breakthrough",
+				"O'Five",
+				"Borzaya",
+				"Her Majesty",
+				"Mancinella"
+			],
+			"cycle": "Estudar o local do alto → primeiro tiro silenciado (Overwatch) com Focus → Deadeye e Nerves of Tungsten-Steel garantem crítico na cabeça → trocar para pistola ou revólver de perto (Quick Draw) → camuflagem para reposicionar.",
+			"weakness": "Salas pequenas, inimigos que avançam e brigas apertadas.",
+			"variation": "Fuzil tech (Rasetsu, Breakthrough) com Bolt e Chain Lightning para atravessar paredes (Silent Deadeye); ciberdeque com Ping no lugar do Sandevistan.",
+			"difficulty": "Média",
+			"tier": "Gamestegy: B (Sniper); G2A: 8º de 10 (Sniper and Precision Assassin)",
+			"sources": [
+				"https://gamestegy.com/post/cyberpunk-2077/688/best-sniper-build",
+				"https://fextralife.com/cyberpunk-2077-phantom-liberty-build-silent-deadeye/",
+				"https://gamestegy.com/post/cyberpunk-2077/1033/best-builds-tierlist",
+				"https://www.g2a.com/news/features/guide/best-cyberpunk-2077-builds-after-update-2-5/"
+			]
+		},
+		"run_and_gun": {
+			"name": "Corre e atira",
+			"summary": "Fuzis de assalto e SMGs em movimento constante, com Dash e Sandevistan",
+			"os": [
+				"Militech Apogee",
+				"Dynalar Sandevistan",
+				"Chrome Compressor"
+			],
+			"attributes": [
+				"Reflexes",
+				"Technical Ability",
+				"Body",
+				"Cool",
+				"Intelligence"
+			],
+			"milestones": [
+				[
+					"Reflexes",
+					9
+				],
+				[
+					"Technical Ability",
+					9
+				],
+				[
+					"Reflexes",
+					15
+				],
+				[
+					"Reflexes",
+					20
+				],
+				[
+					"Technical Ability",
+					15
+				],
+				[
+					"Technical Ability",
+					20
+				],
+				[
+					"Body",
+					15
+				],
+				[
+					"Body",
+					20
+				],
+				[
+					"Cool",
+					9
+				],
+				[
+					"Cool",
+					18
+				]
+			],
+			"cyberware": [
+				"Kerenzikov",
+				"Kerenzikov Boost System",
+				"Spring Joints",
+				"NeoFiber",
+				"Defenzikov",
+				"Countershell",
+				"Epimorphic Skeleton",
+				"Kinetic Frame",
+				"Axolotl",
+				"Universal Booster",
+				"Shock Absorber",
+				"Immovable Force",
+				"Biomonitor",
+				"Blood Pump",
+				"Heal-On-Kill",
+				"Kiroshi Cockatrice Optics",
+				"Fortified Ankles"
+			],
+			"perks_core": [
+				"Slippery",
+				"Muscle Memory",
+				"Multitasker",
+				"Dash",
+				"Can't Touch This",
+				"Steady Grip",
+				"Ready, Rested, Reloaded",
+				"Spice of Life",
+				"Tunnel Vision",
+				"Mind Over Matter",
+				"Air Dash",
+				"Aerial Acrobat",
+				"Sharpshooter",
+				"Spray and Pray",
+				"Gundancer",
+				"Shoot to Chill",
+				"Practice Makes Perfect",
+				"Air Kerenzikov",
+				"Salt in the Wound",
+				"Submachine Fun",
+				"Tailwind",
+				"Painkiller",
+				"Dorph-head",
+				"Adrenaline Rush",
+				"Juggernaut",
+				"Glutton for War",
+				"Health Freak",
+				"License to Chrome",
+				"Edgerunner"
+			],
+			"relic": [
+				"Vulnerability Analytics",
+				"Machine Learning"
+			],
+			"hacks": [],
+			"weapon_classes": [
+				"ar_smg",
+				"shotgun_lmg",
+				"handguns"
+			],
+			"weapons": [
+				"Psalm 11:6",
+				"Prejudice",
+				"Carmen",
+				"Fenrir",
+				"Problem Solver",
+				"Buzzsaw"
+			],
+			"cycle": "Dash e Air Dash para trocar de posição sem parar → fogo automático contínuo (Sharpshooter, Practice Makes Perfect) → Shoot to Chill para furar armadura → trocar de arma em vez de recarregar (Submachine Fun) → Sandevistan para invadir.",
+			"weakness": "Menos dano de pico que builds especializados; fuzis de assalto causam menos dano que outras armas e cibernéticas.",
+			"variation": "SMG no lugar do fuzil; Chrome Compressor no lugar do Sandevistan para mais capacidade de cibernética.",
+			"difficulty": "Fácil",
+			"tier": "Gamestegy: C (Assault Rifle); G2A: 10º de 10 (AR and SMG Run-and-Gun)",
+			"sources": [
+				"https://gamestegy.com/post/cyberpunk-2077/693/assault-rifle-build",
+				"https://gamestegy.com/post/cyberpunk-2077/1033/best-builds-tierlist",
+				"https://www.g2a.com/news/features/guide/best-cyberpunk-2077-builds-after-update-2-5/",
+				"https://www.youtube.com/watch?v=xdDdgLIVoSg"
+			]
+		},
+		"david": {
+			"name": "David Martinez",
+			"summary": "Edgerunner cheio de cromo: Sandevistan, Braços de gorila e escopetas",
+			"os": [
+				"Militech Apogee"
+			],
+			"attributes": [
+				"Technical Ability",
+				"Body",
+				"Reflexes",
+				"Cool",
+				"Intelligence"
+			],
+			"milestones": [
+				[
+					"Technical Ability",
+					9
+				],
+				[
+					"Body",
+					9
+				],
+				[
+					"Reflexes",
+					9
+				],
+				[
+					"Technical Ability",
+					15
+				],
+				[
+					"Technical Ability",
+					20
+				],
+				[
+					"Body",
+					15
+				],
+				[
+					"Body",
+					20
+				],
+				[
+					"Reflexes",
+					15
+				],
+				[
+					"Reflexes",
+					20
+				],
+				[
+					"Cool",
+					9
+				],
+				[
+					"Cool",
+					18
+				]
+			],
+			"cyberware": [
+				"Axolotl",
+				"Gorilla Arms",
+				"Spring Joints",
+				"Epimorphic Skeleton",
+				"Dense Marrow",
+				"NeoFiber",
+				"Revulsor",
+				"Countershell",
+				"Shock-n-Awe",
+				"Painducer",
+				"Kiroshi Cockatrice Optics",
+				"Immovable Force",
+				"Biomonitor",
+				"Heal-On-Kill",
+				"Isometric Stabilizer",
+				"Fortified Ankles"
+			],
+			"perks_core": [
+				"Die! Die! Die!",
+				"Like a Feather",
+				"Spontaneous Obliteration",
+				"Close-quarters Carnage",
+				"Rip and Tear",
+				"Wrecking Ball",
+				"Quake",
+				"Finisher: Savage Sling",
+				"Adrenaline Rush",
+				"Juggernaut",
+				"Pain to Gain",
+				"Dash",
+				"Mad Dash",
+				"Air Dash",
+				"Glutton for War",
+				"Health Freak",
+				"All Things Cyber",
+				"License to Chrome",
+				"Extended Warranty",
+				"Cyborg",
+				"Pyromania",
+				"Heat Shield",
+				"Doomlauncher",
+				"Bolt",
+				"Chain Lightning",
+				"Ticking Time Bomb",
+				"Edgerunner",
+				"Focus",
+				"Deadeye"
+			],
+			"relic": [
+				"Vulnerability Analytics",
+				"Machine Learning",
+				"Jailbreak",
+				"Limiter Removal",
+				"Launch Capacity Override"
+			],
+			"hacks": [],
+			"weapon_classes": [
+				"shotgun_lmg",
+				"blunt",
+				"handguns",
+				"tech"
+			],
+			"weapons": [
+				"Order",
+				"Guts",
+				"Ba Xing Chong",
+				"Dying Night"
+			],
+			"cycle": "Sandevistan para ir de inimigo em inimigo antes que reajam → escopeta ou Braços de gorila de perto → Edgerunner e Ticking Time Bomb no limite do cromo.",
+			"weakness": "A Gamestegy não aponta fraqueza própria; como build de escopeta, perde força a distância.",
+			"variation": "Escopeta tech (Order) ou de potência (Guts); lança-projéteis com Jailbreak no lugar dos Braços de gorila.",
+			"difficulty": "Média",
+			"tier": "Gamestegy: B; NorZZa: um dos 5 builds \"mais quebrados\"",
+			"sources": [
+				"https://gamestegy.com/post/cyberpunk-2077/912/david-martinez-build",
+				"https://gamestegy.com/post/cyberpunk-2077/1033/best-builds-tierlist",
+				"https://www.youtube.com/watch?v=xdDdgLIVoSg",
+				"https://www.youtube.com/watch?v=SVFwwN52pWU"
+			]
+		},
+		"lucy": {
+			"name": "Lucy",
+			"summary": "Trilha-rede furtiva com Monofio, inspirada em Edgerunners",
+			"os": [
+				"Tetratronic Rippler"
+			],
+			"attributes": [
+				"Intelligence",
+				"Body",
+				"Reflexes",
+				"Technical Ability",
+				"Cool"
+			],
+			"milestones": [
+				[
+					"Intelligence",
+					9
+				],
+				[
+					"Intelligence",
+					15
+				],
+				[
+					"Intelligence",
+					20
+				],
+				[
+					"Technical Ability",
+					9
+				],
+				[
+					"Body",
+					9
+				],
+				[
+					"Reflexes",
+					9
+				],
+				[
+					"Cool",
+					9
+				],
+				[
+					"Body",
+					15
+				],
+				[
+					"Technical Ability",
+					15
+				],
+				[
+					"Reflexes",
+					15
+				],
+				[
+					"Cool",
+					15
+				],
+				[
+					"Body",
+					16
+				]
+			],
+			"cyberware": [
+				"Ex-Disk",
+				"Monowire",
+				"Epimorphic Skeleton",
+				"Feen-X",
+				"RAM Recoup",
+				"NeoFiber",
+				"Reflex Tuner",
+				"Atomic Sensors",
+				"Countershell",
+				"Shock-n-Awe",
+				"Kiroshi The Oracle Optics",
+				"Smart Link",
+				"Biomonitor",
+				"Blood Pump",
+				"Heal-On-Kill",
+				"Reinforced Tendons",
+				"RAM Reallocator",
+				"COX-2 Cybersomatic Optimizer"
+			],
+			"perks_core": [
+				"Optimization",
+				"Proximate Propagation",
+				"Embedded Exploit",
+				"ICEpick",
+				"Siphon",
+				"Hack Queue",
+				"Feedback Loop",
+				"Overclock",
+				"Power Surge",
+				"Sublimation",
+				"Race Against Mind",
+				"Queue Acceleration",
+				"Finisher: Live Wire",
+				"Queue Hack_Root",
+				"Queue Prioritization",
+				"Queue Mastery",
+				"Spillover",
+				"Adrenaline Rush",
+				"Juggernaut",
+				"Feline Footwork",
+				"Blind Spot",
+				"Killer Instinct",
+				"Ninjutsu",
+				"Focus",
+				"Deadeye",
+				"License to Chrome",
+				"Extended Warranty"
+			],
+			"relic": [
+				"Jailbreak",
+				"Data Tunneling",
+				"Vulnerability Analytics",
+				"Machine Learning"
+			],
+			"hacks": [
+				[
+					"Dano corpo a corpo",
+					"Cripple Movement → Cyberware Malfunction → Overheat → Sonic Shock",
+					"depois golpear com o Monofio"
+				],
+				[
+					"Overclock infinito",
+					"Cyberware Malfunction → Cyberware Malfunction → Synapse Burnout → Sonic Shock",
+					"grupos em combate aberto"
+				]
+			],
+			"weapon_classes": [
+				"handguns"
+			],
+			"weapons": [
+				"Her Majesty"
+			],
+			"cycle": "Fila de hacks para travar o alvo → Monofio com Data Tunneling espalha o hack → Siphon e Finisher: Live Wire recuperam RAM → pistola silenciada para abates furtivos.",
+			"weakness": "As do trilha-rede (RAM e vida) e mais o risco de lutar perto com o Monofio sob fogo.",
+			"variation": "Sem Monofio vira o trilha-rede padrão; COX-2 no lugar do Ex-Disk para críticos garantidos nos hacks.",
+			"difficulty": "Difícil",
+			"tier": "Gamestegy: B; Big Dan Gaming: abre a lista de 10 como \"God-Tier Netrunner\"",
+			"sources": [
+				"https://gamestegy.com/post/cyberpunk-2077/940/lucy-build",
+				"https://gamestegy.com/post/cyberpunk-2077/676/monowire-build",
+				"https://gamestegy.com/post/cyberpunk-2077/1033/best-builds-tierlist",
+				"https://www.youtube.com/watch?v=SVFwwN52pWU"
+			]
+		},
+		"rebecca": {
+			"name": "Rebecca",
+			"summary": "Corre e atira com escopeta e armas automáticas, inspirada em Edgerunners",
+			"os": [
+				"Chrome Compressor"
+			],
+			"attributes": [
+				"Body",
+				"Reflexes",
+				"Cool",
+				"Technical Ability",
+				"Intelligence"
+			],
+			"milestones": [
+				[
+					"Body",
+					9
+				],
+				[
+					"Reflexes",
+					9
+				],
+				[
+					"Cool",
+					9
+				],
+				[
+					"Body",
+					15
+				],
+				[
+					"Reflexes",
+					15
+				],
+				[
+					"Body",
+					20
+				],
+				[
+					"Reflexes",
+					20
+				],
+				[
+					"Cool",
+					15
+				],
+				[
+					"Cool",
+					20
+				],
+				[
+					"Technical Ability",
+					9
+				],
+				[
+					"Technical Ability",
+					15
+				]
+			],
+			"cyberware": [
+				"Spring Joints",
+				"Epimorphic Skeleton",
+				"NeoFiber",
+				"Countershell",
+				"Shock-n-Awe",
+				"Kiroshi Cockatrice Optics",
+				"Microgenerator",
+				"Shock Absorber",
+				"Biomonitor",
+				"Second Heart",
+				"Blood Pump",
+				"Reinforced Tendons",
+				"Kerenzikov",
+				"Gorilla Arms"
+			],
+			"perks_core": [
+				"Die! Die! Die!",
+				"Like a Feather",
+				"Bullet Ballet",
+				"Spontaneous Obliteration",
+				"Close-quarters Carnage",
+				"Dread",
+				"Rush of Blood",
+				"Onslaught",
+				"Adrenaline Rush",
+				"Juggernaut",
+				"Pain to Gain",
+				"Dash",
+				"Can't Touch This",
+				"Sharpshooter",
+				"Practice Makes Perfect",
+				"Shoot to Chill",
+				"Submachine Fun",
+				"Focus",
+				"Deadeye",
+				"Run 'N' Gun",
+				"License to Chrome",
+				"Ambidextrous"
+			],
+			"relic": [
+				"Vulnerability Analytics",
+				"Machine Learning"
+			],
+			"hacks": [],
+			"weapon_classes": [
+				"shotgun_lmg",
+				"ar_smg",
+				"handguns"
+			],
+			"weapons": [
+				"Guts",
+				"Order",
+				"Prototype: Shingen Mark V",
+				"Prejudice",
+				"Psalm 11:6"
+			],
+			"cycle": "Avançar atirando de escopeta (Guts) → trocar para arma automática conforme a distância → abates mantêm a adrenalina e a cura (Pain to Gain).",
+			"weakness": "A escopeta perde força a distância.",
+			"variation": "Fuzil de assalto ou SMG como arma principal no lugar da escopeta.",
+			"difficulty": "Fácil",
+			"tier": "Gamestegy: B",
+			"sources": [
+				"https://gamestegy.com/post/cyberpunk-2077/1042/rebecca-build",
+				"https://gamestegy.com/post/cyberpunk-2077/1033/best-builds-tierlist"
+			]
+		},
+		"johnny": {
+			"name": "Johnny Silverhand",
+			"summary": "Malorian Arms 3516 e armas de potência, com um lado militar",
+			"os": [
+				"Militech Falcon",
+				"Dynalar Sandevistan",
+				"Chrome Compressor"
+			],
+			"attributes": [
+				"Body",
+				"Cool",
+				"Reflexes",
+				"Technical Ability",
+				"Intelligence"
+			],
+			"milestones": [
+				[
+					"Cool",
+					9
+				],
+				[
+					"Body",
+					9
+				],
+				[
+					"Cool",
+					15
+				],
+				[
+					"Cool",
+					20
+				],
+				[
+					"Body",
+					15
+				],
+				[
+					"Body",
+					20
+				],
+				[
+					"Reflexes",
+					9
+				],
+				[
+					"Technical Ability",
+					9
+				],
+				[
+					"Reflexes",
+					15
+				],
+				[
+					"Technical Ability",
+					15
+				]
+			],
+			"cyberware": [
+				"Kerenzikov Boost System",
+				"Spring Joints",
+				"Epimorphic Skeleton",
+				"NeoFiber",
+				"Kerenzikov",
+				"Countershell",
+				"Defenzikov",
+				"Microgenerator",
+				"Shock Absorber",
+				"Biomonitor",
+				"Blood Pump",
+				"Heal-On-Kill",
+				"Reinforced Tendons"
+			],
+			"perks_core": [
+				"Focus",
+				"Head to Head",
+				"Deep Breath",
+				"Rinse and Reload",
+				"No Sweat",
+				"Deadeye",
+				"High Noon",
+				"Long Shot",
+				"California Reaper",
+				"Run 'N' Gun",
+				"Nerves of Tungsten-Steel",
+				"Dash",
+				"Can't Touch This",
+				"Sharpshooter",
+				"Practice Makes Perfect",
+				"Shoot to Chill",
+				"Painkiller",
+				"Die! Die! Die!",
+				"Bullet Ballet",
+				"Adrenaline Rush",
+				"Juggernaut",
+				"Unstoppable Force",
+				"License to Chrome",
+				"Extended Warranty"
+			],
+			"relic": [
+				"Vulnerability Analytics",
+				"Machine Learning"
+			],
+			"hacks": [],
+			"weapon_classes": [
+				"handguns",
+				"shotgun_lmg",
+				"ar_smg"
+			],
+			"weapons": [
+				"Malorian Arms 3516",
+				"Pride",
+				"Archangel",
+				"Ol' Reliable",
+				"Mancinella",
+				"Dying Night",
+				"The Headsman",
+				"Sovereign",
+				"Dezerter",
+				"Problem Solver",
+				"Buzzsaw"
+			],
+			"cycle": "Malorian Arms 3516 como arma principal (tem um ataque corpo a corpo especial) → Focus e Deadeye para tiros na cabeça → escopeta ou SMG de apoio.",
+			"weakness": "As do pistoleiro: munição limitada e inimigos com muita vida quando se erra a cabeça.",
+			"variation": "Revólver Archangel no lugar da Malorian; escopeta ou SMG para o lado militar.",
+			"difficulty": "Média",
+			"tier": "Gamestegy: B",
+			"sources": [
+				"https://gamestegy.com/post/cyberpunk-2077/1053/johnny-silverhand-build",
+				"https://gamestegy.com/post/cyberpunk-2077/1033/best-builds-tierlist",
+				"https://www.youtube.com/watch?v=SVFwwN52pWU"
+			]
+		}
+	},
+	"weapon_classes": {
+		"handguns": {
+			"name": "Pistolas e revólveres",
+			"summary": "Tiros na cabeça com Focus e Deadeye; o ramo Double Trouble (2.5) libera duas pistolas ou revólveres de potência",
+			"cyberware": [
+				"Visual Cortex Support",
+				"Kinetic Frame",
+				"Shock Absorber",
+				"Immovable Force",
+				"Optical Camo"
+			],
+			"perks_core": [
+				"Focus",
+				"Head to Head",
+				"Deep Breath",
+				"Rinse and Reload",
+				"Deadeye",
+				"California Reaper",
+				"High Noon",
+				"Long Shot",
+				"Quick Draw",
+				"Nerves of Tungsten-Steel",
+				"Run 'N' Gun",
+				"Double Trouble",
+				"Two Right Hands",
+				"Triple Tequila",
+				"Splash of Love",
+				"Keep 'Em Comin'"
+			],
+			"weapons": [
+				"Pride",
+				"La Chingona Dorada",
+				"Archangel",
+				"Amnesty",
+				"Her Majesty",
+				"Mancinella",
+				"Malorian Arms 3516",
+				"Kongou",
+				"Dying Night",
+				"Ol' Reliable"
+			],
+			"sources": [
+				"https://gamestegy.com/post/cyberpunk-2077/695/best-pistol-and-revolver-build",
+				"https://gamestegy.com/post/cyberpunk-2077/921/stealth-build",
+				"https://gamestegy.com/post/cyberpunk-2077/1053/johnny-silverhand-build",
+				"https://www.g2a.com/news/features/guide/best-cyberpunk-2077-builds-after-update-2-5/",
+				"https://fextralife.com/cyberpunk-2077-phantom-liberty-build-silent-deadeye/"
+			]
+		},
+		"precision": {
+			"name": "Fuzis de precisão e de elite",
+			"summary": "Abrem o combate de longe; Long Shot tira a perda de dano por distância e Nerves of Tungsten-Steel garante crítico",
+			"cyberware": [
+				"Kiroshi Clairvoyant Optics",
+				"RangeGuard",
+				"Optical Camo",
+				"Deep-field Visual Interface",
+				"Lynx Paws"
+			],
+			"perks_core": [
+				"Focus",
+				"No Sweat",
+				"Head to Head",
+				"Deep Breath",
+				"Deadeye",
+				"California Reaper",
+				"Long Shot",
+				"Quick Draw",
+				"Nerves of Tungsten-Steel",
+				"Killer Instinct",
+				"Feline Footwork"
+			],
+			"weapons": [
+				"Overwatch",
+				"Rasetsu",
+				"Breakthrough",
+				"O'Five",
+				"Borzaya",
+				"Widow Maker"
+			],
+			"sources": [
+				"https://gamestegy.com/post/cyberpunk-2077/688/best-sniper-build",
+				"https://fextralife.com/cyberpunk-2077-phantom-liberty-build-silent-deadeye/",
+				"https://www.g2a.com/news/features/guide/best-cyberpunk-2077-builds-after-update-2-5/"
+			]
+		},
+		"ar_smg": {
+			"name": "Fuzis de assalto e SMGs",
+			"summary": "Fogo automático em movimento; ramo de Reflexos com Dash, recarga e penetração de armadura",
+			"cyberware": [
+				"Kerenzikov",
+				"Shock Absorber",
+				"Kiroshi Cockatrice Optics",
+				"Universal Booster"
+			],
+			"perks_core": [
+				"Ready, Rested, Reloaded",
+				"Spice of Life",
+				"Tunnel Vision",
+				"Mind Over Matter",
+				"Sharpshooter",
+				"Spray and Pray",
+				"Gundancer",
+				"Practice Makes Perfect",
+				"Shoot to Chill",
+				"Air Kerenzikov",
+				"Salt in the Wound",
+				"Submachine Fun",
+				"Dash",
+				"Air Dash"
+			],
+			"weapons": [
+				"Psalm 11:6",
+				"Prejudice",
+				"Carmen",
+				"Fenrir",
+				"Problem Solver",
+				"Buzzsaw"
+			],
+			"sources": [
+				"https://gamestegy.com/post/cyberpunk-2077/693/assault-rifle-build",
+				"https://gamestegy.com/post/cyberpunk-2077/1042/rebecca-build",
+				"https://www.g2a.com/news/features/guide/best-cyberpunk-2077-builds-after-update-2-5/"
+			]
+		},
+		"shotgun_lmg": {
+			"name": "Escopetas e metralhadoras",
+			"summary": "Dano de perto e obliteração pelo ramo de Corpo; escopetas e metralhadoras leves e pesadas",
+			"cyberware": [
+				"Microgenerator",
+				"Immovable Force",
+				"Adrenaline Converter",
+				"Painducer",
+				"Projectile Launch System",
+				"Second Heart"
+			],
+			"perks_core": [
+				"Die! Die! Die!",
+				"Like a Feather",
+				"Bullet Ballet",
+				"Don't Stop Me Now",
+				"Spontaneous Obliteration",
+				"Close-quarters Carnage",
+				"Dread",
+				"Rush of Blood",
+				"Bloodlust",
+				"Skullcracker",
+				"Rip and Tear",
+				"Onslaught"
+			],
+			"weapons": [
+				"Guts",
+				"Dezerter",
+				"Sovereign",
+				"The Headsman",
+				"Bloody Maria",
+				"Order",
+				"Ba Xing Chong"
+			],
+			"sources": [
+				"https://gamestegy.com/post/cyberpunk-2077/690/shotgun-build",
+				"https://gamestegy.com/post/cyberpunk-2077/1045/adam-smasher-build",
+				"https://fextralife.com/cyberpunk-2077-phantom-liberty-build-rocket-doombringer/",
+				"https://www.g2a.com/news/features/guide/best-cyberpunk-2077-builds-after-update-2-5/"
+			]
+		},
+		"blades": {
+			"name": "Lâminas",
+			"summary": "Katanas, facas, machetes e lâminas louva-a-deus; desvio de balas, Dash e finalizações",
+			"cyberware": [
+				"Dense Marrow",
+				"Stabber",
+				"Deep-field Visual Interface",
+				"Mantis Blades",
+				"Peripheral Inverse",
+				"Blood Pump"
+			],
+			"perks_core": [
+				"Lead and Steel",
+				"Bullet Deflect",
+				"Seeing Double",
+				"Flash and Thunderclap",
+				"Bullet Time",
+				"Finisher: Bladerunner",
+				"Opportunist",
+				"Flash of Steel",
+				"Going the Distance",
+				"Slaughterhouse",
+				"Mad Dash",
+				"Dash",
+				"Air Dash"
+			],
+			"weapons": [
+				"Byakko",
+				"Errata",
+				"Scalpel",
+				"Satori",
+				"Nehan"
+			],
+			"sources": [
+				"https://gamestegy.com/post/cyberpunk-2077/915/samurai-katana-build",
+				"https://gamestegy.com/post/cyberpunk-2077/1049/blades-build",
+				"https://gamestegy.com/post/cyberpunk-2077/386/the-wolverine-mantis-blades-build",
+				"https://www.g2a.com/news/features/guide/best-cyberpunk-2077-builds-after-update-2-5/"
+			]
+		},
+		"blunt": {
+			"name": "Contundentes e Braços de gorila",
+			"summary": "Martelos, tacos e Braços de gorila; controle de grupo com Quake e corpos arremessados",
+			"cyberware": [
+				"Gorilla Arms",
+				"BioDyne Berserk",
+				"Militech Berserk",
+				"Dense Marrow",
+				"Microrotors",
+				"Isometric Stabilizer"
+			],
+			"perks_core": [
+				"Wrecking Ball",
+				"Fly Swatter",
+				"Kinetic Absorption",
+				"Clapback",
+				"Breakthrough",
+				"Quake",
+				"Epicenter",
+				"Aftershock",
+				"Ripple Effect",
+				"Finisher: Savage Sling"
+			],
+			"weapons": [
+				"Sasquatch's Hammer",
+				"Gold-Plated Baseball Bat"
+			],
+			"sources": [
+				"https://gamestegy.com/post/cyberpunk-2077/389/king-kong-gorilla-arms-melee-build",
+				"https://gamestegy.com/post/cyberpunk-2077/1038/berserk-build",
+				"https://www.g2a.com/news/features/guide/best-cyberpunk-2077-builds-after-update-2-5/"
+			]
+		},
+		"throwing": {
+			"name": "Armas de arremesso",
+			"summary": "Facas e machados de arremesso com veneno (Scorpion Sting) e retorno às mãos (Juggler)",
+			"cyberware": [
+				"Handle Wrap",
+				"Optical Camo",
+				"Black Mamba",
+				"Stabber"
+			],
+			"perks_core": [
+				"Scorpion Sting",
+				"Corrosion",
+				"Neurotoxin",
+				"Accelerated Toxin Absorption",
+				"Parasite",
+				"Juggler",
+				"Sleight of Hand",
+				"Finisher: Act of Mercy",
+				"Pounce",
+				"Pay It Forward",
+				"Style Over Substance"
+			],
+			"weapons": [
+				"Headhunter",
+				"Blue Fang"
+			],
+			"sources": [
+				"https://gamestegy.com/post/cyberpunk-2077/744/throwing-knife-build",
+				"https://gamestegy.com/post/cyberpunk-2077/674/ninja-builds",
+				"https://www.g2a.com/news/features/guide/best-cyberpunk-2077-builds-after-update-2-5/"
+			]
+		},
+		"smart": {
+			"name": "Armas inteligentes",
+			"summary": "Projéteis teleguiados que exigem o SmartLink; Recirculation devolve RAM a cada abate",
+			"cyberware": [
+				"Smart Link",
+				"Militech Paraline",
+				"Kiroshi Cockatrice Optics"
+			],
+			"perks_core": [
+				"Recirculation",
+				"Acquisition Specialist",
+				"No Escape",
+				"Precision Subroutines",
+				"Target Lock Transfer",
+				"Targeting Prism",
+				"Terminal Velocity",
+				"Smart Synergy"
+			],
+			"weapons": [
+				"Yinglong",
+				"Prototype: Shingen Mark V",
+				"Pizdets",
+				"Chesapeake",
+				"Hercules 3AX",
+				"Genjiroh",
+				"Ba Xing Chong"
+			],
+			"sources": [
+				"https://gamestegy.com/post/cyberpunk-2077/689/smart-weapon-builds",
+				"https://gamestegy.com/post/cyberpunk-2077/698/netrunner-build",
+				"https://www.g2a.com/news/features/guide/best-cyberpunk-2077-builds-after-update-2-5/"
+			]
+		},
+		"tech": {
+			"name": "Armas tecnológicas",
+			"summary": "Tiro carregado que atravessa cobertura; o Bolt dá dano extra quando solto na janela certa",
+			"cyberware": [
+				"Projectile Launch System",
+				"Chrome Compressor",
+				"Adrenaline Converter"
+			],
+			"perks_core": [
+				"Bolt",
+				"Internal Clock",
+				"Shock Value",
+				"Lightning Storm",
+				"Chain Lightning"
+			],
+			"weapons": [
+				"Widow Maker",
+				"Breakthrough",
+				"Rasetsu",
+				"Order",
+				"Comrade's Hammer",
+				"Raiju"
+			],
+			"sources": [
+				"https://gamestegy.com/post/cyberpunk-2077/694/engineer-builds",
+				"https://fextralife.com/cyberpunk-2077-phantom-liberty-build-silent-deadeye/",
+				"https://www.g2a.com/news/features/guide/best-cyberpunk-2077-builds-after-update-2-5/"
+			]
+		}
+	},
+	"tips": [
+		"Engineer 30 na progressão de habilidades dá 15 de capacidade de cibernética de graça; a Gamestegy trata isso como quase obrigatório em todo build.",
+		"Habilidade Técnica sustenta a capacidade: All Things Cyber, Renaissance Punk, License to Chrome e Edgerunner aparecem em quase todos os builds de Gamestegy e G2A.",
+		"Pontos de vantagem podem ser redistribuídos fora de combate; atributos são bem mais restritos, então decida a distribuição de atributos com cuidado.",
+		"Sem Phantom Liberty, use a distribuição de nível 50 de cada build (o teto do jogo base); sem Relic o build continua funcionando.",
+		"A 2.5 adicionou o ramo Double Trouble (duas pistolas ou revólveres de potência) sem rebalancear o resto da árvore, segundo a G2A; builds antigos seguem válidos.",
+		"Visite os ripperdocs a cada 10 níveis: o estoque é renovado com cibernética de nível maior; no nível 10 já dá para comprar o sistema operacional.",
+		"Sobrevivência de referência no nível 60 (Gamestegy): 800+ de armadura, NeoFiber e Spring Joints no mínimo, Countershell como terceira peça e Dorph-head com Can't Touch This para mitigação fácil.",
+		"Burn This City, Heat Shield e Pyromania juntos chegam a 50–90% de chance de mitigação jogando granadas em si mesmo.",
+		"Driver Update dá o terceiro atributo bônus das cibernéticas e Chipware Connoisseur permite rolar de novo; priorize força de mitigação, RAM por abate, recarga de item de cura e dano de hack.",
+		"Trilha-rede: o Overclock troca vida por RAM; Adrenaline Rush, Blood Pump, Biomonitor, Heal-On-Kill e Health Freak seguram a vida enquanto ele está ativo.",
+		"No ciberdeque, a ordem dos hacks no scanner segue os slots de baixo para cima na coluna da direita e depois na da esquerda; planeje a ordem ao instalar.",
+		"Matar com um hack encoberto seguido de Synapse Burnout não inicia o rastreio; Encryption ajuda a adiar a entrada em combate.",
+		"Memory Wipe no nível 4 já resolve quase tudo; o nível 5 custa muita RAM e é situacional.",
+		"Começo de jogo em qualquer build: arranje uma boa arma (a Dying Night é barata e forte), use granadas para atordoar grupos e faça abates furtivos antes de cada luta.",
+		"Optical Camo com Emergency Cloaking (Relic) tira V do combate para recomeçar a abordagem furtiva.",
+		"Com o lança-projéteis, mire no chão ou na parede perto do inimigo: a explosão costuma matar mesmo sem acerto direto."
+	],
+	"missing_items": [
+		{
+			"name": "Warden",
+			"kind": "weapon",
+			"source": "https://gamestegy.com/post/cyberpunk-2077/698/netrunner-build"
+		},
+		{
+			"name": "Crimestopper",
+			"kind": "weapon",
+			"source": "https://gamestegy.com/post/cyberpunk-2077/698/netrunner-build"
+		},
+		{
+			"name": "Ogou",
+			"kind": "weapon",
+			"source": "https://gamestegy.com/post/cyberpunk-2077/698/netrunner-build"
+		},
+		{
+			"name": "Divided We Stand",
+			"kind": "weapon",
+			"source": "https://gamestegy.com/post/cyberpunk-2077/698/netrunner-build"
+		},
+		{
+			"name": "Yasha",
+			"kind": "weapon",
+			"source": "https://gamestegy.com/post/cyberpunk-2077/698/netrunner-build"
+		},
+		{
+			"name": "DB-4 Palica",
+			"kind": "weapon",
+			"source": "https://gamestegy.com/post/cyberpunk-2077/698/netrunner-build"
+		},
+		{
+			"name": "Ashura",
+			"kind": "weapon",
+			"source": "https://www.g2a.com/news/features/guide/best-cyberpunk-2077-builds-after-update-2-5/"
+		},
+		{
+			"name": "Kyubi X-MOD2",
+			"kind": "weapon",
+			"source": "https://www.g2a.com/news/features/guide/best-cyberpunk-2077-builds-after-update-2-5/"
+		},
+		{
+			"name": "Lizzie",
+			"kind": "weapon",
+			"source": "https://www.g2a.com/news/features/guide/best-cyberpunk-2077-builds-after-update-2-5/"
+		},
+		{
+			"name": "Tamayura",
+			"kind": "weapon",
+			"source": "https://gamestegy.com/post/cyberpunk-2077/921/stealth-build"
+		},
+		{
+			"name": "Death and Taxes",
+			"kind": "weapon",
+			"source": "https://gamestegy.com/post/cyberpunk-2077/921/stealth-build"
+		},
+		{
+			"name": "Lexington x-MOD2",
+			"kind": "weapon",
+			"source": "https://gamestegy.com/post/cyberpunk-2077/921/stealth-build"
+		},
+		{
+			"name": "Doom Doom",
+			"kind": "weapon",
+			"source": "https://gamestegy.com/post/cyberpunk-2077/921/stealth-build"
+		},
+		{
+			"name": "Achilles x-MOD2",
+			"kind": "weapon",
+			"source": "https://gamestegy.com/post/cyberpunk-2077/1831/stealth-netrunner-build"
+		},
+		{
+			"name": "Seraph",
+			"kind": "weapon",
+			"source": "https://gamestegy.com/post/cyberpunk-2077/1854/d-netrunner-build-edgerunner"
+		},
+		{
+			"name": "Bald Eagle",
+			"kind": "weapon",
+			"source": "https://gamestegy.com/post/cyberpunk-2077/695/best-pistol-and-revolver-build"
+		},
+		{
+			"name": "Unity",
+			"kind": "weapon",
+			"source": "https://gamestegy.com/post/cyberpunk-2077/940/lucy-build"
+		},
+		{
+			"name": "Cheetah",
+			"kind": "weapon",
+			"source": "https://gamestegy.com/post/cyberpunk-2077/940/lucy-build"
+		},
+		{
+			"name": "Pozhar x-MOD2",
+			"kind": "weapon",
+			"source": "https://gamestegy.com/post/cyberpunk-2077/690/shotgun-build"
+		},
+		{
+			"name": "DB-2 Satara",
+			"kind": "weapon",
+			"source": "https://gamestegy.com/post/cyberpunk-2077/690/shotgun-build"
+		},
+		{
+			"name": "Crusher",
+			"kind": "weapon",
+			"source": "https://gamestegy.com/post/cyberpunk-2077/912/david-martinez-build"
+		},
+		{
+			"name": "Overture",
+			"kind": "weapon",
+			"source": "https://gamestegy.com/post/cyberpunk-2077/912/david-martinez-build"
+		},
+		{
+			"name": "Wild Dog",
+			"kind": "weapon",
+			"source": "https://gamestegy.com/post/cyberpunk-2077/1045/adam-smasher-build"
+		},
+		{
+			"name": "Kneel",
+			"kind": "weapon",
+			"source": "https://gamestegy.com/post/cyberpunk-2077/1045/adam-smasher-build"
+		},
+		{
+			"name": "Redbone",
+			"kind": "weapon",
+			"source": "https://gamestegy.com/post/cyberpunk-2077/929/solo-build"
+		},
+		{
+			"name": "SPT32 Grad",
+			"kind": "weapon",
+			"source": "https://gamestegy.com/post/cyberpunk-2077/688/best-sniper-build"
+		},
+		{
+			"name": "Nekomata",
+			"kind": "weapon",
+			"source": "https://gamestegy.com/post/cyberpunk-2077/688/best-sniper-build"
+		},
+		{
+			"name": "NDI Osprey",
+			"kind": "weapon",
+			"source": "https://gamestegy.com/post/cyberpunk-2077/688/best-sniper-build"
+		},
+		{
+			"name": "Black Unicorn",
+			"kind": "weapon",
+			"source": "https://gamestegy.com/post/cyberpunk-2077/915/samurai-katana-build"
+		},
+		{
+			"name": "Sihil",
+			"kind": "weapon",
+			"source": "https://gamestegy.com/post/cyberpunk-2077/1038/berserk-build"
+		},
+		{
+			"name": "Cut-o-Matic x-MOD2",
+			"kind": "weapon",
+			"source": "https://gamestegy.com/post/cyberpunk-2077/1038/berserk-build"
+		},
+		{
+			"name": "Baseball Bat",
+			"kind": "weapon",
+			"source": "https://gamestegy.com/post/cyberpunk-2077/1038/berserk-build"
+		},
+		{
+			"name": "Claw",
+			"kind": "weapon",
+			"source": "https://gamestegy.com/post/cyberpunk-2077/674/ninja-builds"
+		},
+		{
+			"name": "Agaou",
+			"kind": "weapon",
+			"source": "https://gamestegy.com/post/cyberpunk-2077/674/ninja-builds"
+		},
+		{
+			"name": "Boar Carver",
+			"kind": "weapon",
+			"source": "https://gamestegy.com/post/cyberpunk-2077/674/ninja-builds"
+		},
+		{
+			"name": "Stinger",
+			"kind": "weapon",
+			"source": "https://gamestegy.com/post/cyberpunk-2077/744/throwing-knife-build"
+		},
+		{
+			"name": "Zero-G",
+			"kind": "weapon",
+			"source": "https://gamestegy.com/post/cyberpunk-2077/744/throwing-knife-build"
+		},
+		{
+			"name": "Pariah",
+			"kind": "weapon",
+			"source": "https://gamestegy.com/post/cyberpunk-2077/694/engineer-builds"
+		},
+		{
+			"name": "Apparition",
+			"kind": "weapon",
+			"source": "https://gamestegy.com/post/cyberpunk-2077/694/engineer-builds"
+		},
+		{
+			"name": "DR-12 Quasar",
+			"kind": "weapon",
+			"source": "https://gamestegy.com/post/cyberpunk-2077/694/engineer-builds"
+		},
+		{
+			"name": "Senkoh LX",
+			"kind": "weapon",
+			"source": "https://gamestegy.com/post/cyberpunk-2077/694/engineer-builds"
+		},
+		{
+			"name": "Umbra x-MOD2",
+			"kind": "weapon",
+			"source": "https://gamestegy.com/post/cyberpunk-2077/693/assault-rifle-build"
+		},
+		{
+			"name": "Pit Bull",
+			"kind": "weapon",
+			"source": "https://gamestegy.com/post/cyberpunk-2077/693/assault-rifle-build"
+		},
+		{
+			"name": "RC-7 Strigoi",
+			"kind": "weapon",
+			"source": "https://gamestegy.com/post/cyberpunk-2077/693/assault-rifle-build"
+		},
+		{
+			"name": "Masamune",
+			"kind": "weapon",
+			"source": "https://gamestegy.com/post/cyberpunk-2077/1042/rebecca-build"
+		},
+		{
+			"name": "D5 Copperhead",
+			"kind": "weapon",
+			"source": "https://gamestegy.com/post/cyberpunk-2077/1042/rebecca-build"
+		},
+		{
+			"name": "Omaha",
+			"kind": "weapon",
+			"source": "https://gamestegy.com/post/cyberpunk-2077/1042/rebecca-build"
+		},
+		{
+			"name": "Guillotine x-MOD2",
+			"kind": "weapon",
+			"source": "https://gamestegy.com/post/cyberpunk-2077/1053/johnny-silverhand-build"
+		},
+		{
+			"name": "Erebus",
+			"kind": "weapon",
+			"source": "https://gamestegy.com/post/cyberpunk-2077/742/sandevistan-build"
+		},
+		{
+			"name": "L-69 Zhuo",
+			"kind": "weapon",
+			"source": "https://gamestegy.com/post/cyberpunk-2077/1868/blackwall-netrunner-build"
+		},
+		{
+			"name": "Taigan",
+			"kind": "weapon",
+			"source": "https://gamestegy.com/post/cyberpunk-2077/1856/dual-pistol-netrunner-build"
+		},
+		{
+			"name": "Arasaka (ciberdeque)",
+			"kind": "cyberware",
+			"source": "https://gamestegy.com/post/cyberpunk-2077/1831/stealth-netrunner-build"
+		},
+		{
+			"name": "Basic Kiroshi Optics",
+			"kind": "cyberware",
+			"source": "https://gamestegy.com/post/cyberpunk-2077/695/best-pistol-and-revolver-build"
+		},
+		{
+			"name": "Electrifying Projectile Launch System",
+			"kind": "cyberware",
+			"source": "https://gamestegy.com/post/cyberpunk-2077/1038/berserk-build"
+		},
+		{
+			"name": "MaxTac Mantis Blades",
+			"kind": "cyberware",
+			"source": "https://gamestegy.com/post/cyberpunk-2077/386/the-wolverine-mantis-blades-build"
+		},
+		{
+			"name": "Tattoo: Johnny's Special",
+			"kind": "cyberware",
+			"source": "https://gamestegy.com/post/cyberpunk-2077/915/samurai-katana-build"
+		},
+		{
+			"name": "Tattoo: Tyger Claws Dermal Imprint",
+			"kind": "cyberware",
+			"source": "https://gamestegy.com/post/cyberpunk-2077/674/ninja-builds"
+		},
+		{
+			"name": "Thermal Monowire",
+			"kind": "cyberware",
+			"source": "https://gamestegy.com/post/cyberpunk-2077/698/netrunner-build"
+		}
+	]
+}

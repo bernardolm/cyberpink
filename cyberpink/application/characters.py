@@ -89,6 +89,9 @@ class CharacterEditor:
     def mark_weapon(self, name: str, has: bool) -> None:
         self._change(lambda: self._sheet.mark_weapon(name, has))
 
+    def mark_vehicle(self, name: str, has: bool) -> None:
+        self._change(lambda: self._sheet.mark_vehicle(name, has))
+
     def choose_archetype(self, key: str) -> None:
         self._change(lambda: self._sheet.choose_archetype(key))
 

@@ -4,6 +4,7 @@ import pytest
 
 from cyberpink.adapters.sqlite.repository import SqliteRepository
 from cyberpink.adapters.images.images import Images
+from cyberpink.adapters.nicegui.markup import Images as MarkupImages
 from cyberpink.application.characters import CharacterService
 from cyberpink.application.export import agent_request, roadmap_as_text
 from cyberpink.domain.character import Field, Reset
@@ -30,6 +31,7 @@ def test_everything_edited_comes_back_from_the_database(service):
     editor.mark_perk("Ninjutsu", True)
     editor.mark_implant("Kerenzikov", True)
     editor.mark_weapon("Overwatch", True)
+    editor.mark_vehicle(service._catalog.cars[0].name, True)
     editor.set_reset(Reset.USED)
     assert service.open(editor.character.id).character == editor.character
 
@@ -45,12 +47,15 @@ def test_game_names_are_stored_in_both_languages(service, tmp_path):
     editor = make_editor(service)
     editor.mark_perk("Ninjutsu", True)
     editor.mark_implant("Kerenzikov", True)
+    motorcycle = service._catalog.motorcycles[0]
+    editor.mark_vehicle(motorcycle.name, True)
     with sqlite3.connect(tmp_path / "test.db") as db:
         attributes = dict(db.execute("SELECT name_en_us, name_pt_br FROM attribute"))
         items = {(kind, en): pt for kind, en, pt in db.execute("SELECT kind, name_en_us, name_pt_br FROM item")}
     assert attributes["Cool"] == "Moral" and attributes["Technical Ability"] == "Habilidade Técnica"
     assert items[("perk", "Ninjutsu")] == service._catalog.perks["Ninjutsu"].title
     assert items[("implant", "Kerenzikov")]
+    assert items[("vehicle", motorcycle.name)] == motorcycle.title
 
 
 def test_refused_change_is_not_saved(service):
@@ -81,8 +86,10 @@ def test_name_is_required(service):
 def test_export_marks_what_is_already_owned(service, catalog):
     editor = make_editor(service)
     editor.mark_perk("Ninjutsu", True)
+    editor.mark_vehicle(catalog.cars[0].name, True)
     assert "Ninjutsu 3/3 (Moral) [já tenho]" in roadmap_as_text(editor.character, editor.plan, catalog)
     request = agent_request(editor.character, catalog)
+    assert f'"vehicles": [\n    "{catalog.cars[0].name}"\n  ]' in request
     assert '"Ninjutsu"' in request and '"archetype": "stealth"' in request and '"weaponClasses": [\n    "precision"\n  ]' in request
 
 
@@ -122,6 +129,14 @@ def test_images_only_from_the_list_and_read_from_disk(tmp_path):
     assert store.get("Painkiller.png") is None
     (tmp_path / "Painkiller.png").write_bytes(b"x")
     assert store.get("Painkiller.png") == tmp_path / "Painkiller.png"
+
+
+def test_image_without_local_file_renders_nothing(catalog, tmp_path):
+    file = catalog.images["vehicles"][catalog.cars[0].name]
+    html = MarkupImages(catalog, Images(tmp_path, {file}))
+    assert html.image("vehicles", catalog.cars[0].name) == ""
+    (tmp_path / file).write_bytes(b"x")
+    assert 'src="/img/' in html.image("vehicles", catalog.cars[0].name)
 
 
 def test_every_item_has_an_image(catalog):

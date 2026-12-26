@@ -22,9 +22,9 @@ MILESTONES = (4, 9, 15, 20)
 
 
 class CharacterPage:
-    def __init__(self, editor: CharacterEditor, catalog: Catalog) -> None:
+    def __init__(self, editor: CharacterEditor, catalog: Catalog, images: Images) -> None:
         self._editor = editor
-        self._images = Images(catalog)
+        self._images = images
         self._catalog = catalog
         self._context = Context(editor, catalog, self._images, self._change)
         self._fields: dict[Field, NumberField] = {}

@@ -257,6 +257,11 @@ class Catalog:
         weapons += [w for c in chosen for w in (*c.weapons, *(n for n, x in self.weapons.items() if c.key in x.classes))]
         return Build(base, chosen, tuple(milestones), scores, adoption, implants, tuple(dict.fromkeys(weapons)))
 
+    @property
+    def vehicles(self) -> dict[str, Car | Motorcycle]:
+        """Cars and motorcycles by en-US name."""
+        return {v.name: v for v in (*self.cars, *self.motorcycles)}
+
     def attribute_title(self, name: str) -> str:
         """The pt-BR name of an attribute (or of Relic), given its en-US name."""
         return self.attributes[name]

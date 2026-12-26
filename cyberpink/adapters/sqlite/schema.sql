@@ -28,7 +28,7 @@ CREATE TABLE IF NOT EXISTS attribute (
 
 CREATE TABLE IF NOT EXISTS item (
     character_id INTEGER NOT NULL REFERENCES character (id) ON DELETE CASCADE,
-    kind         TEXT    NOT NULL CHECK (kind IN ('perk', 'implant', 'weapon')),
+    kind         TEXT    NOT NULL CHECK (kind IN ('perk', 'implant', 'weapon', 'vehicle')),
     name_en_us   TEXT    NOT NULL,
     name_pt_br   TEXT    NOT NULL,
     PRIMARY KEY (character_id, kind, name_en_us)

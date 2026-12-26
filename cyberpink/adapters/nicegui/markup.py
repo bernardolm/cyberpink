@@ -6,6 +6,7 @@ from collections.abc import Mapping
 from html import escape as esc
 from urllib.parse import quote
 
+from ...application.ports import ImageStore
 from ...domain.catalog import ATTRIBUTES, Acquisition, Catalog, Hack, Implant, Item, Perk, Weapon
 
 TONE = {"Body": "body", "Reflexes": "reflexes", "Intelligence": "intelligence", "Technical Ability": "technique", "Cool": "moral", "Relic": "relic"}
@@ -31,12 +32,17 @@ def thousands(number: int) -> str:
 
 
 class Images:
-    def __init__(self, catalog: Catalog) -> None:
+    """Only renders images whose file is in the store: a file not downloaded yet shows nothing instead of a broken image."""
+
+    def __init__(self, catalog: Catalog, store: ImageStore) -> None:
         self._files = catalog.images
+        self._store = store
 
     def image(self, group: str, name: str, css_class: str = "icon") -> str:
-        file = quote(self._files[group][name], safe="")
-        return f'<img class="{css_class}" src="/img/{file}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">'
+        file = self._files.get(group, {}).get(name)
+        if file is None or self._store.get(file) is None:
+            return ""
+        return f'<img class="{css_class}" src="/img/{quote(file, safe="")}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">'
 
     def for_weapon(self, name: str, css_class: str) -> str:
         """The Lucy archetype uses an implant (Monowire) as a weapon."""

@@ -15,7 +15,7 @@ from ...domain.errors import CharacterNotFound
 from .character_page import CharacterPage
 from .components import block, html
 from .home_page import HomePage
-from .markup import esc
+from .markup import Images, esc
 
 STYLE_DIR = Path(__file__).with_name("style")
 HIDE_BROKEN_IMAGE = "<script>document.addEventListener('error', e => { if (e.target.tagName === 'IMG') e.target.style.visibility = 'hidden'; }, true)</script>"
@@ -44,6 +44,7 @@ class WebApp:
         self.service = service
         self._catalog = catalog
         self._images = images
+        self._markup_images = Images(catalog, images)
         self._fonts = fonts
 
     def register(self) -> None:
@@ -59,7 +60,7 @@ class WebApp:
 
     def _home(self) -> None:
         with self._frame("Cyberpink", "Planeje builds de Cyberpunk 2077. Diga onde V está e como quer jogar; o roteiro sai em ordem de compra."):
-            HomePage(self.service, self._catalog).build()
+            HomePage(self.service, self._catalog, self._markup_images).build()
 
     def _character(self, id: int) -> None:
         try:
@@ -68,7 +69,7 @@ class WebApp:
             return ui.navigate.to("/")
         ui.page_title(f"{editor.character.name} · Cyberpink")
         with self._frame(esc(editor.character.name), '<a class="back" href="/">← Todos os personagens</a>'):
-            CharacterPage(editor, self._catalog).build()
+            CharacterPage(editor, self._catalog, self._markup_images).build()
 
     def _frame(self, title: str, text: str) -> ui.element:
         for file in ("tokens.css", "components.css", "quasar.css"):

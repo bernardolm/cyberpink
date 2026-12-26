@@ -68,6 +68,7 @@ class Character:
     perks: set[str] = field(default_factory=set)
     implants: set[str] = field(default_factory=set)
     weapons: set[str] = field(default_factory=set)
+    vehicles: set[str] = field(default_factory=set)
     spends: dict[str, AttributeSpend] = field(default_factory=dict)
     recorded_level: int = 1
     recorded_street_cred: int = 1
@@ -87,7 +88,7 @@ class Character:
 
     @property
     def has_spent(self) -> bool:
-        return bool(self.perks or self.implants or self.weapons or self.spends)
+        return bool(self.perks or self.implants or self.weapons or self.vehicles or self.spends)
 
 
 class Sheet:
@@ -200,6 +201,9 @@ class Sheet:
 
     def mark_weapon(self, name: str, has: bool) -> None:
         self._mark(self.character.weapons, name, has)
+
+    def mark_vehicle(self, name: str, has: bool) -> None:
+        self._mark(self.character.vehicles, name, has)
 
     # ---------- build ----------
     def choose_archetype(self, key: str) -> None:

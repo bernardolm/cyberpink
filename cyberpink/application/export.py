@@ -29,6 +29,7 @@ def agent_request(character: Character, catalog: Catalog) -> str:
         "capacity": character.capacity, "reset": character.reset.value,
         "archetype": character.archetype, "weaponClasses": list(character.weapon_classes),
         "perks": sorted(character.perks), "implants": sorted(character.implants), "weapons": sorted(character.weapons),
+        "vehicles": sorted(character.vehicles),
     }
     return f"Leia docs/knowledge/base.md e siga a seção 1. Monte a melhor build para este personagem:\n\n{json.dumps(data, ensure_ascii=False, indent=2)}"
 

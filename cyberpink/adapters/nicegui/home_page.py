@@ -13,10 +13,10 @@ from .markup import Images, esc
 
 
 class HomePage:
-    def __init__(self, service: CharacterService, catalog: Catalog) -> None:
+    def __init__(self, service: CharacterService, catalog: Catalog, images: Images) -> None:
         self._service = service
         self._catalog = catalog
-        self._images = Images(catalog)
+        self._images = images
 
     def build(self) -> None:
         with block("view"):

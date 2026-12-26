@@ -28,31 +28,14 @@
 			}
 		]
 	},
-	"Rayfield Caliburn (e Murkmobile, Mordred)": {
-		"quests": [
-			{
-				"en": "Ghost Town",
-				"pt": "Encruzilhada"
-			},
-			{
-				"en": "Murk Man Returns Again Once More Forever",
-				"pt": "Homem das trevas volta de uma vez por todas"
-			},
-			{
-				"en": "Freedom",
-				"pt": "Nome aos bois"
-			},
-			{
-				"en": "The Beast in Me",
-				"pt": "Velozes e furiosos"
-			}
-		],
-		"manual": "O Caliburn comum compra-se no Autofixer por €$135.000 (50 de Street Cred). A Murkmobile é de graça: depois de Encruzilhada e com 40 de Street Cred, visite a mina Corp-Bud nas Terras Baldias e a missão começa sozinha. A Mordred sai da missão Nome aos bois (Muamar Reyes, atualização 2.3), que exige antes Transmission, Search and Destroy e Velozes e furiosos; o prêmio depende de como você a conclui.",
+	"Rayfield Caliburn": {
+		"quests": [],
+		"manual": "O Caliburn comum compra-se na Autofixer por €$135.000, com 50 de credibilidade (o nível máximo). Use leitores de desconto antes de pagar. Aceita CrystalCoat. O Murkmobile (grátis) e o Mordred (grátis, armado) têm entradas próprias.",
 		"guides": [
 			{
-				"type": "video",
-				"title": "Cyberpunk 2077 Missão Secundária \"Liberdade\" (MORDRED CALIBURN!)",
-				"url": "https://www.youtube.com/watch?v=MtMj50BrBPQ"
+				"type": "text",
+				"title": "SoloJugadores — Cyberpunk 2077: Rayfield Caliburn, Aerondight e Mordred, onde encontrar",
+				"url": "https://www.solojugadores.com/pt/cyberpunk-2077-rayfield-caliburn-onde-fica/"
 			},
 			{
 				"type": "text",
@@ -108,11 +91,11 @@
 		"quests": [
 			{
 				"en": "Baby Let Me Take You",
-				"pt": "Baby Let Me Take You"
+				"pt": "Carga pesada"
 			},
 			{
 				"en": "Just Another Story",
-				"pt": "Just Another Story"
+				"pt": "O puxa carro"
 			}
 		],
 		"manual": "A Outlaw comum compra-se no Autofixer. A Weiler exige Phantom Liberty: a paralela Baby Let Me Take You, de Muamar Reyes, só aparece depois de concluir Just Another Story (entregas) pelo menos 7 vezes. O carro é entregue no fim da missão.",
@@ -363,6 +346,895 @@
 				"type": "text",
 				"title": "Life During Wartime – Cyberpunk Wiki (Fandom)",
 				"url": "https://cyberpunk.fandom.com/wiki/Life_During_Wartime"
+			}
+		]
+	},
+	"Mizutani Shion \"Bonewrecker\"": {
+		"quests": [
+			{
+				"en": "With a Little Help from My Friends",
+				"pt": "Amigo estou aqui"
+			}
+		],
+		"manual": "Na secundária Amigo estou aqui, da Panam, avise o Saul sobre o plano dela: ele deixa o carro no Motel Sunset. Avisar o Saul rompe a relação com a Panam e fecha o final A Estrela. Se escolher outra opção, o carro se perde e não pode ser comprado depois; salve antes da decisão.",
+		"guides": [
+			{
+				"type": "text",
+				"title": "SoloJugadores — Cyberpunk 2077: carros grátis, como conseguir e ficar com os roubados",
+				"url": "https://www.solojugadores.com/pt/cyberpunk-2077-carros-gratis/"
+			},
+			{
+				"type": "text",
+				"title": "Mizutani Shion \"Bonewrecker\" – Cyberpunk Wiki (Fandom)",
+				"url": "https://cyberpunk.fandom.com/wiki/Mizutani_Shion_%22Bonewrecker%22"
+			}
+		]
+	},
+	"Thorton Galena GA40xt \"Rattler\"": {
+		"quests": [
+			{
+				"en": "These Boots Are Made for Walkin'",
+				"pt": "Banditismo por uma questão de classe"
+			},
+			{
+				"en": "Ghost Town",
+				"pt": "Encruzilhada"
+			}
+		],
+		"manual": "Só para V nômade: depois de visitar Rogue Amendiares em Encruzilhada, o carro velho de V avisa você, e ele está no ferro-velho das Terras Baldias. Se você deixar a Lana ficar com ele, o carro se perde e não pode ser comprado.",
+		"guides": [
+			{
+				"type": "text",
+				"title": "SoloJugadores — Cyberpunk 2077: carros grátis, como conseguir e ficar com os roubados",
+				"url": "https://www.solojugadores.com/pt/cyberpunk-2077-carros-gratis/"
+			},
+			{
+				"type": "text",
+				"title": "Thorton Galena GA40xt \"Rattler\" – Cyberpunk Wiki (Fandom)",
+				"url": "https://cyberpunk.fandom.com/wiki/Thorton_Galena_GA40xt_%22Rattler%22"
+			}
+		]
+	},
+	"Delamain no. 21": {
+		"quests": [
+			{
+				"en": "Don't Lose Your Mind",
+				"pt": "Vou de táxi: reanimação"
+			}
+		],
+		"manual": "Termine a secundária Vou de táxi: reanimação, do Delamain; o carro é dado com qualquer desfecho, só a personalidade da IA muda. A missão também libera o Táxi Delamain no menu de chamar veículo. Não pode ser perdido.",
+		"guides": [
+			{
+				"type": "text",
+				"title": "SoloJugadores — Cyberpunk 2077: carros grátis, como conseguir e ficar com os roubados",
+				"url": "https://www.solojugadores.com/pt/cyberpunk-2077-carros-gratis/"
+			},
+			{
+				"type": "text",
+				"title": "Delamain Cab – Cyberpunk Wiki (Fandom)",
+				"url": "https://cyberpunk.fandom.com/wiki/Delamain_Cab"
+			}
+		]
+	},
+	"Quadra Type-66 \"Hoon\"": {
+		"quests": [
+			{
+				"en": "I'm in Love with My Car",
+				"pt": "Eu amo o meu carro"
+			}
+		],
+		"manual": "Vá ao galpão no nordeste da Zona Norte, em Watson; a missão começa ao se aproximar do carro. A chave está num contêiner atrás do carro, embaixo de uma estante caída. Antes de terminar Da lama ao caos a chave não está lá.",
+		"guides": [
+			{
+				"type": "text",
+				"title": "SoloJugadores — Cyberpunk 2077: Quadra Type-66 e Turbo-R, onde conseguir cada variante",
+				"url": "https://www.solojugadores.com/pt/cyberpunk-2077-quadra-type-66-onde-fica/"
+			},
+			{
+				"type": "text",
+				"title": "SoloJugadores — Cyberpunk 2077: carros grátis, como conseguir e ficar com os roubados",
+				"url": "https://www.solojugadores.com/pt/cyberpunk-2077-carros-gratis/"
+			},
+			{
+				"type": "text",
+				"title": "Quadra Type-66 \"Hoon\" – Cyberpunk Wiki (Fandom)",
+				"url": "https://cyberpunk.fandom.com/wiki/Quadra_Type-66_%22Hoon%22"
+			}
+		]
+	},
+	"Thorton Colby CX410 \"Gran Butte\"": {
+		"quests": [
+			{
+				"en": "Dressed to Kill",
+				"pt": "Vestida para matar"
+			}
+		],
+		"manual": "A missão menor começa no set de filmagem no deserto, perto de Rocky Ridge, nas Terras Baldias. O carro é a recompensa ao terminar. Sem risco de perda.",
+		"guides": [
+			{
+				"type": "text",
+				"title": "SoloJugadores — Cyberpunk 2077: carros grátis, como conseguir e ficar com os roubados",
+				"url": "https://www.solojugadores.com/pt/cyberpunk-2077-carros-gratis/"
+			},
+			{
+				"type": "text",
+				"title": "Thorton Colby CX410 \"Gran Butte\" – Cyberpunk Wiki (Fandom)",
+				"url": "https://cyberpunk.fandom.com/wiki/Thorton_Colby_CX410_%22Gran_Butte%22"
+			}
+		]
+	},
+	"Rayfield Caliburn \"Murkmobile\"": {
+		"quests": [
+			{
+				"en": "Ghost Town",
+				"pt": "Encruzilhada"
+			},
+			{
+				"en": "Murk Man Returns Again Once More Forever",
+				"pt": "Homem das trevas volta de uma vez por todas"
+			}
+		],
+		"manual": "Depois de Encruzilhada e com 40 de credibilidade, vá à mina da Corp-Bud nas Terras Baldias, onde Nash se escondia; a missão começa sozinha e não tem marcador. Percorra os túneis até o contêiner com o Caliburn preto, vasculhe-o e entre no carro.",
+		"guides": [
+			{
+				"type": "text",
+				"title": "SoloJugadores — Cyberpunk 2077: Rayfield Caliburn, Aerondight e Mordred, onde encontrar",
+				"url": "https://www.solojugadores.com/pt/cyberpunk-2077-rayfield-caliburn-onde-fica/"
+			},
+			{
+				"type": "text",
+				"title": "SoloJugadores — Cyberpunk 2077: carros grátis, como conseguir e ficar com os roubados",
+				"url": "https://www.solojugadores.com/pt/cyberpunk-2077-carros-gratis/"
+			},
+			{
+				"type": "text",
+				"title": "Rayfield Caliburn \"Murkmobile\" – Cyberpunk Wiki (Fandom)",
+				"url": "https://cyberpunk.fandom.com/wiki/Rayfield_Caliburn_%22Murkmobile%22"
+			}
+		]
+	},
+	"Villefort Alvarado \"Vato\"": {
+		"quests": [
+			{
+				"en": "Beat on the Brat: The Glen",
+				"pt": "Pé na porta, soco na cara"
+			}
+		],
+		"manual": "Na luta do Glen da série Pé na porta, soco na cara, do Treinador Fred, vença o César e aceite o carro dele. Se recusar, não recebe e não pode comprá-lo depois.",
+		"guides": [
+			{
+				"type": "text",
+				"title": "SoloJugadores — Cyberpunk 2077: carros grátis, como conseguir e ficar com os roubados",
+				"url": "https://www.solojugadores.com/pt/cyberpunk-2077-carros-gratis/"
+			},
+			{
+				"type": "text",
+				"title": "Villefort Alvarado \"Vato\" – Cyberpunk Wiki (Fandom)",
+				"url": "https://cyberpunk.fandom.com/wiki/Villefort_Alvarado_%22Vato%22"
+			}
+		]
+	},
+	"Thorton Mackinaw \"Demiurge\"": {
+		"quests": [],
+		"manual": "Vá às Fazendas de proteína e entre na igreja; às 4:00 use o computador, leia todas as mensagens e arquivos e interaja com o fliperama. Depois fique parado sobre o colchão no deserto, perto da fábrica de cimento da Corp-Bud. Após cerca de uma hora de jogo V desmaia e, ao acordar, o caminhão está por perto.",
+		"guides": [
+			{
+				"type": "text",
+				"title": "SoloJugadores — Cyberpunk 2077: carros grátis, como conseguir e ficar com os roubados",
+				"url": "https://www.solojugadores.com/pt/cyberpunk-2077-carros-gratis/"
+			},
+			{
+				"type": "text",
+				"title": "Thorton Mackinaw \"Demiurge\" – Cyberpunk Wiki (Fandom)",
+				"url": "https://cyberpunk.fandom.com/wiki/Thorton_Mackinaw_%22Demiurge%22"
+			}
+		]
+	},
+	"Quadra Type-66 \"BULITT\"": {
+		"quests": [
+			{
+				"en": "Gas Gas Gas",
+				"pt": "’Celera, ’celera muito"
+			}
+		],
+		"manual": "Termine os cinco serviços de Dino Dinovic no Centro da cidade; ele manda mensagem e o carro fica na garagem do Megaprédio H10. Se faltar um serviço, o carro não chega. Quem ganhou um 640 TS antes da 2.2 tem hoje o BULITT.",
+		"guides": [
+			{
+				"type": "text",
+				"title": "SoloJugadores — Cyberpunk 2077: Quadra Type-66 e Turbo-R, onde conseguir cada variante",
+				"url": "https://www.solojugadores.com/pt/cyberpunk-2077-quadra-type-66-onde-fica/"
+			},
+			{
+				"type": "text",
+				"title": "SoloJugadores — Cyberpunk 2077: carros grátis, como conseguir e ficar com os roubados",
+				"url": "https://www.solojugadores.com/pt/cyberpunk-2077-carros-gratis/"
+			},
+			{
+				"type": "text",
+				"title": "Quadra Type-66 \"BULITT\" – Cyberpunk Wiki (Fandom)",
+				"url": "https://cyberpunk.fandom.com/wiki/Quadra_Type-66_%22BULITT%22"
+			}
+		]
+	},
+	"Thorton Mackinaw \"Saguaro\"": {
+		"quests": [
+			{
+				"en": "Every Grain of Sand",
+				"pt": "Todos os grãos de areia"
+			}
+		],
+		"manual": "Termine os nove serviços de Dakota Smith nas Terras Baldias; o carro espera na garagem do Megaprédio H10. Se faltar um serviço, ele não chega. Feche os serviços antes do ponto sem retorno.",
+		"guides": [
+			{
+				"type": "text",
+				"title": "SoloJugadores — Cyberpunk 2077: carros grátis, como conseguir e ficar com os roubados",
+				"url": "https://www.solojugadores.com/pt/cyberpunk-2077-carros-gratis/"
+			},
+			{
+				"type": "text",
+				"title": "Thorton Mackinaw \"Saguaro\" – Cyberpunk Wiki (Fandom)",
+				"url": "https://cyberpunk.fandom.com/wiki/Thorton_Mackinaw_%22Saguaro%22"
+			}
+		]
+	},
+	"Thorton Mackinaw \"Beast\"": {
+		"quests": [
+			{
+				"en": "The Beast in Me",
+				"pt": "Velozes e furiosos"
+			}
+		],
+		"manual": "Na corrida final de Velozes e furiosos, siga o Sampson para fora da corrida em vez de terminá-la; Claire dá a Fera de presente quer mate, quer perdoe o Sampson. Se terminar a corrida, não a recebe e ela não é vendida depois.",
+		"guides": [
+			{
+				"type": "text",
+				"title": "SoloJugadores — Cyberpunk 2077: carros grátis, como conseguir e ficar com os roubados",
+				"url": "https://www.solojugadores.com/pt/cyberpunk-2077-carros-gratis/"
+			},
+			{
+				"type": "text",
+				"title": "Thorton Mackinaw \"Beast\" – Cyberpunk Wiki (Fandom)",
+				"url": "https://cyberpunk.fandom.com/wiki/Thorton_Mackinaw_%22Beast%22"
+			}
+		]
+	},
+	"Quadra Type-66 \"Cthulhu\"": {
+		"quests": [
+			{
+				"en": "The Beast in Me",
+				"pt": "Velozes e furiosos"
+			}
+		],
+		"manual": "Em Velozes e furiosos, convença a Claire a não matar o Sampson: alguns dias depois ele dá o carro de presente. Nos outros desfechos, Muamar avisa e o vende na Autofixer por €$67.000.",
+		"guides": [
+			{
+				"type": "text",
+				"title": "SoloJugadores — Cyberpunk 2077: Quadra Type-66 e Turbo-R, onde conseguir cada variante",
+				"url": "https://www.solojugadores.com/pt/cyberpunk-2077-quadra-type-66-onde-fica/"
+			},
+			{
+				"type": "text",
+				"title": "SoloJugadores — Cyberpunk 2077: carros grátis, como conseguir e ficar com os roubados",
+				"url": "https://www.solojugadores.com/pt/cyberpunk-2077-carros-gratis/"
+			},
+			{
+				"type": "text",
+				"title": "Quadra Type-66 \"Cthulhu\" – Cyberpunk Wiki (Fandom)",
+				"url": "https://cyberpunk.fandom.com/wiki/Quadra_Type-66_%22Cthulhu%22"
+			}
+		]
+	},
+	"Archer Quartz \"Bandit\"": {
+		"quests": [
+			{
+				"en": "Ghost Town",
+				"pt": "Encruzilhada"
+			}
+		],
+		"manual": "Em Encruzilhada, recuse ajudar a Panam contra o Nash: Rogue Amendiares dá o carro de presente. Se ajudar a Panam, ele passa a ser vendido na Autofixer por €$69.000.",
+		"guides": [
+			{
+				"type": "text",
+				"title": "SoloJugadores — Cyberpunk 2077: carros grátis, como conseguir e ficar com os roubados",
+				"url": "https://www.solojugadores.com/pt/cyberpunk-2077-carros-gratis/"
+			},
+			{
+				"type": "text",
+				"title": "Archer Quartz \"Bandit\" – Cyberpunk Wiki (Fandom)",
+				"url": "https://cyberpunk.fandom.com/wiki/Archer_Quartz_%22Bandit%22"
+			}
+		]
+	},
+	"Rayfield Caliburn \"Mordred\"": {
+		"quests": [
+			{
+				"en": "Freedom",
+				"pt": "Nome aos bois"
+			},
+			{
+				"en": "Transmission",
+				"pt": "Horizonte distante"
+			},
+			{
+				"en": "Search and Destroy",
+				"pt": "Tropa de elite"
+			},
+			{
+				"en": "The Beast in Me",
+				"pt": "Velozes e furiosos"
+			}
+		],
+		"manual": "A missão de Muamar abre depois de Horizonte distante, Tropa de elite e das corridas de Velozes e furiosos nas Terras Baldias e em Santo Domingo. Depois de mandar os dados a Muamar, pegue a Chave-mestra Caliburn “Mordred” na bancada da obra de Rancho Coronado e force o carro a parar. Se desistir, ele não volta e não é vendido; o leitor de palma da obra evita a perseguição policial.",
+		"guides": [
+			{
+				"type": "text",
+				"title": "SoloJugadores — Cyberpunk 2077: Rayfield Caliburn, Aerondight e Mordred, onde encontrar",
+				"url": "https://www.solojugadores.com/pt/cyberpunk-2077-rayfield-caliburn-onde-fica/"
+			},
+			{
+				"type": "text",
+				"title": "SoloJugadores — Cyberpunk 2077: carros grátis, como conseguir e ficar com os roubados",
+				"url": "https://www.solojugadores.com/pt/cyberpunk-2077-carros-gratis/"
+			},
+			{
+				"type": "video",
+				"title": "Cyberpunk 2077 Missão Secundária \"Liberdade\" (MORDRED CALIBURN!)",
+				"url": "https://www.youtube.com/watch?v=MtMj50BrBPQ"
+			},
+			{
+				"type": "text",
+				"title": "Rayfield Caliburn \"Mordred\" – Cyberpunk Wiki (Fandom)",
+				"url": "https://cyberpunk.fandom.com/wiki/Rayfield_Caliburn_%22Mordred%22"
+			}
+		]
+	},
+	"Quadra Sport R-7 \"Sterling\"": {
+		"quests": [
+			{
+				"en": "Hi Ho Silver Lining",
+				"pt": "Décadence avec élégance"
+			}
+		],
+		"manual": "Exige Phantom Liberty. Termine todos os serviços do Sr. Hands em Dogtown e Pacifica; a missão Décadence avec élégance entrega o carro estacionado em frente ao clube Heavy Hearts.",
+		"guides": [
+			{
+				"type": "text",
+				"title": "SoloJugadores — Cyberpunk 2077: Quadra Type-66 e Turbo-R, onde conseguir cada variante",
+				"url": "https://www.solojugadores.com/pt/cyberpunk-2077-quadra-type-66-onde-fica/"
+			},
+			{
+				"type": "text",
+				"title": "SoloJugadores — Cyberpunk 2077: carros grátis, como conseguir e ficar com os roubados",
+				"url": "https://www.solojugadores.com/pt/cyberpunk-2077-carros-gratis/"
+			},
+			{
+				"type": "text",
+				"title": "Quadra Sport R-7 \"Sterling\" – Cyberpunk Wiki (Fandom)",
+				"url": "https://cyberpunk.fandom.com/wiki/Quadra_Sport_R-7_%22Sterling%22"
+			}
+		]
+	},
+	"Quadra Sport R-7 \"Charon\"": {
+		"quests": [
+			{
+				"en": "Moving Heat",
+				"pt": "Agora eu fiquei doce"
+			}
+		],
+		"manual": "Exige Phantom Liberty. Depois de Vai dar merda, Ashlay escreve para você: entre na garagem no Estádio da EBM Petrochem, apague os dados do carro e vá embora com ele. Sem risco de perda.",
+		"guides": [
+			{
+				"type": "text",
+				"title": "SoloJugadores — Cyberpunk 2077: Quadra Type-66 e Turbo-R, onde conseguir cada variante",
+				"url": "https://www.solojugadores.com/pt/cyberpunk-2077-quadra-type-66-onde-fica/"
+			},
+			{
+				"type": "text",
+				"title": "SoloJugadores — Cyberpunk 2077: carros grátis, como conseguir e ficar com os roubados",
+				"url": "https://www.solojugadores.com/pt/cyberpunk-2077-carros-gratis/"
+			},
+			{
+				"type": "text",
+				"title": "Quadra Sport R-7 \"Charon\" – Cyberpunk Wiki (Fandom)",
+				"url": "https://cyberpunk.fandom.com/wiki/Quadra_Sport_R-7_%22Charon%22"
+			}
+		]
+	},
+	"Makigai Tanishi T400": {
+		"quests": [
+			{
+				"en": "Lucretia My Reflection",
+				"pt": "Estado violência"
+			}
+		],
+		"manual": "Exige Phantom Liberty. Na missão principal Estado violência, o Sr. Hands entrega o carro na primeira vez que você sai do esconderijo da rua Kress. Não pode ser perdido.",
+		"guides": [
+			{
+				"type": "text",
+				"title": "SoloJugadores — Cyberpunk 2077: carros grátis, como conseguir e ficar com os roubados",
+				"url": "https://www.solojugadores.com/pt/cyberpunk-2077-carros-gratis/"
+			},
+			{
+				"type": "text",
+				"title": "Makigai Tanishi T400 – Cyberpunk Wiki (Fandom)",
+				"url": "https://cyberpunk.fandom.com/wiki/Makigai_Tanishi_T400"
+			}
+		]
+	},
+	"Porsche 911 Turbo Cabriolet (930)": {
+		"quests": [
+			{
+				"en": "Shape of a Pony",
+				"pt": "Desejo possante"
+			}
+		],
+		"manual": "Compre o carro na Autofixer por €$73.000 com credibilidade 26; Muamar avisa que o vendedor sumiu com ele. Vá às coordenadas nos arredores de Arroyo, examine o corpo do vendedor, derrote os Espectros, pegue a chave com um deles e entre no carro.",
+		"guides": [
+			{
+				"type": "text",
+				"title": "SoloJugadores — Cyberpunk 2077: Porsche 911, Arch Nazaré e Yaiba Kusanagi, como conseguir",
+				"url": "https://www.solojugadores.com/pt/cyberpunk-2077-veiculos-unicos/"
+			},
+			{
+				"type": "text",
+				"title": "Porsche 911 Turbo Cabriolet (930) – Cyberpunk Wiki (Fandom)",
+				"url": "https://cyberpunk.fandom.com/wiki/Porsche_911_Turbo_Cabriolet_(930)"
+			}
+		]
+	},
+	"Quadra Sport R-7 \"Vigilante\"": {
+		"quests": [],
+		"manual": "Exige Phantom Liberty. Custa €$86.000 na Autofixer; quem reservou a expansão recebe uma mensagem da Loteria de contagem de corpos depois de O roubo e, ao responder, o carro chega à garagem.",
+		"guides": [
+			{
+				"type": "text",
+				"title": "SoloJugadores — Cyberpunk 2077: Quadra Type-66 e Turbo-R, onde conseguir cada variante",
+				"url": "https://www.solojugadores.com/pt/cyberpunk-2077-quadra-type-66-onde-fica/"
+			},
+			{
+				"type": "text",
+				"title": "Quadra Sport R-7 \"Vigilante\" – Cyberpunk Wiki (Fandom)",
+				"url": "https://cyberpunk.fandom.com/wiki/Quadra_Sport_R-7_%22Vigilante%22"
+			}
+		]
+	},
+	"Archer Hella EC-D i360 (V's)": {
+		"quests": [
+			{
+				"en": "Human Nature",
+				"pt": "Natureza humana"
+			},
+			{
+				"en": "Tune Up",
+				"pt": "Vou de táxi"
+			}
+		],
+		"manual": "V já tem o carro no ato 1. No ato 2, Natureza humana leva à garagem do Megaprédio H10, onde um táxi Delamain destrói o Hella; a missão seguinte, do Delamain, conserta o carro e ele volta à garagem alguns dias depois.",
+		"guides": [
+			{
+				"type": "text",
+				"title": "Archer Hella EC-D i360 (V's) – Cyberpunk Wiki (Fandom)",
+				"url": "https://cyberpunk.fandom.com/wiki/Archer_Hella_EC-D_i360_(V%27s)"
+			}
+		]
+	},
+	"Thorton Colby BARGHEST": {
+		"quests": [
+			{
+				"en": "Just Another Story",
+				"pt": "O puxa carro"
+			}
+		],
+		"manual": "Exige Phantom Liberty. Os contratos de veículo do Muamar Reyes (El Capitan) abrem com Eu sou 157. durante Estado violência. e depois se repetem como O puxa carro. Cada contrato concluído libera um modelo na Autofixer. em ordem fixa; este é o 1º e custa €$29.000. Liberar não é comprar: os Cacos de desconto dos contratos reduzem o preço.",
+		"guides": [
+			{
+				"type": "text",
+				"title": "SoloJugadores — Cyberpunk 2077: contratos de veículo de Phantom Liberty, como entregar carros ao El Capitan",
+				"url": "https://www.solojugadores.com/pt/phantom-liberty-contratos-de-veiculos/"
+			},
+			{
+				"type": "text",
+				"title": "SoloJugadores — Cyberpunk 2077: lista de carros e motos com marca, modelo, preço e como conseguir",
+				"url": "https://www.solojugadores.com/pt/cyberpunk-2077-lista-de-carros/"
+			},
+			{
+				"type": "text",
+				"title": "Thorton Colby BARGHEST – Cyberpunk Wiki (Fandom)",
+				"url": "https://cyberpunk.fandom.com/wiki/Thorton_Colby_BARGHEST"
+			}
+		]
+	},
+	"Makigai Tanishi \"Kuma\"": {
+		"quests": [
+			{
+				"en": "Just Another Story",
+				"pt": "O puxa carro"
+			}
+		],
+		"manual": "Exige Phantom Liberty. Os contratos de veículo do Muamar Reyes (El Capitan) abrem com Eu sou 157. durante Estado violência. e depois se repetem como O puxa carro. Cada contrato concluído libera um modelo na Autofixer. em ordem fixa; este é o 2º e custa €$35.000. Liberar não é comprar: os Cacos de desconto dos contratos reduzem o preço.",
+		"guides": [
+			{
+				"type": "text",
+				"title": "SoloJugadores — Cyberpunk 2077: contratos de veículo de Phantom Liberty, como entregar carros ao El Capitan",
+				"url": "https://www.solojugadores.com/pt/phantom-liberty-contratos-de-veiculos/"
+			},
+			{
+				"type": "text",
+				"title": "SoloJugadores — Cyberpunk 2077: lista de carros e motos com marca, modelo, preço e como conseguir",
+				"url": "https://www.solojugadores.com/pt/cyberpunk-2077-lista-de-carros/"
+			},
+			{
+				"type": "text",
+				"title": "Makigai Tanishi \"Kuma\" – Cyberpunk Wiki (Fandom)",
+				"url": "https://cyberpunk.fandom.com/wiki/Makigai_Tanishi_%22Kuma%22"
+			}
+		]
+	},
+	"Villefort Deleon \"Vindicator\"": {
+		"quests": [
+			{
+				"en": "Just Another Story",
+				"pt": "O puxa carro"
+			}
+		],
+		"manual": "Exige Phantom Liberty. Os contratos de veículo do Muamar Reyes (El Capitan) abrem com Eu sou 157. durante Estado violência. e depois se repetem como O puxa carro. Cada contrato concluído libera um modelo na Autofixer. em ordem fixa; este é o 3º e custa €$36.000. Liberar não é comprar: os Cacos de desconto dos contratos reduzem o preço.",
+		"guides": [
+			{
+				"type": "text",
+				"title": "SoloJugadores — Cyberpunk 2077: contratos de veículo de Phantom Liberty, como entregar carros ao El Capitan",
+				"url": "https://www.solojugadores.com/pt/phantom-liberty-contratos-de-veiculos/"
+			},
+			{
+				"type": "text",
+				"title": "SoloJugadores — Cyberpunk 2077: lista de carros e motos com marca, modelo, preço e como conseguir",
+				"url": "https://www.solojugadores.com/pt/cyberpunk-2077-lista-de-carros/"
+			},
+			{
+				"type": "text",
+				"title": "Villefort Deleon \"Vindicator\" – Cyberpunk Wiki (Fandom)",
+				"url": "https://cyberpunk.fandom.com/wiki/Villefort_Deleon_%22Vindicator%22"
+			}
+		]
+	},
+	"Mizutani Hozuki \"Hoseki\"": {
+		"quests": [
+			{
+				"en": "Just Another Story",
+				"pt": "O puxa carro"
+			}
+		],
+		"manual": "Exige Phantom Liberty. Os contratos de veículo do Muamar Reyes (El Capitan) abrem com Eu sou 157. durante Estado violência. e depois se repetem como O puxa carro. Cada contrato concluído libera um modelo na Autofixer. em ordem fixa; este é o 4º e custa €$37.000. Liberar não é comprar: os Cacos de desconto dos contratos reduzem o preço.",
+		"guides": [
+			{
+				"type": "text",
+				"title": "SoloJugadores — Cyberpunk 2077: contratos de veículo de Phantom Liberty, como entregar carros ao El Capitan",
+				"url": "https://www.solojugadores.com/pt/phantom-liberty-contratos-de-veiculos/"
+			},
+			{
+				"type": "text",
+				"title": "SoloJugadores — Cyberpunk 2077: lista de carros e motos com marca, modelo, preço e como conseguir",
+				"url": "https://www.solojugadores.com/pt/cyberpunk-2077-lista-de-carros/"
+			},
+			{
+				"type": "text",
+				"title": "Mizutani Hozuki \"Hoseki\" – Cyberpunk Wiki (Fandom)",
+				"url": "https://cyberpunk.fandom.com/wiki/Mizutani_Hozuki_%22Hoseki%22"
+			}
+		]
+	},
+	"Villefort Alvarado V4FH 570 Herman": {
+		"quests": [
+			{
+				"en": "Just Another Story",
+				"pt": "O puxa carro"
+			}
+		],
+		"manual": "Exige Phantom Liberty. Os contratos de veículo do Muamar Reyes (El Capitan) abrem com Eu sou 157. durante Estado violência. e depois se repetem como O puxa carro. Cada contrato concluído libera um modelo na Autofixer. em ordem fixa; este é o 5º e custa €$39.000. Liberar não é comprar: os Cacos de desconto dos contratos reduzem o preço.",
+		"guides": [
+			{
+				"type": "text",
+				"title": "SoloJugadores — Cyberpunk 2077: contratos de veículo de Phantom Liberty, como entregar carros ao El Capitan",
+				"url": "https://www.solojugadores.com/pt/phantom-liberty-contratos-de-veiculos/"
+			},
+			{
+				"type": "text",
+				"title": "SoloJugadores — Cyberpunk 2077: lista de carros e motos com marca, modelo, preço e como conseguir",
+				"url": "https://www.solojugadores.com/pt/cyberpunk-2077-lista-de-carros/"
+			},
+			{
+				"type": "text",
+				"title": "Villefort Alvarado V4FH 570 Herman – Cyberpunk Wiki (Fandom)",
+				"url": "https://cyberpunk.fandom.com/wiki/Villefort_Alvarado_V4FH_570_Herman"
+			}
+		]
+	},
+	"Thorton Merrimac \"Warlock\"": {
+		"quests": [
+			{
+				"en": "Just Another Story",
+				"pt": "O puxa carro"
+			}
+		],
+		"manual": "Exige Phantom Liberty. Os contratos de veículo do Muamar Reyes (El Capitan) abrem com Eu sou 157. durante Estado violência. e depois se repetem como O puxa carro. Cada contrato concluído libera um modelo na Autofixer. em ordem fixa; este é o 6º e custa €$43.000. Liberar não é comprar: os Cacos de desconto dos contratos reduzem o preço.",
+		"guides": [
+			{
+				"type": "text",
+				"title": "SoloJugadores — Cyberpunk 2077: contratos de veículo de Phantom Liberty, como entregar carros ao El Capitan",
+				"url": "https://www.solojugadores.com/pt/phantom-liberty-contratos-de-veiculos/"
+			},
+			{
+				"type": "text",
+				"title": "SoloJugadores — Cyberpunk 2077: lista de carros e motos com marca, modelo, preço e como conseguir",
+				"url": "https://www.solojugadores.com/pt/cyberpunk-2077-lista-de-carros/"
+			},
+			{
+				"type": "text",
+				"title": "Thorton Merrimac \"Warlock\" – Cyberpunk Wiki (Fandom)",
+				"url": "https://cyberpunk.fandom.com/wiki/Thorton_Merrimac_%22Warlock%22"
+			}
+		]
+	},
+	"Thorton Colby \"Vulture\"": {
+		"quests": [
+			{
+				"en": "Just Another Story",
+				"pt": "O puxa carro"
+			}
+		],
+		"manual": "Exige Phantom Liberty. Os contratos de veículo do Muamar Reyes (El Capitan) abrem com Eu sou 157. durante Estado violência. e depois se repetem como O puxa carro. Cada contrato concluído libera um modelo na Autofixer. em ordem fixa; este é o 7º e custa €$56.000. Liberar não é comprar: os Cacos de desconto dos contratos reduzem o preço.",
+		"guides": [
+			{
+				"type": "text",
+				"title": "SoloJugadores — Cyberpunk 2077: contratos de veículo de Phantom Liberty, como entregar carros ao El Capitan",
+				"url": "https://www.solojugadores.com/pt/phantom-liberty-contratos-de-veiculos/"
+			},
+			{
+				"type": "text",
+				"title": "SoloJugadores — Cyberpunk 2077: lista de carros e motos com marca, modelo, preço e como conseguir",
+				"url": "https://www.solojugadores.com/pt/cyberpunk-2077-lista-de-carros/"
+			},
+			{
+				"type": "text",
+				"title": "Thorton Colby \"Vulture\" – Cyberpunk Wiki (Fandom)",
+				"url": "https://cyberpunk.fandom.com/wiki/Thorton_Colby_%22Vulture%22"
+			}
+		]
+	},
+	"Thorton Galena \"Locust\"": {
+		"quests": [
+			{
+				"en": "Just Another Story",
+				"pt": "O puxa carro"
+			}
+		],
+		"manual": "Exige Phantom Liberty. Os contratos de veículo do Muamar Reyes (El Capitan) abrem com Eu sou 157. durante Estado violência. e depois se repetem como O puxa carro. Cada contrato concluído libera um modelo na Autofixer. em ordem fixa; este é o 8º e custa €$60.000. Liberar não é comprar: os Cacos de desconto dos contratos reduzem o preço.",
+		"guides": [
+			{
+				"type": "text",
+				"title": "SoloJugadores — Cyberpunk 2077: contratos de veículo de Phantom Liberty, como entregar carros ao El Capitan",
+				"url": "https://www.solojugadores.com/pt/phantom-liberty-contratos-de-veiculos/"
+			},
+			{
+				"type": "text",
+				"title": "SoloJugadores — Cyberpunk 2077: lista de carros e motos com marca, modelo, preço e como conseguir",
+				"url": "https://www.solojugadores.com/pt/cyberpunk-2077-lista-de-carros/"
+			},
+			{
+				"type": "text",
+				"title": "Thorton Galena \"Locust\" – Cyberpunk Wiki (Fandom)",
+				"url": "https://cyberpunk.fandom.com/wiki/Thorton_Galena_%22Locust%22"
+			}
+		]
+	},
+	"Mizutani Shion \"Samum\"": {
+		"quests": [
+			{
+				"en": "Just Another Story",
+				"pt": "O puxa carro"
+			}
+		],
+		"manual": "Exige Phantom Liberty. Os contratos de veículo do Muamar Reyes (El Capitan) abrem com Eu sou 157. durante Estado violência. e depois se repetem como O puxa carro. Cada contrato concluído libera um modelo na Autofixer. em ordem fixa; este é o 9º e custa €$87.000. Liberar não é comprar: os Cacos de desconto dos contratos reduzem o preço.",
+		"guides": [
+			{
+				"type": "text",
+				"title": "SoloJugadores — Cyberpunk 2077: contratos de veículo de Phantom Liberty, como entregar carros ao El Capitan",
+				"url": "https://www.solojugadores.com/pt/phantom-liberty-contratos-de-veiculos/"
+			},
+			{
+				"type": "text",
+				"title": "SoloJugadores — Cyberpunk 2077: lista de carros e motos com marca, modelo, preço e como conseguir",
+				"url": "https://www.solojugadores.com/pt/cyberpunk-2077-lista-de-carros/"
+			},
+			{
+				"type": "text",
+				"title": "Mizutani Shion \"Samum\" – Cyberpunk Wiki (Fandom)",
+				"url": "https://cyberpunk.fandom.com/wiki/Mizutani_Shion_%22Samum%22"
+			}
+		]
+	},
+	"Archer Quartz \"Sidewinder\"": {
+		"quests": [
+			{
+				"en": "Just Another Story",
+				"pt": "O puxa carro"
+			}
+		],
+		"manual": "Exige Phantom Liberty. Os contratos de veículo do Muamar Reyes (El Capitan) abrem com Eu sou 157. durante Estado violência. e depois se repetem como O puxa carro. Cada contrato concluído libera um modelo na Autofixer. em ordem fixa; este é o 10º e custa €$90.000. Liberar não é comprar: os Cacos de desconto dos contratos reduzem o preço.",
+		"guides": [
+			{
+				"type": "text",
+				"title": "SoloJugadores — Cyberpunk 2077: contratos de veículo de Phantom Liberty, como entregar carros ao El Capitan",
+				"url": "https://www.solojugadores.com/pt/phantom-liberty-contratos-de-veiculos/"
+			},
+			{
+				"type": "text",
+				"title": "SoloJugadores — Cyberpunk 2077: lista de carros e motos com marca, modelo, preço e como conseguir",
+				"url": "https://www.solojugadores.com/pt/cyberpunk-2077-lista-de-carros/"
+			},
+			{
+				"type": "text",
+				"title": "Archer Quartz \"Sidewinder\" – Cyberpunk Wiki (Fandom)",
+				"url": "https://cyberpunk.fandom.com/wiki/Archer_Quartz_%22Sidewinder%22"
+			}
+		]
+	},
+	"Mahir Supron \"Trailbruiser\"": {
+		"quests": [
+			{
+				"en": "Just Another Story",
+				"pt": "O puxa carro"
+			}
+		],
+		"manual": "Exige Phantom Liberty. Os contratos de veículo do Muamar Reyes (El Capitan) abrem com Eu sou 157. durante Estado violência. e depois se repetem como O puxa carro. Cada contrato concluído libera um modelo na Autofixer. em ordem fixa; este é o 11º e custa €$94.000. Liberar não é comprar: os Cacos de desconto dos contratos reduzem o preço.",
+		"guides": [
+			{
+				"type": "text",
+				"title": "SoloJugadores — Cyberpunk 2077: contratos de veículo de Phantom Liberty, como entregar carros ao El Capitan",
+				"url": "https://www.solojugadores.com/pt/phantom-liberty-contratos-de-veiculos/"
+			},
+			{
+				"type": "text",
+				"title": "SoloJugadores — Cyberpunk 2077: lista de carros e motos com marca, modelo, preço e como conseguir",
+				"url": "https://www.solojugadores.com/pt/cyberpunk-2077-lista-de-carros/"
+			},
+			{
+				"type": "text",
+				"title": "Mahir Supron \"Trailbruiser\" – Cyberpunk Wiki (Fandom)",
+				"url": "https://cyberpunk.fandom.com/wiki/Mahir_Supron_%22Trailbruiser%22"
+			}
+		]
+	},
+	"Quadra Type-66 \"Wingate\"": {
+		"quests": [
+			{
+				"en": "Just Another Story",
+				"pt": "O puxa carro"
+			}
+		],
+		"manual": "Exige Phantom Liberty. Os contratos de veículo do Muamar Reyes (El Capitan) abrem com Eu sou 157. durante Estado violência. e depois se repetem como O puxa carro. Cada contrato concluído libera um modelo na Autofixer. em ordem fixa; este é o 12º e custa €$99.000. Liberar não é comprar: os Cacos de desconto dos contratos reduzem o preço.",
+		"guides": [
+			{
+				"type": "text",
+				"title": "SoloJugadores — Cyberpunk 2077: contratos de veículo de Phantom Liberty, como entregar carros ao El Capitan",
+				"url": "https://www.solojugadores.com/pt/phantom-liberty-contratos-de-veiculos/"
+			},
+			{
+				"type": "text",
+				"title": "SoloJugadores — Cyberpunk 2077: lista de carros e motos com marca, modelo, preço e como conseguir",
+				"url": "https://www.solojugadores.com/pt/cyberpunk-2077-lista-de-carros/"
+			},
+			{
+				"type": "text",
+				"title": "Quadra Type-66 \"Wingate\" – Cyberpunk Wiki (Fandom)",
+				"url": "https://cyberpunk.fandom.com/wiki/Quadra_Type-66_%22Wingate%22"
+			}
+		]
+	},
+	"Quadra Sport R-7 \"Chiaroscuro\"": {
+		"quests": [
+			{
+				"en": "Just Another Story",
+				"pt": "O puxa carro"
+			}
+		],
+		"manual": "Exige Phantom Liberty. Os contratos de veículo do Muamar Reyes (El Capitan) abrem com Eu sou 157. durante Estado violência. e depois se repetem como O puxa carro. Cada contrato concluído libera um modelo na Autofixer. em ordem fixa; este é o 13º e custa €$81.000. Liberar não é comprar: os Cacos de desconto dos contratos reduzem o preço.",
+		"guides": [
+			{
+				"type": "text",
+				"title": "SoloJugadores — Cyberpunk 2077: contratos de veículo de Phantom Liberty, como entregar carros ao El Capitan",
+				"url": "https://www.solojugadores.com/pt/phantom-liberty-contratos-de-veiculos/"
+			},
+			{
+				"type": "text",
+				"title": "SoloJugadores — Cyberpunk 2077: lista de carros e motos com marca, modelo, preço e como conseguir",
+				"url": "https://www.solojugadores.com/pt/cyberpunk-2077-lista-de-carros/"
+			},
+			{
+				"type": "text",
+				"title": "Quadra Sport R-7 \"Chiaroscuro\" – Cyberpunk Wiki (Fandom)",
+				"url": "https://cyberpunk.fandom.com/wiki/Quadra_Sport_R-7_%22Chiaroscuro%22"
+			}
+		]
+	},
+	"Herrera Riptide \"Terrier\"": {
+		"quests": [
+			{
+				"en": "Just Another Story",
+				"pt": "O puxa carro"
+			}
+		],
+		"manual": "Exige Phantom Liberty. Os contratos de veículo do Muamar Reyes (El Capitan) abrem com Eu sou 157. durante Estado violência. e depois se repetem como O puxa carro. Cada contrato concluído libera um modelo na Autofixer. em ordem fixa; este é o 14º e custa €$108.000. Liberar não é comprar: os Cacos de desconto dos contratos reduzem o preço.",
+		"guides": [
+			{
+				"type": "text",
+				"title": "SoloJugadores — Cyberpunk 2077: contratos de veículo de Phantom Liberty, como entregar carros ao El Capitan",
+				"url": "https://www.solojugadores.com/pt/phantom-liberty-contratos-de-veiculos/"
+			},
+			{
+				"type": "text",
+				"title": "SoloJugadores — Cyberpunk 2077: lista de carros e motos com marca, modelo, preço e como conseguir",
+				"url": "https://www.solojugadores.com/pt/cyberpunk-2077-lista-de-carros/"
+			},
+			{
+				"type": "text",
+				"title": "Herrera Riptide \"Terrier\" – Cyberpunk Wiki (Fandom)",
+				"url": "https://cyberpunk.fandom.com/wiki/Herrera_Riptide_%22Terrier%22"
+			}
+		]
+	},
+	"Jackie's Tuned ARCH": {
+		"quests": [
+			{
+				"en": "The Pickup",
+				"pt": "Una chamba pro Dex"
+			},
+			{
+				"en": "Heroes",
+				"pt": "Amigo é coisa pra se guardar"
+			}
+		],
+		"manual": "Só para V nômade: em Una chamba pro Dex, em frente à fábrica da All Foods, converse com o Jackie sobre a moto e, com 7 de Habilidade técnica, sugira trocar o escapamento. A moto chega como a ARCH do Jackie, ao fim de Amigo é coisa pra se guardar ou numa caixa no apartamento, mas com 185 cv em vez de 170. Só uma das duas versões sai por jogo.",
+		"guides": [
+			{
+				"type": "text",
+				"title": "SoloJugadores — Cyberpunk 2077: Porsche 911, Arch Nazaré e Yaiba Kusanagi, como conseguir",
+				"url": "https://www.solojugadores.com/pt/cyberpunk-2077-veiculos-unicos/"
+			},
+			{
+				"type": "text",
+				"title": "SoloJugadores — Cyberpunk 2077: a melhor moto, qual comprar e como conseguir as de graça",
+				"url": "https://www.solojugadores.com/pt/cyberpunk-2077-melhor-moto/"
+			},
+			{
+				"type": "text",
+				"title": "Jackie's ARCH – Cyberpunk Wiki (Fandom)",
+				"url": "https://cyberpunk.fandom.com/wiki/Jackie%27s_ARCH"
+			}
+		]
+	},
+	"Malina-mobile": {
+		"quests": [
+			{
+				"en": "Dazed and Confused",
+				"pt": "Maluco beleza"
+			}
+		],
+		"manual": "Exige Phantom Liberty. Na missão de Shank, durante a filmagem, peça à Lina Malina que convença o Tool de que ela é irmã dele. Dias depois chega uma mensagem e a moto espera em frente ao Brainporium. Com outra opção, você não a recebe.",
+		"guides": [
+			{
+				"type": "text",
+				"title": "SoloJugadores — Cyberpunk 2077: a melhor moto, qual comprar e como conseguir as de graça",
+				"url": "https://www.solojugadores.com/pt/cyberpunk-2077-melhor-moto/"
+			},
+			{
+				"type": "text",
+				"title": "SoloJugadores — Cyberpunk 2077: carros grátis, como conseguir e ficar com os roubados",
+				"url": "https://www.solojugadores.com/pt/cyberpunk-2077-carros-gratis/"
+			},
+			{
+				"type": "text",
+				"title": "Malina-mobile – Cyberpunk Wiki (Fandom)",
+				"url": "https://cyberpunk.fandom.com/wiki/Malina-mobile"
 			}
 		]
 	}

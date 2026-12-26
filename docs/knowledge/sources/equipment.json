@@ -1215,11 +1215,11 @@
 			"obtain": "Atualização 2.3; missão “Máquina” (Motorbreath), depois de “The Hunt” e “Velozes e furiosos” (The Beast in Me)"
 		},
 		{
-			"en": "Rayfield Caliburn (e Murkmobile, Mordred)",
-			"pt": "Rayfield Caliburn (e Murkmobile, Mordred)",
+			"en": "Rayfield Caliburn",
+			"pt": "Rayfield Caliburn",
 			"mph": 210,
 			"handling": "maior final e aceleração; freios criticados por parte dos jogadores",
-			"obtain": "Murkmobile grátis em “Homem das trevas volta de uma vez por todas” (Murk Man Returns Again Once More Forever), depois de “Encruzilhada” (Ghost Town) e com 40 de credibilidade; Mordred na missão “Nome aos bois” (Freedom)"
+			"obtain": "Compra na Autofixer por €$135.000, com 50 de credibilidade; versões grátis em Rayfield Caliburn \"Murkmobile\" e \"Mordred\""
 		},
 		{
 			"en": "Rayfield Aerondight \"Guinevere\"",
@@ -1276,6 +1276,244 @@
 			"mph": 155,
 			"handling": "comportamento previsível, final menor",
 			"obtain": "Grátis em “Chippin' In”"
+		},
+		{
+			"en": "Mizutani Shion \"Bonewrecker\"",
+			"pt": "Mizutani Shion \"Bonewrecker\"",
+			"mph": 0,
+			"handling": "nômade de tração integral, 464 cv, com CrystalDome; velocidade máxima não informada nas fontes consultadas (0 = desconhecida)",
+			"obtain": "Grátis em “Amigo estou aqui” (With a Little Help from My Friends), só se você avisar o Saul sobre o plano da Panam"
+		},
+		{
+			"en": "Thorton Galena GA40xt \"Rattler\"",
+			"pt": "Thorton Galena GA40xt \"Chocalho\"",
+			"mph": 0,
+			"handling": "nômade de tração integral, 294 cv; velocidade máxima não informada nas fontes consultadas (0 = desconhecida)",
+			"obtain": "Grátis em “Banditismo por uma questão de classe” (These Boots Are Made for Walkin'), só com o passado nômade"
+		},
+		{
+			"en": "Delamain no. 21",
+			"pt": "Delamain nº 21",
+			"mph": 0,
+			"handling": "Villefort Cortes com IA a bordo, 333 cv; velocidade máxima não informada nas fontes consultadas (0 = desconhecida)",
+			"obtain": "Grátis em “Vou de táxi: reanimação” (Don't Lose Your Mind), com qualquer um dos três desfechos"
+		},
+		{
+			"en": "Quadra Type-66 \"Hoon\"",
+			"pt": "Quadra Type-66 \"Hoon\"",
+			"mph": 0,
+			"handling": "tração integral, 845 cv, CrystalDome e duas metralhadoras; a traseira derrapa com facilidade; velocidade máxima não informada nas fontes consultadas (0 = desconhecida)",
+			"obtain": "Grátis em “Eu amo o meu carro” (I'm in Love with My Car), num galpão no nordeste da Zona Norte, depois de “Da lama ao caos” (Playing for Time)"
+		},
+		{
+			"en": "Thorton Colby CX410 \"Gran Butte\"",
+			"pt": "Thorton Colby CX410 \"Gran Butte\"",
+			"mph": 102,
+			"handling": "picape de 235 cv; velocidade máxima da wiki",
+			"obtain": "Grátis em “Vestida para matar” (Dressed to Kill), no set de filmagem do deserto perto de Rocky Ridge"
+		},
+		{
+			"en": "Rayfield Caliburn \"Murkmobile\"",
+			"pt": "Rayfield Caliburn \"Murkmobile\"",
+			"mph": 209,
+			"handling": "mesmas especificações do Caliburn (1.660 cv); não aceita CrystalCoat",
+			"obtain": "Grátis em “Homem das trevas volta de uma vez por todas” (Murk Man Returns Again Once More Forever), depois de “Encruzilhada” (Ghost Town) e com 40 de credibilidade"
+		},
+		{
+			"en": "Villefort Alvarado \"Vato\"",
+			"pt": "Villefort Alvarado V4FC 580 \"Vato\"",
+			"mph": 0,
+			"handling": "limusine de 407 cv; velocidade máxima não informada nas fontes consultadas (0 = desconhecida)",
+			"obtain": "Recompensa opcional de “Pé na porta, soco na cara” (Beat on the Brat: The Glen), ao vencer o César no Glen"
+		},
+		{
+			"en": "Thorton Mackinaw \"Demiurge\"",
+			"pt": "Thorton Mackinaw \"Demiurge\"",
+			"mph": 0,
+			"handling": "caminhão monstro de 1.022 cv; velocidade máxima não informada nas fontes consultadas (0 = desconhecida)",
+			"obtain": "Segredo da Planície da Biotechnica, nas Terras Baldias (atualização 2.0)"
+		},
+		{
+			"en": "Quadra Type-66 \"BULITT\"",
+			"pt": "Quadra Type-66 \"BULITT\"",
+			"mph": 0,
+			"handling": "tração traseira, 555 cv; velocidade máxima não informada nas fontes consultadas (0 = desconhecida)",
+			"obtain": "Grátis em “’Celera, ’celera muito” (Gas Gas Gas), ao terminar os cinco serviços do Dino Dinovic no Centro da cidade"
+		},
+		{
+			"en": "Thorton Mackinaw \"Saguaro\"",
+			"pt": "Thorton Mackinaw \"Saguaro\"",
+			"mph": 0,
+			"handling": "picape nômade de tração integral, 560 cv; velocidade máxima não informada nas fontes consultadas (0 = desconhecida)",
+			"obtain": "Grátis em “Todos os grãos de areia” (Every Grain of Sand), ao terminar os nove serviços da Dakota Smith nas Terras Baldias"
+		},
+		{
+			"en": "Thorton Mackinaw \"Beast\"",
+			"pt": "Thorton Mackinaw \"Fera\"",
+			"mph": 0,
+			"handling": "picape de tração integral, 560 cv, vidro à prova de balas; velocidade máxima não informada nas fontes consultadas (0 = desconhecida)",
+			"obtain": "Grátis em “Velozes e furiosos” (The Beast in Me), se você seguir o Sampson para fora da corrida final"
+		},
+		{
+			"en": "Quadra Type-66 \"Cthulhu\"",
+			"pt": "Quadra Type-66 \"Cthulhu\"",
+			"mph": 0,
+			"handling": "tração traseira, 666 cv; velocidade máxima não informada nas fontes consultadas (0 = desconhecida)",
+			"obtain": "Grátis em “Velozes e furiosos” (The Beast in Me) se a Claire não matar o Sampson; senão, Autofixer por €$67.000"
+		},
+		{
+			"en": "Archer Quartz \"Bandit\"",
+			"pt": "Archer Quartz \"Bandit\"",
+			"mph": 0,
+			"handling": "tração traseira, 364 cv; velocidade máxima não informada nas fontes consultadas (0 = desconhecida)",
+			"obtain": "Grátis em “Encruzilhada” (Ghost Town) se você recusar ajudar a Panam contra o Nash; senão, Autofixer por €$69.000"
+		},
+		{
+			"en": "Rayfield Caliburn \"Mordred\"",
+			"pt": "Rayfield Caliburn \"Mordred\"",
+			"mph": 0,
+			"handling": "Caliburn de 1.660 cv blindado e com armas integradas; aceita CrystalCoat; velocidade máxima não informada nas fontes consultadas (0 = desconhecida)",
+			"obtain": "Atualização 2.3; grátis em “Nome aos bois” (Freedom), se você roubá-lo contra o pedido do Muamar"
+		},
+		{
+			"en": "Quadra Sport R-7 \"Sterling\"",
+			"pt": "Quadra Sport R-7 \"Sterling\"",
+			"mph": 0,
+			"handling": "tração traseira, 537 cv; velocidade máxima não informada nas fontes consultadas (0 = desconhecida)",
+			"obtain": "Phantom Liberty; grátis em “Décadence avec élégance” (Hi Ho Silver Lining), ao terminar todos os serviços do Sr. Hands"
+		},
+		{
+			"en": "Quadra Sport R-7 \"Charon\"",
+			"pt": "Quadra Sport R-7 \"Charon\"",
+			"mph": 0,
+			"handling": "tração traseira, 480 cv; velocidade máxima não informada nas fontes consultadas (0 = desconhecida)",
+			"obtain": "Phantom Liberty; grátis em “Agora eu fiquei doce” (Moving Heat), de Ashlay, depois de “Vai dar merda” (Firestarter)"
+		},
+		{
+			"en": "Makigai Tanishi T400",
+			"pt": "Makigai Tanishi T400",
+			"mph": 0,
+			"handling": "picape de 230 cv; velocidade máxima não informada nas fontes consultadas (0 = desconhecida)",
+			"obtain": "Phantom Liberty; grátis na principal “Estado violência” (Lucretia My Reflection), entregue pelo Sr. Hands"
+		},
+		{
+			"en": "Porsche 911 Turbo Cabriolet (930)",
+			"pt": "911 Turbo Cabriolet (930) da Porsche",
+			"mph": 149,
+			"handling": "conversível de 296 cv; velocidade máxima da wiki",
+			"obtain": "Atualização 2.1; comprado na Autofixer por €$73.000 (credibilidade 26), o que abre “Desejo possante” (Shape of a Pony) para recuperá-lo"
+		},
+		{
+			"en": "Quadra Sport R-7 \"Vigilante\"",
+			"pt": "Quadra Sport R-7 \"Vigilante\"",
+			"mph": 0,
+			"handling": "protótipo de tração traseira, 723 cv; velocidade máxima não informada nas fontes consultadas (0 = desconhecida)",
+			"obtain": "Phantom Liberty; Autofixer por €$86.000, ou grátis para quem reservou a expansão"
+		},
+		{
+			"en": "Archer Hella EC-D i360 (V's)",
+			"pt": "Archer Hella EC-D i360 de V",
+			"mph": 102,
+			"handling": "sedã de tração dianteira, 225 cv; carro inicial de V; velocidade máxima da wiki",
+			"obtain": "Carro inicial de V; no ato 2, “Natureza humana” (Human Nature) e “Vou de táxi” (Tune Up) o devolvem consertado"
+		},
+		{
+			"en": "Thorton Colby BARGHEST",
+			"pt": "Thorton Colby BARGHEST",
+			"mph": 101,
+			"handling": "280 cv, blindado, com CrystalDome; velocidade máxima da wiki",
+			"obtain": "Phantom Liberty; liberado na Autofixer (€$29.000) ao completar 1 contrato de veículo “O puxa carro” (Just Another Story) do Muamar Reyes"
+		},
+		{
+			"en": "Makigai Tanishi \"Kuma\"",
+			"pt": "Makigai Tanishi \"Kuma\"",
+			"mph": 0,
+			"handling": "275 cv, 4×4 para cruzar rios; velocidade máxima não informada nas fontes consultadas (0 = desconhecida)",
+			"obtain": "Phantom Liberty; liberado na Autofixer (€$35.000) ao completar 2 contratos de veículo “O puxa carro” (Just Another Story) do Muamar Reyes"
+		},
+		{
+			"en": "Villefort Deleon \"Vindicator\"",
+			"pt": "Villefort Deleon \"Vindicator\"",
+			"mph": 0,
+			"handling": "456 cv, V410-S customizado; velocidade máxima não informada nas fontes consultadas (0 = desconhecida)",
+			"obtain": "Phantom Liberty; liberado na Autofixer (€$36.000) ao completar 3 contratos de veículo “O puxa carro” (Just Another Story) do Muamar Reyes"
+		},
+		{
+			"en": "Mizutani Hozuki \"Hoseki\"",
+			"pt": "Mizutani Hozuki \"Hoseki\"",
+			"mph": 0,
+			"handling": "362 cv, MH2 customizado; velocidade máxima não informada nas fontes consultadas (0 = desconhecida)",
+			"obtain": "Phantom Liberty; liberado na Autofixer (€$37.000) ao completar 4 contratos de veículo “O puxa carro” (Just Another Story) do Muamar Reyes"
+		},
+		{
+			"en": "Villefort Alvarado V4FH 570 Herman",
+			"pt": "Villefort Alvarado V4FH 570 Herman",
+			"mph": 0,
+			"handling": "407 cv, perua familiar; velocidade máxima não informada nas fontes consultadas (0 = desconhecida)",
+			"obtain": "Phantom Liberty; liberado na Autofixer (€$39.000) ao completar 5 contratos de veículo “O puxa carro” (Just Another Story) do Muamar Reyes"
+		},
+		{
+			"en": "Thorton Merrimac \"Warlock\"",
+			"pt": "Thorton Merrimac \"Warlock\"",
+			"mph": 121,
+			"handling": "633 cv; velocidade máxima da wiki",
+			"obtain": "Phantom Liberty; liberado na Autofixer (€$43.000) ao completar 6 contratos de veículo “O puxa carro” (Just Another Story) do Muamar Reyes"
+		},
+		{
+			"en": "Thorton Colby \"Vulture\"",
+			"pt": "Thorton Colby \"Vulture\"",
+			"mph": 148,
+			"handling": "369 cv, metralhadora e lança-mísseis; velocidade máxima da wiki",
+			"obtain": "Phantom Liberty; liberado na Autofixer (€$56.000) ao completar 7 contratos de veículo “O puxa carro” (Just Another Story) do Muamar Reyes"
+		},
+		{
+			"en": "Thorton Galena \"Locust\"",
+			"pt": "Thorton Galena \"Locust\"",
+			"mph": 0,
+			"handling": "365 cv, metralhadora e lança-mísseis; velocidade máxima não informada nas fontes consultadas (0 = desconhecida)",
+			"obtain": "Phantom Liberty; liberado na Autofixer (€$60.000) ao completar 8 contratos de veículo “O puxa carro” (Just Another Story) do Muamar Reyes"
+		},
+		{
+			"en": "Mizutani Shion \"Samum\"",
+			"pt": "Mizutani Shion \"Samum\"",
+			"mph": 0,
+			"handling": "464 cv, metralhadora e lança-mísseis; velocidade máxima não informada nas fontes consultadas (0 = desconhecida)",
+			"obtain": "Phantom Liberty; liberado na Autofixer (€$87.000) ao completar 9 contratos de veículo “O puxa carro” (Just Another Story) do Muamar Reyes"
+		},
+		{
+			"en": "Archer Quartz \"Sidewinder\"",
+			"pt": "Archer Quartz \"Sidewinder\"",
+			"mph": 0,
+			"handling": "520 cv, metralhadora e lança-mísseis; velocidade máxima não informada nas fontes consultadas (0 = desconhecida)",
+			"obtain": "Phantom Liberty; liberado na Autofixer (€$90.000) ao completar 10 contratos de veículo “O puxa carro” (Just Another Story) do Muamar Reyes"
+		},
+		{
+			"en": "Mahir Supron \"Trailbruiser\"",
+			"pt": "Mahir Supron \"Trailbruiser\"",
+			"mph": 0,
+			"handling": "349 cv, blindagem de 360 graus, metralhadora e lança-mísseis; velocidade máxima não informada nas fontes consultadas (0 = desconhecida)",
+			"obtain": "Phantom Liberty; liberado na Autofixer (€$94.000) ao completar 11 contratos de veículo “O puxa carro” (Just Another Story) do Muamar Reyes"
+		},
+		{
+			"en": "Quadra Type-66 \"Wingate\"",
+			"pt": "Quadra Type-66 \"Wingate\"",
+			"mph": 185,
+			"handling": "1000 cv, tração integral, CrystalDome e metralhadoras; velocidade máxima da wiki",
+			"obtain": "Phantom Liberty; liberado na Autofixer (€$99.000) ao completar 12 contratos de veículo “O puxa carro” (Just Another Story) do Muamar Reyes"
+		},
+		{
+			"en": "Quadra Sport R-7 \"Chiaroscuro\"",
+			"pt": "Quadra Sport R-7 \"Chiaroscuro\"",
+			"mph": 0,
+			"handling": "723 cv; velocidade máxima não informada nas fontes consultadas (0 = desconhecida)",
+			"obtain": "Phantom Liberty; liberado na Autofixer (€$81.000) ao completar 13 contratos de veículo “O puxa carro” (Just Another Story) do Muamar Reyes"
+		},
+		{
+			"en": "Herrera Riptide \"Terrier\"",
+			"pt": "Herrera Riptide \"Terrier\"",
+			"mph": 0,
+			"handling": "789 cv, edição limitada; velocidade máxima não informada nas fontes consultadas (0 = desconhecida)",
+			"obtain": "Phantom Liberty; liberado na Autofixer (€$108.000) ao completar 14 contratos de veículo “O puxa carro” (Just Another Story) do Muamar Reyes"
 		}
 	],
 	"hacks": {
@@ -1398,6 +1636,20 @@
 			"hp": 94,
 			"price": 0,
 			"obtain": "Presente da Panam ao fim da missão “Peguem o pombo!” (Life During Wartime)"
+		},
+		{
+			"en": "Jackie's Tuned ARCH",
+			"pt": "ARCH tunada do Jackie",
+			"hp": 185,
+			"price": 0,
+			"obtain": "Só com V nômade: sugerir a troca do escapamento ao Jackie em “Una chamba pro Dex” (The Pickup), com 7 de Habilidade técnica; a chave vem em “Amigo é coisa pra se guardar” (Heroes)"
+		},
+		{
+			"en": "Malina-mobile",
+			"pt": "Malina-móvel",
+			"hp": 170,
+			"price": 0,
+			"obtain": "Phantom Liberty; grátis em “Maluco beleza” (Dazed and Confused), se a Lina Malina convencer o Tool de que é irmã dele"
 		}
 	]
 }
